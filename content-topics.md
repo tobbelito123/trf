@@ -63,7 +63,7 @@ upphandling är, det täcks redan av `/kunskap.html` och `/ordlista.html`.
    Vinkel: metodisk genomläsning (kravspecifikation, kvalificeringskrav, tilldelningskriterier,
    administrativa krav var för sig) istället för att läsa hela dokumentet linjärt en gång.
 
-10. slug: `espd-vad-ar-det` — status: pending
+10. slug: `espd-vad-ar-det` — status: published: 2026-11-24
     Arbetstitel: "ESPD: Vad Det Är och Varför Det Dyker Upp i Nästan Alla Upphandlingar"
     Vinkel: praktisk förklaring av det europeiska enhetliga upphandlingsdokumentet och vad en
     leverantör faktiskt behöver fylla i, utan att ange föråldrade formulärversioner eller detaljer
