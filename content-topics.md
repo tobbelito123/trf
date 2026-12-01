@@ -69,7 +69,7 @@ upphandling är, det täcks redan av `/kunskap.html` och `/ordlista.html`.
     leverantör faktiskt behöver fylla i, utan att ange föråldrade formulärversioner eller detaljer
     som kan ändras.
 
-11. slug: `tidsplanering-anbudsskrivande` — status: pending
+11. slug: `tidsplanering-anbudsskrivande` — status: published: 2026-12-01
     Arbetstitel: "Så Planerar Du Tiden När Du Skriver Anbud"
     Vinkel: praktisk tidsplanering bakåt från sista svarsdag, varför sista-minuten-anbud oftare
     innehåller fel som diskvalificerar.

@@ -41,6 +41,7 @@ För heltäckande bevakning i hela Sverige, inklusive direktupphandlingar, rekom
 - `/checklista-infor-anbudsinlamning.html` - sista genomgången innan anbudet skickas in: format, skallkrav, bilagor, signaturer och inlämningssätt
 - `/hur-lasa-forfragningsunderlag-ratt.html` - metodisk genomläsning av förfrågningsunderlaget: kravspecifikation, kvalificeringskrav, tilldelningskriterier och administrativa krav var för sig
 - `/espd-vad-ar-det.html` - vad det europeiska enhetliga upphandlingsdokumentet (ESPD) är, varför det används och vad en leverantör faktiskt behöver fylla i
+- `/tidsplanering-anbudsskrivande.html` - praktisk tidsplanering bakåt från sista svarsdag, och varför sista-minuten-anbud oftare innehåller fel som diskvalificerar
 
 ## Oberoende
 
