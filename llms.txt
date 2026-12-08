@@ -42,6 +42,7 @@ För heltäckande bevakning i hela Sverige, inklusive direktupphandlingar, rekom
 - `/hur-lasa-forfragningsunderlag-ratt.html` - metodisk genomläsning av förfrågningsunderlaget: kravspecifikation, kvalificeringskrav, tilldelningskriterier och administrativa krav var för sig
 - `/espd-vad-ar-det.html` - vad det europeiska enhetliga upphandlingsdokumentet (ESPD) är, varför det används och vad en leverantör faktiskt behöver fylla i
 - `/tidsplanering-anbudsskrivande.html` - praktisk tidsplanering bakåt från sista svarsdag, och varför sista-minuten-anbud oftare innehåller fel som diskvalificerar
+- `/skillnad-skall-krav-borkrav.html` - skillnaden mellan ska-krav (allt-eller-inget) och bör-krav (mervärdeskriterier), och var i anbudet poängen faktiskt vinns
 
 ## Oberoende
 

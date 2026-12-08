@@ -74,7 +74,7 @@ upphandling är, det täcks redan av `/kunskap.html` och `/ordlista.html`.
     Vinkel: praktisk tidsplanering bakåt från sista svarsdag, varför sista-minuten-anbud oftare
     innehåller fel som diskvalificerar.
 
-12. slug: `skillnad-skall-krav-borkrav` — status: pending
+12. slug: `skillnad-skall-krav-borkrav` — status: published: 2026-12-08
     Arbetstitel: "Ska-krav vs Bör-krav: Var Vinns Faktiskt Poängen"
     Vinkel: skillnaden mellan obligatoriska krav (allt-eller-inget) och mervärdeskriterier som
     faktiskt särskiljer anbud i utvärderingen.
@@ -99,6 +99,40 @@ upphandling är, det täcks redan av `/kunskap.html` och `/ordlista.html`.
     Vinkel: praktiskt vad som sker mellan tilldelningsbeslut och kontraktstecknande (avtalsspärr,
     eventuell överprövning från konkurrenter, förberedelser inför avtalsstart), generellt hållet
     utan specifika tidsfrister som kan ändras.
+
+17. slug: `aberopa-andras-kapacitet-i-anbud` — status: pending
+    Arbetstitel: "Att Åberopa Andras Kapacitet: Så Stärker Du Ett Anbud Du Annars Inte Klarar"
+    Vinkel: hur en leverantör kan luta sig på en annan aktörs ekonomiska eller tekniska kapacitet,
+    till exempel en underleverantör, för att nå upp till kvalificeringskrav man inte klarar
+    ensam, och vad som generellt krävs för att det ska hålla formellt.
+
+18. slug: `fragor-och-svar-under-anbudstiden` — status: pending
+    Arbetstitel: "Frågor och Svar Under Anbudstiden: Så Använder Du Dem Rätt"
+    Vinkel: hur man ställer skarpa frågor till den upphandlande myndigheten under anbudstiden
+    utan att avslöja sin egen strategi till konkurrenter, och varför man alltid bör läsa andras
+    frågor och svar innan inlämning.
+
+19. slug: `go-no-go-bedomning-innan-anbud` — status: pending
+    Arbetstitel: "Ska Du Lägga Anbudet Alls? En Go/No-Go-Bedömning"
+    Vinkel: praktiskt resonemang för att snabbt avgöra om en upphandling är värd resurserna
+    innan man lägger tid på att skriva, istället för att svara på allt som dyker upp i listan.
+
+20. slug: `nyckelpersoner-cv-i-anbud` — status: pending
+    Arbetstitel: "Så Presenterar Du Nyckelpersoner och CV i Anbudet"
+    Vinkel: hur man beskriver de personer som faktiskt ska utföra uppdraget så det stärker
+    bedömningen, konkret erfarenhet kopplad till just den här upphandlingen istället för
+    generiska CV:n.
+
+21. slug: `prissattning-ramavtal-rorliga-volymer` — status: pending
+    Arbetstitel: "Prissättning av Ramavtal: Hur Du Hanterar Osäkra Volymer"
+    Vinkel: hur man prissätter när avropsvolymen är oviss, riskerna med att räkna fel på volym
+    åt endera hållet, och hur man skyddar sig utan att bli okonkurrenskraftig. Generellt hållet,
+    inga specifika siffror.
+
+22. slug: `tillaggsinformation-sen-andring-upphandling` — status: pending
+    Arbetstitel: "När Myndigheten Ändrar Förutsättningarna Sent: Så Hanterar Du Tilläggsinformation"
+    Vinkel: hur man hanterar tilläggsinformation och förtydliganden som kommer sent under
+    anbudstiden, varför man måste bevaka dem aktivt, och vad det kan betyda för tidsplanen.
 
 ## Redan publicerat (duplicera inte)
 - `kunskap` — komplett guide till offentlig upphandling och LOU
