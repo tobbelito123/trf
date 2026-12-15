@@ -79,7 +79,7 @@ upphandling är, det täcks redan av `/kunskap.html` och `/ordlista.html`.
     Vinkel: skillnaden mellan obligatoriska krav (allt-eller-inget) och mervärdeskriterier som
     faktiskt särskiljer anbud i utvärderingen.
 
-13. slug: `hitta-ratt-upphandlingar-att-svara-pa` — status: pending
+13. slug: `hitta-ratt-upphandlingar-att-svara-pa` — status: published: 2026-12-15
     Arbetstitel: "Hur Du Hittar Upphandlingar Värda Att Svara På (Inte Bara Alla)"
     Vinkel: ties till appens egna filter (ort, CPV-kod, fritext) — varför det lönar sig att
     vara selektiv och fokusera resurser på upphandlingar man faktiskt har goda odds i.
