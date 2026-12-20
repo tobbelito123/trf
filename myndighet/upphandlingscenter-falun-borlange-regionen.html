@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Upphandlingscenter Falun Borlänge-regionen: upphandlingar och vem som vunnit | vembudar.se</title>
+  <meta name="description" content="Aktuella upphandlingar från Upphandlingscenter Falun Borlänge-regionen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <link rel="canonical" href="https://www.vembudar.se/myndighet/upphandlingscenter-falun-borlange-regionen.html">
+  <meta name="robots" content="index,follow,max-snippet:-1">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="vembudar.se">
+  <meta property="og:title" content="Upphandlingar från Upphandlingscenter Falun Borlänge-regionen">
+  <meta property="og:description" content="Aktuella upphandlingar från Upphandlingscenter Falun Borlänge-regionen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:url" content="https://www.vembudar.se/myndighet/upphandlingscenter-falun-borlange-regionen.html">
+  <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
+  <style>
+    :root{
+      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
+      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
+      --key-highlight:#0f49a8;
+    }
+    @media (prefers-color-scheme:dark){
+      :root{ 
+        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
+        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
+        --key-highlight:#a8c4ff; 
+      }
+    }
+    *{ box-sizing:border-box }
+    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
+    
+    /* Header/Navigation Layout */
+    .header-content {
+      max-width:980px; margin:0 auto; padding:0 16px;
+    }
+    
+    header { 
+      padding:16px 0 0; 
+      border-bottom: 1px solid var(--ring); 
+    }
+    
+    .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+    }
+    
+    .logo a {
+      display: flex;
+      align-items: center;
+      gap: .55rem;
+      font-size: 1.2rem;
+      font-weight: 750;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -.01em;
+    }
+    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
+    .logo-mark svg { width: 18px; height: 18px; }
+
+    .nav-links {
+      display: none; 
+    }
+    
+    .nav-links.is-active {
+      display: flex;
+      flex-direction: column; 
+      width: 100%;
+      position: absolute; 
+      top: 60px; 
+      left: 0;
+      padding: 16px 16px;
+      background: var(--bg); 
+      border-top: 1px solid var(--ring);
+      z-index: 10;
+    }
+    
+    .nav-links.is-active a {
+      padding: 12px 16px;
+      width: 100%;
+      border-bottom: 1px solid var(--card); 
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--fg);
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .nav-links a:hover {
+      background: var(--card);
+    }
+    
+    /* Hamburgarmeny-ikon (endast CSS) */
+    .menu-icon {
+      display: block;
+      width: 28px;
+      height: 20px;
+      position: relative;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    .menu-icon span {
+      display: block;
+      height: 2px;
+      background: var(--fg);
+      position: absolute;
+      width: 100%;
+      left: 0;
+      transition: all 0.2s ease-in-out;
+    }
+    .menu-icon span:nth-child(1) { top: 0px; }
+    .menu-icon span:nth-child(2) { top: 9px; }
+    .menu-icon span:nth-child(3) { top: 18px; }
+
+    /* Stilar för större skärmar (Desktop) */
+    @media (min-width: 768px) {
+      .menu-icon {
+        display: none; 
+      }
+      .nav-links {
+        display: flex; 
+        gap: 1rem;
+      }
+      header {
+        padding-top: 32px; 
+        border-bottom: none;
+      }
+      .nav-bar {
+        padding-bottom: 24px;
+      }
+      .hero {
+        padding: 0 0 16px; 
+      }
+      /* Innehållsförteckning som flyter till vänster på desktop */
+      .toc {
+        float: left;
+        width: 250px;
+        margin-right: 30px;
+        position: sticky;
+        top: 20px;
+        padding: 15px;
+        border: 1px solid var(--ring);
+        border-radius: 8px;
+        background: var(--card);
+      }
+      .content-body {
+        margin-left: 280px; /* Gör plats för ToC */
+      }
+    }
+    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
+    @media (max-width: 767px) {
+      .toc {
+        margin-bottom: 25px;
+        padding: 15px;
+        border: 1px solid var(--ring);
+        border-radius: 8px;
+        background: var(--card);
+      }
+    }
+
+
+    /* Huvudinnehållsstruktur */
+    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
+    
+    .hero {
+      padding: 24px 0 32px;
+      text-align: center; 
+    }
+
+    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
+    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
+    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
+    
+    .toc h3 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin-top: 0;
+    }
+
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+    
+    .toc ul a {
+      color: var(--link);
+      text-decoration: none;
+      display: block;
+      padding: 5px 0;
+      font-size: 0.95rem;
+    }
+    .toc ul a:hover {
+        text-decoration: underline;
+    }
+
+    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
+    
+    .lead strong {
+      color: var(--key-highlight);
+      font-weight: 700;
+    }
+    
+    .content-article {
+        line-height: 1.7;
+    }
+
+    .content-article p, .content-article li {
+        color: var(--fg);
+    }
+    
+    .content-article ul {
+        margin: 15px 0;
+        padding-left: 20px;
+    }
+
+    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
+    a{ color:var(--link) }
+    .muted{ color:var(--muted) }
+    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
+    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
+    .footer-col strong{ color:var(--fg) }
+    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
+    .footer-col li{ margin:.3rem 0 }
+    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
+  </style>
+  <style>
+  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
+  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
+  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
+  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
+  .crumbs a{ color:var(--muted); }
+  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
+  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
+  .stat b{ display:block; font-size:1.3rem; }
+  .stat span{ font-size:.85rem; color:var(--muted); }
+  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
+  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
+  .rows .t{ font-weight:600; }
+  .rows .t a{ color:var(--fg); }
+  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
+  .rows .m a{ color:var(--muted); }
+  .rows .w{ font-size:.92rem; margin-top:4px; }
+  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
+  .cols li{ margin:0 0 6px; break-inside:avoid; }
+  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
+  .data-main a{ color:var(--link); }
+  .cta-row{ margin:18px 0; }
+  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Upphandlingscenter Falun Borlänge-regionen", "description": "Aktuella upphandlingar från Upphandlingscenter Falun Borlänge-regionen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/upphandlingscenter-falun-borlange-regionen.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Upphandlingscenter Falun Borlänge-regionen", "item": "https://www.vembudar.se/myndighet/upphandlingscenter-falun-borlange-regionen.html"}]}</script>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <nav class="nav-bar" aria-label="Huvudnavigering">
+        <div class="logo">
+          <a href="/"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>vembudar.se</a>
+        </div>
+
+        <button class="menu-icon" aria-expanded="false" aria-controls="nav-menu" aria-label="Öppna meny">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-menu">
+          <a href="/">Upphandlingar</a>
+          <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
+          <a href="/ordlista.html">Ordlista</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/kunskap.html">Kunskap</a>
+          <a href="/kontakt.html">Kontakt</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="data-main">
+    <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Upphandlingscenter Falun Borlänge-regionen</p>
+    <h1>Upphandlingar från Upphandlingscenter Falun Borlänge-regionen</h1>
+    <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
+<div class="stats"><div class="stat"><b>11</b><span>öppna för anbud</span></div><div class="stat"><b>34</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>34</b><span>tilldelningar</span></div></div>
+<p>Upphandlingscenter Falun Borlänge-regionen i <a href="/upphandlingar/ludvika.html">Ludvika</a> har publicerat 68 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<h2>Öppna upphandlingar</h2>
+<ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/804280-2026/html" rel="nofollow noopener" target="_blank">Språkbedömning vid rekrytering och anställning</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/809184-2026/html" rel="nofollow noopener" target="_blank">Skogsskötsel och skogsvård Falun</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 850 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/823499-2026/html" rel="nofollow noopener" target="_blank">Service och underhåll av dörrautomatik till dörrar av olika fabrikat-2</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/829351-2026/html" rel="nofollow noopener" target="_blank">Sim-och badartiklar</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 4 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/839667-2026/html" rel="nofollow noopener" target="_blank">Slamtömning enskilda avlopp, slamsugning rännstensbrunnar, spolning samt övriga tjänster</a></div><div class="m">Sista svarsdag 3 jan. 2027 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 115 240 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830671-2026/html" rel="nofollow noopener" target="_blank">Väskor (ryggsäckar, laptop- och midjeväskor)</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/742756-2026/html" rel="nofollow noopener" target="_blank">Lerbäcksleden och Södra Källhagen, Avesta</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 70 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/884593-2026/html" rel="nofollow noopener" target="_blank">Bild/Laserskanning</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861952-2026/html" rel="nofollow noopener" target="_blank">Golvarbeten - Falun</a></div><div class="m">Sista svarsdag 30 jan. 2027 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881447-2026/html" rel="nofollow noopener" target="_blank">Extraresurs Trädgårdsmästare, 2</a></div><div class="m">Sista svarsdag 30 jan. 2027 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881630-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulttjänster VVS, 2</a></div><div class="m">Sista svarsdag 30 jan. 2027 · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 5 000 000 kr</div></li>
+</ul>
+<h2>Vem har vunnit upphandlingar hos Upphandlingscenter Falun Borlänge-regionen?</h2>
+<ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875956-2026/html" rel="nofollow noopener" target="_blank">Parkeringssamordning och övervakning Falun</a></div><div class="w">Vann: Falu P AB</div><div class="m">Beslut 3 dec. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/877001-2026/html" rel="nofollow noopener" target="_blank">Parkeringssamordning och övervakning Falun</a></div><div class="w">Vann: Falu P AB</div><div class="m">Beslut 3 dec. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835176-2026/html" rel="nofollow noopener" target="_blank">Extraresurs Trädgårdsmästare</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 1 dec. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875962-2026/html" rel="nofollow noopener" target="_blank">Revisionstjänster Hedemora</a></div><div class="w">Vann: Conectura AB</div><div class="m">Beslut 27 nov. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/837987-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder till personal inom kost och lokalvård</a></div><div class="w">Vann: Nordic Textile Group AB</div><div class="m">Beslut 20 nov. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844688-2026/html" rel="nofollow noopener" target="_blank">Reservdelar och tillbehör till fordon</a></div><div class="w">Vann: AD Sverige Bildelar Ludvika AB, AD Sverige Bildelar i Falun AB, Avesta Bildelar AB, AD Borlänge AB</div><div class="m">Beslut 20 nov. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/817017-2026/html" rel="nofollow noopener" target="_blank">Takarbeten plåt- 2</a></div><div class="w">Vann: Plåt-Lars Aktiebolag, Lindgrens Plåt &amp;amp; Ventilation i Dalarna Aktiebolag</div><div class="m">Beslut 9 nov. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860398-2026/html" rel="nofollow noopener" target="_blank">Djupfrysta produkter samt Kolonial</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 9 nov. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859280-2026/html" rel="nofollow noopener" target="_blank">Profilprodukter, profilkläder och giveaways</a></div><div class="w">Vann: <a href="/leverantor/voky-ab.html">Voky AB</a>, <a href="/leverantor/videtur-ab.html">Videtur AB</a>, Azzcon Group i Sverige AB, Multiply Solutions Sweden AB</div><div class="m">Beslut 3 nov. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825292-2026/html" rel="nofollow noopener" target="_blank">Ärendehanteringssystem till miljöenheten Borlänge kommun 2</a></div><div class="w">Vann: Sokigo AB</div><div class="m">Beslut 30 okt. 2026 · Värde 10 858 022 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/792994-2026/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom ledarskap</a></div><div class="w">Vann: Alvar Consultancy AB, Aventus AB, Boss Business Partner North AB, <a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a>, Gothenburg Management Institute Handelsbolag, HumaNova Utbildning AB, Kraftplan AB</div><div class="m">Beslut 23 okt. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/764437-2026/html" rel="nofollow noopener" target="_blank">VAN-operatör, Peppol accesspunkt och leverantörsportal - Falu kommun</a></div><div class="w">Vann: Qvalia AB</div><div class="m">Beslut 9 okt. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866769-2026/html" rel="nofollow noopener" target="_blank">Ljudutjämningssystem</a></div><div class="w">Vann: Redport AB</div><div class="m">Beslut 9 okt. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880579-2026/html" rel="nofollow noopener" target="_blank">Säkerhetstjänster</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, CFS Larm AB, Dalarnas Säkerhets System Aktiebolag, FST Säkerhet AB, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Göthes Säkerhet Aktiebolag, Henningsons Elektriska AB, <a href="/leverantor/tstgruppen-ab.html">TSTgruppen AB</a>, FC Larmautomatik AB</div><div class="m">Beslut 9 okt. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/752158-2026/html" rel="nofollow noopener" target="_blank">Fastighetsautomation inom styr och regler</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Granitor Electro AB, InmatiQ Automation Nord AB</div><div class="m">Beslut 28 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/646689-2026/html" rel="nofollow noopener" target="_blank">Takarbeten plåt</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 21 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/646707-2026/html" rel="nofollow noopener" target="_blank">Verksamhetssystem för socialförvaltningen, Ludvika</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 21 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/737938-2026/html" rel="nofollow noopener" target="_blank">Transporter Återvinningscentral</a></div><div class="w">Vann: MaserFrakt AB</div><div class="m">Beslut 18 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/772120-2026/html" rel="nofollow noopener" target="_blank">Momsåtersökning</a></div><div class="w">Vann: Ryan Sweden AB</div><div class="m">Beslut 18 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814635-2026/html" rel="nofollow noopener" target="_blank">Takarbeten inom papp- och duktak</a></div><div class="w">Vann: Fredins Takentreprenad AB, Utmärkta Tak i Dalarna AB, Västerdala Tak AB, VIKANTAK AB</div><div class="m">Beslut 18 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/674426-2026/html" rel="nofollow noopener" target="_blank">Solavskärmningsprodukter 2</a></div><div class="w">Vann: AB Dala MP, Soft Office Dalarna AB, Solskydd &amp;amp; Design i Dalarna AB, Hedemora glasmästeri</div><div class="m">Beslut 11 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/648111-2026/html" rel="nofollow noopener" target="_blank">Mättjänster - Säters kommun</a></div><div class="w">Vann: Mitta AB</div><div class="m">Beslut 4 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/683787-2026/html" rel="nofollow noopener" target="_blank">Växter</a></div><div class="w">Vann: Nya Eriksbo plantskola AB, Hörnhems AB, Verver Export bv</div><div class="m">Beslut 4 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/664891-2026/html" rel="nofollow noopener" target="_blank">Drogtester</a></div><div class="w">Vann: Prodia AB</div><div class="m">Beslut 1 sep. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/681550-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter projektering, trafikutredning</a></div><div class="w">Vann: <a href="/leverantor/bouvier-sverige-ab.html">Bouvier Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 31 aug. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/662783-2026/html" rel="nofollow noopener" target="_blank">Exponeringsprodukter, skyltar och underhåll 2</a></div><div class="w">Vann: Arkitektkopia Aktiebolag, Syns Gruppen AB, Håkans skylt och reklam i Borlänge AB</div><div class="m">Beslut 25 aug. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/745925-2026/html" rel="nofollow noopener" target="_blank">Sekretesskärl</a></div><div class="w">Vann: Stena Confidential AB</div><div class="m">Beslut 18 aug. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/751306-2026/html" rel="nofollow noopener" target="_blank">Elektroniska körjournaler</a></div><div class="w">Vann: Boomr Group AB</div><div class="m">Beslut 11 aug. 2026 · Värde 4 149 600 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/685451-2026/html" rel="nofollow noopener" target="_blank">Hotell och konferens 2</a></div><div class="w">Vann: Avesta Hotelldrift AB, Brunnsvik Hotell &amp;amp; Konferens AB, Elisabeth Willner Perez AB, Gest Hotels Sverige AB, Hotel Dalecarlia AB, Hotel Galaxen AB, HRH Hotell AB, Klockargården Hotell AB, Klockargården Hotell AB (Gyllene hornet), Ludvika Stadshotell AB, Lustigsgården AB, <a href="/leverantor/scandic-hotels-ab.html">Scandic Hotels AB</a>, SSRS Brage Hotel Borlänge AB, Ulfshyttans Herrgård AB, Villa Långbers AB, Hotel Falun i Dalarna AB, TG Drift AB, Klotens F &amp;amp; C AB, Domnarvsgården AB, Meetings By CoSpace AB, Stiftelsen Sjöviks Folkhögskola, Sahlins Struts, Stiftelsen Stora Kopparberget</div><div class="m">Beslut 10 juli 2026 · Värde 51 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/658737-2026/html" rel="nofollow noopener" target="_blank">Mattransporter färdiglagad varm mat Avesta kommun</a></div><div class="w">Vann: <a href="/leverantor/vikbolands-taxi-160-000-aktiebolag.html">Vikbolands Taxi 160 000 Aktiebolag</a></div><div class="m">Beslut 26 juni 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/658732-2026/html" rel="nofollow noopener" target="_blank">Skadedjursbekämpning - Fastighet</a></div><div class="w">Vann: BeGone Skadedjur och sanering AB</div><div class="m">Beslut 18 juni 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/736152-2026/html" rel="nofollow noopener" target="_blank">Extra resurs vid skötsel och underhåll gata och park - Avesta</a></div><div class="w">Vann: Avesta Park &amp;amp; Trädgårdsservice Aktiebolag</div><div class="m">Beslut 15 juni 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/688524-2026/html" rel="nofollow noopener" target="_blank">Digital ledarutveckling</a></div><div class="w">Vann: Diploma Group Sverige AB</div><div class="m">Beslut 12 juni 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/740365-2026/html" rel="nofollow noopener" target="_blank">Hyra TA - material- Avesta kommun</a></div><div class="w">Vann: Road Rental Mälardalen AB</div><div class="m">Beslut 5 maj 2026</div></li>
+</ul>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li>Falu P AB (2)</li><li><a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a> (2)</li><li>Conectura AB (1)</li><li>Nordic Textile Group AB (1)</li><li>AD Sverige Bildelar Ludvika AB (1)</li><li>AD Sverige Bildelar i Falun AB (1)</li><li>Avesta Bildelar AB (1)</li><li>AD Borlänge AB (1)</li><li>Plåt-Lars Aktiebolag (1)</li><li>Lindgrens Plåt &amp;amp; Ventilation i Dalarna Aktiebolag (1)</li></ul>
+<h2>Vad de köper</h2>
+<ul class="cols"><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (8 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (7 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (6 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (5 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (5 annonser)</li><li><a href="/bransch/63-logistik-och-resetjanster.html">Logistik och resetjänster</a> (4 annonser)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (4 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (4 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+  </main>
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <strong>vembudar.se</strong>
+        <p class="muted">Gratis bevakning av offentliga upphandlingar i Sverige, byggt på TED. Uppdateras dagligen.</p>
+      </div>
+      <div class="footer-col">
+        <strong>Resurser</strong>
+        <ul>
+          <li><a href="/kunskap.html">Kunskap & guider</a></li>
+          <li><a href="/ordlista.html">Ordlista</a></li>
+          <li><a href="/jamfor-upphandlingstjanster.html">Jämför tjänster</a></li>
+          <li><a href="/faq.html">Vanliga frågor</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <strong>Kontakt</strong>
+        <ul>
+          <li><a href="/kontakt.html">Kontakta oss</a></li>
+          <li><a href="mailto:info@vembudar.se">info@vembudar.se</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
+  </footer>
+<script>
+  function setupMobileMenu() {
+    const menuButton = document.querySelector('.menu-icon');
+    const navLinks = document.getElementById('nav-menu');
+
+    if (menuButton && navLinks) {
+      menuButton.addEventListener('click', () => {
+        navLinks.classList.toggle('is-active');
+        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
+        menuButton.setAttribute('aria-expanded', !isExpanded);
+      });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', setupMobileMenu);
+</script>
+</body>
+</html>

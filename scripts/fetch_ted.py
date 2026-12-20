@@ -4,10 +4,8 @@ import requests
 
 URL = "https://api.ted.europa.eu/v3/notices/search"
 
-# Byt gärna till stadssökning om du vill:
-CITIES = ["Göteborg", "Stockholm", "Malmö", "Uppsala", "Linköping", "Örebro", "Västerås", "Helsingborg", "Norrköping", "Lund"]
-QUERY = '(' + ' OR '.join(f'buyer-city="{c}"' for c in CITIES) + ') AND PD>=today(-90)'
-# QUERY = 'buyer-country="SWE" AND PD>=today(-90)'
+# Hela Sverige sedan 2026-12-20 (tidigare bara tio städer).
+QUERY = 'buyer-country="SWE" AND PD>=today(-90)'
 
 BODY = {
     "query": QUERY,
@@ -30,7 +28,11 @@ BODY = {
     "deadline-receipt-request-date-lot",
     "deadline-receipt-request-time-lot",
         "document-url-lot",
-"submission-url-lot"
+"submission-url-lot",
+        # Typ av annons och tilldelning (vem vann). Organisationsnummer för leverantörer hämtas
+        # med flit inte: för enskilda firmor är det ett personnummer.
+        "notice-type", "winner-name", "winner-decision-date", "organisation-city-tenderer",
+        "tender-value", "tender-value-cur"
 ],
     "limit": 250,
     "page": 1,
@@ -49,6 +51,43 @@ def fetch_page(page: int):
     r.raise_for_status()
     return r.json()
 
+def slim(n):
+    """Behåll bara det sajten använder: titel på svenska/engelska, svenska länkar."""
+    ti = n.get("TI") or {}
+    n["TI"] = {k: v for k, v in ti.items() if k in ("swe", "eng")} or ti
+    links = n.get("links") or {}
+    keep = {}
+    for kind in ("pdf", "htmlDirect", "html"):
+        d = links.get(kind) or {}
+        v = d.get("SWE") or d.get("ENG")
+        if v:
+            keep[kind] = {"SWE" if d.get("SWE") else "ENG": v}
+    n["links"] = keep
+    for k in list(n):
+        v = n[k]
+        if isinstance(v, dict) and k != "links" and len(v) > 1 and "swe" in v:
+            n[k] = {"swe": v["swe"]}
+    return n
+
+
+def is_award(n):
+    t = n.get("notice-type") or ""
+    t = t[0] if isinstance(t, list) else t
+    return t.startswith("can-") or t.startswith("veat")
+
+
+def write(path, notices):
+    out = {
+        "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "query": QUERY,
+        "count": len(notices),
+        "notices": notices
+    }
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"OK: saved {len(notices)} notices to {path}")
+
+
 def main():
     os.makedirs("data", exist_ok=True)
     all_notices = []
@@ -56,20 +95,14 @@ def main():
     while True:
         data = fetch_page(page)
         notices = data.get("notices") or []
-        all_notices.extend(notices)
+        all_notices.extend(slim(n) for n in notices)
         if len(notices) < BODY["limit"]:
             break
         page += 1
 
-    out = {
-        "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "query": QUERY,
-        "count": len(all_notices),
-        "notices": all_notices
-    }
-    with open("data/ted.json", "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-    print(f"OK: saved {len(all_notices)} notices to data/ted.json")
+    # Listan på startsidan är annonser man kan svara på; tilldelningar (vem vann) går till egen fil.
+    write("data/ted.json", [n for n in all_notices if not is_award(n)])
+    write("data/awards.json", [n for n in all_notices if is_award(n)])
 
 if __name__ == "__main__":
     main()

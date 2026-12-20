@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vem vann upphandlingen? Senaste tilldelningarna | vembudar.se</title>
+  <meta name="description" content="Se vilka företag som vunnit offentliga upphandlingar i Sverige de senaste 90 dagarna, med köpare, värde och beslutsdatum. Uppdateras dagligen från TED." />
+  <link rel="canonical" href="https://www.vembudar.se/vem-vann/">
+  <meta name="robots" content="index,follow,max-snippet:-1">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="vembudar.se">
+  <meta property="og:title" content="Vem vann upphandlingen?">
+  <meta property="og:description" content="Se vilka företag som vunnit offentliga upphandlingar i Sverige de senaste 90 dagarna, med köpare, värde och beslutsdatum. Uppdateras dagligen från TED.">
+  <meta property="og:url" content="https://www.vembudar.se/vem-vann/">
+  <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
+  <style>
+    :root{
+      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
+      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
+      --key-highlight:#0f49a8;
+    }
+    @media (prefers-color-scheme:dark){
+      :root{ 
+        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
+        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
+        --key-highlight:#a8c4ff; 
+      }
+    }
+    *{ box-sizing:border-box }
+    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
+    
+    /* Header/Navigation Layout */
+    .header-content {
+      max-width:980px; margin:0 auto; padding:0 16px;
+    }
+    
+    header { 
+      padding:16px 0 0; 
+      border-bottom: 1px solid var(--ring); 
+    }
+    
+    .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+    }
+    
+    .logo a {
+      display: flex;
+      align-items: center;
+      gap: .55rem;
+      font-size: 1.2rem;
+      font-weight: 750;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -.01em;
+    }
+    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
+    .logo-mark svg { width: 18px; height: 18px; }
+
+    .nav-links {
+      display: none; 
+    }
+    
+    .nav-links.is-active {
+      display: flex;
+      flex-direction: column; 
+      width: 100%;
+      position: absolute; 
+      top: 60px; 
+      left: 0;
+      padding: 16px 16px;
+      background: var(--bg); 
+      border-top: 1px solid var(--ring);
+      z-index: 10;
+    }
+    
+    .nav-links.is-active a {
+      padding: 12px 16px;
+      width: 100%;
+      border-bottom: 1px solid var(--card); 
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--fg);
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .nav-links a:hover {
+      background: var(--card);
+    }
+    
+    /* Hamburgarmeny-ikon (endast CSS) */
+    .menu-icon {
+      display: block;
+      width: 28px;
+      height: 20px;
+      position: relative;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    .menu-icon span {
+      display: block;
+      height: 2px;
+      background: var(--fg);
+      position: absolute;
+      width: 100%;
+      left: 0;
+      transition: all 0.2s ease-in-out;
+    }
+    .menu-icon span:nth-child(1) { top: 0px; }
+    .menu-icon span:nth-child(2) { top: 9px; }
+    .menu-icon span:nth-child(3) { top: 18px; }
+
+    /* Stilar för större skärmar (Desktop) */
+    @media (min-width: 768px) {
+      .menu-icon {
+        display: none; 
+      }
+      .nav-links {
+        display: flex; 
+        gap: 1rem;
+      }
+      header {
+        padding-top: 32px; 
+        border-bottom: none;
+      }
+      .nav-bar {
+        padding-bottom: 24px;
+      }
+      .hero {
+        padding: 0 0 16px; 
+      }
+      /* Innehållsförteckning som flyter till vänster på desktop */
+      .toc {
+        float: left;
+        width: 250px;
+        margin-right: 30px;
+        position: sticky;
+        top: 20px;
+        padding: 15px;
+        border: 1px solid var(--ring);
+        border-radius: 8px;
+        background: var(--card);
+      }
+      .content-body {
+        margin-left: 280px; /* Gör plats för ToC */
+      }
+    }
+    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
+    @media (max-width: 767px) {
+      .toc {
+        margin-bottom: 25px;
+        padding: 15px;
+        border: 1px solid var(--ring);
+        border-radius: 8px;
+        background: var(--card);
+      }
+    }
+
+
+    /* Huvudinnehållsstruktur */
+    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
+    
+    .hero {
+      padding: 24px 0 32px;
+      text-align: center; 
+    }
+
+    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
+    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
+    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
+    
+    .toc h3 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin-top: 0;
+    }
+
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+    
+    .toc ul a {
+      color: var(--link);
+      text-decoration: none;
+      display: block;
+      padding: 5px 0;
+      font-size: 0.95rem;
+    }
+    .toc ul a:hover {
+        text-decoration: underline;
+    }
+
+    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
+    
+    .lead strong {
+      color: var(--key-highlight);
+      font-weight: 700;
+    }
+    
+    .content-article {
+        line-height: 1.7;
+    }
+
+    .content-article p, .content-article li {
+        color: var(--fg);
+    }
+    
+    .content-article ul {
+        margin: 15px 0;
+        padding-left: 20px;
+    }
+
+    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
+    a{ color:var(--link) }
+    .muted{ color:var(--muted) }
+    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
+    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
+    .footer-col strong{ color:var(--fg) }
+    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
+    .footer-col li{ margin:.3rem 0 }
+    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
+  </style>
+  <style>
+  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
+  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
+  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
+  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
+  .crumbs a{ color:var(--muted); }
+  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
+  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
+  .stat b{ display:block; font-size:1.3rem; }
+  .stat span{ font-size:.85rem; color:var(--muted); }
+  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
+  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
+  .rows .t{ font-weight:600; }
+  .rows .t a{ color:var(--fg); }
+  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
+  .rows .m a{ color:var(--muted); }
+  .rows .w{ font-size:.92rem; margin-top:4px; }
+  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
+  .cols li{ margin:0 0 6px; break-inside:avoid; }
+  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
+  .data-main a{ color:var(--link); }
+  .cta-row{ margin:18px 0; }
+  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Vem vann upphandlingen?", "description": "Se vilka företag som vunnit offentliga upphandlingar i Sverige de senaste 90 dagarna, med köpare, värde och beslutsdatum. Uppdateras dagligen från TED.", "url": "https://www.vembudar.se/vem-vann/", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann upphandlingen?", "item": "https://www.vembudar.se/vem-vann/"}]}</script>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <nav class="nav-bar" aria-label="Huvudnavigering">
+        <div class="logo">
+          <a href="/"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>vembudar.se</a>
+        </div>
+
+        <button class="menu-icon" aria-expanded="false" aria-controls="nav-menu" aria-label="Öppna meny">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-menu">
+          <a href="/">Upphandlingar</a>
+          <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
+          <a href="/ordlista.html">Ordlista</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/kunskap.html">Kunskap</a>
+          <a href="/kontakt.html">Kontakt</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="data-main">
+    <p class="crumbs"><a href="/">Start</a> › Vem vann upphandlingen?</p>
+    <h1>Vem vann upphandlingen?</h1>
+    <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
+<div class="stats"><div class="stat"><b>2503</b><span>tilldelningar senaste 90 dagarna</span></div><div class="stat"><b>3019</b><span>vinnande leverantörer</span></div></div>
+<p>När en upphandling är avgjord publicerar köparen ett tilldelningsmeddelande som visar vem som fick kontraktet och ofta till vilket värde. Det är bra underlag när du ska bedöma om en upphandling är värd att svara på: vem brukar vinna, hur stora är kontrakten och hur ofta byter köparen leverantör. Har du själv förlorat finns mer om nästa steg i guiden om <a href="/overprovning-nar-du-forlorar.html">överprövning</a>.</p>
+<p>Klicka på en köpare för att se allt de har upphandlat, eller på en leverantör för att se vad de har vunnit.</p>
+<h2>Senaste tilldelningarna</h2>
+<ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880709-2026/html" rel="nofollow noopener" target="_blank">Revisionstjänst</a></div><div class="w">Vann: <a href="/leverantor/a-revision-radgivning-ab.html">A Revision &amp; Rådgivning AB</a></div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/nassjo-kommun.html">Nässjö kommun</a> · <a href="/upphandlingar/nassjo.html">Nässjö</a> · Värde 3 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881129-2026/html" rel="nofollow noopener" target="_blank">Hörseltekniska hjälpmedel, komplettering 101</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881515-2026/html" rel="nofollow noopener" target="_blank">Planarkitekt 2026</a></div><div class="w">Vann: Rundquist arkitekter AB, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/radhuset-arkitekter-ab.html">Rådhuset Arkitekter AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, Landskapslaget AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/trollhattans-stad.html">Trollhättans stad</a> · <a href="/upphandlingar/trollhattan.html">Trollhättan</a> · Värde 10 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881640-2026/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan – Projektledare ramavtalsupphandling VA-material</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a></div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881933-2026/html" rel="nofollow noopener" target="_blank">Drift- och anläggningsentreprenad - Gata, park och fastighetsmark</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/trosa-kommun.html">Trosa Kommun</a> · <a href="/upphandlingar/trosa.html">Trosa</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882020-2026/html" rel="nofollow noopener" target="_blank">Hiss Service Förbo AB</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/forbo-aktiebolag.html">Förbo Aktiebolag</a> · <a href="/upphandlingar/molnlycke.html">Mölnlycke</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882395-2026/html" rel="nofollow noopener" target="_blank">Portionsformar för matdistributionssystem</a></div><div class="w">Vann: Treform Packaging AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/falkopings-kommun.html">FALKÖPINGS KOMMUN</a> · <a href="/upphandlingar/falkoping.html">Falköping</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883277-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Taylor &amp; Francis</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883306-2026/html" rel="nofollow noopener" target="_blank">96003 Senior konsult Exploateringsenheten Södertälje kommun</a></div><div class="w">Vann: Agima Management AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 1 250 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883313-2026/html" rel="nofollow noopener" target="_blank">Transporter av avfall</a></div><div class="w">Vann: XR Miljöhantering</div><div class="m">Publicerad 18 dec. 2026 · Kommunalförbundet Avfall &amp; Återvinning Skaraborg · <a href="/upphandlingar/skovde.html">Skövde</a> · Värde 34 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883586-2026/html" rel="nofollow noopener" target="_blank">Ramavtal - Sotning och rensning ventilationskanaler</a></div><div class="w">Vann: Ventera i Göteborg AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a> · <a href="/upphandlingar/boras.html">Borås</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883813-2026/html" rel="nofollow noopener" target="_blank">Hantverktjänster Tak &amp;amp; Bygg till Gislaved Kommun</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/gislaveds-kommun.html">Gislaveds kommun</a> · <a href="/upphandlingar/gislaved.html">Gislaved</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883989-2026/html" rel="nofollow noopener" target="_blank">91831 Verksamhetsutvecklare</a></div><div class="w">Vann: CK Bostadsförvaltning AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 1 100 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/884560-2026/html" rel="nofollow noopener" target="_blank">Brandsläckare och service</a></div><div class="w">Vann: Norrlands Brandservice &amp; Brandredskap AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875283-2026/html" rel="nofollow noopener" target="_blank">93837 VA projektör</a></div><div class="w">Vann: Creative Consulting FX AB</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 1 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875363-2026/html" rel="nofollow noopener" target="_blank">Släckt kalk för dricksvattenproduktion (2)</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/vastvatten-ab.html">Västvatten AB</a> · <a href="/upphandlingar/uddevalla.html">Uddevalla</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875658-2026/html" rel="nofollow noopener" target="_blank">90918 Geotekniska undersökning och Riskanalys vibrationsalstrande arbeten</a></div><div class="w">Vann: Afry Infrastructure</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875851-2026/html" rel="nofollow noopener" target="_blank">Kylservice</a></div><div class="w">Vann: värme och kylteknik i Härjedalen ab</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876226-2026/html" rel="nofollow noopener" target="_blank">JET A1 inkl. förnybart flygbränsle (SAF)</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 dec. 2026 · Fyrstads Flygplats Aktiebolag · Västra Tunhem</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876240-2026/html" rel="nofollow noopener" target="_blank">Identitets- och behörighetshantering Karlskrona kommun</a></div><div class="w">Vann: Svensk e-identitet AB</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/karlskrona-kommun.html">Karlskrona kommun</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a> · Värde 11 662 200 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876369-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Kontorsmaterial</a></div><div class="w">Vann: <a href="/leverantor/alloffice-nordic-ab.html">AllOffice Nordic AB</a></div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/sveriges-domstolar.html">SVERIGES DOMSTOLAR</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 18 875 561 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876732-2026/html" rel="nofollow noopener" target="_blank">93098 Samordnad upphandling Jägmästaren 11</a></div><div class="w">Vann: Structor Södertälje AB</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878062-2026/html" rel="nofollow noopener" target="_blank">Service och underhåll av sprinklersystem</a></div><div class="w">Vann: Assemblin VS AB</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/varbergs-kommun.html">VARBERGS KOMMUN</a> · <a href="/upphandlingar/varberg.html">Varberg</a> · Värde 764 500 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878111-2026/html" rel="nofollow noopener" target="_blank">92818 Bullerberäkning</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a></div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878448-2026/html" rel="nofollow noopener" target="_blank">Upphandling av Datacenter - server och datalagring</a></div><div class="w">Vann: <a href="/leverantor/proact-it-sweden-ab.html">Proact IT Sweden AB</a></div><div class="m">Publicerad 17 dec. 2026 · Härjedalens kommun · <a href="/upphandlingar/sveg.html">Sveg</a> · Värde 8 457 822 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878670-2026/html" rel="nofollow noopener" target="_blank">Ändring av kontrakt enligt 17 kap. 12 § LOU</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 4 890 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878714-2026/html" rel="nofollow noopener" target="_blank">Totalentreprenad, Kv. Förseglet Hus F – Nybyggnation</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/bostads-ab-mimer.html">Bostads AB Mimer</a> · <a href="/upphandlingar/vasteras.html">Västerås</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878941-2026/html" rel="nofollow noopener" target="_blank">Inkassotjänster Steg 2</a></div><div class="w">Vann: Sergel Kredittjänster AB</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/sollentuna-kommun.html">SOLLENTUNA KOMMUN</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879072-2026/html" rel="nofollow noopener" target="_blank">87361-1 Projektledare VA</a></div><div class="w">Vann: TSEC AB, Mälardalens Anläggningskonsult AB</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 1 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879225-2026/html" rel="nofollow noopener" target="_blank">Öppenvårdsapotek för distribution av jodtabletter</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/lansstyrelsen-kalmar-lan.html">Länsstyrelsen Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879480-2026/html" rel="nofollow noopener" target="_blank">Diagnostikinstrument (Sydöstra - J)</a></div><div class="w">Vann: AJ Medical, AB Henry Eriksson, Instrumenta Diagnostiska och Kirurgiska Aktiebolag, European Drug Testing Service EDTS AB, Liko AB, <a href="/leverantor/bluebird-medical-ab.html">Bluebird Medical AB</a>, seca GmbH &amp; Co. KG</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879552-2026/html" rel="nofollow noopener" target="_blank">Kärltvätt</a></div><div class="w">Vann: Fasadengruppen Partners i Sydsverige AB</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/varbergs-kommun.html">VARBERGS KOMMUN</a> · <a href="/upphandlingar/varberg.html">Varberg</a> · Värde 878 212 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879898-2026/html" rel="nofollow noopener" target="_blank">VMH Underhållsavtal StrisimPC/VBS</a></div><div class="w">Vann: BAE Systems OneArc Czechia k.s.</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 57 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/871177-2026/html" rel="nofollow noopener" target="_blank">Rekvisitionsläkemedel - Allmänna sortimentet 2027 (Sydöstra-J)</a></div><div class="w">Vann: <a href="/leverantor/orifarm-ab.html">Orifarm AB</a>, Tillotts Pharma AB, Merck Sharp &amp; Dohme (Sweden) Aktiebolag, SUN Pharmaceuticals GmbH, Öresund Pharma ApS, Pfizer Aktiebolag, Fresenius Kabi, hameln pharma AB, Abcur AB, Viatris AB</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/871373-2026/html" rel="nofollow noopener" target="_blank">Inköp av kompositslipers</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/goteborgs-sparvagar-ab.html">Göteborgs Spårvägar AB</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/871700-2026/html" rel="nofollow noopener" target="_blank">Nybyggnad Hälsocentral och distriktshabilitering, Mönsterås 2.0</a></div><div class="w">Vann: Hansa Bygg AB</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 96 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872449-2026/html" rel="nofollow noopener" target="_blank">Samordnad varudistribution</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872680-2026/html" rel="nofollow noopener" target="_blank">Journalsystem för Solom, anbudsinbjudan</a></div><div class="w">Vann: Alfa eCare AB</div><div class="m">Publicerad 16 dec. 2026 · AB SOLOM · <a href="/upphandlingar/sollentuna.html">Sollentuna</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872682-2026/html" rel="nofollow noopener" target="_blank">Upphandling Datacenter - Server/Lagring</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/post-och-telestyrelsen.html">Post- och Telestyrelsen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872747-2026/html" rel="nofollow noopener" target="_blank">Vårdsängar 2025</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/falkenbergs-kommun.html">Falkenbergs kommun</a> · <a href="/upphandlingar/falkenberg.html">Falkenberg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873004-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Mark- och anläggningsarbeten</a></div><div class="w">Vann: Telarco AB, NPSolution AB, BIVAB Entreprenad AB, JKN Entreprenad AB</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/c4-elnat-ab.html">C4 Elnät AB</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873047-2026/html" rel="nofollow noopener" target="_blank">Nybyggnad Folktandvård Västervik</a></div><div class="w">Vann: <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a></div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 52 390 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873099-2026/html" rel="nofollow noopener" target="_blank">Anbudsinfordran DIS - Renovering Svallschakt, VA Process, 8187</a></div><div class="w">Vann: <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a></div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/kappalaforbundet.html">Käppalaförbundet</a> · <a href="/upphandlingar/lidingo.html">Lidingö</a> · Värde 400 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873288-2026/html" rel="nofollow noopener" target="_blank">Network Information System (NIS) 2026 - Konsulter</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a></div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/affarsverken-karlskrona-aktiebolag.html">Affärsverken Karlskrona Aktiebolag</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a> · Värde 3 316 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873993-2026/html" rel="nofollow noopener" target="_blank">Laparoskopistaplar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/region-kronoberg.html">Region Kronoberg</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/874068-2026/html" rel="nofollow noopener" target="_blank">Nyb. Ambulansstation Hus 51, Kungsljuset 3, Kalmar</a></div><div class="w">Vann: Lagans Byggnads AB</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 128 700 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/874679-2026/html" rel="nofollow noopener" target="_blank">95013 Konsult för teknisk granskning, verifiering och kvalitetssäkring av fastighetsunderlag och underhållsplaner</a></div><div class="w">Vann: Projektledarteam1 AB</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 1 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/874754-2026/html" rel="nofollow noopener" target="_blank">Insatsvaror till Kriminalvårdens jordbruk</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/874814-2026/html" rel="nofollow noopener" target="_blank">Friskvårdsbidragsadministration</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868300-2026/html" rel="nofollow noopener" target="_blank">Frame agreement - cables 1-36 kV</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868307-2026/html" rel="nofollow noopener" target="_blank">Livsmedel - Kolonialt med div färska produkter</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a> · Värde 19 100 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868881-2026/html" rel="nofollow noopener" target="_blank">Brandskyddsutrustning och service</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · <a href="/upphandlingar/gavle.html">Gävle</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869003-2026/html" rel="nofollow noopener" target="_blank">Uppgradering VCS på Ängelholm TWR och Halmstad TWR</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/luftfartsverket.html">Luftfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869039-2026/html" rel="nofollow noopener" target="_blank">Särskilt boende Älgstigen</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · Ramunderstaden Aktiebolag · Söderköping</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869508-2026/html" rel="nofollow noopener" target="_blank">Forskarparken och Scheelevägen etapp 1</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869831-2026/html" rel="nofollow noopener" target="_blank">Verksamhet- och ärendehanteringssystem</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · Ystad-Österlenregionens Miljöförbund · <a href="/upphandlingar/tomelilla.html">Tomelilla</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869959-2026/html" rel="nofollow noopener" target="_blank">Arkitekttjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/sigtuna-kommun.html">Sigtuna kommun</a> · <a href="/upphandlingar/marsta.html">Märsta</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869983-2026/html" rel="nofollow noopener" target="_blank">Glas till väderskydd</a></div><div class="w">Vann: Emmaboda Glas AB</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/870573-2026/html" rel="nofollow noopener" target="_blank">Livsmedel - Djupfryst</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a> · Värde 12 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873276-2026/html" rel="nofollow noopener" target="_blank">Leksands kommunkoncern- Fordonsförsäkring</a></div><div class="w">Vann: Dalarnas Försäkringsbolag</div><div class="m">Beslut 15 dec. 2026 · Försäkringsmäklarna Skeppsbron AB · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 3 687 360 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881360-2026/html" rel="nofollow noopener" target="_blank">Framtidens tjänst för personuppgifter</a></div><div class="w">Vann: <a href="/leverantor/tieto-ab.html">Tieto AB</a></div><div class="m">Beslut 15 dec. 2026 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881643-2026/html" rel="nofollow noopener" target="_blank">Miljöövervakning ytvatten</a></div><div class="w">Vann: Naturvatten i Roslagen AB</div><div class="m">Beslut 15 dec. 2026 · <a href="/myndighet/taby-kommun.html">Täby kommun</a> · <a href="/upphandlingar/taby.html">Täby</a> · Värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/864991-2026/html" rel="nofollow noopener" target="_blank">Livsmedel grossist</a></div><div class="w">Vann: Arla Foods AB, <a href="/leverantor/martin-servera-restauranghandel-ab.html">Martin &amp; Servera Restauranghandel AB</a></div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/marks-kommun.html">Marks kommun</a> · <a href="/upphandlingar/kinna.html">Kinna</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865325-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter - Brandsskydd</a></div><div class="w">Vann: Optimalt Brandskydd AB, bsv arkitekter &amp; ingenjröer ab, Fire safety nordic syd AB</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/eksjo-kommun.html">Eksjö kommun</a> · <a href="/upphandlingar/eksjo.html">Eksjö</a> · Värde 4 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865349-2026/html" rel="nofollow noopener" target="_blank">Inköp samt service och underhåll av träslöjdsmaskiner</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/ornskoldsviks-kommun.html">Örnsköldsviks kommun</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866037-2026/html" rel="nofollow noopener" target="_blank">Telefonparkering- och felanmälansystem för VGR:s parkeringsverksamhet</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867598-2026/html" rel="nofollow noopener" target="_blank">Konsultstöd inom krisberedskap NY 2026</a></div><div class="w">Vann: Svenska Ledargruppen AB, Combitech AB, Prospero Samhällssäkerhet</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/trollhattans-stad.html">Trollhättans stad</a> · <a href="/upphandlingar/trollhattan.html">Trollhättan</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867631-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, SpringerNature</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867890-2026/html" rel="nofollow noopener" target="_blank">Livsmedel - Grossist</a></div><div class="w">Vann: <a href="/leverantor/martin-servera-restauranghandel-ab.html">Martin &amp; Servera Restauranghandel AB</a></div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/varbergs-kommun.html">VARBERGS KOMMUN</a> · <a href="/upphandlingar/varberg.html">Varberg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868064-2026/html" rel="nofollow noopener" target="_blank">Behandlingsplacering HVB</a></div><div class="w">Vann: HVB A.R.T Tranås AB</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 1 416 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868266-2026/html" rel="nofollow noopener" target="_blank">Elmateriel och belysning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878546-2026/html" rel="nofollow noopener" target="_blank">Teknikspecialist Byggnadsverk</a></div><div class="w">Vann: MN BROKOMPETENS AB</div><div class="m">Beslut 14 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 7 262 400 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861596-2026/html" rel="nofollow noopener" target="_blank">Senior konsult inom säkerhet, informationssäkerhet och kris-och beredskap</a></div><div class="w">Vann: Verksamhetsfokus Sverige AB</div><div class="m">Publicerad 11 dec. 2026 · <a href="/myndighet/natkraft-boras-ab.html">Nätkraft Borås AB</a> · <a href="/upphandlingar/boras.html">Borås</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861642-2026/html" rel="nofollow noopener" target="_blank">95469 Dagvattenutredning och skyfallsanalys, Gnesta kommun</a></div><div class="w">Vann: Structor Södertälje AB</div><div class="m">Publicerad 11 dec. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 107 950 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861759-2026/html" rel="nofollow noopener" target="_blank">Kombinerad släck/räddningsbil Säffle Räddningstjänst</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 11 dec. 2026 · <a href="/myndighet/saffle-kommun.html">Säffle kommun</a> · <a href="/upphandlingar/saffle.html">Säffle</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/862286-2026/html" rel="nofollow noopener" target="_blank">Rening av rökgas, Bäckelund kraftvärmeverk</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 11 dec. 2026 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/862729-2026/html" rel="nofollow noopener" target="_blank">Överordnat styrsystem för OT-system</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 11 dec. 2026 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/864416-2026/html" rel="nofollow noopener" target="_blank">Arbetspsykologiska tester vid rekrytering</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 11 dec. 2026 · <a href="/myndighet/lansstyrelsen-i-vastra-gotalands-lan.html">Länsstyrelsen i Västra Götalands Län</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880124-2026/html" rel="nofollow noopener" target="_blank">(8898) Biltvätt av förarprovsbilar i Luleå</a></div><div class="w">Vann: Olles Bilrekond AB</div><div class="m">Beslut 11 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 1 610 700 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/857988-2026/html" rel="nofollow noopener" target="_blank">Upphandling av en ny integrationsplattform</a></div><div class="w">Vann: Cambio Healthcare Systems AB</div><div class="m">Publicerad 10 dec. 2026 · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 2 000 000 kr</div></li>
+</ul>
+<h2>Leverantörer som vunnit flest upphandlingar</h2>
+<ul class="cols"><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (70)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (51)</li><li><a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a> (38)</li><li><a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a> (33)</li><li><a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a> (28)</li><li><a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a> (20)</li><li><a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a> (18)</li><li><a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a> (14)</li><li><a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a> (14)</li><li><a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (publ.)</a> (12)</li><li><a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a> (12)</li><li><a href="/leverantor/pontarius-ab.html">Pontarius AB</a> (12)</li><li><a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a> (11)</li><li><a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a> (11)</li><li><a href="/leverantor/mediplast-ab.html">Mediplast AB</a> (10)</li><li><a href="/leverantor/northclean-facility-services-ab.html">Northclean Facility Services AB</a> (10)</li><li><a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a> (10)</li><li><a href="/leverantor/heras-sweden-technology-ab.html">Heras Sweden Technology AB</a> (9)</li><li><a href="/leverantor/bonliva-ab.html">Bonliva AB</a> (8)</li><li><a href="/leverantor/consid-ab.html">Consid AB</a> (8)</li><li><a href="/leverantor/cowi-ab.html">COWI AB</a> (8)</li><li><a href="/leverantor/telia-cygate-ab.html">Telia Cygate AB</a> (8)</li><li><a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a> (8)</li><li><a href="/leverantor/vingmed-ab.html">Vingmed AB</a> (8)</li><li><a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a> (7)</li><li><a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a> (7)</li><li><a href="/leverantor/hifab-ab.html">Hifab AB</a> (7)</li><li><a href="/leverantor/swereco-ab.html">Swereco AB</a> (7)</li><li><a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a> (7)</li><li><a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a> (7)</li><li><a href="/leverantor/lektus-sweden-ab.html">Lektus Sweden AB</a> (7)</li><li><a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a> (7)</li><li><a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a> (7)</li><li><a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a> (7)</li><li><a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a> (6)</li><li><a href="/leverantor/novant-ab.html">Novant AB</a> (6)</li><li><a href="/leverantor/b-braun-medical-aktiebolag.html">B. Braun Medical Aktiebolag</a> (6)</li><li><a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a> (6)</li><li><a href="/leverantor/proact-it-sweden-ab.html">Proact IT Sweden AB</a> (6)</li><li><a href="/leverantor/vattenfall-services-nordic-ab.html">Vattenfall Services Nordic AB</a> (6)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+  </main>
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <strong>vembudar.se</strong>
+        <p class="muted">Gratis bevakning av offentliga upphandlingar i Sverige, byggt på TED. Uppdateras dagligen.</p>
+      </div>
+      <div class="footer-col">
+        <strong>Resurser</strong>
+        <ul>
+          <li><a href="/kunskap.html">Kunskap & guider</a></li>
+          <li><a href="/ordlista.html">Ordlista</a></li>
+          <li><a href="/jamfor-upphandlingstjanster.html">Jämför tjänster</a></li>
+          <li><a href="/faq.html">Vanliga frågor</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <strong>Kontakt</strong>
+        <ul>
+          <li><a href="/kontakt.html">Kontakta oss</a></li>
+          <li><a href="mailto:info@vembudar.se">info@vembudar.se</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
+  </footer>
+<script>
+  function setupMobileMenu() {
+    const menuButton = document.querySelector('.menu-icon');
+    const navLinks = document.getElementById('nav-menu');
+
+    if (menuButton && navLinks) {
+      menuButton.addEventListener('click', () => {
+        navLinks.classList.toggle('is-active');
+        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
+        menuButton.setAttribute('aria-expanded', !isExpanded);
+      });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', setupMobileMenu);
+</script>
+</body>
+</html>

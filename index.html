@@ -123,6 +123,9 @@
     .meta{ display:flex; gap:.25rem .9rem; flex-wrap:wrap; color:var(--muted); font-size:.9rem; margin:.55rem 0 0 }
     .meta .buyer{ color:var(--fg); }
     .amt{ font-weight:600; color:var(--accent) }
+    .browse{ margin:36px 0 8px; padding:18px 20px; border:1px solid var(--ring); border-radius:14px; }
+    .browse h2{ font-size:1.1rem; margin:0 0 8px; }
+    .browse p{ margin:6px 0; line-height:1.8; }
     .links{ display:flex; flex-wrap:wrap; gap:.5rem; margin-top:12px; }
     .links a{ display:inline-flex; align-items:center; gap:.35rem; font-size:.88rem; font-weight:600; text-decoration:none; padding:.42rem .75rem; border-radius:9px; border:1px solid var(--ring); color:var(--fg); background:var(--bg); }
     .links a:hover{ border-color:var(--muted); }
@@ -236,6 +239,15 @@
     <p id="emptyState" style="display:none">
       Inga upphandlingar matchar dina filter. <button id="emptyReset" class="link-btn" type="button">Rensa filter</button>
     </p>
+
+    <!-- BROWSE:START (genereras av scripts/build_pages.py) -->
+    <section class="browse" aria-label="Bläddra bland upphandlingar">
+      <h2>Bläddra</h2>
+      <p><a href="/vem-vann/">Vem vann? Senaste tilldelningarna</a> · <a href="/upphandlingar/">Alla orter och branscher</a> · <a href="/myndighet/">Upphandlande organisationer A–Ö</a></p>
+      <p><strong>Orter:</strong> <a href="/upphandlingar/stockholm.html">Stockholm</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · <a href="/upphandlingar/umea.html">Umeå</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · <a href="/upphandlingar/lund.html">Lund</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · <a href="/upphandlingar/boras.html">Borås</a></p>
+      <p><strong>Branscher:</strong> <a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> · <a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> · <a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> · <a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> · <a href="/bransch/72-it-tjanster.html">IT-tjänster</a> · <a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> · <a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> · <a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> · <a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> · <a href="/bransch/60-transporttjanster.html">Transporttjänster</a></p>
+    </section>
+    <!-- BROWSE:END -->
 
   </main>
 

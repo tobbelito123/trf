@@ -28,13 +28,16 @@ jobs:
       - name: Fetch Swedish TED notices
         run: python scripts/fetch_ted.py
 
+      - name: Build static pages (ort, bransch, myndighet, leverantör, vem vann)
+        run: python scripts/build_pages.py
+
       - name: Commit & push data (if changed)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
           mkdir -p data
-          git add -A data/
+          git add -A data/ upphandlingar/ bransch/ myndighet/ leverantor/ vem-vann/ sitemap-data.xml index.html
 
           if git check-ignore -q data/ted.json; then
             git add -f data/ted.json
@@ -42,6 +45,7 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git commit -m "Update TED data ($(date -u +'%Y-%m-%dT%H:%M:%SZ'))"
+            git pull --rebase -q origin main || true
             git push
           else
             echo "No changes to commit."

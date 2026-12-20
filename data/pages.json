@@ -1,0 +1,3666 @@
+{
+"bransch": {
+"03": {
+"name": "Jordbruk, skogsbruk och fiske",
+"slug": "03-jordbruk-skogsbruk-och-fiske"
+},
+"09": {
+"name": "Bränsle, el och energi",
+"slug": "09-bransle-el-och-energi"
+},
+"14": {
+"name": "Gruvdrift och mineraler",
+"slug": "14-gruvdrift-och-mineraler"
+},
+"15": {
+"name": "Livsmedel och drycker",
+"slug": "15-livsmedel-och-drycker"
+},
+"16": {
+"name": "Jordbruksmaskiner",
+"slug": "16-jordbruksmaskiner"
+},
+"18": {
+"name": "Kläder, skor och arbetskläder",
+"slug": "18-klader-skor-och-arbetsklader"
+},
+"19": {
+"name": "Läder, textil och plast",
+"slug": "19-lader-textil-och-plast"
+},
+"22": {
+"name": "Trycksaker och böcker",
+"slug": "22-trycksaker-och-bocker"
+},
+"24": {
+"name": "Kemikalier",
+"slug": "24-kemikalier"
+},
+"30": {
+"name": "Kontorsmaskiner och datorer",
+"slug": "30-kontorsmaskiner-och-datorer"
+},
+"31": {
+"name": "Elutrustning och belysning",
+"slug": "31-elutrustning-och-belysning"
+},
+"32": {
+"name": "Radio, tv och telekomutrustning",
+"slug": "32-radio-tv-och-telekomutrustning"
+},
+"33": {
+"name": "Medicinsk utrustning och läkemedel",
+"slug": "33-medicinsk-utrustning-och-lakemedel"
+},
+"34": {
+"name": "Fordon och transportutrustning",
+"slug": "34-fordon-och-transportutrustning"
+},
+"35": {
+"name": "Säkerhets- och räddningsutrustning",
+"slug": "35-sakerhets-och-raddningsutrustning"
+},
+"37": {
+"name": "Sport, lek och musikinstrument",
+"slug": "37-sport-lek-och-musikinstrument"
+},
+"38": {
+"name": "Laboratorie- och mätutrustning",
+"slug": "38-laboratorie-och-matutrustning"
+},
+"39": {
+"name": "Möbler och inredning",
+"slug": "39-mobler-och-inredning"
+},
+"41": {
+"name": "Vatten",
+"slug": "41-vatten"
+},
+"42": {
+"name": "Industrimaskiner",
+"slug": "42-industrimaskiner"
+},
+"43": {
+"name": "Gruv- och anläggningsmaskiner",
+"slug": "43-gruv-och-anlaggningsmaskiner"
+},
+"44": {
+"name": "Byggmaterial",
+"slug": "44-byggmaterial"
+},
+"45": {
+"name": "Bygg och anläggning",
+"slug": "45-bygg-och-anlaggning"
+},
+"48": {
+"name": "Programvara och system",
+"slug": "48-programvara-och-system"
+},
+"50": {
+"name": "Reparation och underhåll",
+"slug": "50-reparation-och-underhall"
+},
+"51": {
+"name": "Installation",
+"slug": "51-installation"
+},
+"55": {
+"name": "Hotell, restaurang och catering",
+"slug": "55-hotell-restaurang-och-catering"
+},
+"60": {
+"name": "Transporttjänster",
+"slug": "60-transporttjanster"
+},
+"63": {
+"name": "Logistik och resetjänster",
+"slug": "63-logistik-och-resetjanster"
+},
+"64": {
+"name": "Post och telekom",
+"slug": "64-post-och-telekom"
+},
+"65": {
+"name": "El, gas och vatten (drift)",
+"slug": "65-el-gas-och-vatten-drift"
+},
+"66": {
+"name": "Bank och försäkring",
+"slug": "66-bank-och-forsakring"
+},
+"70": {
+"name": "Fastighetstjänster",
+"slug": "70-fastighetstjanster"
+},
+"71": {
+"name": "Arkitekt- och ingenjörstjänster",
+"slug": "71-arkitekt-och-ingenjorstjanster"
+},
+"72": {
+"name": "IT-tjänster",
+"slug": "72-it-tjanster"
+},
+"73": {
+"name": "Forskning och utveckling",
+"slug": "73-forskning-och-utveckling"
+},
+"75": {
+"name": "Offentlig förvaltning",
+"slug": "75-offentlig-forvaltning"
+},
+"76": {
+"name": "Olje- och gastjänster",
+"slug": "76-olje-och-gastjanster"
+},
+"77": {
+"name": "Skog, trädgård och grönytor",
+"slug": "77-skog-tradgard-och-gronytor"
+},
+"79": {
+"name": "Konsult-, juridik- och företagstjänster",
+"slug": "79-konsult-juridik-och-foretagstjanster"
+},
+"80": {
+"name": "Utbildning",
+"slug": "80-utbildning"
+},
+"85": {
+"name": "Vård och omsorg",
+"slug": "85-vard-och-omsorg"
+},
+"90": {
+"name": "Avfall, städning och miljö",
+"slug": "90-avfall-stadning-och-miljo"
+},
+"92": {
+"name": "Kultur, fritid och sport",
+"slug": "92-kultur-fritid-och-sport"
+},
+"98": {
+"name": "Övriga tjänster",
+"slug": "98-ovriga-tjanster"
+}
+},
+"leverantor": {
+"a revision & rådgivning ab": {
+"name": "A Revision & Rådgivning AB",
+"slug": "a-revision-radgivning-ab"
+},
+"acre ab": {
+"name": "Acre AB",
+"slug": "acre-ab"
+},
+"adatocare ab": {
+"name": "AdatoCare AB",
+"slug": "adatocare-ab"
+},
+"afry infrastructure ab": {
+"name": "AFRY Infrastructure AB",
+"slug": "afry-infrastructure-ab"
+},
+"afry sweden ab": {
+"name": "AFRY Sweden AB",
+"slug": "afry-sweden-ab"
+},
+"ahlsell sverige ab": {
+"name": "Ahlsell Sverige AB",
+"slug": "ahlsell-sverige-ab"
+},
+"alloffice nordic ab": {
+"name": "AllOffice Nordic AB",
+"slug": "alloffice-nordic-ab"
+},
+"anatomic sitt i norrköping aktiebolag": {
+"name": "Anatomic Sitt i Norrköping Aktiebolag",
+"slug": "anatomic-sitt-i-norrkoping-aktiebolag"
+},
+"antirio ab": {
+"name": "Antirio AB",
+"slug": "antirio-ab"
+},
+"arkitema ab": {
+"name": "Arkitema AB",
+"slug": "arkitema-ab"
+},
+"assemblin el ab": {
+"name": "Assemblin El AB",
+"slug": "assemblin-el-ab"
+},
+"ast medical ab": {
+"name": "AST Medical AB",
+"slug": "ast-medical-ab"
+},
+"atea sverige ab": {
+"name": "Atea Sverige AB",
+"slug": "atea-sverige-ab"
+},
+"atteviks bil ab": {
+"name": "Atteviks Bil AB",
+"slug": "atteviks-bil-ab"
+},
+"avarn security systems ab": {
+"name": "Avarn Security Systems AB",
+"slug": "avarn-security-systems-ab"
+},
+"avera bemanning ab": {
+"name": "Avera Bemanning AB",
+"slug": "avera-bemanning-ab"
+},
+"axima ab": {
+"name": "Axima AB",
+"slug": "axima-ab"
+},
+"azets revision & rådgivning ab": {
+"name": "Azets Revision & Rådgivning AB",
+"slug": "azets-revision-radgivning-ab"
+},
+"b. braun medical aktiebolag": {
+"name": "B. Braun Medical Aktiebolag",
+"slug": "b-braun-medical-aktiebolag"
+},
+"b.braun medical ab": {
+"name": "B.Braun Medical AB",
+"slug": "b-braun-medical-ab"
+},
+"b3 consulting group ab": {
+"name": "B3 Consulting Group AB",
+"slug": "b3-consulting-group-ab"
+},
+"bab bygg ab": {
+"name": "BAB bygg AB",
+"slug": "bab-bygg-ab"
+},
+"becton dickinson sweden aktiebolag": {
+"name": "Becton Dickinson Sweden Aktiebolag",
+"slug": "becton-dickinson-sweden-aktiebolag"
+},
+"bemannia ab (publ.)": {
+"name": "Bemannia AB (publ.)",
+"slug": "bemannia-ab-publ"
+},
+"bengt dahlgren stockholm ab": {
+"name": "Bengt Dahlgren Stockholm AB",
+"slug": "bengt-dahlgren-stockholm-ab"
+},
+"bengt dahlgren stockholm aktiebolag": {
+"name": "Bengt Dahlgren Stockholm Aktiebolag",
+"slug": "bengt-dahlgren-stockholm-aktiebolag"
+},
+"benifex sweden ab": {
+"name": "Benifex Sweden AB",
+"slug": "benifex-sweden-ab"
+},
+"bergkvarabuss aktiebolag": {
+"name": "Bergkvarabuss Aktiebolag",
+"slug": "bergkvarabuss-aktiebolag"
+},
+"bilda personal i stockholm ab": {
+"name": "BILDA personal i Stockholm AB",
+"slug": "bilda-personal-i-stockholm-ab"
+},
+"bjerking ab": {
+"name": "Bjerking AB",
+"slug": "bjerking-ab"
+},
+"björkstaden beställningscentral ab": {
+"name": "Björkstaden Beställningscentral AB",
+"slug": "bjorkstaden-bestallningscentral-ab"
+},
+"bluebird medical ab": {
+"name": "Bluebird Medical AB",
+"slug": "bluebird-medical-ab"
+},
+"bonliva ab": {
+"name": "Bonliva AB",
+"slug": "bonliva-ab"
+},
+"bouvier sverige ab": {
+"name": "Bouvier Sverige AB",
+"slug": "bouvier-sverige-ab"
+},
+"bracco imaging scandinavia ab": {
+"name": "Bracco Imaging Scandinavia AB",
+"slug": "bracco-imaging-scandinavia-ab"
+},
+"bravida sverige ab": {
+"name": "Bravida Sverige AB",
+"slug": "bravida-sverige-ab"
+},
+"brightmill ab": {
+"name": "Brightmill AB",
+"slug": "brightmill-ab"
+},
+"bröderna berner ab": {
+"name": "Bröderna Berner AB",
+"slug": "broderna-berner-ab"
+},
+"byggadministration harald olsson aktiebolag": {
+"name": "Byggadministration Harald Olsson Aktiebolag",
+"slug": "byggadministration-harald-olsson-aktiebolag"
+},
+"ca consultadministration ab": {
+"name": "CA consultadministration AB",
+"slug": "ca-consultadministration-ab"
+},
+"calluna ab": {
+"name": "Calluna AB",
+"slug": "calluna-ab"
+},
+"careondemand sociala tjänster ab": {
+"name": "Careondemand Sociala Tjänster AB",
+"slug": "careondemand-sociala-tjanster-ab"
+},
+"castra group ab": {
+"name": "Castra Group AB",
+"slug": "castra-group-ab"
+},
+"centio consulting group ab": {
+"name": "Centio Consulting Group AB",
+"slug": "centio-consulting-group-ab"
+},
+"certego ab": {
+"name": "Certego AB",
+"slug": "certego-ab"
+},
+"cg grundels fönstersystem ab": {
+"name": "CG Grundels Fönstersystem AB",
+"slug": "cg-grundels-fonstersystem-ab"
+},
+"cgi sverige ab": {
+"name": "CGI Sverige AB",
+"slug": "cgi-sverige-ab"
+},
+"chas visual management ab": {
+"name": "Chas visual management AB",
+"slug": "chas-visual-management-ab"
+},
+"codan triplus ab": {
+"name": "Codan Triplus AB",
+"slug": "codan-triplus-ab"
+},
+"colligio ab": {
+"name": "Colligio AB",
+"slug": "colligio-ab"
+},
+"community security group sweden ab": {
+"name": "Community Security Group Sweden AB",
+"slug": "community-security-group-sweden-ab"
+},
+"consid ab": {
+"name": "Consid AB",
+"slug": "consid-ab"
+},
+"cowi ab": {
+"name": "COWI AB",
+"slug": "cowi-ab"
+},
+"dahl sverige aktiebolag": {
+"name": "Dahl Sverige Aktiebolag",
+"slug": "dahl-sverige-aktiebolag"
+},
+"dedicare sverige ab": {
+"name": "Dedicare Sverige AB",
+"slug": "dedicare-sverige-ab"
+},
+"ecenea region syd ab": {
+"name": "Ecenea Region Syd AB",
+"slug": "ecenea-region-syd-ab"
+},
+"effso public procurement ab": {
+"name": "EFFSO Public Procurement AB",
+"slug": "effso-public-procurement-ab"
+},
+"ekselens ab": {
+"name": "Ekselens AB",
+"slug": "ekselens-ab"
+},
+"elis textil service ab": {
+"name": "Elis Textil Service AB",
+"slug": "elis-textil-service-ab"
+},
+"elmera tolkservice ab": {
+"name": "Elmera Tolkservice AB",
+"slug": "elmera-tolkservice-ab"
+},
+"enerco gr ab": {
+"name": "Enerco Gr AB",
+"slug": "enerco-gr-ab"
+},
+"energibolaget fastighetskontroll sverige ab": {
+"name": "Energibolaget Fastighetskontroll Sverige AB",
+"slug": "energibolaget-fastighetskontroll-sverige-ab"
+},
+"ensucon ab": {
+"name": "EnSuCon AB",
+"slug": "ensucon-ab"
+},
+"entelios ab": {
+"name": "Entelios AB",
+"slug": "entelios-ab"
+},
+"enviroprocess sweden ab": {
+"name": "EnviroProcess Sweden AB",
+"slug": "enviroprocess-sweden-ab"
+},
+"ernst & young aktiebolag": {
+"name": "Ernst & Young Aktiebolag",
+"slug": "ernst-young-aktiebolag"
+},
+"etac sverige ab": {
+"name": "Etac Sverige AB",
+"slug": "etac-sverige-ab"
+},
+"eurofins food & feed testing sweden ab": {
+"name": "Eurofins Food & Feed Testing Sweden AB",
+"slug": "eurofins-food-feed-testing-sweden-ab"
+},
+"euromekanik ab": {
+"name": "Euromekanik AB",
+"slug": "euromekanik-ab"
+},
+"ework group ab": {
+"name": "Ework Group AB",
+"slug": "ework-group-ab"
+},
+"experis ab": {
+"name": "Experis AB",
+"slug": "experis-ab"
+},
+"falck sverige ab": {
+"name": "Falck Sverige AB",
+"slug": "falck-sverige-ab"
+},
+"feelgood företagshälsovård ab": {
+"name": "Feelgood Företagshälsovård AB",
+"slug": "feelgood-foretagshalsovard-ab"
+},
+"floby rescue ab": {
+"name": "Floby Rescue AB",
+"slug": "floby-rescue-ab"
+},
+"forsen ab": {
+"name": "Forsen AB",
+"slug": "forsen-ab"
+},
+"forsen aktiebolag": {
+"name": "Forsen Aktiebolag",
+"slug": "forsen-aktiebolag"
+},
+"fresenius kabi ab": {
+"name": "Fresenius Kabi AB",
+"slug": "fresenius-kabi-ab"
+},
+"fvb sverige ab": {
+"name": "FVB Sverige AB",
+"slug": "fvb-sverige-ab"
+},
+"ge healthcare sverige ab": {
+"name": "GE Healthcare Sverige AB",
+"slug": "ge-healthcare-sverige-ab"
+},
+"grade varbi ab": {
+"name": "Grade Varbi AB",
+"slug": "grade-varbi-ab"
+},
+"granitor electro aktiebolag": {
+"name": "Granitor Electro Aktiebolag",
+"slug": "granitor-electro-aktiebolag"
+},
+"heras sweden technology ab": {
+"name": "Heras Sweden Technology AB",
+"slug": "heras-sweden-technology-ab"
+},
+"hifab ab": {
+"name": "Hifab AB",
+"slug": "hifab-ab"
+},
+"holmgrens bil ab": {
+"name": "Holmgrens Bil AB",
+"slug": "holmgrens-bil-ab"
+},
+"incoord installationscoordinator ab": {
+"name": "Incoord Installationscoordinator AB",
+"slug": "incoord-installationscoordinator-ab"
+},
+"infrakonsult sverige ab": {
+"name": "Infrakonsult Sverige AB",
+"slug": "infrakonsult-sverige-ab"
+},
+"infrakraft sverige ab": {
+"name": "Infrakraft Sverige AB",
+"slug": "infrakraft-sverige-ab"
+},
+"infranord ab": {
+"name": "Infranord AB",
+"slug": "infranord-ab"
+},
+"intec göteborg ab": {
+"name": "Intec Göteborg AB",
+"slug": "intec-goteborg-ab"
+},
+"intec project solutions ab": {
+"name": "INTEC Project Solutions AB",
+"slug": "intec-project-solutions-ab"
+},
+"invacare ab": {
+"name": "Invacare AB",
+"slug": "invacare-ab"
+},
+"iterio ab": {
+"name": "Iterio AB",
+"slug": "iterio-ab"
+},
+"jp infonet ab": {
+"name": "JP Infonet AB",
+"slug": "jp-infonet-ab"
+},
+"jtolkforall ab": {
+"name": "Jtolkforall AB",
+"slug": "jtolkforall-ab"
+},
+"kalmarsund energi & miljö ab": {
+"name": "Kalmarsund Energi & Miljö AB",
+"slug": "kalmarsund-energi-miljo-ab"
+},
+"kc group leadership development ab": {
+"name": "KC Group Leadership Development AB",
+"slug": "kc-group-leadership-development-ab"
+},
+"kinnarps ab": {
+"name": "Kinnarps AB",
+"slug": "kinnarps-ab"
+},
+"kiwa sweden ab": {
+"name": "Kiwa Sweden AB",
+"slug": "kiwa-sweden-ab"
+},
+"l&amp;b medical ab": {
+"name": "L&amp;B Medical AB",
+"slug": "l-amp-b-medical-ab"
+},
+"lektus sweden ab": {
+"name": "Lektus Sweden AB",
+"slug": "lektus-sweden-ab"
+},
+"liljewall arkitekter aktiebolag": {
+"name": "Liljewall Arkitekter Aktiebolag",
+"slug": "liljewall-arkitekter-aktiebolag"
+},
+"linet sweden ab": {
+"name": "LINET Sweden AB",
+"slug": "linet-sweden-ab"
+},
+"linjemontage i grästorp aktiebolag": {
+"name": "Linjemontage i Grästorp Aktiebolag",
+"slug": "linjemontage-i-grastorp-aktiebolag"
+},
+"linvatec conmed sweden ab": {
+"name": "Linvatec Conmed Sweden AB",
+"slug": "linvatec-conmed-sweden-ab"
+},
+"luco ab": {
+"name": "LUCO AB",
+"slug": "luco-ab"
+},
+"lundstams återvinning ab": {
+"name": "Lundstams Återvinning AB",
+"slug": "lundstams-atervinning-ab"
+},
+"lyreco sverige ab": {
+"name": "Lyreco Sverige AB",
+"slug": "lyreco-sverige-ab"
+},
+"läkarleasing sverige ab": {
+"name": "Läkarleasing Sverige AB",
+"slug": "lakarleasing-sverige-ab"
+},
+"mana projektbyrå i umeå ab": {
+"name": "MANA Projektbyrå i Umeå AB",
+"slug": "mana-projektbyra-i-umea-ab"
+},
+"martin & servera restauranghandel ab": {
+"name": "Martin & Servera Restauranghandel AB",
+"slug": "martin-servera-restauranghandel-ab"
+},
+"mathem i sverige ab": {
+"name": "MatHem i Sverige AB",
+"slug": "mathem-i-sverige-ab"
+},
+"med-el nordic ab": {
+"name": "MED-EL Nordic AB",
+"slug": "med-el-nordic-ab"
+},
+"medema physio ab": {
+"name": "Medema Physio AB",
+"slug": "medema-physio-ab"
+},
+"mediplast ab": {
+"name": "Mediplast AB",
+"slug": "mediplast-ab"
+},
+"mediq sverige ab": {
+"name": "Mediq Sverige AB",
+"slug": "mediq-sverige-ab"
+},
+"medlink nordic ab": {
+"name": "Medlink Nordic AB",
+"slug": "medlink-nordic-ab"
+},
+"medtronic aktiebolag": {
+"name": "Medtronic Aktiebolag",
+"slug": "medtronic-aktiebolag"
+},
+"menigo foodservice ab": {
+"name": "Menigo Foodservice AB",
+"slug": "menigo-foodservice-ab"
+},
+"metron miljökonsult ab": {
+"name": "Metron Miljökonsult AB",
+"slug": "metron-miljokonsult-ab"
+},
+"mexl. ab": {
+"name": "MEXL. AB",
+"slug": "mexl-ab"
+},
+"miab ab": {
+"name": "MIAB AB",
+"slug": "miab-ab"
+},
+"motum mitt ab": {
+"name": "Motum Mitt AB",
+"slug": "motum-mitt-ab"
+},
+"mvb syd ab": {
+"name": "MVB Syd AB",
+"slug": "mvb-syd-ab"
+},
+"mölnlycke health care ab": {
+"name": "Mölnlycke Health Care AB",
+"slug": "molnlycke-health-care-ab"
+},
+"ncc sverige ab": {
+"name": "NCC Sverige AB",
+"slug": "ncc-sverige-ab"
+},
+"nexer ab": {
+"name": "Nexer AB",
+"slug": "nexer-ab"
+},
+"niras sweden ab": {
+"name": "NIRAS Sweden AB",
+"slug": "niras-sweden-ab"
+},
+"nitro consult aktiebolag": {
+"name": "Nitro Consult Aktiebolag",
+"slug": "nitro-consult-aktiebolag"
+},
+"norconsult ab": {
+"name": "Norconsult AB",
+"slug": "norconsult-ab"
+},
+"norconsult sverige ab": {
+"name": "Norconsult Sverige AB",
+"slug": "norconsult-sverige-ab"
+},
+"nordbro i stockholm ab": {
+"name": "Nordbro i Stockholm AB",
+"slug": "nordbro-i-stockholm-ab"
+},
+"nordicare ortopedi & rehab ab": {
+"name": "NordiCare Ortopedi & Rehab AB",
+"slug": "nordicare-ortopedi-rehab-ab"
+},
+"northclean facility services ab": {
+"name": "Northclean Facility Services AB",
+"slug": "northclean-facility-services-ab"
+},
+"novant ab": {
+"name": "Novant AB",
+"slug": "novant-ab"
+},
+"nsc nordic service collaboration sweden ab": {
+"name": "NSC Nordic Service Collaboration Sweden AB",
+"slug": "nsc-nordic-service-collaboration-sweden-ab"
+},
+"nytida ab": {
+"name": "Nytida AB",
+"slug": "nytida-ab"
+},
+"ohlssons i landskrona ab": {
+"name": "Ohlssons i Landskrona AB",
+"slug": "ohlssons-i-landskrona-ab"
+},
+"olympus sverige ab": {
+"name": "Olympus Sverige AB",
+"slug": "olympus-sverige-ab"
+},
+"one nordic ab": {
+"name": "ONE Nordic AB",
+"slug": "one-nordic-ab"
+},
+"onemed sverige ab": {
+"name": "OneMed Sverige AB",
+"slug": "onemed-sverige-ab"
+},
+"orifarm ab": {
+"name": "Orifarm AB",
+"slug": "orifarm-ab"
+},
+"peab anläggning ab": {
+"name": "Peab Anläggning AB",
+"slug": "peab-anlaggning-ab"
+},
+"peab byggservice ab": {
+"name": "Peab Byggservice AB",
+"slug": "peab-byggservice-ab"
+},
+"peab sverige ab": {
+"name": "Peab Sverige AB",
+"slug": "peab-sverige-ab"
+},
+"philips ab": {
+"name": "Philips AB",
+"slug": "philips-ab"
+},
+"pontara consulting ab": {
+"name": "Pontara Consulting AB",
+"slug": "pontara-consulting-ab"
+},
+"pontarius ab": {
+"name": "Pontarius AB",
+"slug": "pontarius-ab"
+},
+"poolia ab": {
+"name": "Poolia AB",
+"slug": "poolia-ab"
+},
+"prezero recycling ab": {
+"name": "PreZero Recycling AB",
+"slug": "prezero-recycling-ab"
+},
+"pro4u ab": {
+"name": "Pro4u AB",
+"slug": "pro4u-ab"
+},
+"proact it sweden ab": {
+"name": "Proact IT Sweden AB",
+"slug": "proact-it-sweden-ab"
+},
+"promediqa group sweden ab": {
+"name": "Promediqa Group Sweden AB",
+"slug": "promediqa-group-sweden-ab"
+},
+"pws nordic ab": {
+"name": "PWS Nordic AB",
+"slug": "pws-nordic-ab"
+},
+"ragn-sells recycling ab": {
+"name": "Ragn-Sells Recycling AB",
+"slug": "ragn-sells-recycling-ab"
+},
+"ramboll management consulting ab": {
+"name": "Ramboll Management Consulting AB",
+"slug": "ramboll-management-consulting-ab"
+},
+"ramboll sweden ab": {
+"name": "Ramboll Sweden AB",
+"slug": "ramboll-sweden-ab"
+},
+"ramböll sverige ab": {
+"name": "Ramböll Sverige AB",
+"slug": "ramboll-sverige-ab"
+},
+"ramcon ab": {
+"name": "Ramcon AB",
+"slug": "ramcon-ab"
+},
+"ramirent ab": {
+"name": "Ramirent AB",
+"slug": "ramirent-ab"
+},
+"randstad ab": {
+"name": "Randstad AB",
+"slug": "randstad-ab"
+},
+"rejlers sverige ab": {
+"name": "Rejlers Sverige AB",
+"slug": "rejlers-sverige-ab"
+},
+"rentalcare sverige ab": {
+"name": "RentalCare Sverige AB",
+"slug": "rentalcare-sverige-ab"
+},
+"retriever sverige ab": {
+"name": "Retriever Sverige AB",
+"slug": "retriever-sverige-ab"
+},
+"rexel sverige ab": {
+"name": "Rexel Sverige AB",
+"slug": "rexel-sverige-ab"
+},
+"roche diagnostics scandinavia ab": {
+"name": "Roche Diagnostics Scandinavia AB",
+"slug": "roche-diagnostics-scandinavia-ab"
+},
+"rune adielsson byggnads aktiebolag": {
+"name": "Rune Adielsson Byggnads Aktiebolag",
+"slug": "rune-adielsson-byggnads-aktiebolag"
+},
+"ryds glas ab": {
+"name": "Ryds Glas AB",
+"slug": "ryds-glas-ab"
+},
+"rådhuset arkitekter ab": {
+"name": "Rådhuset Arkitekter AB",
+"slug": "radhuset-arkitekter-ab"
+},
+"samhall aktiebolag": {
+"name": "Samhall Aktiebolag",
+"slug": "samhall-aktiebolag"
+},
+"san sac ab": {
+"name": "San Sac AB",
+"slug": "san-sac-ab"
+},
+"scandic hotels ab": {
+"name": "Scandic Hotels AB",
+"slug": "scandic-hotels-ab"
+},
+"securitas sverige ab": {
+"name": "Securitas Sverige AB",
+"slug": "securitas-sverige-ab"
+},
+"securitas sverige aktiebolag": {
+"name": "Securitas Sverige Aktiebolag",
+"slug": "securitas-sverige-aktiebolag"
+},
+"siemens healthcare ab": {
+"name": "Siemens Healthcare AB",
+"slug": "siemens-healthcare-ab"
+},
+"sitowise sverige ab": {
+"name": "Sitowise Sverige AB",
+"slug": "sitowise-sverige-ab"
+},
+"skanska sverige ab": {
+"name": "Skanska Sverige AB",
+"slug": "skanska-sverige-ab"
+},
+"skyddsrumsentreprenören syd ab": {
+"name": "Skyddsrumsentreprenören Syd AB",
+"slug": "skyddsrumsentreprenoren-syd-ab"
+},
+"socab swedish office consulting ab": {
+"name": "SOCAB Swedish Office Consulting AB",
+"slug": "socab-swedish-office-consulting-ab"
+},
+"socionomera bemanning ab": {
+"name": "Socionomera Bemanning AB",
+"slug": "socionomera-bemanning-ab"
+},
+"socionomkraft ab": {
+"name": "Socionomkraft AB",
+"slug": "socionomkraft-ab"
+},
+"soulmate sundsvall ab": {
+"name": "Soulmate Sundsvall AB",
+"slug": "soulmate-sundsvall-ab"
+},
+"specsavers sweden ab": {
+"name": "Specsavers Sweden AB",
+"slug": "specsavers-sweden-ab"
+},
+"stena recycling ab": {
+"name": "Stena Recycling AB",
+"slug": "stena-recycling-ab"
+},
+"steripolar ab": {
+"name": "Steripolar AB",
+"slug": "steripolar-ab"
+},
+"stryker ab": {
+"name": "Stryker AB",
+"slug": "stryker-ab"
+},
+"studentconsulting sweden ab (publ)": {
+"name": "StudentConsulting Sweden AB (publ)",
+"slug": "studentconsulting-sweden-ab-publ"
+},
+"sulzer pumps sweden ab": {
+"name": "Sulzer Pumps Sweden AB",
+"slug": "sulzer-pumps-sweden-ab"
+},
+"sunrise medical ab": {
+"name": "Sunrise Medical AB",
+"slug": "sunrise-medical-ab"
+},
+"sveab anläggning ab": {
+"name": "SVEAB Anläggning AB",
+"slug": "sveab-anlaggning-ab"
+},
+"svefa aktiebolag": {
+"name": "Svefa Aktiebolag",
+"slug": "svefa-aktiebolag"
+},
+"svevia ab (publ)": {
+"name": "Svevia AB (publ)",
+"slug": "svevia-ab-publ"
+},
+"sweco sverige ab": {
+"name": "SWECO Sverige AB",
+"slug": "sweco-sverige-ab"
+},
+"swecon anläggningsmaskiner ab": {
+"name": "Swecon Anläggningsmaskiner AB",
+"slug": "swecon-anlaggningsmaskiner-ab"
+},
+"swed handling ab": {
+"name": "Swed Handling AB",
+"slug": "swed-handling-ab"
+},
+"swedol ab": {
+"name": "Swedol AB",
+"slug": "swedol-ab"
+},
+"swereco ab": {
+"name": "Swereco AB",
+"slug": "swereco-ab"
+},
+"swoosh syd ab": {
+"name": "Swoosh Syd AB",
+"slug": "swoosh-syd-ab"
+},
+"systra ab": {
+"name": "SYSTRA AB",
+"slug": "systra-ab"
+},
+"säkerhetspartner norden aktiebolag": {
+"name": "Säkerhetspartner Norden Aktiebolag",
+"slug": "sakerhetspartner-norden-aktiebolag"
+},
+"taiga aktiebolag": {
+"name": "Taiga Aktiebolag",
+"slug": "taiga-aktiebolag"
+},
+"tele2 sverige aktiebolag": {
+"name": "Tele2 Sverige Aktiebolag",
+"slug": "tele2-sverige-aktiebolag"
+},
+"telia cygate ab": {
+"name": "Telia Cygate AB",
+"slug": "telia-cygate-ab"
+},
+"tengbomgruppen ab": {
+"name": "Tengbomgruppen AB",
+"slug": "tengbomgruppen-ab"
+},
+"the gifted company ab": {
+"name": "The Gifted Company AB",
+"slug": "the-gifted-company-ab"
+},
+"tieto ab": {
+"name": "Tieto AB",
+"slug": "tieto-ab"
+},
+"timik ab": {
+"name": "Timik AB",
+"slug": "timik-ab"
+},
+"toveks lastbilar ab": {
+"name": "Toveks Lastbilar AB",
+"slug": "toveks-lastbilar-ab"
+},
+"triolab ab": {
+"name": "Triolab AB",
+"slug": "triolab-ab"
+},
+"trivector mobility ab": {
+"name": "Trivector Mobility AB",
+"slug": "trivector-mobility-ab"
+},
+"trollenäs lantmannaaffär ab": {
+"name": "Trollenäs Lantmannaaffär AB",
+"slug": "trollenas-lantmannaaffar-ab"
+},
+"tstgruppen ab": {
+"name": "TSTGruppen AB",
+"slug": "tstgruppen-ab"
+},
+"tyréns sverige ab": {
+"name": "Tyréns Sverige AB",
+"slug": "tyrens-sverige-ab"
+},
+"uddevalla farmartjänst, ekonomisk förening": {
+"name": "Uddevalla Farmartjänst, ekonomisk förening",
+"slug": "uddevalla-farmartjanst-ekonomisk-forening"
+},
+"unika lss omsorg sverige ab": {
+"name": "Unika LSS Omsorg Sverige AB",
+"slug": "unika-lss-omsorg-sverige-ab"
+},
+"unistage technology group ab": {
+"name": "Unistage Technology Group AB",
+"slug": "unistage-technology-group-ab"
+},
+"vattenfall services nordic ab": {
+"name": "Vattenfall Services Nordic AB",
+"slug": "vattenfall-services-nordic-ab"
+},
+"vertigis ab": {
+"name": "VertiGIS AB",
+"slug": "vertigis-ab"
+},
+"videtur ab": {
+"name": "Videtur AB",
+"slug": "videtur-ab"
+},
+"vikbolands taxi 160 000 aktiebolag": {
+"name": "Vikbolands Taxi 160 000 Aktiebolag",
+"slug": "vikbolands-taxi-160-000-aktiebolag"
+},
+"vingmed ab": {
+"name": "Vingmed AB",
+"slug": "vingmed-ab"
+},
+"vinnergi ab": {
+"name": "Vinnergi AB",
+"slug": "vinnergi-ab"
+},
+"vitrolife sweden aktiebolag": {
+"name": "Vitrolife Sweden Aktiebolag",
+"slug": "vitrolife-sweden-aktiebolag"
+},
+"voky ab": {
+"name": "Voky AB",
+"slug": "voky-ab"
+},
+"vwr international ab": {
+"name": "VWR International AB",
+"slug": "vwr-international-ab"
+},
+"vårdbemanning sverige ab": {
+"name": "Vårdbemanning Sverige AB",
+"slug": "vardbemanning-sverige-ab"
+},
+"wels sverige ab": {
+"name": "WELS Sverige AB",
+"slug": "wels-sverige-ab"
+},
+"wsp sverige ab": {
+"name": "WSP Sverige AB",
+"slug": "wsp-sverige-ab"
+},
+"åf infrastructure ab": {
+"name": "ÅF Infrastructure AB",
+"slug": "af-infrastructure-ab"
+},
+"öhrlings pricewaterhousecoopers ab": {
+"name": "Öhrlings PricewaterhouseCoopers AB",
+"slug": "ohrlings-pricewaterhousecoopers-ab"
+}
+},
+"myndighet": {
+"ab borlänge energi": {
+"name": "AB Borlänge Energi",
+"slug": "ab-borlange-energi"
+},
+"ab bostaden i umeå": {
+"name": "AB Bostaden i Umeå",
+"slug": "ab-bostaden-i-umea"
+},
+"ab familjebostäder": {
+"name": "AB Familjebostäder",
+"slug": "ab-familjebostader"
+},
+"ab gavlegårdarna": {
+"name": "AB Gavlegårdarna",
+"slug": "ab-gavlegardarna"
+},
+"ab nynäshamnsbostäder": {
+"name": "AB Nynäshamnsbostäder",
+"slug": "ab-nynashamnsbostader"
+},
+"ab sigtunahem": {
+"name": "AB SigtunaHem",
+"slug": "ab-sigtunahem"
+},
+"ab stångåstaden": {
+"name": "AB Stångåstaden",
+"slug": "ab-stangastaden"
+},
+"ab svenska spel": {
+"name": "AB Svenska Spel",
+"slug": "ab-svenska-spel"
+},
+"ab transitio": {
+"name": "AB Transitio",
+"slug": "ab-transitio"
+},
+"achilles information as": {
+"name": "Achilles Information AS",
+"slug": "achilles-information-as"
+},
+"adda inköpscentral ab": {
+"name": "Adda Inköpscentral AB",
+"slug": "adda-inkopscentral-ab"
+},
+"affärsverken karlskrona aktiebolag": {
+"name": "Affärsverken Karlskrona Aktiebolag",
+"slug": "affarsverken-karlskrona-aktiebolag"
+},
+"akademiska hus aktiebolag": {
+"name": "Akademiska Hus Aktiebolag",
+"slug": "akademiska-hus-aktiebolag"
+},
+"aktiebolaget bostäder i borås": {
+"name": "Aktiebolaget Bostäder i Borås",
+"slug": "aktiebolaget-bostader-i-boras"
+},
+"aktiebolaget kristianstadsbyggen": {
+"name": "Aktiebolaget Kristianstadsbyggen",
+"slug": "aktiebolaget-kristianstadsbyggen"
+},
+"aktiebolaget piteenergi": {
+"name": "Aktiebolaget PiteEnergi",
+"slug": "aktiebolaget-piteenergi"
+},
+"aktiebolaget svenska bostäder": {
+"name": "Aktiebolaget Svenska Bostäder",
+"slug": "aktiebolaget-svenska-bostader"
+},
+"akutsjukhusnämnden i region stockholm, södersjukhuset": {
+"name": "Akutsjukhusnämnden i Region Stockholm, Södersjukhuset",
+"slug": "akutsjukhusnamnden-i-region-stockholm-sodersjukhuset"
+},
+"akutsjukhusnämnden, södersjukhuset": {
+"name": "Akutsjukhusnämnden, Södersjukhuset",
+"slug": "akutsjukhusnamnden-sodersjukhuset"
+},
+"ale kommun": {
+"name": "Ale kommun",
+"slug": "ale-kommun"
+},
+"alingsås kommun": {
+"name": "ALINGSÅS KOMMUN",
+"slug": "alingsas-kommun"
+},
+"almi ab": {
+"name": "Almi AB",
+"slug": "almi-ab"
+},
+"alvesta kommun": {
+"name": "Alvesta kommun",
+"slug": "alvesta-kommun"
+},
+"arbetsförmedlingen": {
+"name": "Arbetsförmedlingen",
+"slug": "arbetsformedlingen"
+},
+"arbetsförmedlingen varor & tjänster": {
+"name": "Arbetsförmedlingen Varor & tjänster",
+"slug": "arbetsformedlingen-varor-tjanster"
+},
+"arbetsmarknad och vuxenutbildning": {
+"name": "Arbetsmarknad och vuxenutbildning",
+"slug": "arbetsmarknad-och-vuxenutbildning"
+},
+"arbetsmarknadsförvaltningen": {
+"name": "Arbetsmarknadsförvaltningen",
+"slug": "arbetsmarknadsforvaltningen"
+},
+"arvika kommun": {
+"name": "Arvika kommun",
+"slug": "arvika-kommun"
+},
+"bodens energi aktiebolag": {
+"name": "Bodens Energi Aktiebolag",
+"slug": "bodens-energi-aktiebolag"
+},
+"bodens kommun": {
+"name": "Bodens kommun",
+"slug": "bodens-kommun"
+},
+"bolagsverket": {
+"name": "Bolagsverket",
+"slug": "bolagsverket"
+},
+"bollnäs kommun": {
+"name": "Bollnäs kommun",
+"slug": "bollnas-kommun"
+},
+"borgholms kommun": {
+"name": "Borgholms kommun",
+"slug": "borgholms-kommun"
+},
+"borås energi och miljö ab": {
+"name": "Borås Energi och Miljö AB",
+"slug": "boras-energi-och-miljo-ab"
+},
+"borås stad": {
+"name": "Borås Stad",
+"slug": "boras-stad"
+},
+"bostads ab mimer": {
+"name": "Bostads AB Mimer",
+"slug": "bostads-ab-mimer"
+},
+"bostads ab poseidon": {
+"name": "Bostads AB Poseidon",
+"slug": "bostads-ab-poseidon"
+},
+"bostadsstiftelsen platen": {
+"name": "Bostadsstiftelsen Platen",
+"slug": "bostadsstiftelsen-platen"
+},
+"bostadsstiftelsen signalisten i solna": {
+"name": "Bostadsstiftelsen Signalisten i Solna",
+"slug": "bostadsstiftelsen-signalisten-i-solna"
+},
+"botkyrka kommun": {
+"name": "Botkyrka kommun",
+"slug": "botkyrka-kommun"
+},
+"burlövs kommun": {
+"name": "Burlövs kommun",
+"slug": "burlovs-kommun"
+},
+"båstads kommun": {
+"name": "Båstads Kommun",
+"slug": "bastads-kommun"
+},
+"c4 elnät ab": {
+"name": "C4 Elnät AB",
+"slug": "c4-elnat-ab"
+},
+"chalmers tekniska högskola aktiebolag": {
+"name": "Chalmers Tekniska Högskola Aktiebolag",
+"slug": "chalmers-tekniska-hogskola-aktiebolag"
+},
+"colligio ab": {
+"name": "Colligio AB",
+"slug": "colligio-ab"
+},
+"commission européenne, oib - office for infrastructure and logistics in brussels": {
+"name": "Commission européenne, OIB - Office for Infrastructure and Logistics in Brussels",
+"slug": "commission-europeenne-oib-office-for-infrastructure-and-logistics-in-b"
+},
+"copenhagen malmö port ab": {
+"name": "Copenhagen Malmö Port AB",
+"slug": "copenhagen-malmo-port-ab"
+},
+"dala vatten och avfall ab": {
+"name": "Dala Vatten och Avfall AB",
+"slug": "dala-vatten-och-avfall-ab"
+},
+"danderyds kommun": {
+"name": "Danderyds Kommun",
+"slug": "danderyds-kommun"
+},
+"distriktsveterinärerna": {
+"name": "Distriktsveterinärerna",
+"slug": "distriktsveterinarerna"
+},
+"domstolsverket": {
+"name": "Domstolsverket",
+"slug": "domstolsverket"
+},
+"ecenea region syd ab": {
+"name": "Ecenea Region Syd AB",
+"slug": "ecenea-region-syd-ab"
+},
+"eda kommun": {
+"name": "Eda kommun",
+"slug": "eda-kommun"
+},
+"ekerö kommun": {
+"name": "Ekerö kommun",
+"slug": "ekero-kommun"
+},
+"eksjö kommun": {
+"name": "Eksjö kommun",
+"slug": "eksjo-kommun"
+},
+"ellevio ab": {
+"name": "Ellevio AB",
+"slug": "ellevio-ab"
+},
+"enköpings kommun": {
+"name": "ENKÖPINGS KOMMUN",
+"slug": "enkopings-kommun"
+},
+"eskilstuna kommun": {
+"name": "Eskilstuna kommun",
+"slug": "eskilstuna-kommun"
+},
+"eskilstuna kommunfastigheter aktiebolag": {
+"name": "Eskilstuna Kommunfastigheter Aktiebolag",
+"slug": "eskilstuna-kommunfastigheter-aktiebolag"
+},
+"eskilstuna strängnäs energi och miljö aktiebolag": {
+"name": "Eskilstuna Strängnäs Energi och Miljö Aktiebolag",
+"slug": "eskilstuna-strangnas-energi-och-miljo-aktiebolag"
+},
+"eslövs kommun": {
+"name": "Eslövs kommun",
+"slug": "eslovs-kommun"
+},
+"ettupphandling": {
+"name": "ettUpphandling",
+"slug": "ettupphandling"
+},
+"european centre for disease prevention and control": {
+"name": "European Centre for Disease Prevention and Control",
+"slug": "european-centre-for-disease-prevention-and-control"
+},
+"european commission, dg budg - budget": {
+"name": "European Commission, DG BUDG - Budget",
+"slug": "european-commission-dg-budg-budget"
+},
+"european commission, pmo - office for the administration and payment of individual entitlements": {
+"name": "European Commission, PMO - Office for the Administration and Payment of Individual Entitlements",
+"slug": "european-commission-pmo-office-for-the-administration-and-payment-of-i"
+},
+"exploateringskontoret": {
+"name": "Exploateringskontoret",
+"slug": "exploateringskontoret"
+},
+"exportkreditnämnden": {
+"name": "EXPORTKREDITNÄMNDEN",
+"slug": "exportkreditnamnden"
+},
+"falkenbergs kommun": {
+"name": "Falkenbergs Kommun",
+"slug": "falkenbergs-kommun"
+},
+"falköpings kommun": {
+"name": "FALKÖPINGS KOMMUN",
+"slug": "falkopings-kommun"
+},
+"fastighets- och gatukontoret (fgk)": {
+"name": "Fastighets- och gatukontoret (FGK)",
+"slug": "fastighets-och-gatukontoret-fgk"
+},
+"fastighetskontoret": {
+"name": "Fastighetskontoret",
+"slug": "fastighetskontoret"
+},
+"finansinspektionen": {
+"name": "FINANSINSPEKTIONEN",
+"slug": "finansinspektionen"
+},
+"finspångs kommun": {
+"name": "Finspångs kommun",
+"slug": "finspangs-kommun"
+},
+"fmv": {
+"name": "FMV",
+"slug": "fmv"
+},
+"folke bernadotteakademin": {
+"name": "Folke Bernadotteakademin",
+"slug": "folke-bernadotteakademin"
+},
+"folkhälsomyndigheten": {
+"name": "Folkhälsomyndigheten",
+"slug": "folkhalsomyndigheten"
+},
+"folktandvården stockholms län ab": {
+"name": "Folktandvården Stockholms län AB",
+"slug": "folktandvarden-stockholms-lan-ab"
+},
+"forshaga kommun (inköpscentral)": {
+"name": "Forshaga kommun (Inköpscentral)",
+"slug": "forshaga-kommun-inkopscentral"
+},
+"fortifikationsverket": {
+"name": "Fortifikationsverket",
+"slug": "fortifikationsverket"
+},
+"färgelanda kommun": {
+"name": "Färgelanda kommun",
+"slug": "fargelanda-kommun"
+},
+"förbo aktiebolag": {
+"name": "Förbo Aktiebolag",
+"slug": "forbo-aktiebolag"
+},
+"försvarets radioanstalt": {
+"name": "Försvarets radioanstalt",
+"slug": "forsvarets-radioanstalt"
+},
+"försvarsmakten": {
+"name": "Försvarsmakten",
+"slug": "forsvarsmakten"
+},
+"försäkringskassan": {
+"name": "Försäkringskassan",
+"slug": "forsakringskassan"
+},
+"gislaveds kommun": {
+"name": "Gislaveds kommun",
+"slug": "gislaveds-kommun"
+},
+"gotlands elnät ab": {
+"name": "Gotlands Elnät AB",
+"slug": "gotlands-elnat-ab"
+},
+"grums kommun": {
+"name": "Grums kommun",
+"slug": "grums-kommun"
+},
+"gryaab": {
+"name": "Gryaab",
+"slug": "gryaab"
+},
+"gällivare kommun": {
+"name": "Gällivare Kommun",
+"slug": "gallivare-kommun"
+},
+"gästrike vatten ab": {
+"name": "Gästrike Vatten AB",
+"slug": "gastrike-vatten-ab"
+},
+"gävle kommun": {
+"name": "Gävle kommun",
+"slug": "gavle-kommun"
+},
+"göliska it": {
+"name": "GÖLISKA IT",
+"slug": "goliska-it"
+},
+"göteborg energi aktiebolag": {
+"name": "Göteborg Energi Aktiebolag",
+"slug": "goteborg-energi-aktiebolag"
+},
+"göteborgs egnahems aktiebolag": {
+"name": "Göteborgs Egnahems Aktiebolag",
+"slug": "goteborgs-egnahems-aktiebolag"
+},
+"göteborgs spårvägar ab": {
+"name": "Göteborgs Spårvägar AB",
+"slug": "goteborgs-sparvagar-ab"
+},
+"göteborgs stads bostads ab": {
+"name": "Göteborgs Stads Bostads AB",
+"slug": "goteborgs-stads-bostads-ab"
+},
+"göteborgs universitet": {
+"name": "Göteborgs universitet",
+"slug": "goteborgs-universitet"
+},
+"halmstads energi och miljö ab": {
+"name": "Halmstads Energi och Miljö AB",
+"slug": "halmstads-energi-och-miljo-ab"
+},
+"halmstads fastighets ab": {
+"name": "Halmstads Fastighets AB",
+"slug": "halmstads-fastighets-ab"
+},
+"halmstads kommun": {
+"name": "HALMSTADS KOMMUN",
+"slug": "halmstads-kommun"
+},
+"haninge kommun": {
+"name": "Haninge kommun",
+"slug": "haninge-kommun"
+},
+"havs- och vattenmyndigheten": {
+"name": "Havs- och vattenmyndigheten",
+"slug": "havs-och-vattenmyndigheten"
+},
+"hbv": {
+"name": "HBV",
+"slug": "hbv"
+},
+"helsingborgs hamn aktiebolag": {
+"name": "Helsingborgs Hamn Aktiebolag",
+"slug": "helsingborgs-hamn-aktiebolag"
+},
+"helsingborgs stad": {
+"name": "Helsingborgs stad",
+"slug": "helsingborgs-stad"
+},
+"helsingborgshem ab": {
+"name": "Helsingborgshem AB",
+"slug": "helsingborgshem-ab"
+},
+"huddinge kommun": {
+"name": "Huddinge kommun",
+"slug": "huddinge-kommun"
+},
+"huddinge samhällsfastigheter ab": {
+"name": "Huddinge Samhällsfastigheter AB",
+"slug": "huddinge-samhallsfastigheter-ab"
+},
+"hudiksvalls kommun": {
+"name": "Hudiksvalls kommun",
+"slug": "hudiksvalls-kommun"
+},
+"huge bostäder ab": {
+"name": "Huge Bostäder AB",
+"slug": "huge-bostader-ab"
+},
+"hylte kommun": {
+"name": "Hylte kommun",
+"slug": "hylte-kommun"
+},
+"hyresbostäder i norrköping aktiebolag": {
+"name": "Hyresbostäder i Norrköping Aktiebolag",
+"slug": "hyresbostader-i-norrkoping-aktiebolag"
+},
+"härnösand energi och miljö ab": {
+"name": "Härnösand Energi och Miljö AB",
+"slug": "harnosand-energi-och-miljo-ab"
+},
+"härnösands kommun": {
+"name": "Härnösands kommun",
+"slug": "harnosands-kommun"
+},
+"härryda kommun": {
+"name": "Härryda kommun",
+"slug": "harryda-kommun"
+},
+"hässleholms kommun": {
+"name": "Hässleholms kommun",
+"slug": "hassleholms-kommun"
+},
+"höganäs kommun": {
+"name": "Höganäs kommun",
+"slug": "hoganas-kommun"
+},
+"höglandsförbundet": {
+"name": "Höglandsförbundet",
+"slug": "hoglandsforbundet"
+},
+"högskoleservice i jönköping ab": {
+"name": "Högskoleservice i Jönköping AB",
+"slug": "hogskoleservice-i-jonkoping-ab"
+},
+"hörby kommun": {
+"name": "Hörby kommun",
+"slug": "horby-kommun"
+},
+"inera ab": {
+"name": "Inera AB",
+"slug": "inera-ab"
+},
+"inköps- och upphandlingsförvaltningen": {
+"name": "Inköps- och upphandlingsförvaltningen",
+"slug": "inkops-och-upphandlingsforvaltningen"
+},
+"inköpssamverkan motala": {
+"name": "Inköpssamverkan Motala",
+"slug": "inkopssamverkan-motala"
+},
+"inspektionen för vård och omsorg": {
+"name": "Inspektionen för vård och omsorg",
+"slug": "inspektionen-for-vard-och-omsorg"
+},
+"järfälla kommun": {
+"name": "Järfälla Kommun",
+"slug": "jarfalla-kommun"
+},
+"jönköping energi ab": {
+"name": "Jönköping Energi AB",
+"slug": "jonkoping-energi-ab"
+},
+"jönköpings kommun": {
+"name": "Jönköpings kommun",
+"slug": "jonkopings-kommun"
+},
+"kalmar kommun": {
+"name": "Kalmar Kommun",
+"slug": "kalmar-kommun"
+},
+"kalmar läns museum": {
+"name": "Kalmar Läns Museum",
+"slug": "kalmar-lans-museum"
+},
+"kalmar vatten ab": {
+"name": "Kalmar Vatten AB",
+"slug": "kalmar-vatten-ab"
+},
+"karlshamn energi ab": {
+"name": "karlshamn energi ab",
+"slug": "karlshamn-energi-ab"
+},
+"karlshamns kommun": {
+"name": "Karlshamns kommun",
+"slug": "karlshamns-kommun"
+},
+"karlskoga kommun": {
+"name": "Karlskoga Kommun",
+"slug": "karlskoga-kommun"
+},
+"karlskrona kommun": {
+"name": "Karlskrona kommun",
+"slug": "karlskrona-kommun"
+},
+"karlstads energi ab": {
+"name": "Karlstads Energi AB",
+"slug": "karlstads-energi-ab"
+},
+"karlstads kommun": {
+"name": "Karlstads kommun",
+"slug": "karlstads-kommun"
+},
+"karlstads universitet": {
+"name": "Karlstads universitet",
+"slug": "karlstads-universitet"
+},
+"karolinska institutet": {
+"name": "Karolinska Institutet",
+"slug": "karolinska-institutet"
+},
+"karolinska universitetssjukhuset": {
+"name": "Karolinska Universitetssjukhuset",
+"slug": "karolinska-universitetssjukhuset"
+},
+"kinda kommun": {
+"name": "Kinda kommun",
+"slug": "kinda-kommun"
+},
+"kiruna kommun": {
+"name": "Kiruna kommun",
+"slug": "kiruna-kommun"
+},
+"kirunabostäder aktiebolag": {
+"name": "Kirunabostäder Aktiebolag",
+"slug": "kirunabostader-aktiebolag"
+},
+"klippans kommun": {
+"name": "KLIPPANS KOMMUN",
+"slug": "klippans-kommun"
+},
+"knivsta kommun": {
+"name": "Knivsta kommun",
+"slug": "knivsta-kommun"
+},
+"kommunalförbundet itsam": {
+"name": "Kommunalförbundet Itsam",
+"slug": "kommunalforbundet-itsam"
+},
+"kommunalförbundet norrvatten": {
+"name": "Kommunalförbundet Norrvatten",
+"slug": "kommunalforbundet-norrvatten"
+},
+"kopparstaden ab": {
+"name": "Kopparstaden AB",
+"slug": "kopparstaden-ab"
+},
+"kraftringen energi ab": {
+"name": "Kraftringen Energi AB",
+"slug": "kraftringen-energi-ab"
+},
+"kramfors kommun": {
+"name": "Kramfors kommun",
+"slug": "kramfors-kommun"
+},
+"kretslopp och vatten": {
+"name": "Kretslopp och vatten",
+"slug": "kretslopp-och-vatten"
+},
+"kriminalvården": {
+"name": "Kriminalvården",
+"slug": "kriminalvarden"
+},
+"kristianstads kommun": {
+"name": "Kristianstads kommun",
+"slug": "kristianstads-kommun"
+},
+"kristinehamns kommun": {
+"name": "Kristinehamns kommun",
+"slug": "kristinehamns-kommun"
+},
+"kronofogdemyndigheten": {
+"name": "KRONOFOGDEMYNDIGHETEN",
+"slug": "kronofogdemyndigheten"
+},
+"kulturförvaltningen": {
+"name": "Kulturförvaltningen",
+"slug": "kulturforvaltningen"
+},
+"kumla kommun": {
+"name": "Kumla kommun",
+"slug": "kumla-kommun"
+},
+"kungliga dramatiska teatern aktiebolag": {
+"name": "Kungliga Dramatiska teatern Aktiebolag",
+"slug": "kungliga-dramatiska-teatern-aktiebolag"
+},
+"kungliga operan aktiebolag": {
+"name": "Kungliga Operan Aktiebolag",
+"slug": "kungliga-operan-aktiebolag"
+},
+"kungliga tekniska högskolan": {
+"name": "Kungliga Tekniska högskolan",
+"slug": "kungliga-tekniska-hogskolan"
+},
+"kungsbacka kommun": {
+"name": "Kungsbacka kommun",
+"slug": "kungsbacka-kommun"
+},
+"kungälvs kommun": {
+"name": "Kungälvs kommun",
+"slug": "kungalvs-kommun"
+},
+"käppalaförbundet": {
+"name": "Käppalaförbundet",
+"slug": "kappalaforbundet"
+},
+"kävlinge kommun": {
+"name": "Kävlinge kommun",
+"slug": "kavlinge-kommun"
+},
+"köpings kommun": {
+"name": "Köpings kommun",
+"slug": "kopings-kommun"
+},
+"laholms kommun": {
+"name": "Laholms kommun",
+"slug": "laholms-kommun"
+},
+"laholmsbuktens va ab": {
+"name": "Laholmsbuktens VA AB",
+"slug": "laholmsbuktens-va-ab"
+},
+"laholmshem ab": {
+"name": "Laholmshem AB",
+"slug": "laholmshem-ab"
+},
+"landskrona kommun": {
+"name": "Landskrona kommun",
+"slug": "landskrona-kommun"
+},
+"lantmäteriet": {
+"name": "Lantmäteriet",
+"slug": "lantmateriet"
+},
+"laxå kommun": {
+"name": "Laxå kommun",
+"slug": "laxa-kommun"
+},
+"lejonfastigheter ab": {
+"name": "Lejonfastigheter AB",
+"slug": "lejonfastigheter-ab"
+},
+"leksands kommun": {
+"name": "Leksands kommun",
+"slug": "leksands-kommun"
+},
+"lerums kommun": {
+"name": "Lerums kommun",
+"slug": "lerums-kommun"
+},
+"lidingö stad": {
+"name": "Lidingö stad",
+"slug": "lidingo-stad"
+},
+"lidköpings kommun": {
+"name": "Lidköpings kommun",
+"slug": "lidkopings-kommun"
+},
+"lindesbergs kommun": {
+"name": "Lindesbergs kommun",
+"slug": "lindesbergs-kommun"
+},
+"linköpings kommun": {
+"name": "Linköpings kommun",
+"slug": "linkopings-kommun"
+},
+"linköpings universitet": {
+"name": "Linköpings universitet",
+"slug": "linkopings-universitet"
+},
+"linnéuniversitetet": {
+"name": "Linnéuniversitetet",
+"slug": "linneuniversitetet"
+},
+"liseberg ab": {
+"name": "Liseberg AB",
+"slug": "liseberg-ab"
+},
+"livsmedelsverket": {
+"name": "Livsmedelsverket",
+"slug": "livsmedelsverket"
+},
+"ljungby kommun": {
+"name": "Ljungby kommun",
+"slug": "ljungby-kommun"
+},
+"ljusdals kommun": {
+"name": "Ljusdals kommun",
+"slug": "ljusdals-kommun"
+},
+"locum ab": {
+"name": "Locum AB",
+"slug": "locum-ab"
+},
+"lomma kommun": {
+"name": "Lomma kommun",
+"slug": "lomma-kommun"
+},
+"lsr landskrona-svalövs renhållnings ab": {
+"name": "LSR Landskrona-Svalövs Renhållnings AB",
+"slug": "lsr-landskrona-svalovs-renhallnings-ab"
+},
+"luftfartsverket": {
+"name": "Luftfartsverket",
+"slug": "luftfartsverket"
+},
+"luleå kommun": {
+"name": "Luleå kommun",
+"slug": "lulea-kommun"
+},
+"luleå tekniska universitet": {
+"name": "Luleå tekniska universitet",
+"slug": "lulea-tekniska-universitet"
+},
+"lunds kommun": {
+"name": "Lunds kommun",
+"slug": "lunds-kommun"
+},
+"lunds kommuns fastighets ab": {
+"name": "Lunds Kommuns Fastighets AB",
+"slug": "lunds-kommuns-fastighets-ab"
+},
+"lunds universitet": {
+"name": "Lunds universitet",
+"slug": "lunds-universitet"
+},
+"lysekils kommun": {
+"name": "Lysekils kommun",
+"slug": "lysekils-kommun"
+},
+"läkemedelsverket": {
+"name": "Läkemedelsverket",
+"slug": "lakemedelsverket"
+},
+"länsstyrelsen i gävleborgs län": {
+"name": "LÄNSSTYRELSEN I GÄVLEBORGS LÄN",
+"slug": "lansstyrelsen-i-gavleborgs-lan"
+},
+"länsstyrelsen i hallands län": {
+"name": "LÄNSSTYRELSEN I HALLANDS LÄN",
+"slug": "lansstyrelsen-i-hallands-lan"
+},
+"länsstyrelsen i jönköpings län": {
+"name": "LÄNSSTYRELSEN I JÖNKÖPINGS LÄN",
+"slug": "lansstyrelsen-i-jonkopings-lan"
+},
+"länsstyrelsen i skåne län": {
+"name": "LÄNSSTYRELSEN I SKÅNE LÄN",
+"slug": "lansstyrelsen-i-skane-lan"
+},
+"länsstyrelsen i södermanlands län": {
+"name": "Länsstyrelsen i Södermanlands Län",
+"slug": "lansstyrelsen-i-sodermanlands-lan"
+},
+"länsstyrelsen i västra götalands län": {
+"name": "Länsstyrelsen i Västra Götalands Län",
+"slug": "lansstyrelsen-i-vastra-gotalands-lan"
+},
+"länsstyrelsen kalmar län": {
+"name": "Länsstyrelsen Kalmar Län",
+"slug": "lansstyrelsen-kalmar-lan"
+},
+"länstrafiken i norrbotten aktiebolag": {
+"name": "Länstrafiken i Norrbotten Aktiebolag",
+"slug": "lanstrafiken-i-norrbotten-aktiebolag"
+},
+"länstrafiken i västerbotten ab": {
+"name": "Länstrafiken i Västerbotten AB",
+"slug": "lanstrafiken-i-vasterbotten-ab"
+},
+"löf regionernas ömsesidiga försäkringsbolag": {
+"name": "Löf regionernas ömsesidiga försäkringsbolag",
+"slug": "lof-regionernas-omsesidiga-forsakringsbolag"
+},
+"malmö leasing ab": {
+"name": "Malmö Leasing AB",
+"slug": "malmo-leasing-ab"
+},
+"malmö universitet": {
+"name": "Malmö universitet",
+"slug": "malmo-universitet"
+},
+"mariestads kommun": {
+"name": "Mariestads Kommun",
+"slug": "mariestads-kommun"
+},
+"marks kommun": {
+"name": "Marks kommun",
+"slug": "marks-kommun"
+},
+"micasa fastigheter i stockholm ab": {
+"name": "Micasa Fastigheter i Stockholm AB",
+"slug": "micasa-fastigheter-i-stockholm-ab"
+},
+"migrationsverket": {
+"name": "Migrationsverket",
+"slug": "migrationsverket"
+},
+"mittsverige vatten &amp;avfall ab": {
+"name": "MittSverige Vatten &amp;Avfall AB",
+"slug": "mittsverige-vatten-amp-avfall-ab"
+},
+"mittuniversitetet": {
+"name": "Mittuniversitetet",
+"slug": "mittuniversitetet"
+},
+"mkb fastighets aktiebolag": {
+"name": "MKB Fastighets Aktiebolag",
+"slug": "mkb-fastighets-aktiebolag"
+},
+"myndigheten för civilt försvar": {
+"name": "Myndigheten för civilt försvar",
+"slug": "myndigheten-for-civilt-forsvar"
+},
+"myndigheten för digital förvaltning - digg": {
+"name": "Myndigheten för digital förvaltning - Digg",
+"slug": "myndigheten-for-digital-forvaltning-digg"
+},
+"myndigheten för tillgängliga medier": {
+"name": "Myndigheten för Tillgängliga Medier",
+"slug": "myndigheten-for-tillgangliga-medier"
+},
+"myndigheten för ungdoms- och civilsamhällesfrågor": {
+"name": "Myndigheten för ungdoms- och civilsamhällesfrågor",
+"slug": "myndigheten-for-ungdoms-och-civilsamhallesfragor"
+},
+"mälarhamnar ab": {
+"name": "Mälarhamnar AB",
+"slug": "malarhamnar-ab"
+},
+"mölndals stad": {
+"name": "Mölndals stad",
+"slug": "molndals-stad"
+},
+"mönsterås kommun": {
+"name": "Mönsterås kommun",
+"slug": "monsteras-kommun"
+},
+"mörbylånga kommun": {
+"name": "Mörbylånga kommun",
+"slug": "morbylanga-kommun"
+},
+"nacka kommun": {
+"name": "Nacka kommun",
+"slug": "nacka-kommun"
+},
+"nacka vatten och avfall ab": {
+"name": "Nacka vatten och avfall AB",
+"slug": "nacka-vatten-och-avfall-ab"
+},
+"naturvårdsverket": {
+"name": "NATURVÅRDSVERKET",
+"slug": "naturvardsverket"
+},
+"njudung energi vetlanda ab": {
+"name": "Njudung Energi Vetlanda AB",
+"slug": "njudung-energi-vetlanda-ab"
+},
+"nodra ab": {
+"name": "Nodra AB",
+"slug": "nodra-ab"
+},
+"norbergs kommun": {
+"name": "Norbergs kommun",
+"slug": "norbergs-kommun"
+},
+"nordanstigs kommun": {
+"name": "Nordanstigs kommun",
+"slug": "nordanstigs-kommun"
+},
+"nordion energi ab": {
+"name": "Nordion Energi AB",
+"slug": "nordion-energi-ab"
+},
+"nordvästra skånes renhållnings ab": {
+"name": "Nordvästra Skånes Renhållnings AB",
+"slug": "nordvastra-skanes-renhallnings-ab"
+},
+"nordvästra skånes vatten och avlopp ab": {
+"name": "Nordvästra Skånes Vatten och Avlopp AB",
+"slug": "nordvastra-skanes-vatten-och-avlopp-ab"
+},
+"norrenergi aktiebolag": {
+"name": "Norrenergi Aktiebolag",
+"slug": "norrenergi-aktiebolag"
+},
+"norrköpings kommun": {
+"name": "Norrköpings kommun",
+"slug": "norrkopings-kommun"
+},
+"norrtälje kommun": {
+"name": "Norrtälje kommun",
+"slug": "norrtalje-kommun"
+},
+"norrtälje vatten &amp; avfall ab": {
+"name": "Norrtälje Vatten &amp; Avfall AB",
+"slug": "norrtalje-vatten-amp-avfall-ab"
+},
+"nybro kommun": {
+"name": "Nybro kommun",
+"slug": "nybro-kommun"
+},
+"nyköpings kommun": {
+"name": "Nyköpings kommun",
+"slug": "nykopings-kommun"
+},
+"nynäshamn kommun": {
+"name": "Nynäshamn kommun",
+"slug": "nynashamn-kommun"
+},
+"nässjö affärsverk ab": {
+"name": "Nässjö Affärsverk AB",
+"slug": "nassjo-affarsverk-ab"
+},
+"nässjö kommun": {
+"name": "Nässjö kommun",
+"slug": "nassjo-kommun"
+},
+"nätkraft borås ab": {
+"name": "Nätkraft Borås AB",
+"slug": "natkraft-boras-ab"
+},
+"olofströms kommun": {
+"name": "Olofströms kommun",
+"slug": "olofstroms-kommun"
+},
+"orust kommun": {
+"name": "Orust kommun",
+"slug": "orust-kommun"
+},
+"osby kommun": {
+"name": "Osby kommun",
+"slug": "osby-kommun"
+},
+"oskarshamns kommun": {
+"name": "Oskarshamns kommun",
+"slug": "oskarshamns-kommun"
+},
+"ovanåkers kommun": {
+"name": "Ovanåkers kommun",
+"slug": "ovanakers-kommun"
+},
+"pajala kommun": {
+"name": "Pajala kommun",
+"slug": "pajala-kommun"
+},
+"partillebo aktiebolag": {
+"name": "Partillebo Aktiebolag",
+"slug": "partillebo-aktiebolag"
+},
+"pensionsmyndigheten": {
+"name": "Pensionsmyndigheten",
+"slug": "pensionsmyndigheten"
+},
+"perstorps kommun": {
+"name": "PERSTORPS KOMMUN",
+"slug": "perstorps-kommun"
+},
+"piteå kommun": {
+"name": "Piteå kommun",
+"slug": "pitea-kommun"
+},
+"polismyndigheten": {
+"name": "Polismyndigheten",
+"slug": "polismyndigheten"
+},
+"post- och telestyrelsen": {
+"name": "Post- och Telestyrelsen",
+"slug": "post-och-telestyrelsen"
+},
+"postnord sverige ab": {
+"name": "PostNord Sverige AB",
+"slug": "postnord-sverige-ab"
+},
+"ragunda kommun": {
+"name": "Ragunda kommun",
+"slug": "ragunda-kommun"
+},
+"rambo ab": {
+"name": "RAMBO AB",
+"slug": "rambo-ab"
+},
+"regeringskansliet": {
+"name": "Regeringskansliet",
+"slug": "regeringskansliet"
+},
+"region blekinge": {
+"name": "Region Blekinge",
+"slug": "region-blekinge"
+},
+"region dalarna": {
+"name": "Region Dalarna",
+"slug": "region-dalarna"
+},
+"region gotland": {
+"name": "Region Gotland",
+"slug": "region-gotland"
+},
+"region gävleborg": {
+"name": "Region Gävleborg",
+"slug": "region-gavleborg"
+},
+"region halland": {
+"name": "REGION HALLAND",
+"slug": "region-halland"
+},
+"region jämtland härjedalen": {
+"name": "Region Jämtland Härjedalen",
+"slug": "region-jamtland-harjedalen"
+},
+"region jönköpings län": {
+"name": "Region Jönköpings län",
+"slug": "region-jonkopings-lan"
+},
+"region kalmar län": {
+"name": "Region Kalmar Län",
+"slug": "region-kalmar-lan"
+},
+"region kronoberg": {
+"name": "Region Kronoberg",
+"slug": "region-kronoberg"
+},
+"region norrbotten": {
+"name": "Region Norrbotten",
+"slug": "region-norrbotten"
+},
+"region skåne, koncernstab inköp och ekonomistyrning": {
+"name": "Region Skåne, Koncernstab inköp och ekonomistyrning",
+"slug": "region-skane-koncernstab-inkop-och-ekonomistyrning"
+},
+"region skåne, regionfastigheter": {
+"name": "Region Skåne, Regionfastigheter",
+"slug": "region-skane-regionfastigheter"
+},
+"region skåne, skånetrafiken": {
+"name": "Region Skåne, Skånetrafiken",
+"slug": "region-skane-skanetrafiken"
+},
+"region stockholm - fastighets- och servicenämnden/inköpscentralen": {
+"name": "Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen",
+"slug": "region-stockholm-fastighets-och-servicenamnden-inkopscentralen"
+},
+"region stockholm - fastighets- och servicenämnden/serviceförvaltningen": {
+"name": "Region Stockholm - Fastighets- och servicenämnden/Serviceförvaltningen",
+"slug": "region-stockholm-fastighets-och-servicenamnden-serviceforvaltningen"
+},
+"region stockholm - förvaltning för utbyggd tunnelbana": {
+"name": "Region Stockholm - Förvaltning för utbyggd tunnelbana",
+"slug": "region-stockholm-forvaltning-for-utbyggd-tunnelbana"
+},
+"region stockholm - serviceförvaltningen": {
+"name": "Region Stockholm - Serviceförvaltningen",
+"slug": "region-stockholm-serviceforvaltningen"
+},
+"region stockholm - trafiknämnden": {
+"name": "Region Stockholm - Trafiknämnden",
+"slug": "region-stockholm-trafiknamnden"
+},
+"region stockholm, trafiknämnden": {
+"name": "Region Stockholm, Trafiknämnden",
+"slug": "region-stockholm-trafiknamnden-2"
+},
+"region sörmland": {
+"name": "Region Sörmland",
+"slug": "region-sormland"
+},
+"region sörmland och region västmanland": {
+"name": "Region Sörmland och Region Västmanland",
+"slug": "region-sormland-och-region-vastmanland"
+},
+"region uppsala": {
+"name": "Region Uppsala",
+"slug": "region-uppsala"
+},
+"region värmland": {
+"name": "Region Värmland",
+"slug": "region-varmland"
+},
+"region västerbotten": {
+"name": "Region Västerbotten",
+"slug": "region-vasterbotten"
+},
+"region västernorrland": {
+"name": "Region Västernorrland",
+"slug": "region-vasternorrland"
+},
+"region västmanland": {
+"name": "Region Västmanland",
+"slug": "region-vastmanland"
+},
+"region örebro län": {
+"name": "Region Örebro Län",
+"slug": "region-orebro-lan"
+},
+"region östergötland": {
+"name": "Region Östergötland",
+"slug": "region-ostergotland"
+},
+"renova ab": {
+"name": "Renova AB",
+"slug": "renova-ab"
+},
+"renova aktiebolag": {
+"name": "Renova Aktiebolag",
+"slug": "renova-aktiebolag"
+},
+"riksantikvarieämbetet": {
+"name": "Riksantikvarieämbetet",
+"slug": "riksantikvarieambetet"
+},
+"riksdagsförvaltningen": {
+"name": "Riksdagsförvaltningen",
+"slug": "riksdagsforvaltningen"
+},
+"riksgäldskontoret": {
+"name": "RIKSGÄLDSKONTORET",
+"slug": "riksgaldskontoret"
+},
+"riksrevisionen": {
+"name": "RIKSREVISIONEN",
+"slug": "riksrevisionen"
+},
+"rise research institutes of sweden ab": {
+"name": "RISE RESEARCH INSTITUTES OF SWEDEN AB",
+"slug": "rise-research-institutes-of-sweden-ab"
+},
+"ronneby kommun": {
+"name": "Ronneby kommun",
+"slug": "ronneby-kommun"
+},
+"räddningstjänsten skaraborg": {
+"name": "Räddningstjänsten Skaraborg",
+"slug": "raddningstjansten-skaraborg"
+},
+"räddningstjänsten syd": {
+"name": "Räddningstjänsten Syd",
+"slug": "raddningstjansten-syd"
+},
+"räddningstjänsten östra götaland": {
+"name": "Räddningstjänsten Östra Götaland",
+"slug": "raddningstjansten-ostra-gotaland"
+},
+"s:t erik försäkrings ab": {
+"name": "S:t Erik Försäkrings AB",
+"slug": "s-t-erik-forsakrings-ab"
+},
+"sala kommun": {
+"name": "Sala kommun",
+"slug": "sala-kommun"
+},
+"samhällsbyggnadsförvaltningen": {
+"name": "Samhällsbyggnadsförvaltningen",
+"slug": "samhallsbyggnadsforvaltningen"
+},
+"samverkan återvinning miljö - såm": {
+"name": "Samverkan Återvinning Miljö - SÅM",
+"slug": "samverkan-atervinning-miljo-sam"
+},
+"sandviken energi ab": {
+"name": "Sandviken Energi AB",
+"slug": "sandviken-energi-ab"
+},
+"sandvikens kommun": {
+"name": "Sandvikens kommun",
+"slug": "sandvikens-kommun"
+},
+"serviceförvaltningen": {
+"name": "Serviceförvaltningen",
+"slug": "serviceforvaltningen"
+},
+"serviceförvaltningen (sef)": {
+"name": "Serviceförvaltningen (SEF)",
+"slug": "serviceforvaltningen-sef"
+},
+"sida": {
+"name": "Sida",
+"slug": "sida"
+},
+"sigtuna kommun": {
+"name": "Sigtuna kommun",
+"slug": "sigtuna-kommun"
+},
+"simrishamns bostäder ab": {
+"name": "Simrishamns Bostäder AB",
+"slug": "simrishamns-bostader-ab"
+},
+"simrishamns kommun": {
+"name": "Simrishamns kommun",
+"slug": "simrishamns-kommun"
+},
+"sinfra": {
+"name": "Sinfra",
+"slug": "sinfra"
+},
+"sjunde ap-fonden": {
+"name": "Sjunde AP-Fonden",
+"slug": "sjunde-ap-fonden"
+},
+"sjöbo kommun": {
+"name": "Sjöbo kommun",
+"slug": "sjobo-kommun"
+},
+"sjöfartsverket": {
+"name": "Sjöfartsverket",
+"slug": "sjofartsverket"
+},
+"skatteverket": {
+"name": "Skatteverket",
+"slug": "skatteverket"
+},
+"skellefteå kommun": {
+"name": "Skellefteå kommun",
+"slug": "skelleftea-kommun"
+},
+"skellefteå kraft ab": {
+"name": "Skellefteå Kraft AB",
+"slug": "skelleftea-kraft-ab"
+},
+"skolfastigheter i stockholm aktiebolag (sisab)": {
+"name": "Skolfastigheter i Stockholm Aktiebolag (SISAB)",
+"slug": "skolfastigheter-i-stockholm-aktiebolag-sisab"
+},
+"skurups kommun": {
+"name": "Skurups kommun",
+"slug": "skurups-kommun"
+},
+"skånes kommuner": {
+"name": "Skånes Kommuner",
+"slug": "skanes-kommuner"
+},
+"skövde energi ab": {
+"name": "Skövde Energi AB",
+"slug": "skovde-energi-ab"
+},
+"skövde kommun": {
+"name": "SKÖVDE KOMMUN",
+"slug": "skovde-kommun"
+},
+"smedjebackens kommun": {
+"name": "Smedjebackens kommun",
+"slug": "smedjebackens-kommun"
+},
+"socialstyrelsen": {
+"name": "Socialstyrelsen",
+"slug": "socialstyrelsen"
+},
+"sollefteå kommun": {
+"name": "Sollefteå kommun",
+"slug": "solleftea-kommun"
+},
+"sollentuna kommun": {
+"name": "SOLLENTUNA KOMMUN",
+"slug": "sollentuna-kommun"
+},
+"sollentuna stadshus ab": {
+"name": "Sollentuna Stadshus AB",
+"slug": "sollentuna-stadshus-ab"
+},
+"solna stad": {
+"name": "Solna stad",
+"slug": "solna-stad"
+},
+"sotenäs kommun": {
+"name": "Sotenäs kommun",
+"slug": "sotenas-kommun"
+},
+"specialfastigheter sverige ab": {
+"name": "Specialfastigheter Sverige AB",
+"slug": "specialfastigheter-sverige-ab"
+},
+"specialpedagogiska skolmyndigheten": {
+"name": "Specialpedagogiska Skolmyndigheten",
+"slug": "specialpedagogiska-skolmyndigheten"
+},
+"srv återvinning ab": {
+"name": "SRV återvinning AB",
+"slug": "srv-atervinning-ab"
+},
+"stadsbyggnadskontoret (sbk)": {
+"name": "Stadsbyggnadskontoret (SBK)",
+"slug": "stadsbyggnadskontoret-sbk"
+},
+"stadsfastighetsförvaltningen": {
+"name": "Stadsfastighetsförvaltningen",
+"slug": "stadsfastighetsforvaltningen"
+},
+"stadskontoret": {
+"name": "Stadskontoret",
+"slug": "stadskontoret"
+},
+"stadsledningskontoret": {
+"name": "Stadsledningskontoret",
+"slug": "stadsledningskontoret"
+},
+"stadsmiljöförvaltningen": {
+"name": "Stadsmiljöförvaltningen",
+"slug": "stadsmiljoforvaltningen"
+},
+"statens beredning för med &amp; social utv": {
+"name": "STATENS BEREDNING FÖR MED &amp; SOCIAL UTV",
+"slug": "statens-beredning-for-med-amp-social-utv"
+},
+"statens energimyndighet": {
+"name": "STATENS ENERGIMYNDIGHET",
+"slug": "statens-energimyndighet"
+},
+"statens fastighetsverk": {
+"name": "Statens fastighetsverk",
+"slug": "statens-fastighetsverk"
+},
+"statens inköpscentral vid kammarkollegiet": {
+"name": "Statens inköpscentral vid Kammarkollegiet",
+"slug": "statens-inkopscentral-vid-kammarkollegiet"
+},
+"statens institutionsstyrelse": {
+"name": "Statens institutionsstyrelse",
+"slug": "statens-institutionsstyrelse"
+},
+"statens jordbruksverk": {
+"name": "Statens Jordbruksverk",
+"slug": "statens-jordbruksverk"
+},
+"statens skolinspektion": {
+"name": "Statens skolinspektion",
+"slug": "statens-skolinspektion"
+},
+"statens skolverk": {
+"name": "Statens Skolverk",
+"slug": "statens-skolverk"
+},
+"statens veterinärmedicinska anstalt": {
+"name": "STATENS VETERINÄRMEDICINSKA ANSTALT",
+"slug": "statens-veterinarmedicinska-anstalt"
+},
+"statistiska centralbyrån": {
+"name": "STATISTISKA CENTRALBYRÅN",
+"slug": "statistiska-centralbyran"
+},
+"stenungsunds kommun": {
+"name": "Stenungsunds kommun",
+"slug": "stenungsunds-kommun"
+},
+"stiftelsen skansen": {
+"name": "STIFTELSEN SKANSEN",
+"slug": "stiftelsen-skansen"
+},
+"stiftelsen svenska filminstitutet": {
+"name": "Stiftelsen Svenska Filminstitutet",
+"slug": "stiftelsen-svenska-filminstitutet"
+},
+"stiftelsen östhammarshem": {
+"name": "Stiftelsen Östhammarshem",
+"slug": "stiftelsen-osthammarshem"
+},
+"stockholm vatten ab": {
+"name": "Stockholm Vatten AB",
+"slug": "stockholm-vatten-ab"
+},
+"stockholms hamn ab": {
+"name": "Stockholms Hamn AB",
+"slug": "stockholms-hamn-ab"
+},
+"stockholms läns sjukvårdsområde": {
+"name": "Stockholms läns sjukvårdsområde",
+"slug": "stockholms-lans-sjukvardsomrade"
+},
+"stockholms universitet": {
+"name": "Stockholms universitet",
+"slug": "stockholms-universitet"
+},
+"stockholmsmässan aktiebolag": {
+"name": "Stockholmsmässan Aktiebolag",
+"slug": "stockholmsmassan-aktiebolag"
+},
+"storstockholms brandförsvar": {
+"name": "Storstockholms brandförsvar",
+"slug": "storstockholms-brandforsvar"
+},
+"strängnäs kommun": {
+"name": "Strängnäs Kommun",
+"slug": "strangnas-kommun"
+},
+"sundbybergs kommun": {
+"name": "Sundbybergs kommun",
+"slug": "sundbybergs-kommun"
+},
+"sundsvalls kommun": {
+"name": "Sundsvalls kommun",
+"slug": "sundsvalls-kommun"
+},
+"sunne kommun": {
+"name": "Sunne kommun",
+"slug": "sunne-kommun"
+},
+"svalövs kommun": {
+"name": "Svalövs kommun",
+"slug": "svalovs-kommun"
+},
+"svedala exploaterings aktiebolag svedab": {
+"name": "Svedala Exploaterings Aktiebolag SVEDAB",
+"slug": "svedala-exploaterings-aktiebolag-svedab"
+},
+"svedala kommun": {
+"name": "Svedala kommun",
+"slug": "svedala-kommun"
+},
+"sveriges domstolar": {
+"name": "SVERIGES DOMSTOLAR",
+"slug": "sveriges-domstolar"
+},
+"sveriges geologiska undersökning": {
+"name": "Sveriges geologiska undersökning",
+"slug": "sveriges-geologiska-undersokning"
+},
+"sveriges lantbruksuniversitet": {
+"name": "SVERIGES LANTBRUKSUNIVERSITET",
+"slug": "sveriges-lantbruksuniversitet"
+},
+"sveriges meteorologiska och hydrologiska institut": {
+"name": "Sveriges Meteorologiska och Hydrologiska Institut",
+"slug": "sveriges-meteorologiska-och-hydrologiska-institut"
+},
+"sveriges radio ab": {
+"name": "Sveriges Radio AB",
+"slug": "sveriges-radio-ab"
+},
+"sveriges riksbank": {
+"name": "Sveriges Riksbank",
+"slug": "sveriges-riksbank"
+},
+"sveriges television aktiebolag": {
+"name": "Sveriges Television Aktiebolag",
+"slug": "sveriges-television-aktiebolag"
+},
+"swedavia ab": {
+"name": "Swedavia AB",
+"slug": "swedavia-ab"
+},
+"sydnärkes kommunalförbund": {
+"name": "Sydnärkes Kommunalförbund",
+"slug": "sydnarkes-kommunalforbund"
+},
+"sydskånes avfallsaktiebolag, sysav": {
+"name": "Sydskånes avfallsaktiebolag, SYSAV",
+"slug": "sydskanes-avfallsaktiebolag-sysav"
+},
+"sydvatten aktiebolag": {
+"name": "Sydvatten Aktiebolag",
+"slug": "sydvatten-aktiebolag"
+},
+"säffle kommun": {
+"name": "Säffle kommun",
+"slug": "saffle-kommun"
+},
+"säkerhetspolisen, säpo": {
+"name": "Säkerhetspolisen, SÄPO",
+"slug": "sakerhetspolisen-sapo"
+},
+"sävsjö kommun": {
+"name": "Sävsjö kommun",
+"slug": "savsjo-kommun"
+},
+"söderenergi ab": {
+"name": "Söderenergi AB",
+"slug": "soderenergi-ab"
+},
+"söderhamn kommun": {
+"name": "Söderhamn Kommun",
+"slug": "soderhamn-kommun"
+},
+"söderhamns kommun": {
+"name": "Söderhamns kommun",
+"slug": "soderhamns-kommun"
+},
+"södertörns fjärrvärme ab": {
+"name": "Södertörns Fjärrvärme AB",
+"slug": "sodertorns-fjarrvarme-ab"
+},
+"sölvesborgs energi och vatten ab": {
+"name": "Sölvesborgs Energi och Vatten AB",
+"slug": "solvesborgs-energi-och-vatten-ab"
+},
+"sörab": {
+"name": "SÖRAB",
+"slug": "sorab"
+},
+"sörmland vatten och avfall ab": {
+"name": "Sörmland Vatten och Avfall AB",
+"slug": "sormland-vatten-och-avfall-ab"
+},
+"tekniska verken i kiruna aktiebolag": {
+"name": "Tekniska Verken i Kiruna Aktiebolag",
+"slug": "tekniska-verken-i-kiruna-aktiebolag"
+},
+"tekniska verken i linköping ab (publ)": {
+"name": "Tekniska verken i Linköping AB (publ)",
+"slug": "tekniska-verken-i-linkoping-ab-publ"
+},
+"telge inköp ab": {
+"name": "Telge Inköp AB",
+"slug": "telge-inkop-ab"
+},
+"tierps och heby kommuns inköpscentral (thic)": {
+"name": "Tierps och Heby kommuns inköpscentral (THIC)",
+"slug": "tierps-och-heby-kommuns-inkopscentral-thic"
+},
+"tillväxtverket": {
+"name": "Tillväxtverket",
+"slug": "tillvaxtverket"
+},
+"timrå kommun": {
+"name": "Timrå kommun",
+"slug": "timra-kommun"
+},
+"tornberget fastighetsförvaltningsaktiebolag i haninge": {
+"name": "Tornberget Fastighetsförvaltningsaktiebolag i Haninge",
+"slug": "tornberget-fastighetsforvaltningsaktiebolag-i-haninge"
+},
+"totalförsvarets forskningsinstitut, foi": {
+"name": "Totalförsvarets Forskningsinstitut, Foi",
+"slug": "totalforsvarets-forskningsinstitut-foi"
+},
+"trafikkontoret": {
+"name": "Trafikkontoret",
+"slug": "trafikkontoret"
+},
+"trafiknämnden": {
+"name": "Trafiknämnden",
+"slug": "trafiknamnden"
+},
+"trafikverket myndighet": {
+"name": "Trafikverket Myndighet",
+"slug": "trafikverket-myndighet"
+},
+"tranemo kommun": {
+"name": "Tranemo kommun",
+"slug": "tranemo-kommun"
+},
+"transportstyrelsen": {
+"name": "Transportstyrelsen",
+"slug": "transportstyrelsen"
+},
+"tranås kommun": {
+"name": "TRANÅS KOMMUN",
+"slug": "tranas-kommun"
+},
+"tredje ap-fonden": {
+"name": "Tredje AP-Fonden",
+"slug": "tredje-ap-fonden"
+},
+"trelleborgs kommun": {
+"name": "Trelleborgs kommun",
+"slug": "trelleborgs-kommun"
+},
+"trollhättan energi aktiebolag": {
+"name": "Trollhättan Energi Aktiebolag",
+"slug": "trollhattan-energi-aktiebolag"
+},
+"trollhättans stad": {
+"name": "Trollhättans stad",
+"slug": "trollhattans-stad"
+},
+"trosa kommun": {
+"name": "Trosa Kommun",
+"slug": "trosa-kommun"
+},
+"tullverket": {
+"name": "Tullverket",
+"slug": "tullverket"
+},
+"tyresö bostäder aktiebolag": {
+"name": "Tyresö Bostäder Aktiebolag",
+"slug": "tyreso-bostader-aktiebolag"
+},
+"tyresö kommun": {
+"name": "Tyresö kommun",
+"slug": "tyreso-kommun"
+},
+"täby kommun": {
+"name": "Täby kommun",
+"slug": "taby-kommun"
+},
+"töreboda kommun": {
+"name": "Töreboda kommun",
+"slug": "toreboda-kommun"
+},
+"uddevalla kommun": {
+"name": "Uddevalla kommun",
+"slug": "uddevalla-kommun"
+},
+"ulricehamns kommun": {
+"name": "Ulricehamns kommun",
+"slug": "ulricehamns-kommun"
+},
+"umeå energi ab": {
+"name": "Umeå Energi AB",
+"slug": "umea-energi-ab"
+},
+"umeå kommun": {
+"name": "Umeå kommun",
+"slug": "umea-kommun"
+},
+"umeå universitet": {
+"name": "Umeå universitet",
+"slug": "umea-universitet"
+},
+"upphandlingscenter falun borlänge-regionen": {
+"name": "Upphandlingscenter Falun Borlänge-regionen",
+"slug": "upphandlingscenter-falun-borlange-regionen"
+},
+"upphandlingsenheten mora, orsa och älvdalen": {
+"name": "Upphandlingsenheten Mora, Orsa och Älvdalen",
+"slug": "upphandlingsenheten-mora-orsa-och-alvdalen"
+},
+"upphandlingskontoret": {
+"name": "Upphandlingskontoret",
+"slug": "upphandlingskontoret"
+},
+"upphandlingsmyndigheten": {
+"name": "Upphandlingsmyndigheten",
+"slug": "upphandlingsmyndigheten"
+},
+"upplands väsby kommun": {
+"name": "Upplands Väsby kommun",
+"slug": "upplands-vasby-kommun"
+},
+"upplands-bro kommun": {
+"name": "Upplands-Bro kommun",
+"slug": "upplands-bro-kommun"
+},
+"uppsala kommun": {
+"name": "Uppsala kommun",
+"slug": "uppsala-kommun"
+},
+"uppsala kommun skol- och omsorgsfastigheter ab": {
+"name": "Uppsala kommun skol- och omsorgsfastigheter AB",
+"slug": "uppsala-kommun-skol-och-omsorgsfastigheter-ab"
+},
+"uppsala universitet": {
+"name": "Uppsala universitet",
+"slug": "uppsala-universitet"
+},
+"uppsala vatten och avfall ab": {
+"name": "Uppsala Vatten och Avfall AB",
+"slug": "uppsala-vatten-och-avfall-ab"
+},
+"utbildningsförvaltningen": {
+"name": "Utbildningsförvaltningen",
+"slug": "utbildningsforvaltningen"
+},
+"va syd": {
+"name": "VA SYD",
+"slug": "va-syd"
+},
+"vafabmiljö kommunalförbund": {
+"name": "Vafabmiljö Kommunalförbund",
+"slug": "vafabmiljo-kommunalforbund"
+},
+"vaggeryds kommun": {
+"name": "Vaggeryds kommun",
+"slug": "vaggeryds-kommun"
+},
+"valdemarsviks kommun": {
+"name": "Valdemarsviks kommun",
+"slug": "valdemarsviks-kommun"
+},
+"vallentuna kommun": {
+"name": "Vallentuna Kommun",
+"slug": "vallentuna-kommun"
+},
+"varbergs bostadsaktiebolag": {
+"name": "Varbergs Bostadsaktiebolag",
+"slug": "varbergs-bostadsaktiebolag"
+},
+"varbergs kommun": {
+"name": "VARBERGS KOMMUN",
+"slug": "varbergs-kommun"
+},
+"varuförsörjningen": {
+"name": "Varuförsörjningen",
+"slug": "varuforsorjningen"
+},
+"vatten & miljö i väst ab": {
+"name": "Vatten & Miljö i Väst AB",
+"slug": "vatten-miljo-i-vast-ab"
+},
+"vatten och miljöresurs mitt ab": {
+"name": "Vatten och Miljöresurs Mitt AB",
+"slug": "vatten-och-miljoresurs-mitt-ab"
+},
+"vattenfall ab procurement heat sweden": {
+"name": "Vattenfall AB Procurement Heat Sweden",
+"slug": "vattenfall-ab-procurement-heat-sweden"
+},
+"vattenfall eldistribution ab": {
+"name": "Vattenfall Eldistribution AB",
+"slug": "vattenfall-eldistribution-ab"
+},
+"vaxholms kommun": {
+"name": "Vaxholms kommun",
+"slug": "vaxholms-kommun"
+},
+"vellinge kommun": {
+"name": "Vellinge kommun",
+"slug": "vellinge-kommun"
+},
+"verket för innovationssystem": {
+"name": "Verket för innovationssystem",
+"slug": "verket-for-innovationssystem"
+},
+"vetenskapsrådet": {
+"name": "Vetenskapsrådet",
+"slug": "vetenskapsradet"
+},
+"vetlanda kommun": {
+"name": "Vetlanda kommun",
+"slug": "vetlanda-kommun"
+},
+"vidingehem ab": {
+"name": "Vidingehem AB",
+"slug": "vidingehem-ab"
+},
+"vilhelmina kommun": {
+"name": "Vilhelmina kommun",
+"slug": "vilhelmina-kommun"
+},
+"vänersborgs kommun": {
+"name": "VÄNERSBORGS KOMMUN",
+"slug": "vanersborgs-kommun"
+},
+"värmdö kommun": {
+"name": "Värmdö kommun",
+"slug": "varmdo-kommun"
+},
+"värnamo kommun": {
+"name": "Värnamo kommun",
+"slug": "varnamo-kommun"
+},
+"västblekinge miljö aktiebolag": {
+"name": "Västblekinge Miljö Aktiebolag",
+"slug": "vastblekinge-miljo-aktiebolag"
+},
+"västerviks kommun": {
+"name": "Västerviks kommun",
+"slug": "vasterviks-kommun"
+},
+"västerås stad": {
+"name": "Västerås stad",
+"slug": "vasteras-stad"
+},
+"västra götalandsregionen": {
+"name": "Västra Götalandsregionen",
+"slug": "vastra-gotalandsregionen"
+},
+"västra mälardalens energi och miljö ab": {
+"name": "Västra Mälardalens Energi och Miljö AB",
+"slug": "vastra-malardalens-energi-och-miljo-ab"
+},
+"västra mälardalens kommunalförbund": {
+"name": "Västra Mälardalens Kommunalförbund",
+"slug": "vastra-malardalens-kommunalforbund"
+},
+"västtrafik ab": {
+"name": "Västtrafik AB",
+"slug": "vasttrafik-ab"
+},
+"västvatten ab": {
+"name": "Västvatten AB",
+"slug": "vastvatten-ab"
+},
+"vätternvatten ab": {
+"name": "Vätternvatten AB",
+"slug": "vatternvatten-ab"
+},
+"växjö kommun": {
+"name": "Växjö kommun",
+"slug": "vaxjo-kommun"
+},
+"vårgårda kommun": {
+"name": "Vårgårda kommun",
+"slug": "vargarda-kommun"
+},
+"ystad kommun": {
+"name": "Ystad Kommun",
+"slug": "ystad-kommun"
+},
+"älmhults kommun": {
+"name": "Älmhults kommun",
+"slug": "almhults-kommun"
+},
+"älvkarlebyhus ab": {
+"name": "Älvkarlebyhus AB",
+"slug": "alvkarlebyhus-ab"
+},
+"ängelholms kommun": {
+"name": "Ängelholms kommun",
+"slug": "angelholms-kommun"
+},
+"ånge kommun": {
+"name": "Ånge kommun",
+"slug": "ange-kommun"
+},
+"åre kommun": {
+"name": "Åre kommun",
+"slug": "are-kommun"
+},
+"årehus ab": {
+"name": "Årehus AB",
+"slug": "arehus-ab"
+},
+"örebro kommun": {
+"name": "Örebro kommun",
+"slug": "orebro-kommun"
+},
+"örebro universitet": {
+"name": "Örebro universitet",
+"slug": "orebro-universitet"
+},
+"örebrobostäder aktiebolag": {
+"name": "Örebrobostäder Aktiebolag",
+"slug": "orebrobostader-aktiebolag"
+},
+"örebroporten fastigheter ab": {
+"name": "Örebroporten Fastigheter AB",
+"slug": "orebroporten-fastigheter-ab"
+},
+"öresundskraft kraft &amp; värme aktiebolag": {
+"name": "Öresundskraft Kraft &amp; Värme Aktiebolag",
+"slug": "oresundskraft-kraft-amp-varme-aktiebolag"
+},
+"örnsköldsviks hamn och logistik ab": {
+"name": "Örnsköldsviks Hamn och Logistik AB",
+"slug": "ornskoldsviks-hamn-och-logistik-ab"
+},
+"örnsköldsviks kommun": {
+"name": "Örnsköldsviks kommun",
+"slug": "ornskoldsviks-kommun"
+},
+"östersunds kommun": {
+"name": "Östersunds kommun",
+"slug": "ostersunds-kommun"
+},
+"österåkers kommun": {
+"name": "Österåkers kommun",
+"slug": "osterakers-kommun"
+},
+"östhammars kommun": {
+"name": "Östhammars kommun",
+"slug": "osthammars-kommun"
+},
+"östra göinge kommun": {
+"name": "Östra Göinge kommun",
+"slug": "ostra-goinge-kommun"
+},
+"övik energi ab": {
+"name": "Övik Energi AB",
+"slug": "ovik-energi-ab"
+}
+},
+"ort": {
+"alafors": {
+"name": "Alafors",
+"slug": "alafors"
+},
+"alingsås": {
+"name": "Alingsås",
+"slug": "alingsas"
+},
+"alvesta": {
+"name": "Alvesta",
+"slug": "alvesta"
+},
+"angered": {
+"name": "Angered",
+"slug": "angered"
+},
+"arendal": {
+"name": "Arendal",
+"slug": "arendal"
+},
+"arlöv": {
+"name": "Arlöv",
+"slug": "arlov"
+},
+"arvika": {
+"name": "Arvika",
+"slug": "arvika"
+},
+"boden": {
+"name": "Boden",
+"slug": "boden"
+},
+"bollnäs": {
+"name": "Bollnäs",
+"slug": "bollnas"
+},
+"borgholm": {
+"name": "Borgholm",
+"slug": "borgholm"
+},
+"borlänge": {
+"name": "Borlänge",
+"slug": "borlange"
+},
+"borås": {
+"name": "Borås",
+"slug": "boras"
+},
+"broby": {
+"name": "Broby",
+"slug": "broby"
+},
+"bromma": {
+"name": "Bromma",
+"slug": "bromma"
+},
+"brussels": {
+"name": "Brussels",
+"slug": "brussels"
+},
+"djursholm": {
+"name": "Djursholm",
+"slug": "djursholm"
+},
+"ekerö": {
+"name": "Ekerö",
+"slug": "ekero"
+},
+"eksjö": {
+"name": "Eksjö",
+"slug": "eksjo"
+},
+"enköping": {
+"name": "Enköping",
+"slug": "enkoping"
+},
+"eskilstuna": {
+"name": "Eskilstuna",
+"slug": "eskilstuna"
+},
+"eslöv": {
+"name": "Eslöv",
+"slug": "eslov"
+},
+"falkenberg": {
+"name": "Falkenberg",
+"slug": "falkenberg"
+},
+"falköping": {
+"name": "Falköping",
+"slug": "falkoping"
+},
+"falun": {
+"name": "Falun",
+"slug": "falun"
+},
+"finspång": {
+"name": "Finspång",
+"slug": "finspang"
+},
+"forshaga": {
+"name": "Forshaga",
+"slug": "forshaga"
+},
+"gislaved": {
+"name": "Gislaved",
+"slug": "gislaved"
+},
+"gustavsberg": {
+"name": "Gustavsberg",
+"slug": "gustavsberg"
+},
+"gävle": {
+"name": "Gävle",
+"slug": "gavle"
+},
+"göteborg": {
+"name": "Göteborg",
+"slug": "goteborg"
+},
+"hallsberg": {
+"name": "Hallsberg",
+"slug": "hallsberg"
+},
+"halmstad": {
+"name": "Halmstad",
+"slug": "halmstad"
+},
+"haninge": {
+"name": "Haninge",
+"slug": "haninge"
+},
+"helsingborg": {
+"name": "Helsingborg",
+"slug": "helsingborg"
+},
+"henån": {
+"name": "Henån",
+"slug": "henan"
+},
+"huddinge": {
+"name": "Huddinge",
+"slug": "huddinge"
+},
+"hudiksvall": {
+"name": "Hudiksvall",
+"slug": "hudiksvall"
+},
+"hyltebruk": {
+"name": "Hyltebruk",
+"slug": "hyltebruk"
+},
+"härnösand": {
+"name": "Härnösand",
+"slug": "harnosand"
+},
+"hässleholm": {
+"name": "Hässleholm",
+"slug": "hassleholm"
+},
+"höganäs": {
+"name": "Höganäs",
+"slug": "hoganas"
+},
+"johanneshov": {
+"name": "Johanneshov",
+"slug": "johanneshov"
+},
+"järfälla": {
+"name": "Järfälla",
+"slug": "jarfalla"
+},
+"järpen": {
+"name": "Järpen",
+"slug": "jarpen"
+},
+"jönköping": {
+"name": "Jönköping",
+"slug": "jonkoping"
+},
+"kalmar": {
+"name": "Kalmar",
+"slug": "kalmar"
+},
+"karlshamn": {
+"name": "Karlshamn",
+"slug": "karlshamn"
+},
+"karlskoga": {
+"name": "Karlskoga",
+"slug": "karlskoga"
+},
+"karlskrona": {
+"name": "Karlskrona",
+"slug": "karlskrona"
+},
+"karlstad": {
+"name": "Karlstad",
+"slug": "karlstad"
+},
+"katrineholm": {
+"name": "Katrineholm",
+"slug": "katrineholm"
+},
+"kinna": {
+"name": "Kinna",
+"slug": "kinna"
+},
+"kiruna": {
+"name": "Kiruna",
+"slug": "kiruna"
+},
+"kista": {
+"name": "Kista",
+"slug": "kista"
+},
+"klippan": {
+"name": "Klippan",
+"slug": "klippan"
+},
+"kramfors": {
+"name": "Kramfors",
+"slug": "kramfors"
+},
+"kristianstad": {
+"name": "Kristianstad",
+"slug": "kristianstad"
+},
+"kristinehamn": {
+"name": "Kristinehamn",
+"slug": "kristinehamn"
+},
+"kumla": {
+"name": "Kumla",
+"slug": "kumla"
+},
+"kungsbacka": {
+"name": "Kungsbacka",
+"slug": "kungsbacka"
+},
+"kungshamn": {
+"name": "Kungshamn",
+"slug": "kungshamn"
+},
+"kungsängen": {
+"name": "Kungsängen",
+"slug": "kungsangen"
+},
+"kungälv": {
+"name": "Kungälv",
+"slug": "kungalv"
+},
+"kävlinge": {
+"name": "Kävlinge",
+"slug": "kavlinge"
+},
+"köping": {
+"name": "Köping",
+"slug": "koping"
+},
+"laholm": {
+"name": "Laholm",
+"slug": "laholm"
+},
+"landskrona": {
+"name": "Landskrona",
+"slug": "landskrona"
+},
+"leksand": {
+"name": "Leksand",
+"slug": "leksand"
+},
+"lerum": {
+"name": "Lerum",
+"slug": "lerum"
+},
+"lidingö": {
+"name": "Lidingö",
+"slug": "lidingo"
+},
+"lidköping": {
+"name": "Lidköping",
+"slug": "lidkoping"
+},
+"lindesberg": {
+"name": "Lindesberg",
+"slug": "lindesberg"
+},
+"linköping": {
+"name": "Linköping",
+"slug": "linkoping"
+},
+"ljungby": {
+"name": "Ljungby",
+"slug": "ljungby"
+},
+"ljusdal": {
+"name": "Ljusdal",
+"slug": "ljusdal"
+},
+"lomma": {
+"name": "Lomma",
+"slug": "lomma"
+},
+"ludvika": {
+"name": "Ludvika",
+"slug": "ludvika"
+},
+"luleå": {
+"name": "Luleå",
+"slug": "lulea"
+},
+"lund": {
+"name": "Lund",
+"slug": "lund"
+},
+"lycksele": {
+"name": "Lycksele",
+"slug": "lycksele"
+},
+"lysekil": {
+"name": "Lysekil",
+"slug": "lysekil"
+},
+"malmö": {
+"name": "Malmö",
+"slug": "malmo"
+},
+"mariestad": {
+"name": "Mariestad",
+"slug": "mariestad"
+},
+"mora": {
+"name": "Mora",
+"slug": "mora"
+},
+"motala": {
+"name": "Motala",
+"slug": "motala"
+},
+"märsta": {
+"name": "Märsta",
+"slug": "marsta"
+},
+"mölndal": {
+"name": "Mölndal",
+"slug": "molndal"
+},
+"mölnlycke": {
+"name": "Mölnlycke",
+"slug": "molnlycke"
+},
+"mönsterås": {
+"name": "Mönsterås",
+"slug": "monsteras"
+},
+"nacka": {
+"name": "Nacka",
+"slug": "nacka"
+},
+"norrköping": {
+"name": "Norrköping",
+"slug": "norrkoping"
+},
+"norrtälje": {
+"name": "Norrtälje",
+"slug": "norrtalje"
+},
+"nybro": {
+"name": "Nybro",
+"slug": "nybro"
+},
+"nyköping": {
+"name": "Nyköping",
+"slug": "nykoping"
+},
+"nynäs": {
+"name": "Nynäs",
+"slug": "nynas"
+},
+"nässjö": {
+"name": "Nässjö",
+"slug": "nassjo"
+},
+"oskarshamn": {
+"name": "Oskarshamn",
+"slug": "oskarshamn"
+},
+"pajala": {
+"name": "Pajala",
+"slug": "pajala"
+},
+"partille": {
+"name": "Partille",
+"slug": "partille"
+},
+"piteå": {
+"name": "Piteå",
+"slug": "pitea"
+},
+"ronneby": {
+"name": "Ronneby",
+"slug": "ronneby"
+},
+"sala": {
+"name": "Sala",
+"slug": "sala"
+},
+"sandviken": {
+"name": "Sandviken",
+"slug": "sandviken"
+},
+"sandöverken": {
+"name": "Sandöverken",
+"slug": "sandoverken"
+},
+"simrishamn": {
+"name": "Simrishamn",
+"slug": "simrishamn"
+},
+"sjöbo": {
+"name": "Sjöbo",
+"slug": "sjobo"
+},
+"skellefteå": {
+"name": "Skellefteå",
+"slug": "skelleftea"
+},
+"skillingaryd": {
+"name": "Skillingaryd",
+"slug": "skillingaryd"
+},
+"skutskär": {
+"name": "Skutskär",
+"slug": "skutskar"
+},
+"skövde": {
+"name": "Skövde",
+"slug": "skovde"
+},
+"sockholm": {
+"name": "Sockholm",
+"slug": "sockholm"
+},
+"sollefteå": {
+"name": "Sollefteå",
+"slug": "solleftea"
+},
+"sollentuna": {
+"name": "Sollentuna",
+"slug": "sollentuna"
+},
+"solna": {
+"name": "Solna",
+"slug": "solna"
+},
+"stenungsund": {
+"name": "Stenungsund",
+"slug": "stenungsund"
+},
+"stockholm": {
+"name": "Stockholm",
+"slug": "stockholm"
+},
+"stockholm arlanda": {
+"name": "Stockholm Arlanda",
+"slug": "stockholm-arlanda"
+},
+"stockholm-globen": {
+"name": "Stockholm-Globen",
+"slug": "stockholm-globen"
+},
+"strängnäs": {
+"name": "Strängnäs",
+"slug": "strangnas"
+},
+"sundbyberg": {
+"name": "Sundbyberg",
+"slug": "sundbyberg"
+},
+"sundsvall": {
+"name": "Sundsvall",
+"slug": "sundsvall"
+},
+"svalöv": {
+"name": "Svalöv",
+"slug": "svalov"
+},
+"svedala": {
+"name": "Svedala",
+"slug": "svedala"
+},
+"sveg": {
+"name": "Sveg",
+"slug": "sveg"
+},
+"säffle": {
+"name": "Säffle",
+"slug": "saffle"
+},
+"sävsjö": {
+"name": "Sävsjö",
+"slug": "savsjo"
+},
+"söderhamn": {
+"name": "Söderhamn",
+"slug": "soderhamn"
+},
+"södertälje": {
+"name": "Södertälje",
+"slug": "sodertalje"
+},
+"sölvesborg": {
+"name": "Sölvesborg",
+"slug": "solvesborg"
+},
+"tierp": {
+"name": "Tierp",
+"slug": "tierp"
+},
+"timrå": {
+"name": "Timrå",
+"slug": "timra"
+},
+"tomelilla": {
+"name": "Tomelilla",
+"slug": "tomelilla"
+},
+"tranås": {
+"name": "Tranås",
+"slug": "tranas"
+},
+"trelleborg": {
+"name": "Trelleborg",
+"slug": "trelleborg"
+},
+"trollhättan": {
+"name": "Trollhättan",
+"slug": "trollhattan"
+},
+"trosa": {
+"name": "Trosa",
+"slug": "trosa"
+},
+"tumba": {
+"name": "Tumba",
+"slug": "tumba"
+},
+"tyresö": {
+"name": "Tyresö",
+"slug": "tyreso"
+},
+"täby": {
+"name": "Täby",
+"slug": "taby"
+},
+"uddevalla": {
+"name": "Uddevalla",
+"slug": "uddevalla"
+},
+"ulricehamn": {
+"name": "Ulricehamn",
+"slug": "ulricehamn"
+},
+"umeå": {
+"name": "Umeå",
+"slug": "umea"
+},
+"uppsala": {
+"name": "Uppsala",
+"slug": "uppsala"
+},
+"uppssala": {
+"name": "Uppssala",
+"slug": "uppssala"
+},
+"valdemarsvik": {
+"name": "Valdemarsvik",
+"slug": "valdemarsvik"
+},
+"vallentuna": {
+"name": "Vallentuna",
+"slug": "vallentuna"
+},
+"varberg": {
+"name": "Varberg",
+"slug": "varberg"
+},
+"vellinge": {
+"name": "Vellinge",
+"slug": "vellinge"
+},
+"vetlanda": {
+"name": "Vetlanda",
+"slug": "vetlanda"
+},
+"visby": {
+"name": "Visby",
+"slug": "visby"
+},
+"vällingby": {
+"name": "Vällingby",
+"slug": "vallingby"
+},
+"vänersborg": {
+"name": "Vänersborg",
+"slug": "vanersborg"
+},
+"värnamo": {
+"name": "Värnamo",
+"slug": "varnamo"
+},
+"västervik": {
+"name": "Västervik",
+"slug": "vastervik"
+},
+"västerås": {
+"name": "Västerås",
+"slug": "vasteras"
+},
+"växjö": {
+"name": "Växjö",
+"slug": "vaxjo"
+},
+"vårgårda": {
+"name": "Vårgårda",
+"slug": "vargarda"
+},
+"ystad": {
+"name": "Ystad",
+"slug": "ystad"
+},
+"älmhult": {
+"name": "Älmhult",
+"slug": "almhult"
+},
+"ängelholm": {
+"name": "Ängelholm",
+"slug": "angelholm"
+},
+"åkersberga": {
+"name": "Åkersberga",
+"slug": "akersberga"
+},
+"örebro": {
+"name": "Örebro",
+"slug": "orebro"
+},
+"örnsköldsvik": {
+"name": "Örnsköldsvik",
+"slug": "ornskoldsvik"
+},
+"östersund": {
+"name": "Östersund",
+"slug": "ostersund"
+},
+"östhammar": {
+"name": "Östhammar",
+"slug": "osthammar"
+}
+}
+}

@@ -13,6 +13,15 @@ CPV code (industry), and free text, see the deadline and value, and link straigh
 documents and portal. Plain static HTML site, no build step, no framework. Full product
 context is in `llms.txt` at the repo root.
 
+**Generated data pages (since 2026-12-20).** `scripts/fetch_ted.py` fetches all of Sweden (last 90
+days) and writes `data/ted.json` (notices you can bid on, used by the start page) and
+`data/awards.json` (contract award notices: who won). `scripts/build_pages.py` then builds static
+pages from both: `/upphandlingar/` (per city), `/bransch/` (per CPV division), `/myndighet/` (per
+buyer), `/leverantor/` (per winning company, company names only, never org numbers: for sole
+traders that's a personnummer) and `/vem-vann/`, plus `sitemap-data.xml` and the block between
+`<!-- BROWSE:START -->` and `<!-- BROWSE:END -->` in `index.html`. `data/pages.json` remembers every
+page ever built so none of them disappears. The GitHub Action runs both daily and commits the result.
+
 ## Language — required
 
 **All content must be written in Swedish.** Site language, nav, meta tags — everything. This
@@ -100,6 +109,7 @@ Pages deploy. No PR, no branch.
 Don't modify `index.html`, `faq.html`, `ordlista.html`, `cpv-koder.html`,
 `direktupphandling.html`, `ramavtal.html`, `jamfor-upphandlingstjanster.html`, `kontakt.html`,
 `studieteknik-lou.html`, `prov-offentlig-upphandling.html`, anything under `data/`, `scripts/`,
+`upphandlingar/`, `bransch/`, `myndighet/`, `leverantor/`, `vem-vann/`, `sitemap-data.xml`,
 `quiz/`, `cad/`, or `viking/`, or the site's core TED-fetching logic, as part of this pipeline.
 The one exception is the single backward-link edit to `kunskap.html`'s "Läs vidare" list (or
 another pipeline-written guide) described in step 5. This automation adds one new HTML file per

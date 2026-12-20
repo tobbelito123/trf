@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trafikverket Myndighet: upphandlingar och vem som vunnit | vembudar.se</title>
+  <meta name="description" content="Aktuella upphandlingar från Trafikverket Myndighet med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <link rel="canonical" href="https://www.vembudar.se/myndighet/trafikverket-myndighet.html">
+  <meta name="robots" content="index,follow,max-snippet:-1">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="vembudar.se">
+  <meta property="og:title" content="Upphandlingar från Trafikverket Myndighet">
+  <meta property="og:description" content="Aktuella upphandlingar från Trafikverket Myndighet med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:url" content="https://www.vembudar.se/myndighet/trafikverket-myndighet.html">
+  <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
+  <style>
+    :root{
+      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
+      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
+      --key-highlight:#0f49a8;
+    }
+    @media (prefers-color-scheme:dark){
+      :root{ 
+        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
+        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
+        --key-highlight:#a8c4ff; 
+      }
+    }
+    *{ box-sizing:border-box }
+    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
+    
+    /* Header/Navigation Layout */
+    .header-content {
+      max-width:980px; margin:0 auto; padding:0 16px;
+    }
+    
+    header { 
+      padding:16px 0 0; 
+      border-bottom: 1px solid var(--ring); 
+    }
+    
+    .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+    }
+    
+    .logo a {
+      display: flex;
+      align-items: center;
+      gap: .55rem;
+      font-size: 1.2rem;
+      font-weight: 750;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -.01em;
+    }
+    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
+    .logo-mark svg { width: 18px; height: 18px; }
+
+    .nav-links {
+      display: none; 
+    }
+    
+    .nav-links.is-active {
+      display: flex;
+      flex-direction: column; 
+      width: 100%;
+      position: absolute; 
+      top: 60px; 
+      left: 0;
+      padding: 16px 16px;
+      background: var(--bg); 
+      border-top: 1px solid var(--ring);
+      z-index: 10;
+    }
+    
+    .nav-links.is-active a {
+      padding: 12px 16px;
+      width: 100%;
+      border-bottom: 1px solid var(--card); 
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--fg);
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .nav-links a:hover {
+      background: var(--card);
+    }
+    
+    /* Hamburgarmeny-ikon (endast CSS) */
+    .menu-icon {
+      display: block;
+      width: 28px;
+      height: 20px;
+      position: relative;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    .menu-icon span {
+      display: block;
+      height: 2px;
+      background: var(--fg);
+      position: absolute;
+      width: 100%;
+      left: 0;
+      transition: all 0.2s ease-in-out;
+    }
+    .menu-icon span:nth-child(1) { top: 0px; }
+    .menu-icon span:nth-child(2) { top: 9px; }
+    .menu-icon span:nth-child(3) { top: 18px; }
+
+    /* Stilar för större skärmar (Desktop) */
+    @media (min-width: 768px) {
+      .menu-icon {
+        display: none; 
+      }
+      .nav-links {
+        display: flex; 
+        gap: 1rem;
+      }
+      header {
+        padding-top: 32px; 
+        border-bottom: none;
+      }
+      .nav-bar {
+        padding-bottom: 24px;
+      }
+      .hero {
+        padding: 0 0 16px; 
+      }
+      /* Innehållsförteckning som flyter till vänster på desktop */
+      .toc {
+        float: left;
+        width: 250px;
+        margin-right: 30px;
+        position: sticky;
+        top: 20px;
+        padding: 15px;
+        border: 1px solid var(--ring);
+        border-radius: 8px;
+        background: var(--card);
+      }
+      .content-body {
+        margin-left: 280px; /* Gör plats för ToC */
+      }
+    }
+    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
+    @media (max-width: 767px) {
+      .toc {
+        margin-bottom: 25px;
+        padding: 15px;
+        border: 1px solid var(--ring);
+        border-radius: 8px;
+        background: var(--card);
+      }
+    }
+
+
+    /* Huvudinnehållsstruktur */
+    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
+    
+    .hero {
+      padding: 24px 0 32px;
+      text-align: center; 
+    }
+
+    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
+    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
+    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
+    
+    .toc h3 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin-top: 0;
+    }
+
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+    
+    .toc ul a {
+      color: var(--link);
+      text-decoration: none;
+      display: block;
+      padding: 5px 0;
+      font-size: 0.95rem;
+    }
+    .toc ul a:hover {
+        text-decoration: underline;
+    }
+
+    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
+    
+    .lead strong {
+      color: var(--key-highlight);
+      font-weight: 700;
+    }
+    
+    .content-article {
+        line-height: 1.7;
+    }
+
+    .content-article p, .content-article li {
+        color: var(--fg);
+    }
+    
+    .content-article ul {
+        margin: 15px 0;
+        padding-left: 20px;
+    }
+
+    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
+    a{ color:var(--link) }
+    .muted{ color:var(--muted) }
+    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
+    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
+    .footer-col strong{ color:var(--fg) }
+    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
+    .footer-col li{ margin:.3rem 0 }
+    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
+  </style>
+  <style>
+  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
+  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
+  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
+  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
+  .crumbs a{ color:var(--muted); }
+  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
+  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
+  .stat b{ display:block; font-size:1.3rem; }
+  .stat span{ font-size:.85rem; color:var(--muted); }
+  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
+  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
+  .rows .t{ font-weight:600; }
+  .rows .t a{ color:var(--fg); }
+  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
+  .rows .m a{ color:var(--muted); }
+  .rows .w{ font-size:.92rem; margin-top:4px; }
+  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
+  .cols li{ margin:0 0 6px; break-inside:avoid; }
+  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
+  .data-main a{ color:var(--link); }
+  .cta-row{ margin:18px 0; }
+  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Trafikverket Myndighet", "description": "Aktuella upphandlingar från Trafikverket Myndighet med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/trafikverket-myndighet.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Trafikverket Myndighet", "item": "https://www.vembudar.se/myndighet/trafikverket-myndighet.html"}]}</script>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <nav class="nav-bar" aria-label="Huvudnavigering">
+        <div class="logo">
+          <a href="/"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>vembudar.se</a>
+        </div>
+
+        <button class="menu-icon" aria-expanded="false" aria-controls="nav-menu" aria-label="Öppna meny">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-menu">
+          <a href="/">Upphandlingar</a>
+          <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
+          <a href="/ordlista.html">Ordlista</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/kunskap.html">Kunskap</a>
+          <a href="/kontakt.html">Kontakt</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="data-main">
+    <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Trafikverket Myndighet</p>
+    <h1>Upphandlingar från Trafikverket Myndighet</h1>
+    <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
+<div class="stats"><div class="stat"><b>100</b><span>öppna för anbud</span></div><div class="stat"><b>257</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>170</b><span>tilldelningar</span></div></div>
+<p>Trafikverket Myndighet i <a href="/upphandlingar/borlange.html">Borlänge</a> har publicerat 427 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<h2>Öppna upphandlingar</h2>
+<ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825653-2026/html" rel="nofollow noopener" target="_blank">Riksintresseprecisering Växjö och Ängelholm flygplats</a></div><div class="m">Sista svarsdag 20 dec. 2026 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 1 680 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/827081-2026/html" rel="nofollow noopener" target="_blank">Produktionsledare till Västlänken, projekt Haga, delprojekt Rosenlund</a></div><div class="m">Sista svarsdag 20 dec. 2026 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 8 610 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/851186-2026/html" rel="nofollow noopener" target="_blank">Finansiella rådgivare OPS</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/852153-2026/html" rel="nofollow noopener" target="_blank">Projektledning av lokaliseringsutredning Östlig förbindelse</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849550-2026/html" rel="nofollow noopener" target="_blank">Ramavtal kontraktsuppföljning, vägentreprenader i Jämtland</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/803631-2026/html" rel="nofollow noopener" target="_blank">NBE2603 Norrbotniabanan- Långmyran Järnvägsterass samt broar Bygdeå-Robertsfors</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 533 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860214-2026/html" rel="nofollow noopener" target="_blank">BPU arkeologi/fältsamordnare till arkeologiprojektet i Ostlänken</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/783393-2026/html" rel="nofollow noopener" target="_blank">Byggledare Mark, Stora Projekt, Norrbotniabanan</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 10 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/784275-2026/html" rel="nofollow noopener" target="_blank">Väg 50 Nykyrka-Brattebro backe</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 850 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/786192-2026/html" rel="nofollow noopener" target="_blank">Byggledare Bro, Stora Projekt, Norrbotniabanan</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 10 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826421-2026/html" rel="nofollow noopener" target="_blank">IB Södermanland 2027-2029</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 65 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/827772-2026/html" rel="nofollow noopener" target="_blank">Fyra spår Uppsala FSUE012 Förberedande entreprenad flytt av ledningar Uppsala</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 73 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844111-2026/html" rel="nofollow noopener" target="_blank">Varvsöversyn av vägfärjan VF304/Vivi</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860009-2026/html" rel="nofollow noopener" target="_blank">Uppdragsavtal E27-ERTMS baserat signalsystem</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 2 200 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861414-2026/html" rel="nofollow noopener" target="_blank">Delprojektledare produktion sektion E4E20 program Tvärförbindelse Södertörn</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 17 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865613-2026/html" rel="nofollow noopener" target="_blank">Delprojektledare produktion Ålberga, program Ostlänken</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 11 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/795218-2026/html" rel="nofollow noopener" target="_blank">Drift och underhåll samt reinvesteringar inom Belysning, Norrbottens län</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849518-2026/html" rel="nofollow noopener" target="_blank">Produktionssakkunning byggledare inom järnvägsprojekt i Mellersta regionen, enhet IVmrj1</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 6 120 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/864360-2026/html" rel="nofollow noopener" target="_blank">Kontraktsuppföljning brounderhåll Norrbottens län</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 5 440 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/776259-2026/html" rel="nofollow noopener" target="_blank">Mälarbanan – Framtidsanpassningar projekteringspaket 1 samt paket 2</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/824712-2026/html" rel="nofollow noopener" target="_blank">Samtidig infart ESIK Ransta</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826188-2026/html" rel="nofollow noopener" target="_blank">Framtagande av bygghandling och förfrågningsunderlag avseende trimningsåtgärder E18/v 50 trafikplats Norrplan i Örebro kommun, Örebro län</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 4 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847322-2026/html" rel="nofollow noopener" target="_blank">Entreprenaduppföljning Mätningsteknik Tvärförbindelse Södertörn</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 81 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/827621-2026/html" rel="nofollow noopener" target="_blank">Byggledare byggnadsverk för väg och järnvägsbroar i Blekinge, Kronoberg och Skåne län i Södra regionen</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 6 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834518-2026/html" rel="nofollow noopener" target="_blank">Lockarp omformarstation, Produktion</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 474 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844414-2026/html" rel="nofollow noopener" target="_blank">Specialist inom hiss och trappor</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860946-2026/html" rel="nofollow noopener" target="_blank">Laxå, bangårdsombyggnad</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 340 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865848-2026/html" rel="nofollow noopener" target="_blank">2st Projektörer inom Högspänning, Stora projekt, Norrbotniabanan, Umeå - Skellefteå</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 11 130 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/874571-2026/html" rel="nofollow noopener" target="_blank">Beläggning Varm Väg 600, 689, 690, 691 BD-län</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 68 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882282-2026/html" rel="nofollow noopener" target="_blank">Entreprenadledare/biträdande projektledare Lundbyleden</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 13 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828851-2026/html" rel="nofollow noopener" target="_blank">Ramavtal konsulttjänster inom Railsys, expertkompetens järnvägskapacitet infrastrukturutformning och tågplanering</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841748-2026/html" rel="nofollow noopener" target="_blank">Huvudbesiktningsman (HBSM) för Program Fyra spår Uppsala</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 5 100 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/862903-2026/html" rel="nofollow noopener" target="_blank">TSE206 Förskärningar och arbetsvägar, Tvärförbindelse Södertörn</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/693172-2026/html" rel="nofollow noopener" target="_blank">Utförande av Basunderhåll väg på allmänna vägar inom område Pajala, Norrbottens län</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 216 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/696412-2026/html" rel="nofollow noopener" target="_blank">Utförande av Basunderhåll väg på allmänna vägar inom område Gällivare i Norrbottens län</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 240 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/701693-2026/html" rel="nofollow noopener" target="_blank">Utförande av Basunderhåll väg på allmänna vägar inom område Växjö, Kronobergs län</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 438 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/839718-2026/html" rel="nofollow noopener" target="_blank">OL 41 Ålberga, program Ostlänken</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 4 500 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/797035-2026/html" rel="nofollow noopener" target="_blank">Reinvestering UE, E6/E20 Etapp 3N och 9S, Hallands län</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 93 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832691-2026/html" rel="nofollow noopener" target="_blank">Ombeläggning av farbaneplattor i stål och aluminium</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832737-2026/html" rel="nofollow noopener" target="_blank">Väg 115 Hasslöv-Östra Karup, GC-väg</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 4 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848924-2026/html" rel="nofollow noopener" target="_blank">För upprättande av järnvägsplan och bygghandling Rekarne mötesstation</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 35 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849383-2026/html" rel="nofollow noopener" target="_blank">För in- och utvändig bullerinventering med åtgärdsbeskrivning Jönköpingsbanan</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 7 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856290-2026/html" rel="nofollow noopener" target="_blank">Underhåll av vägfärja på färjeled - Jämtland</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/870170-2026/html" rel="nofollow noopener" target="_blank">Ramavtal underhållsåtgärder byggnadsverk, region Östra</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883616-2026/html" rel="nofollow noopener" target="_blank">Projektingenjör vägprojekt Östra regionen, Väg 77</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/827827-2026/html" rel="nofollow noopener" target="_blank">Utförandeentreprenad väg 42 Vårgårda vattenskyddsåtgärder - systemdemo nollutsläpp</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 65 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/829065-2026/html" rel="nofollow noopener" target="_blank">Halvvarm massabeläggning och avvattning Uppsala län C22 2027-2028</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 67 100 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830659-2026/html" rel="nofollow noopener" target="_blank">Underhållsbeläggning varmmassa Örebro län (T2) 2027-2028</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 90 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830882-2026/html" rel="nofollow noopener" target="_blank">Underhållsbeläggning varmmassa Värmlands län (S47, S48), 2027- 2028/2029</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 122 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/831611-2026/html" rel="nofollow noopener" target="_blank">Underhållsbeläggning halvvarmt Dalarnas län (W10), 2027-2028</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 144 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843157-2026/html" rel="nofollow noopener" target="_blank">För utförande av sättning av kontaktledningsfundament samt förläggning av ny optokabelanläggning inom Avesta och Hofors kommun, Dalarna och Gävleborgs län</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 90 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848129-2026/html" rel="nofollow noopener" target="_blank">Geodetiskt Stomnät 2027 Paket 3</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866357-2026/html" rel="nofollow noopener" target="_blank">Stålvajrar</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 1 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880034-2026/html" rel="nofollow noopener" target="_blank">Uppdragskonsult mottagningskoordinering</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 2 720 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/757768-2026/html" rel="nofollow noopener" target="_blank">Produktion utbyte växlar och kontaktledning driftplatser Uppsala Norra- Morgongåva</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 175 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866183-2026/html" rel="nofollow noopener" target="_blank">För utförande av kontraktsuppföljning för Vänersborg C och Skaven vägport inom Vänersborgs kommun</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 5 100 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828184-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Alléåtgärder Mellersta Regionen</a></div><div class="m">Sista svarsdag 27 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 180 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855424-2026/html" rel="nofollow noopener" target="_blank">För utredning av suicidskydd på Tranebergsbron, Årstabron samt Saltsjöbron inom Stockholm stad och Södertälje kommun, Stockholms län</a></div><div class="m">Sista svarsdag 27 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/702271-2026/html" rel="nofollow noopener" target="_blank">Utförande av Basunderhåll väg på allmänna vägar inom område Uddevalla</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 390 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/737624-2026/html" rel="nofollow noopener" target="_blank">Utförande av basunderhåll väg på allmänna vägar inom område Blekinge, Blekinge län</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 612 000 000 kr</div></li>
+</ul>
+<p>Och 40 till. <a href="/">Sök och filtrera bland alla</a>.</p>
+<h2>Vem har vunnit upphandlingar hos Trafikverket Myndighet?</h2>
+<ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878546-2026/html" rel="nofollow noopener" target="_blank">Teknikspecialist Byggnadsverk</a></div><div class="w">Vann: MN BROKOMPETENS AB</div><div class="m">Beslut 14 dec. 2026 · Värde 7 262 400 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880124-2026/html" rel="nofollow noopener" target="_blank">(8898) Biltvätt av förarprovsbilar i Luleå</a></div><div class="w">Vann: Olles Bilrekond AB</div><div class="m">Beslut 11 dec. 2026 · Värde 1 610 700 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875902-2026/html" rel="nofollow noopener" target="_blank">(8878) Biltvätt av förarprovsbilar i Göteborg Syd</a></div><div class="w">Vann: Steam Master Sweden AB</div><div class="m">Beslut 9 dec. 2026 · Värde 848 250 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865463-2026/html" rel="nofollow noopener" target="_blank">Uppdragskonsult inom kommunikation och systemstöd avseende trafiksignaler</a></div><div class="w">Vann: TeknikIntegratörerna Sverige AB</div><div class="m">Beslut 8 dec. 2026 · Värde 5 100 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/862857-2026/html" rel="nofollow noopener" target="_blank">Resande på tåg med mobildata som spårning</a></div><div class="w">Vann: Commuter Computing AB</div><div class="m">Beslut 7 dec. 2026 · Värde 250 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880036-2026/html" rel="nofollow noopener" target="_blank">För upprättande av FFU/BH Kontaktledningsupprustning inkl. AT och hjälpkraft, del 3 Mellansel-Vännäs</a></div><div class="w">Vann: <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a></div><div class="m">Beslut 4 dec. 2026 · Värde 29 890 280 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856831-2026/html" rel="nofollow noopener" target="_blank">Utredningsarbete, signalsystemreinvestering</a></div><div class="w">Vann: OQEA North AB</div><div class="m">Beslut 3 dec. 2026 · Värde 2 819 280 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/857067-2026/html" rel="nofollow noopener" target="_blank">Utredningsarbete för plan för införande av nya signalställverk i Stockholmsområdet</a></div><div class="w">Vann: OQEA North AB</div><div class="m">Beslut 3 dec. 2026 · Värde 5 638 560 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879443-2026/html" rel="nofollow noopener" target="_blank">Kallebäcksmotet Vägplan - Projektering</a></div><div class="w">Vann: Markera AB</div><div class="m">Beslut 2 dec. 2026 · Värde 6 996 350 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/877863-2026/html" rel="nofollow noopener" target="_blank">Projekteringsledare BEST till program Mälarbanan</a></div><div class="w">Vann: InfraPartner AB</div><div class="m">Beslut 1 dec. 2026 · Värde 14 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848870-2026/html" rel="nofollow noopener" target="_blank">Göteborg eller Halmstad - DIS Byggledare Bana Underhållsingenjör Bana för Kust till Kust</a></div><div class="w">Vann: <a href="/leverantor/forsen-aktiebolag.html">Forsen Aktiebolag</a></div><div class="m">Beslut 30 nov. 2026 · Värde 2 932 500 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872617-2026/html" rel="nofollow noopener" target="_blank">För utförande av montage av temporär bro för byggtrafik över allmän väg. Sundsvalls kommun, Västernorrlands län</a></div><div class="w">Vann: <a href="/leverantor/nordbro-i-stockholm-ab.html">Nordbro i Stockholm AB</a></div><div class="m">Beslut 30 nov. 2026 · Värde 2 490 355 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/836250-2026/html" rel="nofollow noopener" target="_blank">Testledare Testbana till Digital Järnväg, Marksystem</a></div><div class="w">Vann: e-Signal Norden AB</div><div class="m">Beslut 27 nov. 2026 · Värde 7 650 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/838929-2026/html" rel="nofollow noopener" target="_blank">Testledare Testlabb till Digital Järnväg, Marksystem</a></div><div class="w">Vann: Welado STHK AB</div><div class="m">Beslut 27 nov. 2026 · Värde 5 246 880 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840281-2026/html" rel="nofollow noopener" target="_blank">Trädsäkringsledare i Mellersta, Norra och Östra regionerna</a></div><div class="w">Vann: Magnus Nyström Skogsteknik AB</div><div class="m">Beslut 27 nov. 2026 · Värde 8 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847552-2026/html" rel="nofollow noopener" target="_blank">(8553) Kontrollprogram Riddarholmen uppfartsramp</a></div><div class="w">Vann: Clinton Mätkonsult Aktiebolag</div><div class="m">Beslut 27 nov. 2026 · Värde 1 271 736 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863038-2026/html" rel="nofollow noopener" target="_blank">(8756) Expert regelskrivare Trafiksäkerhet järnväg</a></div><div class="w">Vann: Östersunds Järnvägskompetens AB, Nya Industrilogik SW AB</div><div class="m">Beslut 27 nov. 2026 · Värde 10 365 600 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865259-2026/html" rel="nofollow noopener" target="_blank">Vägmarkeringar AC-län</a></div><div class="w">Vann: Saferoad Services AB</div><div class="m">Beslut 26 nov. 2026 · Värde 105 859 600 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881178-2026/html" rel="nofollow noopener" target="_blank">Rådgivning och stöd inom området arbetsplats och Real Estate/Facility management</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 26 nov. 2026</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/824627-2026/html" rel="nofollow noopener" target="_blank">Avrop DIS Nov 2026</a></div><div class="w">Vann: <a href="/leverantor/proact-it-sweden-ab.html">Proact IT Sweden AB</a></div><div class="m">Beslut 25 nov. 2026 · Värde 6 796 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849732-2026/html" rel="nofollow noopener" target="_blank">TK, Brovakt Älmsta, Bagghus, Klintsundet 2027-2029</a></div><div class="w">Vann: Bro Underhåll &amp; Service BUS AB</div><div class="m">Beslut 25 nov. 2026 · Värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863830-2026/html" rel="nofollow noopener" target="_blank">Resurskonsult en (1) Projektingenjör baskontrakt järnväg, placering Skövde</a></div><div class="w">Vann: <a href="/leverantor/centio-consulting-group-ab.html">Centio Consulting Group AB</a></div><div class="m">Beslut 25 nov. 2026 · Värde 1 552 950 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873297-2026/html" rel="nofollow noopener" target="_blank">Två st. projektörer inom lågspänning, Stora projekt, Norrbotniabanan</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 24 nov. 2026 · Värde 10 013 850 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847239-2026/html" rel="nofollow noopener" target="_blank">(8588) Norra Stockholm – DIS Byggledare Byggnadsverk för vägbroar i Östra regionen - Mindre underhåll</a></div><div class="w">Vann: <a href="/leverantor/pontara-consulting-ab.html">Pontara Consulting AB</a></div><div class="m">Beslut 23 nov. 2026 · Värde 2 014 500 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848735-2026/html" rel="nofollow noopener" target="_blank">(8574) Norra Stockholm – DIS Byggledare Byggnadsverk för vägbroar i Östra regionen - Huvudbyggledare</a></div><div class="w">Vann: <a href="/leverantor/pontara-consulting-ab.html">Pontara Consulting AB</a></div><div class="m">Beslut 23 nov. 2026 · Värde 2 820 300 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879850-2026/html" rel="nofollow noopener" target="_blank">Två st. projektörer inom bana, kanalisation och mark, Stora projekt, Norrbotniabanan</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 23 nov. 2026 · Värde 10 079 300 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842936-2026/html" rel="nofollow noopener" target="_blank">Luleå - DIS Projektledare Järnväg allmän, inriktning spårbyten</a></div><div class="w">Vann: VistaK AB</div><div class="m">Beslut 20 nov. 2026 · Värde 8 316 400 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855082-2026/html" rel="nofollow noopener" target="_blank">Byggledare basunderhåll väg Södermanland</a></div><div class="w">Vann: Väg &amp; Miljö i Karlstad AB</div><div class="m">Beslut 20 nov. 2026 · Värde 6 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835423-2026/html" rel="nofollow noopener" target="_blank">(8590) Norra Stockholm – DIS Byggledare Byggnadsverk för vägbroar i Östra regionen - Förutbestämt underhåll</a></div><div class="w">Vann: <a href="/leverantor/pontara-consulting-ab.html">Pontara Consulting AB</a></div><div class="m">Beslut 19 nov. 2026 · Värde 1 989 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854998-2026/html" rel="nofollow noopener" target="_blank">Projektering och framtagande av förfrågningsunderlag för ombyggnad depå, Hissen 2</a></div><div class="w">Vann: <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a></div><div class="m">Beslut 19 nov. 2026 · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849925-2026/html" rel="nofollow noopener" target="_blank">NBE 3622 Norrbotniabanan- Risön mark och anläggning, BEST</a></div><div class="w">Vann: GRK Sverige AB</div><div class="m">Beslut 18 nov. 2026 · Värde 669 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854551-2026/html" rel="nofollow noopener" target="_blank">Samordnande projektcontroller Ostlänken</a></div><div class="w">Vann: Vespa Consulting AB</div><div class="m">Beslut 18 nov. 2026 · Värde 8 372 500 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/831266-2026/html" rel="nofollow noopener" target="_blank">Direktupphandling Manövrering Marieholmsbroarna</a></div><div class="w">Vann: Göteborgs stad</div><div class="m">Beslut 17 nov. 2026 · Värde 8 318 898 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/845935-2026/html" rel="nofollow noopener" target="_blank">Tidplanerare till Kontaktledningsfabriken</a></div><div class="w">Vann: IC Energy AB</div><div class="m">Beslut 17 nov. 2026 · Värde 8 253 500 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854833-2026/html" rel="nofollow noopener" target="_blank">Byte av sugtransformatorer inom Skåne län</a></div><div class="w">Vann: Loxia Rail AB</div><div class="m">Beslut 16 nov. 2026 · Värde 12 901 337 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855075-2026/html" rel="nofollow noopener" target="_blank">Byte av sugtransformatorer inom Södermanlands län, Örebros län och Östergötlandslän</a></div><div class="w">Vann: Loxia Rail AB</div><div class="m">Beslut 16 nov. 2026 · Värde 20 401 337 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849741-2026/html" rel="nofollow noopener" target="_blank">Upprättande av FU för UE, planförslag samt entreprenaduppföljning avseende väg 225, korsningen Porthus och sommarcykelväg Spångbro-Rangstavägen, Nynäshamns kommun, Stockholms län</a></div><div class="w">Vann: <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a></div><div class="m">Beslut 13 nov. 2026 · Värde 4 930 345 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854797-2026/html" rel="nofollow noopener" target="_blank">Halmstad C bangårdsombyggnad - Projektering för utförandentreprenad</a></div><div class="w">Vann: <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a></div><div class="m">Beslut 13 nov. 2026 · Värde 39 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/805665-2026/html" rel="nofollow noopener" target="_blank">Luleå - DIS projektledare Allmän järnväg för Boden C Bangårdsupprustning</a></div><div class="w">Vann: EysCon AB</div><div class="m">Beslut 11 nov. 2026 · Värde 6 439 600 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846610-2026/html" rel="nofollow noopener" target="_blank">Byggledare basunderhåll väg Västmanland</a></div><div class="w">Vann: BG Konsult &amp; Lantbruk AB</div><div class="m">Beslut 11 nov. 2026 · Värde 5 900 000 kr</div></li>
+</ul>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (11)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (8)</li><li><a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a> (7)</li><li><a href="/leverantor/centio-consulting-group-ab.html">Centio Consulting Group AB</a> (4)</li><li><a href="/leverantor/infrakraft-sverige-ab.html">Infrakraft Sverige AB</a> (4)</li><li><a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a> (4)</li><li><a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a> (3)</li><li><a href="/leverantor/nordbro-i-stockholm-ab.html">Nordbro i Stockholm AB</a> (3)</li><li><a href="/leverantor/pontara-consulting-ab.html">Pontara Consulting AB</a> (3)</li><li><a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a> (3)</li></ul>
+<h2>Vad de köper</h2>
+<ul class="cols"><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (228 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (118 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (18 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (12 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (9 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (9 annonser)</li><li><a href="/bransch/32-radio-tv-och-telekomutrustning.html">Radio, tv och telekomutrustning</a> (5 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (4 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+  </main>
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <strong>vembudar.se</strong>
+        <p class="muted">Gratis bevakning av offentliga upphandlingar i Sverige, byggt på TED. Uppdateras dagligen.</p>
+      </div>
+      <div class="footer-col">
+        <strong>Resurser</strong>
+        <ul>
+          <li><a href="/kunskap.html">Kunskap & guider</a></li>
+          <li><a href="/ordlista.html">Ordlista</a></li>
+          <li><a href="/jamfor-upphandlingstjanster.html">Jämför tjänster</a></li>
+          <li><a href="/faq.html">Vanliga frågor</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <strong>Kontakt</strong>
+        <ul>
+          <li><a href="/kontakt.html">Kontakta oss</a></li>
+          <li><a href="mailto:info@vembudar.se">info@vembudar.se</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
+  </footer>
+<script>
+  function setupMobileMenu() {
+    const menuButton = document.querySelector('.menu-icon');
+    const navLinks = document.getElementById('nav-menu');
+
+    if (menuButton && navLinks) {
+      menuButton.addEventListener('click', () => {
+        navLinks.classList.toggle('is-active');
+        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
+        menuButton.setAttribute('aria-expanded', !isExpanded);
+      });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', setupMobileMenu);
+</script>
+</body>
+</html>
