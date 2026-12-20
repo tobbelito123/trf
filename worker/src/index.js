@@ -107,7 +107,7 @@ async function sendConfirm(env, sub) {
   const what = sub.label;
   await sendMail(env, {
     to: sub.email,
-    subject: 'Bekräfta din bevakning på vembudar.se',
+    subject: `Bekräfta bevakning: upphandlingar ${what}`.slice(0, 140),
     text: `Hej!\n\nNågon, förhoppningsvis du, vill få mejl om nya offentliga upphandlingar ${what}.\n\nBekräfta här: ${url}\n\nVi skickar högst ett mejl om dagen, och bara när det finns något nytt. Var det inte du kan du strunta i det här mejlet, då händer inget mer.\n\nvembudar.se`,
     html: mailHtml(`<p>Hej!</p><p>Någon, förhoppningsvis du, vill få mejl om nya offentliga upphandlingar <strong>${esc(what)}</strong>.</p>
 <p><a href="${url}" style="display:inline-block;background:#1d4fd8;color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:9px">Bekräfta bevakningen</a></p>
