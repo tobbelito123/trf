@@ -138,13 +138,19 @@ def days_ago(n):
 def days_ahead(n):
     return (D + datetime.timedelta(days=n)).isoformat()
 
+def valid_proc(p):
+    # Några annonser har platshållaren 00000000-0000-4000-8000-000000000000, som skulle klumpa ihop
+    # orelaterade upphandlingar.
+    p = first(p) if not isinstance(p, str) else p
+    return p if p and not re.match(r"^0{8}-0{4}-", p) else None
+
 def record(n, seen):
     nt = first(n.get("notice-type")) or ""
     r = {
         "nt": nt, "t": title_of(n.get("TI")), "pd": ymd(n.get("PD")),
         "city": nice_city(first(n.get("buyer-city"))),
         "buyer": re.sub(r"\s+", " ", str(first(n.get("organisation-name-buyer")) or "")).strip(),
-        "url": ted_url(n), "proc": n.get("procedure-identifier") or None, "seen": seen,
+        "url": ted_url(n), "proc": valid_proc(n.get("procedure-identifier")), "seen": seen,
     }
     c = re.sub(r"\D", "", str(first(n.get("main-classification-lot")) or first(n.get("classification-cpv")) or ""))[:2]
     r["cpv"] = c if c in CPV else None
@@ -202,6 +208,8 @@ def is_award(r):
 
 for nd, r in hist.items():
     r["nd"] = nd
+    if r.get("proc") and not valid_proc(r["proc"]):
+        del r["proc"]
 notices = [r for r in hist.values() if not is_award(r)]
 awards = [r for r in hist.values() if is_award(r)]
 YEAR_AGO = days_ago(365)
@@ -689,6 +697,32 @@ for key, e in reg["upphandling"].items():
     crumbs = [HOME] + ([(buyer, SITE + bh)] if bh else [])
     page(f"upphandling/{e['slug']}.html", f"{t[:80]}{' – ' + buyer if buyer and len(t) < 60 else ''} | vembudar.se",
          desc[:300], t, crumbs, body, max(r.get("pd") or "" for r in rs) or today)
+
+# Sidor vars nyckel har ändrats (t.ex. en annons som fått sitt procedure-id i efterhand) blir
+# omdirigeringar till den nya sidan, så att ingen länk dör och inget dubbelinnehåll uppstår.
+nd_to_key = {r["nd"]: pkey(r) for r in hist.values()}
+live_slugs = {e["slug"] for k, e in reg["upphandling"].items() if k in procs}
+for key in list(reg["upphandling"]):
+    if key in procs:
+        continue
+    old = reg["upphandling"][key]
+    target = None
+    if key.startswith("nd:"):
+        target = href("upphandling", nd_to_key.get(key[3:]))
+    else:
+        nd = old["slug"].rsplit("-", 2)
+        nd = f"{nd[-2]}-{nd[-1]}" if len(nd) >= 3 else None
+        target = href("upphandling", nd_to_key.get(nd)) if nd else None
+    path = f"upphandling/{old['slug']}.html"
+    if target and target != f"/{path}" and old["slug"] not in live_slugs:
+        write(path, f'<!doctype html><html lang="sv"><head><meta charset="utf-8"><title>{E(old["name"])}</title>'
+                    f'<link rel="canonical" href="{SITE}{target}"><meta name="robots" content="noindex">'
+                    f'<meta http-equiv="refresh" content="0; url={target}"></head><body><a href="{target}">{E(old["name"])}</a></body></html>\n')
+        old["moved"] = target
+    else:
+        if old["slug"] not in live_slugs and os.path.exists(P(path)):
+            os.remove(P(path))
+        del reg["upphandling"][key]
 
 # ---------------------------------------------------------------- översikter
 city_open = collections.Counter(low(x, "city") for x in open_cn if x.get("city"))
