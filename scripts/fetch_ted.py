@@ -44,7 +44,14 @@ HEADERS = {"Accept": "application/json", "Content-Type": "application/json"}
 
 def fetch_page(page: int):
     body = dict(BODY); body["page"] = page
-    r = requests.post(URL, headers=HEADERS, json=body, timeout=60)
+    # Hela Sverige är ~27 sidor; TED svarar 429 om de hämtas för tätt. Vänta och försök igen.
+    for attempt in range(6):
+        r = requests.post(URL, headers=HEADERS, json=body, timeout=60)
+        if r.status_code not in (429, 502, 503):
+            break
+        wait = int(r.headers.get("Retry-After") or 0) or 10 * (attempt + 1)
+        print(f"Status {r.status_code} on page {page}, waiting {wait}s")
+        time.sleep(wait)
     if not r.ok:
         print("Status:", r.status_code)
         print("Response text:", r.text)
@@ -99,6 +106,7 @@ def main():
         if len(notices) < BODY["limit"]:
             break
         page += 1
+        time.sleep(2)
 
     # Listan på startsidan är annonser man kan svara på; tilldelningar (vem vann) går till egen fil.
     write("data/ted.json", [n for n in all_notices if not is_award(n)])
