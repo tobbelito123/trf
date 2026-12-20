@@ -249,6 +249,7 @@ function render(resetLoadedCount = true) { // ********** Lade till flagga ******
   // ************************************************************
 
   countEl.textContent = `${totalInView.toLocaleString("sv-SE")} ${totalInView === 1 ? "upphandling" : "upphandlingar"}${onlySvEl && onlySvEl.checked ? " med svensk titel" : ""}`;
+  syncWatch();
   listEl.innerHTML = "";
 
   if (emptyEl) emptyEl.style.display = totalInView === 0 ? "" : "none";
@@ -436,19 +437,17 @@ function setCity(c) {
 pills.forEach(btn => btn.addEventListener('click', () => { setCity(btn.dataset.city); render(); }));
 if (cityEl) cityEl.addEventListener('change', () => { setCity(cityEl.value); render(); });
 
-// "Bevaka den här sökningen" på startsidan: skickar aktuella filter till bevakningen (assets/watch.js).
-const searchWatch = document.getElementById('searchWatch');
-if (searchWatch) searchWatch.querySelector('form').addEventListener('submit', (e) => {
-  e.preventDefault();
-  if (!window.vbWatch) return;
-  const f = {}, parts = [];
-  if (activeCity !== 'ALLA') { f.ort = activeCity.toLowerCase(); parts.push(`i ${niceCity(activeCity)}`); }
-  if (activeCpv !== 'ALL') { f.bransch = activeCpv; parts.push(`CPV ${activeCpv}`); }
-  const q = ((qEl && qEl.value) || '').trim();
-  if (q) { f.q = q.toLowerCase(); parts.push(`"${q}"`); }
-  f.label = parts.length ? parts.join(', ') : 'alla nya upphandlingar';
-  window.vbWatch(f, e.target.email.value.trim(), searchWatch.querySelector('.msg'), e.target.querySelector('button'));
-});
+// Bevakningsrutan på startsidan förifylls med de filter som är valda (assets/watch.js gör resten).
+function syncWatch() {
+  const box = document.getElementById('searchWatch');
+  if (!box) return;
+  const f = {
+    ort: activeCity !== 'ALLA' ? activeCity.toLowerCase() : null,
+    bransch: activeCpv !== 'ALL' ? activeCpv : null,
+    q: ((qEl && qEl.value) || '').trim(),
+  };
+  if (box.vbSet) box.vbSet(f); else box.vbPending = f;
+}
 if (listEl) init();
 
 function updateItemListSchema() {

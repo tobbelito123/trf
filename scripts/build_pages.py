@@ -411,7 +411,7 @@ def page(path, title, desc, h1, crumbs, body, modified, rss=None):
   </main>
   {FOOTER}
 {MENU_JS}
-<script src="/assets/watch.js?v=3" defer></script>
+<script src="/assets/watch.js?v=4" defer></script>
 </body>
 </html>
 """
@@ -425,7 +425,7 @@ def watch_box(kind, key, label, what):
     return f"""
 <section class="watch" data-kind="{kind}" data-key="{E(ekey(kind, key))}" data-label="{E(label)}">
   <h2>Få nya upphandlingar {E(what)} på mejl</h2>
-  <p>Ett mejl när något nytt publiceras, högst ett om dagen. Du bekräftar via en länk och avslutar med ett klick. Adressen används bara till bevakningen.</p>
+  <p>Välj orter och branscher du är intresserad av. Du får ett mejl när något nytt publiceras, högst ett om dagen, bekräftar via en länk och avslutar med ett klick. Adressen används bara till bevakningen.</p>
   <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
   <div class="msg" aria-live="polite"></div>
 </section>
@@ -805,6 +805,11 @@ nya = [{"nd": x["nd"], "t": x["t"], "b": x.get("buyer"), "c": x.get("city"), "cp
        for x in notices if (x.get("seen") or "") >= days_ago(7)]
 with open(P("data", "nya.json"), "w", encoding="utf-8") as f:
     json.dump({"generated": today, "notices": nya}, f, ensure_ascii=False, separators=(",", ":"))
+# Väljarna i bevakningsrutan (assets/watch.js)
+with open(P("data", "watch-options.json"), "w", encoding="utf-8") as f:
+    json.dump({"orter": sorted(([k, e["name"]] for k, e in reg["ort"].items()), key=lambda x: x[1].lower()),
+               "branscher": sorted(([k, v] for k, v in CPV.items()), key=lambda x: x[1].lower())},
+              f, ensure_ascii=False, separators=(",", ":"))
 
 for n in TED["notices"]:
     r = hist.get(n.get("ND"))

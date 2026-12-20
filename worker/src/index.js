@@ -26,8 +26,11 @@ const json = (req, body, status = 200) => new Response(JSON.stringify(body), { s
 function cleanFilter(f) {
   f = f && typeof f === 'object' ? f : {};
   const out = {};
-  if (typeof f.ort === 'string' && f.ort.trim()) out.ort = f.ort.trim().toLowerCase().slice(0, 80);
-  if (typeof f.bransch === 'string' && CPV[f.bransch]) out.bransch = f.bransch;
+  const arr = (v) => (Array.isArray(v) ? v : typeof v === 'string' ? [v] : []).filter((x) => typeof x === 'string' && x.trim());
+  const orter = [...new Set(arr(f.ort).map((x) => x.trim().toLowerCase().slice(0, 80)))].sort().slice(0, 30);
+  const br = [...new Set(arr(f.bransch).filter((x) => CPV[x]))].sort();
+  if (orter.length) out.ort = orter;
+  if (br.length) out.bransch = br;
   if (typeof f.myndighet === 'string' && f.myndighet.trim()) out.myndighet = f.myndighet.trim().toLowerCase().slice(0, 200);
   if (typeof f.q === 'string' && f.q.trim()) out.q = f.q.trim().toLowerCase().slice(0, 80);
   return out;
@@ -35,15 +38,15 @@ function cleanFilter(f) {
 function describe(f, label) {
   if (label) return String(label).slice(0, 200);
   const p = [];
-  if (f.ort) p.push(`i ${f.ort}`);
-  if (f.bransch) p.push(`inom ${CPV[f.bransch].toLowerCase()}`);
   if (f.myndighet) p.push(`från ${f.myndighet}`);
-  if (f.q) p.push(`som innehåller "${f.q}"`);
-  return p.length ? p.join(', ') : 'alla nya upphandlingar';
+  if (f.ort) p.push(`i ${[].concat(f.ort).join(', ')}`);
+  if (f.bransch) p.push(`inom ${[].concat(f.bransch).map((c) => CPV[c].toLowerCase()).join(', ')}`);
+  if (f.q) p.push(`med "${f.q}" i rubriken`);
+  return p.length ? p.join(', ') : 'i hela Sverige';
 }
 const matches = (f, n) =>
-  (!f.ort || (n.c || '').toLowerCase() === f.ort) &&
-  (!f.bransch || n.cpv === f.bransch) &&
+  (!f.ort || [].concat(f.ort).includes((n.c || '').toLowerCase())) &&
+  (!f.bransch || [].concat(f.bransch).includes(n.cpv)) &&
   (!f.myndighet || (n.b || '').toLowerCase() === f.myndighet) &&
   (!f.q || (n.t || '').toLowerCase().includes(f.q));
 
