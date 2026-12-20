@@ -244,7 +244,7 @@
   .btns{ display:flex; flex-wrap:wrap; gap:8px; margin:14px 0; }
   .btns a{ display:inline-block; padding:.55rem .9rem; border-radius:9px; border:1px solid var(--ring); text-decoration:none; font-weight:600; color:var(--fg) !important; }
   .btns a.primary{ background:var(--key-highlight); border-color:var(--key-highlight); color:#fff !important; }
-  .watch{ display:none; background:var(--card); border:1px solid var(--ring); border-radius:14px; padding:16px 18px; margin:24px 0 8px; }
+  .watch{ display:none; background:color-mix(in srgb, var(--key-highlight) 9%, transparent); border:2px solid var(--key-highlight); border-radius:14px; padding:16px 18px; margin:20px 0 6px; }
   .watch.on{ display:block; }
   .watch h2{ margin:0 0 6px !important; font-size:1.1rem !important; }
   .watch p{ margin:0 0 10px; font-size:.92rem; }
