@@ -34,7 +34,8 @@ one-click `/unsubscribe`, and a daily cron (07:30 UTC) mails each active subscri
 (`sub:<id>`, `tok:<token>`, `em:<email>`). List them with `node worker/signups.mjs`. Mail goes through
 Resend if the secret `RESEND_API_KEY` is set, otherwise through Email Routing, which only reaches
 verified addresses. The boxes are live (`ON = true` in `assets/watch.js`, since 2026-12-20) and sit
-high on each page. Without Resend a stranger's signup is saved as pending with `last_error`, the visitor
+high on each page. `assets/watch.js` adds pickers (several orter and branscher, a keyword) filled from
+`data/watch-options.json`; a filter stores `ort` and `bransch` as arrays (old subscriptions have strings). Without Resend a stranger's signup is saved as pending with `last_error`, the visitor
 is told the confirmation may take a day, and the cron retries those confirmations daily for 14 days. Deploy: `cd worker && CLOUDFLARE_ACCOUNT_ID=67ef928ed6fc5aca2d946014ee8451b7 npx wrangler@4 deploy`.
 
 ## Language — required
