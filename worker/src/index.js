@@ -117,6 +117,21 @@ const page = (title, inner, status = 200) => new Response(`<!doctype html><html 
 <style>body{margin:0;font:16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#f4f6fb;color:#0b1320}main{max-width:560px;margin:10vh auto;padding:28px;background:#fff;border-radius:14px}button{font:inherit;font-weight:600;padding:.65rem 1rem;border:0;border-radius:9px;background:#1d4fd8;color:#fff;cursor:pointer}a{color:#1d4fd8}@media(prefers-color-scheme:dark){body{background:#0b0f17;color:#e8ecf7}main{background:#121828}a{color:#8fb2ff}}</style></head>
 <body><main><p><a href="https://www.vembudar.se/" style="font-weight:700;text-decoration:none">vembudar.se</a></p><h1 style="font-size:1.4rem">${esc(title)}</h1>${inner}</main></body></html>`, { status, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 
+// Väntande bevakningar vars bekräftelse inte gick att skicka får ett nytt försök (max 14 dagar gamla).
+async function retryConfirms(env) {
+  const cutoff = new Date(Date.now() - 14 * 864e5).toISOString();
+  for (const s of (await allSubs(env)).filter((x) => x.status === 'pending' && x.last_error && x.created_at > cutoff)) {
+    try {
+      await sendConfirm(env, s);
+      s.last_error = null;
+      log(env, 'confirm_retry', s.id, 'ok');
+    } catch (e) {
+      s.last_error = `${now()} ${e.message}`.slice(0, 300);
+    }
+    await putSub(env, s);
+  }
+}
+
 async function byToken(env, t) {
   if (!t || !/^[0-9a-f]{48}$/.test(t)) return null;
   return getSub(env, await env.SUBS.get(`tok:${t}`));
@@ -154,7 +169,8 @@ async function subscribe(req, env) {
     log(env, 'mail_error', sub.id, e.message);
     sub.last_error = `${now()} ${e.message}`.slice(0, 300);
     await putSub(env, sub);
-    return json(req, { ok: false, message: 'Bevakningen är sparad men bekräftelsemejlet kunde inte skickas just nu. Försök igen senare.' }, 502);
+    // Sparas som väntande; scheduled() försöker skicka bekräftelsen igen varje morgon i två veckor.
+    return json(req, { ok: true, message: 'Tack! Bevakningen är sparad. Bekräftelsemejlet kan dröja upp till ett dygn.' });
   }
   return json(req, { ok: true, message: `Klart. Vi har skickat ett mejl till ${email}. Klicka på länken i det för att starta bevakningen.` });
 }
@@ -252,6 +268,7 @@ export default {
     return new Response('Not found', { status: 404 });
   },
   async scheduled(event, env, ctx) {
+    ctx.waitUntil(retryConfirms(env).catch((e) => console.error('retry failed', e.message)));
     ctx.waitUntil(digest(env).then((n) => console.log(JSON.stringify({ event: 'digest_run', sent: n }))).catch((e) => console.error('digest failed', e.message)));
   },
 };

@@ -337,7 +337,7 @@ EXTRA_CSS = """
   .btns{ display:flex; flex-wrap:wrap; gap:8px; margin:14px 0; }
   .btns a{ display:inline-block; padding:.55rem .9rem; border-radius:9px; border:1px solid var(--ring); text-decoration:none; font-weight:600; color:var(--fg) !important; }
   .btns a.primary{ background:var(--key-highlight); border-color:var(--key-highlight); color:#fff !important; }
-  .watch{ display:none; background:var(--card); border:1px solid var(--ring); border-radius:14px; padding:16px 18px; margin:24px 0 8px; }
+  .watch{ display:none; background:color-mix(in srgb, var(--key-highlight) 9%, transparent); border:2px solid var(--key-highlight); border-radius:14px; padding:16px 18px; margin:20px 0 6px; }
   .watch.on{ display:block; }
   .watch h2{ margin:0 0 6px !important; font-size:1.1rem !important; }
   .watch p{ margin:0 0 10px; font-size:.92rem; }
@@ -424,8 +424,8 @@ def watch_box(kind, key, label, what):
     rss = f"/rss/{kind}/{e['slug']}.xml" if e else "/rss/alla.xml"
     return f"""
 <section class="watch" data-kind="{kind}" data-key="{E(ekey(kind, key))}" data-label="{E(label)}">
-  <h2>Bevaka upphandlingar {E(what)}</h2>
-  <p>Få ett mejl när nya upphandlingar {E(what)} publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <h2>Få nya upphandlingar {E(what)} på mejl</h2>
+  <p>Ett mejl när något nytt publiceras, högst ett om dagen. Du bekräftar via en länk och avslutar med ett klick. Adressen används bara till bevakningen.</p>
   <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
   <div class="msg" aria-live="polite"></div>
 </section>
@@ -527,9 +527,9 @@ def entity_page(kind, key, name, match, h1, title, desc, intro, crumbs, what):
     ex = expiring([x for x in awards if match(x)])
     body = stats(("öppna för anbud", len(op)), ("annonser senaste 90 dagarna", len(o90)),
                  ("tilldelningar senaste året", len(a12)), ("avtal som går ut inom ett år", len(ex)))
+    body += watch_box(kind, key, name, what)
     body += "\n" + intro
     body += "\n<h2>Öppna upphandlingar</h2>\n" + open_rows(op, show_city=kind != "ort", show_buyer=kind != "myndighet")
-    body += watch_box(kind, key, name, what)
     body += '\n<h2 id="avtal">Avtal som löper ut</h2>\n' + EXP_NOTE + expiring_rows(ex, show_buyer=kind != "myndighet", show_city=kind == "bransch", limit=20)
     body += "\n<h2>Vem har vunnit?</h2>\n" + award_rows(a12, show_buyer=kind != "myndighet", show_city=kind == "bransch")
     wc = collections.Counter(w.lower() for x in a12 for w in x.get("w", []))
@@ -673,6 +673,8 @@ for key, e in reg["upphandling"].items():
         lbl = "Tilldelningen på TED" if is_award(r) else "Annonsen på TED"
         btns.append(f'<a href="{E(r["url"])}" rel="nofollow noopener" target="_blank">{lbl}</a>')
     body += '\n<div class="btns">' + "".join(btns) + "</div>"
+    if cpv:
+        body += watch_box("bransch", cpv, CPV[cpv], f"inom {CPV[cpv].lower()}")
     if is_open_now:
         body += '\n<p>Läs förfrågningsunderlaget noga innan du bestämmer dig, särskilt skall-kraven och hur anbuden utvärderas. Vår <a href="/checklista-infor-anbudsinlamning.html">checklista inför anbudsinlämning</a> går igenom vad som brukar fälla anbud.</p>'
     elif not cans and dl:
@@ -683,8 +685,6 @@ for key, e in reg["upphandling"].items():
             body += f"\n<h2>Tidigare vinnare hos {E(buyer)} inom {E(CPV[cpv].lower())}</h2>\n" + award_rows(prev, show_buyer=False, limit=4)
     if buyer and href("myndighet", buyer):
         body += f'\n<p>Se <a href="{href("myndighet", buyer)}">alla öppna upphandlingar från {E(buyer)}</a> och vilka avtal de har som snart går ut.</p>'
-    if cpv:
-        body += watch_box("bransch", cpv, CPV[cpv], f"inom {CPV[cpv].lower()}")
     desc = (f"Upphandling från {buyer}" if buyer else "Offentlig upphandling") + (f" i {city}" if city else "") + ". "
     if winners:
         desc += f"Vann: {', '.join(winners[:3])}."

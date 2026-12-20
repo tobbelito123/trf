@@ -1,7 +1,7 @@
 // E-postbevakning. Rutorna (.watch) ligger i varje genererad sida men är dolda tills ON är sant.
 // För att testa innan den är påslagen: lägg till ?bevakning=test i adressen.
 (function () {
-  var ON = false;
+  var ON = true;
   var API = 'https://api.vembudar.se';
   var test = /[?&]bevakning=test\b/.test(location.search);
   if (!ON && !test) return;
