@@ -36,7 +36,8 @@ Resend if the secret `RESEND_API_KEY` is set, otherwise through Email Routing, w
 verified addresses. The boxes are live (`ON = true` in `assets/watch.js`, since 2026-12-20) and sit
 high on each page. `assets/watch.js` adds pickers (several orter and branscher, a keyword) filled from
 `data/watch-options.json`; a filter stores `ort` and `bransch` as arrays (old subscriptions have strings). Without Resend a stranger's signup is saved as pending with `last_error`, the visitor
-is told the confirmation may take a day, and the cron retries those confirmations daily for 14 days. Deploy: `cd worker && CLOUDFLARE_ACCOUNT_ID=67ef928ed6fc5aca2d946014ee8451b7 npx wrangler@4 deploy`.
+is told the confirmation may take a day, and the cron retries those confirmations daily for 14 days. Every new signup mails the owner (secret `NOTIFY_TO`, via Email Routing, skipped for the owner's own address).
+Deploy: `cd worker && CLOUDFLARE_ACCOUNT_ID=67ef928ed6fc5aca2d946014ee8451b7 npx wrangler@4 deploy`.
 
 ## Language — required
 

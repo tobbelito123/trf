@@ -73,8 +73,8 @@ const b64 = (s) => { const b = new TextEncoder().encode(s); let x = ''; for (con
 const hdr = (s) => `=?UTF-8?B?${b64(s)}?=`;
 const wrap = (s) => b64(s).replace(/.{76}/g, '$&\r\n');
 
-async function sendMail(env, { to, subject, text, html, unsub }) {
-  if (env.RESEND_API_KEY) {
+async function sendMail(env, { to, subject, text, html, unsub, viaRouting }) {
+  if (env.RESEND_API_KEY && !viaRouting) {
     const headers = unsub ? { 'List-Unsubscribe': `<${unsub}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' } : {};
     const r = await fetch('https://api.resend.com/emails', {
       method: 'POST',
@@ -166,6 +166,16 @@ async function subscribe(req, env) {
     await env.SUBS.put(`em:${email}`, JSON.stringify([...ids, sub.id]));
   }
   log(env, 'subscribe', sub.id, label);
+  // Notis till ägaren om nya anmälningar (secret NOTIFY_TO, en verifierad Email Routing-adress).
+  if (!existing && env.NOTIFY_TO && email !== env.NOTIFY_TO) {
+    try {
+      const all = (await allSubs(env)).filter((x) => x.status !== 'unsubscribed').length;
+      const text = `${email} vill bevaka upphandlingar ${label}.\nSida: ${sub.page || '-'}, land: ${sub.country || '-'}\nBevakningar totalt: ${all}\n` +
+        (env.RESEND_API_KEY ? '' : '\nResend är inte inlagt än, så bekräftelsemejlet har inte gått fram.\n');
+      await sendMail(env, { to: env.NOTIFY_TO, subject: `Ny bevakning på vembudar.se: ${email}`, text,
+        html: `<pre style="font:14px/1.5 system-ui,sans-serif;white-space:pre-wrap">${esc(text)}</pre>`, viaRouting: true });
+    } catch (e) { log(env, 'notify_error', sub.id, e.message); }
+  }
   try {
     await sendConfirm(env, sub);
   } catch (e) {
