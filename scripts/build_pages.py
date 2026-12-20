@@ -411,7 +411,7 @@ def page(path, title, desc, h1, crumbs, body, modified, rss=None):
   </main>
   {FOOTER}
 {MENU_JS}
-<script src="/assets/watch.js" defer></script>
+<script src="/assets/watch.js?v=3" defer></script>
 </body>
 </html>
 """
