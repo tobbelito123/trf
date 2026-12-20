@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Upphandlingar i Vänersborg: 30 öppna just nu | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar i Vänersborg från TED: 30 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen." />
+  <meta name="description" content="Offentliga upphandlingar i Vänersborg från TED: 30 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/vanersborg.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Offentliga upphandlingar i Vänersborg">
-  <meta property="og:description" content="Offentliga upphandlingar i Vänersborg från TED: 30 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.">
+  <meta property="og:description" content="Offentliga upphandlingar i Vänersborg från TED: 30 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/vanersborg.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Vänersborg", "description": "Offentliga upphandlingar i Vänersborg från TED: 30 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.", "url": "https://www.vembudar.se/upphandlingar/vanersborg.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Offentliga upphandlingar i Vänersborg" href="/rss/ort/vanersborg.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Vänersborg", "description": "Offentliga upphandlingar i Vänersborg från TED: 30 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.", "url": "https://www.vembudar.se/upphandlingar/vanersborg.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Offentliga upphandlingar i Vänersborg", "item": "https://www.vembudar.se/upphandlingar/vanersborg.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,89 +49,123 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Offentliga upphandlingar i Vänersborg</p>
     <h1>Offentliga upphandlingar i Vänersborg</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>30</b><span>öppna för anbud</span></div><div class="stat"><b>113</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>47</b><span>tilldelningar</span></div></div>
-<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Vänersborg har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka företag som vunnit de senaste upphandlingarna, vilket ger en bra bild av vilka du konkurrerar med.</p>
-<h2>Öppna upphandlingar i Vänersborg</h2>
+<div class="stats"><div class="stat"><b>30</b><span>öppna för anbud</span></div><div class="stat"><b>113</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>197</b><span>tilldelningar senaste året</span></div><div class="stat"><b>78</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Vänersborg har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka avtal som går ut det närmaste året och vilka företag som vunnit, vilket ger en bra bild av vem du konkurrerar med.</p>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848093-2026/html" rel="nofollow noopener" target="_blank">VF - Nybyggnation Tågdepå Sandbäck</a></div><div class="m">Sista svarsdag 20 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 370 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/805139-2026/html" rel="nofollow noopener" target="_blank">Ortopediska höft- och knäledsimplantat</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 384 485 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/816081-2026/html" rel="nofollow noopener" target="_blank">Rekryteringstjänster</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811585-2026/html" rel="nofollow noopener" target="_blank">Lokalvårdstjänster</a></div><div class="m">Sista svarsdag 23 dec. 2026 · AB Vänersborgsbostäder · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881173-2026/html" rel="nofollow noopener" target="_blank">Lokalvårdstjänster</a></div><div class="m">Sista svarsdag 23 dec. 2026 · AB Vänersborgsbostäder · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867078-2026/html" rel="nofollow noopener" target="_blank">VF - Nybyggnation Tågdepå Sandbäck</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 370 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814911-2026/html" rel="nofollow noopener" target="_blank">EKG elektroder</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 27 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820105-2026/html" rel="nofollow noopener" target="_blank">VF- Konsultorganisation för teknisk samordning – Teknisk mediaförsörjning, Sahlgrenska sjukhuset</a></div><div class="m">Sista svarsdag 2 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/839134-2026/html" rel="nofollow noopener" target="_blank">Livsmedel bryggeri</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 7 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832781-2026/html" rel="nofollow noopener" target="_blank">UUS-avtal för MBS Akutsjukvården Alitis</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 15 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/802759-2026/html" rel="nofollow noopener" target="_blank">Portabel röntgen</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 25 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814555-2026/html" rel="nofollow noopener" target="_blank">Sprut och Volympumpar</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819320-2026/html" rel="nofollow noopener" target="_blank">Farligt Avfall</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/vanersborgs-kommun.html">VÄNERSBORGS KOMMUN</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/823523-2026/html" rel="nofollow noopener" target="_blank">Skanner för objektsglas patologi</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 53 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860478-2026/html" rel="nofollow noopener" target="_blank">VF - Serviceavtal för underhåll, provning och beredskap för ställverksanläggningar område Göteborg</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855251-2026/html" rel="nofollow noopener" target="_blank">Kallelsesignal- och meddelandesystem (service och produkter)</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 120 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808130-2026/html" rel="nofollow noopener" target="_blank">Endoskopi Stel förbrukning URO/Prokto/Rekto/TEM</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 57 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818568-2026/html" rel="nofollow noopener" target="_blank">VF-VVS-projektering Uddevalla sjukhus Operation</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 5 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819791-2026/html" rel="nofollow noopener" target="_blank">VF-EL-projektering Uddevalla sjukhus Operation</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 5 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834041-2026/html" rel="nofollow noopener" target="_blank">EMG-apparater</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846195-2026/html" rel="nofollow noopener" target="_blank">Sprut och Volympumpar</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835179-2026/html" rel="nofollow noopener" target="_blank">Skanner för objektsglas patologi</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 53 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867072-2026/html" rel="nofollow noopener" target="_blank">Västfastigheter -Upphandling arkitekt ombyggnad infektionsklinik Skaraborg sjukhus Skövde</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835252-2026/html" rel="nofollow noopener" target="_blank">Teknikleverantör för film- och liveproduktion</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844108-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulttjänster El, tele, transportsystem</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 240 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869598-2026/html" rel="nofollow noopener" target="_blank">Hållplatsprojekt</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883022-2026/html" rel="nofollow noopener" target="_blank">EMG-apparater</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883258-2026/html" rel="nofollow noopener" target="_blank">Kirurgiska instrument och haksystem del II</a></div><div class="m">Sista svarsdag 24 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/870547-2026/html" rel="nofollow noopener" target="_blank">Patientnära analyser - Manuella snabbtester</a></div><div class="m">Sista svarsdag 29 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/838489-2026/html" rel="nofollow noopener" target="_blank">Allmän diagnostisk utrustning del 1 inklusive pulsoximetri</a></div><div class="m">Sista svarsdag 3 feb. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vf-nybyggnation-tagdepa-sandback-848093-2026.html">VF - Nybyggnation Tågdepå Sandbäck</a></div><div class="m">Sista svarsdag 20 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 370 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ortopediska-hoft-och-knaledsimplantat-805139-2026.html">Ortopediska höft- och knäledsimplantat</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 384 485 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/rekryteringstjanster-816081-2026.html">Rekryteringstjänster</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lokalvardstjanster-811585-2026.html">Lokalvårdstjänster</a></div><div class="m">Sista svarsdag 23 dec. 2026 · AB Vänersborgsbostäder · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lokalvardstjanster-881173-2026.html">Lokalvårdstjänster</a></div><div class="m">Sista svarsdag 23 dec. 2026 · AB Vänersborgsbostäder · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vf-nybyggnation-tagdepa-sandback-867078-2026.html">VF - Nybyggnation Tågdepå Sandbäck</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 370 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ekg-elektroder-814911-2026.html">EKG elektroder</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 27 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vf-konsultorganisation-for-teknisk-samordning-teknisk-mediaf-820105-2026.html">VF- Konsultorganisation för teknisk samordning – Teknisk mediaförsörjning, Sahlgrenska sjukhuset</a></div><div class="m">Sista svarsdag 2 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-bryggeri-839134-2026.html">Livsmedel bryggeri</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/uus-avtal-for-mbs-akutsjukvarden-alitis-832781-2026.html">UUS-avtal för MBS Akutsjukvården Alitis</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/portabel-rontgen-802759-2026.html">Portabel röntgen</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sprut-och-volympumpar-814555-2026.html">Sprut och Volympumpar</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/farligt-avfall-819320-2026.html">Farligt Avfall</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/vanersborgs-kommun.html">VÄNERSBORGS KOMMUN</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skanner-for-objektsglas-patologi-823523-2026.html">Skanner för objektsglas patologi</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 53 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vf-serviceavtal-for-underhall-provning-och-beredskap-for-sta-860478-2026.html">VF - Serviceavtal för underhåll, provning och beredskap för ställverksanläggningar område Göteborg</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kallelsesignal-och-meddelandesystem-service-och-produkter-855251-2026.html">Kallelsesignal- och meddelandesystem (service och produkter)</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 120 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/endoskopi-stel-forbrukning-uro-prokto-rekto-tem-808130-2026.html">Endoskopi Stel förbrukning URO/Prokto/Rekto/TEM</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 57 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vf-vvs-projektering-uddevalla-sjukhus-operation-818568-2026.html">VF-VVS-projektering Uddevalla sjukhus Operation</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 5 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vf-el-projektering-uddevalla-sjukhus-operation-819791-2026.html">VF-EL-projektering Uddevalla sjukhus Operation</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 5 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/emg-apparater-834041-2026.html">EMG-apparater</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sprut-och-volympumpar-846195-2026.html">Sprut och Volympumpar</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skanner-for-objektsglas-patologi-835179-2026.html">Skanner för objektsglas patologi</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 53 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vastfastigheter-upphandling-arkitekt-ombyggnad-infektionskli-867072-2026.html">Västfastigheter -Upphandling arkitekt ombyggnad infektionsklinik Skaraborg sjukhus Skövde</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teknikleverantor-for-film-och-liveproduktion-835252-2026.html">Teknikleverantör för film- och liveproduktion</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulttjanster-el-tele-transportsystem-844108-2026.html">Tekniska konsulttjänster El, tele, transportsystem</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 240 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hallplatsprojekt-869598-2026.html">Hållplatsprojekt</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/emg-apparater-883022-2026.html">EMG-apparater</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kirurgiska-instrument-och-haksystem-del-ii-883258-2026.html">Kirurgiska instrument och haksystem del II</a></div><div class="m">Sista svarsdag 24 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 6 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/patientnara-analyser-manuella-snabbtester-870547-2026.html">Patientnära analyser - Manuella snabbtester</a></div><div class="m">Sista svarsdag 29 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/allman-diagnostisk-utrustning-del-1-inklusive-pulsoximetri-838489-2026.html">Allmän diagnostisk utrustning del 1 inklusive pulsoximetri</a></div><div class="m">Sista svarsdag 3 feb. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Uppskattat värde 40 000 000 kr</div></li>
 </ul>
-<h2>Vem vann upphandlingar i Vänersborg?</h2>
+<section class="watch" data-kind="ort" data-key="vänersborg" data-label="Vänersborg">
+  <h2>Bevaka upphandlingar i Vänersborg</h2>
+  <p>Få ett mejl när nya upphandlingar i Vänersborg publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/ort/vanersborg.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/258301-2024/html" rel="nofollow noopener" target="_blank">IT-stöd för klinisk kvalitetsuppföljning</a></div><div class="w">Har avtalet: Medrave Software AB</div><div class="m">Går ut 30 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 67 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/316458-2024/html" rel="nofollow noopener" target="_blank">Entreprenad El-Tele-Data installationer område Borås</a></div><div class="w">Har avtalet: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Elcenter JK i Göteborg Aktiebolag</div><div class="m">Går ut 30 dec. 2026 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 70 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/gc-ms-25726-2026.html">GC-MS</a></div><div class="w">Har avtalet: <a href="/leverantor/agilent-technologies-sweden-ab.html">Agilent Technologies Sweden AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/358518-2025/html" rel="nofollow noopener" target="_blank">Elrullstolar</a></div><div class="w">Har avtalet: Articum Medical AB, Minicrosser AB, Bano Life AB, <a href="/leverantor/permobil-aktiebolag.html">Permobil Aktiebolag</a>, <a href="/leverantor/invacare-ab.html">Invacare AB</a>, <a href="/leverantor/sunrise-medical-ab.html">Sunrise Medical AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/distribution-och-logistik-covid-19-vaccin-635711-2026.html">Distribution och logistik Covid-19 vaccin</a></div><div class="w">Har avtalet: Oriola Sweden AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/783431-2023/html" rel="nofollow noopener" target="_blank">Städning och underhåll av återvinningsstationer</a></div><div class="w">Har avtalet: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/vanersborgs-kommun.html">Vänersborgs kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/800821-2024/html" rel="nofollow noopener" target="_blank">Program och införandestöd omställning</a></div><div class="w">Har avtalet: Lumell Associates AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 51 430 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vf-ostra-sjukhuset-byggnad-4256-bk-plan-2-3-ombyggnad-33933-2026.html">VF-Östra sjukhuset, Byggnad,4256, BK Plan 2–3 Ombyggnad</a></div><div class="w">Har avtalet: <a href="/leverantor/dc-wast-ab.html">DC Wäst AB</a></div><div class="m">Går ut 14 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 50 734 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/173626-2025/html" rel="nofollow noopener" target="_blank">Automatisk Peritoneal Dialys (APD) maskin</a></div><div class="w">Har avtalet: Vantive AB, <a href="/leverantor/fresenius-medical-care-sverige-ab.html">Fresenius Medical Care Sverige AB</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/47750-2025/html" rel="nofollow noopener" target="_blank">Fastighetsbesiktning och vibrationsmätning 2024</a></div><div class="w">Har avtalet: <a href="/leverantor/mexl-ab.html">MEXL. AB</a>, <a href="/leverantor/forcit-consulting-ab.html">Forcit Consulting AB</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vanersborgs-kommun.html">Vänersborgs kommun</a> · Värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/504353-2024/html" rel="nofollow noopener" target="_blank">Fastighetsbesiktning och vibrationsmätning</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vanersborgs-kommun.html">Vänersborgs kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/659753-2025/html" rel="nofollow noopener" target="_blank">Plattform för DNA-baserade analyser för genomiska blodgruppsbestämningar.</a></div><div class="w">Har avtalet: <a href="/leverantor/svenska-labex-ab.html">Svenska Labex AB</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/661018-2025/html" rel="nofollow noopener" target="_blank">Digital-PCR utrustning</a></div><div class="w">Har avtalet: <a href="/leverantor/qiagen-ab.html">Qiagen AB</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/668273-2025/html" rel="nofollow noopener" target="_blank">Upphandling av plattform för RNA preparation</a></div><div class="w">Har avtalet: Promega AB</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/716924-2024/html" rel="nofollow noopener" target="_blank">Ortopedtekniska åtgärder på skor</a></div><div class="w">Har avtalet: Ortopedskoservice i Sibbhult AB</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/766043-2024/html" rel="nofollow noopener" target="_blank">Diatermi och ultraljudsdissektorer för kärlförslutning och förbrukning</a></div><div class="w">Har avtalet: <a href="/leverantor/linvatec-conmed-sweden-ab.html">Linvatec Conmed Sweden AB</a>, <a href="/leverantor/kungshusen-medicinska-ab.html">Kungshusen Medicinska AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, <a href="/leverantor/cortec-medical-aktiebolag.html">Cortec Medical Aktiebolag</a>, <a href="/leverantor/applied-medical-sverige-ab.html">Applied Medical Sverige AB</a>, <a href="/leverantor/blue-surgical-aps.html">Blue Surgical ApS</a>, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/instrumenta-diagnostiska-kirurgiska-ab.html">Instrumenta Diagnostiska &amp; Kirurgiska AB</a>, <a href="/leverantor/johnson-johnson-aktiebolag.html">Johnson &amp; Johnson Aktiebolag</a>, <a href="/leverantor/stryker-ab.html">Stryker AB</a>, Milmedtek AB, <a href="/leverantor/olympus-sverige-ab.html">Olympus Sverige AB</a>, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/erbe-sweden-ab.html">Erbe Sweden AB</a>, <a href="/leverantor/apgar-sverige-ab.html">Apgar Sverige AB</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 167 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/98192-2025/html" rel="nofollow noopener" target="_blank">VF - Ramavtal Kallelsesignalsystem för VGR gällande fabrikat Ascom</a></div><div class="w">Har avtalet: Ascom (Sweden) AB</div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/styrsystem-for-operationssalar-404562-2026.html">Styrsystem för operationssalar</a></div><div class="w">Har avtalet: Merivaara AB, <a href="/leverantor/karl-storz-endoskop-sverige-ab.html">Karl Storz Endoskop Sverige AB</a>, Meditek Medicinsk Utrustning Sverige AB</div><div class="m">Går ut 20 feb. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/45357-2024/html" rel="nofollow noopener" target="_blank">VF Leverans av glas till väderskydd hållplatsservice</a></div><div class="w">Har avtalet: Forserum Safety Glass AB</div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 23 163 600 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/128214-2025/html" rel="nofollow noopener" target="_blank">Köksutensilier VästUpp 2024</a></div><div class="w">Har avtalet: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/vanersborgs-kommun.html">Vänersborgs kommun</a> · Värde 12 000 000 kr</div></li>
+</ul>
+<p>Och 58 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866037-2026/html" rel="nofollow noopener" target="_blank">Telefonparkering- och felanmälansystem för VGR:s parkeringsverksamhet</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868266-2026/html" rel="nofollow noopener" target="_blank">Elmateriel och belysning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/864391-2026/html" rel="nofollow noopener" target="_blank">Spolvätska vid multiorgandonation</a></div><div class="w">Vann: Carnamedica AB</div><div class="m">Beslut 2 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 8 544 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826881-2026/html" rel="nofollow noopener" target="_blank">Reproduktionsmedicin (IVF)</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 27 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/858331-2026/html" rel="nofollow noopener" target="_blank">Exoskop</a></div><div class="w">Vann: <a href="/leverantor/olympus-sverige-ab.html">Olympus Sverige AB</a></div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/821839-2026/html" rel="nofollow noopener" target="_blank">Teknikleverantör för film- och liveproduktion</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 26 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/822022-2026/html" rel="nofollow noopener" target="_blank">VF - Serviceavtal för underhåll, provning och beredskap för ställverksanläggningar område Göteborg</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 26 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818435-2026/html" rel="nofollow noopener" target="_blank">VF - Teknisk samordnare, Sahlgrenska sjukhuset, Teknisk mediaförsörjning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 25 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866189-2026/html" rel="nofollow noopener" target="_blank">Spaltlampor, inklusive tillbehör</a></div><div class="w">Vann: InnZ Medical, Maxab AB, Cornea medical AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866482-2026/html" rel="nofollow noopener" target="_blank">Förbrukningsartiklar till Reproduktionsmedicin</a></div><div class="w">Vann: BIOMEDICAL SUPPLY, GYNEMED GmbH &amp; Co. KG, Erol Aktiebolag, <a href="/leverantor/vitrolife-sweden-aktiebolag.html">Vitrolife Sweden Aktiebolag</a>, Origio a/s, NordicCell ApS</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859519-2026/html" rel="nofollow noopener" target="_blank">Stora maskiner och tillbehör</a></div><div class="w">Vann: Rosenqvists Maskin AB, <a href="/leverantor/axima-ab.html">Axima AB</a>, MERA MASKIN Göteborg Aktiebolag, GJ Maskin AB, Gunnars Maskiner AB, Broddson AB, Maskin Väst i Mariestad AB, <a href="/leverantor/ramirent-ab.html">Ramirent AB</a>, KEWAB Rental AB, Söderberg &amp; Haak Kvänum AB, Komatsu Forest AB, DeLaval Sales AB, Rongers Agro o Industry Service AB, Ponsse AB, John Deere Forestry AB, <a href="/leverantor/swecon-anlaggningsmaskiner-ab.html">Swecon Anläggningsmaskiner AB</a>, Swedish Agro Machinery AB, Lantmännen Maskin AB, HESK Sweden AB</div><div class="m">Beslut 18 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/833269-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulttjänster Byggnadsfysik</a></div><div class="w">Vann: Sustera Green Building AB, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 16 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834703-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulttjänster Byggkalkylator</a></div><div class="w">Vann: Kalkylia AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, bk beräkningskonsulter AB, <a href="/leverantor/ca-consultadministration-ab.html">CA consultadministration AB</a></div><div class="m">Beslut 16 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832914-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Arborister</a></div><div class="w">Vann: Trädexperterna Biodiversitree AB, <a href="/leverantor/acre-ab.html">ACRE AB</a></div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 1 600 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/857122-2026/html" rel="nofollow noopener" target="_blank">Stomiprodukter med tillbehör</a></div><div class="w">Vann: AstMed AB, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, Coloplast Aktiebolag, ConvaTec (Sweden) AB, M Care AB</div><div class="m">Beslut 10 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 12 520 402 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/777212-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn Intuitive daVinci 5 för hjärtkirurgi</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/778003-2026/html" rel="nofollow noopener" target="_blank">Bårhustjänster och transport av avlidna VGR</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/778982-2026/html" rel="nofollow noopener" target="_blank">Medie- och internetbevakning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843526-2026/html" rel="nofollow noopener" target="_blank">VF-Arkitekt Uddevalla sjukhus Operation</a></div><div class="w">Vann: Arkitekterna Krook &amp; Tjäder i Kristianstad AB</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/767989-2026/html" rel="nofollow noopener" target="_blank">KSINK 2026/13 Lilla Grossisten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/vanersborgs-kommun.html">VÄNERSBORGS KOMMUN</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/764601-2026/html" rel="nofollow noopener" target="_blank">Teleradiologi Elektiv</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/761906-2026/html" rel="nofollow noopener" target="_blank">SaaS tjänst för Hälsoundersökningar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/810284-2026/html" rel="nofollow noopener" target="_blank">Elrullstol liten samt elrullstol låg</a></div><div class="w">Vann: Minicrosser AB, <a href="/leverantor/sunrise-medical-ab.html">Sunrise Medical AB</a></div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/800219-2026/html" rel="nofollow noopener" target="_blank">Patientnära analysutrustning - förbrukning till HbA1c och urinanalyser</a></div><div class="w">Vann: <a href="/leverantor/timik-ab.html">Timik AB</a>, Abbott Rapid Diagnostics AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/724115-2026/html" rel="nofollow noopener" target="_blank">KSINK 2026/4 System för skolskjuts och skolval</a></div><div class="w">Vann: EG Edlevo AB</div><div class="m">Publicerad 20 okt. 2026 · <a href="/myndighet/vanersborgs-kommun.html">VÄNERSBORGS KOMMUN</a> · Värde 35 848 670 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/799775-2026/html" rel="nofollow noopener" target="_blank">Neurokirurgiskt shuntsystem</a></div><div class="w">Vann: <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a></div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842311-2026/html" rel="nofollow noopener" target="_blank">VF - Entreprenad VS Installationer Kyla område Göteborg</a></div><div class="w">Vann: Ullevi Rör Aktiebolag</div><div class="m">Beslut 19 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 130 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/801971-2026/html" rel="nofollow noopener" target="_blank">Hostmaskiner, mekaniska in- &amp; exsufflatorer</a></div><div class="w">Vann: <a href="/leverantor/broderna-berner-ab.html">Bröderna Berner AB</a>, Aspira Medical AB, Breas Medical AB</div><div class="m">Beslut 16 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 9 500 001 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/809617-2026/html" rel="nofollow noopener" target="_blank">Cochleaimplantat med processorer, tillbehör och reservdelar</a></div><div class="w">Vann: <a href="/leverantor/med-el-nordic-ab.html">MED-EL Nordic AB</a>, Cochlear Deutschland GmbH &amp; Co. KG, Advanced Bionics Sweden AB</div><div class="m">Beslut 15 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834312-2026/html" rel="nofollow noopener" target="_blank">Förband och sårläkning inkl. gips med tillbehör och gipssåg</a></div><div class="w">Vann: Instrumenta Diagnostiska &amp; Kirurgiska AB, Catell AB, MEDFOUR AB, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/linvatec-conmed-sweden-ab.html">Linvatec Conmed Sweden AB</a>, <a href="/leverantor/codan-triplus-ab.html">Codan Triplus AB</a>, AbsorBest AB, Smith &amp; Nephew AB, <a href="/leverantor/molnlycke-health-care-ab.html">Mölnlycke Health Care AB</a>, ConvaTec (Sweden) AB, Essity Hygiene and Health Aktiebolag, SMP+Cardio AB, Harlequin Trade AB, PartnerMed AB, <a href="/leverantor/nordicare-ortopedi-rehab-ab.html">NordiCare Ortopedi &amp; Rehab AB</a>, Lohmann &amp; Rauscher AB, <a href="/leverantor/steripolar-ab.html">Steripolar AB</a>, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, AstMed AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/731807-2026/html" rel="nofollow noopener" target="_blank">VF- Trä- och byggvaror</a></div><div class="w">Vann: Optimera Svenska AB</div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/787341-2026/html" rel="nofollow noopener" target="_blank">Odlingsinkubator med timelapse-system</a></div><div class="w">Vann: <a href="/leverantor/vitrolife-sweden-aktiebolag.html">Vitrolife Sweden Aktiebolag</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/845346-2026/html" rel="nofollow noopener" target="_blank">Hyresvärdsupphandling Ambulansstation Trollhättan</a></div><div class="w">Vann: Intea Fastigheter AB (publ)</div><div class="m">Beslut 25 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 54 465 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/708197-2026/html" rel="nofollow noopener" target="_blank">Certifiering av ledningssystem</a></div><div class="w">Vann: Qvalify AB, AAA Certification AB, Intertek Certification AB</div><div class="m">Beslut 16 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/705635-2026/html" rel="nofollow noopener" target="_blank">Orala Implantat</a></div><div class="w">Vann: Dab Dental AB, Nobel Biocare AB, Neoss Norden AB, Dentsply Sirona Sweden AB, Dentalmind, Straumann AB, Unident AB</div><div class="m">Beslut 11 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/734209-2026/html" rel="nofollow noopener" target="_blank">Västfastigheter - Ombyggnad för kardiologilaboratorium</a></div><div class="w">Vann: Brixly</div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 100 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/687737-2026/html" rel="nofollow noopener" target="_blank">Utrustning för koagulationsanalyser</a></div><div class="w">Vann: <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a></div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/662169-2026/html" rel="nofollow noopener" target="_blank">Monitoreringstjänster och projektledare inom klinisk forskning</a></div><div class="w">Vann: Aurevia AB, PharmaRelations AB</div><div class="m">Beslut 3 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 7 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/765390-2026/html" rel="nofollow noopener" target="_blank">Patientnära analyser - Multisticka för drogdetektion i urin</a></div><div class="w">Vann: Aidian Oy</div><div class="m">Beslut 2 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/714264-2026/html" rel="nofollow noopener" target="_blank">VF - Östra sjukhuset byggnad 4240 Upphandling besiktningsman och besiktningsorganisation Förlossning och neonatal etapp 2</a></div><div class="w">Vann: <a href="/leverantor/ca-consultadministration-ab.html">CA consultadministration AB</a></div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 1 395 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/telefonparkering-och-felanmalansystem-for-vgr-s-parkeringsve-866037-2026.html">Telefonparkering- och felanmälansystem för VGR:s parkeringsverksamhet</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/elmateriel-och-belysning-868266-2026.html">Elmateriel och belysning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/spolvatska-vid-multiorgandonation-864391-2026.html">Spolvätska vid multiorgandonation</a></div><div class="w">Vann: Carnamedica AB</div><div class="m">Beslut 2 dec. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 8 544 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/reproduktionsmedicin-ivf-826881-2026.html">Reproduktionsmedicin (IVF)</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 27 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/exoskop-858331-2026.html">Exoskop</a></div><div class="w">Vann: <a href="/leverantor/olympus-sverige-ab.html">Olympus Sverige AB</a></div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/teknikleverantor-for-film-och-liveproduktion-821839-2026.html">Teknikleverantör för film- och liveproduktion</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 26 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/vf-serviceavtal-for-underhall-provning-och-beredskap-for-sta-822022-2026.html">VF - Serviceavtal för underhåll, provning och beredskap för ställverksanläggningar område Göteborg</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 26 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/vf-teknisk-samordnare-sahlgrenska-sjukhuset-teknisk-mediafor-818435-2026.html">VF - Teknisk samordnare, Sahlgrenska sjukhuset, Teknisk mediaförsörjning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 25 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/spaltlampor-inklusive-tillbehor-866189-2026.html">Spaltlampor, inklusive tillbehör</a></div><div class="w">Vann: InnZ Medical, Maxab AB, Cornea medical AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/forbrukningsartiklar-till-reproduktionsmedicin-866482-2026.html">Förbrukningsartiklar till Reproduktionsmedicin</a></div><div class="w">Vann: BIOMEDICAL SUPPLY, GYNEMED GmbH &amp; Co. KG, Erol Aktiebolag, <a href="/leverantor/vitrolife-sweden-aktiebolag.html">Vitrolife Sweden Aktiebolag</a>, Origio a/s, NordicCell ApS</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/stora-maskiner-och-tillbehor-859519-2026.html">Stora maskiner och tillbehör</a></div><div class="w">Vann: Rosenqvists Maskin AB, <a href="/leverantor/axima-ab.html">Axima AB</a>, <a href="/leverantor/mera-maskin-goteborg-aktiebolag.html">MERA MASKIN Göteborg Aktiebolag</a>, GJ Maskin AB, <a href="/leverantor/gunnars-maskiner-ab.html">Gunnars Maskiner AB</a>, Broddson AB, Maskin Väst i Mariestad AB, <a href="/leverantor/ramirent-ab.html">Ramirent AB</a>, <a href="/leverantor/kewab-rental-ab.html">KEWAB Rental AB</a>, Söderberg &amp; Haak Kvänum AB, Komatsu Forest AB, DeLaval Sales AB, Rongers Agro o Industry Service AB, Ponsse AB, John Deere Forestry AB, <a href="/leverantor/swecon-anlaggningsmaskiner-ab.html">Swecon Anläggningsmaskiner AB</a>, Swedish Agro Machinery AB, <a href="/leverantor/lantmannen-maskin-ab.html">Lantmännen Maskin AB</a>, HESK Sweden AB</div><div class="m">Beslut 18 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulttjanster-byggnadsfysik-833269-2026.html">Tekniska konsulttjänster Byggnadsfysik</a></div><div class="w">Vann: <a href="/leverantor/sustera-green-building-ab.html">Sustera Green Building AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 16 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulttjanster-byggkalkylator-834703-2026.html">Tekniska konsulttjänster Byggkalkylator</a></div><div class="w">Vann: Kalkylia AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, bk beräkningskonsulter AB, <a href="/leverantor/ca-consultadministration-ab.html">CA consultadministration AB</a></div><div class="m">Beslut 16 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-arborister-832914-2026.html">Ramavtal Arborister</a></div><div class="w">Vann: Trädexperterna Biodiversitree AB, <a href="/leverantor/acre-ab.html">ACRE AB</a></div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stomiprodukter-med-tillbehor-857122-2026.html">Stomiprodukter med tillbehör</a></div><div class="w">Vann: AstMed AB, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/coloplast-aktiebolag.html">Coloplast Aktiebolag</a>, <a href="/leverantor/convatec-sweden-ab.html">ConvaTec (Sweden) AB</a>, M Care AB</div><div class="m">Beslut 10 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 12 520 402 kr</div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-intuitive-davinci-5-for-hjartkirurgi-777212-2026.html">Frivillig förhandsinsyn Intuitive daVinci 5 för hjärtkirurgi</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/barhustjanster-och-transport-av-avlidna-vgr-778003-2026.html">Bårhustjänster och transport av avlidna VGR</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/medie-och-internetbevakning-778982-2026.html">Medie- och internetbevakning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/vf-arkitekt-uddevalla-sjukhus-operation-843526-2026.html">VF-Arkitekt Uddevalla sjukhus Operation</a></div><div class="w">Vann: Arkitekterna Krook &amp; Tjäder i Kristianstad AB</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ksink-2026-13-lilla-grossisten-767989-2026.html">KSINK 2026/13 Lilla Grossisten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/vanersborgs-kommun.html">VÄNERSBORGS KOMMUN</a></div></li>
+<li><div class="t"><a href="/upphandling/teleradiologi-elektiv-764601-2026.html">Teleradiologi Elektiv</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/saas-tjanst-for-halsoundersokningar-761906-2026.html">SaaS tjänst för Hälsoundersökningar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/elrullstol-liten-samt-elrullstol-lag-810284-2026.html">Elrullstol liten samt elrullstol låg</a></div><div class="w">Vann: Minicrosser AB, <a href="/leverantor/sunrise-medical-ab.html">Sunrise Medical AB</a></div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/patientnara-analysutrustning-forbrukning-till-hba1c-och-urin-800219-2026.html">Patientnära analysutrustning - förbrukning till HbA1c och urinanalyser</a></div><div class="w">Vann: <a href="/leverantor/timik-ab.html">Timik AB</a>, Abbott Rapid Diagnostics AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/ksink-2026-4-system-for-skolskjuts-och-skolval-724115-2026.html">KSINK 2026/4 System för skolskjuts och skolval</a></div><div class="w">Vann: EG Edlevo AB</div><div class="m">Publicerad 20 okt. 2026 · <a href="/myndighet/vanersborgs-kommun.html">VÄNERSBORGS KOMMUN</a> · Värde 35 848 670 kr</div></li>
+<li><div class="t"><a href="/upphandling/neurokirurgiskt-shuntsystem-799775-2026.html">Neurokirurgiskt shuntsystem</a></div><div class="w">Vann: <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a></div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/vf-entreprenad-vs-installationer-kyla-omrade-goteborg-842311-2026.html">VF - Entreprenad VS Installationer Kyla område Göteborg</a></div><div class="w">Vann: Ullevi Rör Aktiebolag</div><div class="m">Beslut 19 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 130 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hostmaskiner-mekaniska-in-exsufflatorer-801971-2026.html">Hostmaskiner, mekaniska in- &amp; exsufflatorer</a></div><div class="w">Vann: <a href="/leverantor/broderna-berner-ab.html">Bröderna Berner AB</a>, <a href="/leverantor/aspira-medical-ab.html">Aspira Medical AB</a>, Breas Medical AB</div><div class="m">Beslut 16 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 9 500 001 kr</div></li>
+<li><div class="t"><a href="/upphandling/cochleaimplantat-med-processorer-tillbehor-och-reservdelar-809617-2026.html">Cochleaimplantat med processorer, tillbehör och reservdelar</a></div><div class="w">Vann: <a href="/leverantor/med-el-nordic-ab.html">MED-EL Nordic AB</a>, Cochlear Deutschland GmbH &amp; Co. KG, Advanced Bionics Sweden AB</div><div class="m">Beslut 15 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/forband-och-sarlakning-inkl-gips-med-tillbehor-och-gipssag-834312-2026.html">Förband och sårläkning inkl. gips med tillbehör och gipssåg</a></div><div class="w">Vann: <a href="/leverantor/instrumenta-diagnostiska-kirurgiska-ab.html">Instrumenta Diagnostiska &amp; Kirurgiska AB</a>, <a href="/leverantor/catell-ab.html">Catell AB</a>, MEDFOUR AB, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/linvatec-conmed-sweden-ab.html">Linvatec Conmed Sweden AB</a>, <a href="/leverantor/codan-triplus-ab.html">Codan Triplus AB</a>, AbsorBest AB, <a href="/leverantor/smith-nephew-ab.html">Smith &amp; Nephew AB</a>, <a href="/leverantor/molnlycke-health-care-ab.html">Mölnlycke Health Care AB</a>, <a href="/leverantor/convatec-sweden-ab.html">ConvaTec (Sweden) AB</a>, <a href="/leverantor/essity-hygiene-and-health-aktiebolag.html">Essity Hygiene and Health Aktiebolag</a>, <a href="/leverantor/smp-cardio-ab.html">SMP+Cardio AB</a>, <a href="/leverantor/harlequin-trade-ab.html">Harlequin Trade AB</a>, PartnerMed AB, <a href="/leverantor/nordicare-ortopedi-rehab-ab.html">NordiCare Ortopedi &amp; Rehab AB</a>, Lohmann &amp; Rauscher AB, <a href="/leverantor/steripolar-ab.html">Steripolar AB</a>, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, AstMed AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/vf-tra-och-byggvaror-731807-2026.html">VF- Trä- och byggvaror</a></div><div class="w">Vann: <a href="/leverantor/optimera-svenska-ab.html">Optimera Svenska AB</a></div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/odlingsinkubator-med-timelapse-system-787341-2026.html">Odlingsinkubator med timelapse-system</a></div><div class="w">Vann: <a href="/leverantor/vitrolife-sweden-aktiebolag.html">Vitrolife Sweden Aktiebolag</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/hyresvardsupphandling-ambulansstation-trollhattan-845346-2026.html">Hyresvärdsupphandling Ambulansstation Trollhättan</a></div><div class="w">Vann: Intea Fastigheter AB (publ)</div><div class="m">Beslut 25 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 54 465 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teleradiologi-elektiv-605830-2026.html">Teleradiologi Elektiv</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/certifiering-av-ledningssystem-708197-2026.html">Certifiering av ledningssystem</a></div><div class="w">Vann: Qvalify AB, AAA Certification AB, Intertek Certification AB</div><div class="m">Beslut 16 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/orala-implantat-705635-2026.html">Orala Implantat</a></div><div class="w">Vann: <a href="/leverantor/dab-dental-ab.html">Dab Dental AB</a>, Nobel Biocare AB, Neoss Norden AB, Dentsply Sirona Sweden AB, Dentalmind, Straumann AB, <a href="/leverantor/unident-ab.html">Unident AB</a></div><div class="m">Beslut 11 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/teknikleverantor-for-film-och-liveproduktion-463251-2026.html">Teknikleverantör för film- och liveproduktion</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 10 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/vastfastigheter-ombyggnad-for-kardiologilaboratorium-734209-2026.html">Västfastigheter - Ombyggnad för kardiologilaboratorium</a></div><div class="w">Vann: Brixly</div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/telefonparkering-och-felanmalansystem-for-vgr-s-parkeringsve-612619-2026.html">Telefonparkering- och felanmälansystem för VGR:s parkeringsverksamhet</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
+<li><div class="t"><a href="/upphandling/sterila-engangsset-och-instrument-290750-2026.html">Sterila engångsset och instrument</a></div><div class="w">Vann: <a href="/leverantor/codan-triplus-ab.html">Codan Triplus AB</a></div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a></div></li>
 </ul>
-<h2>Flest annonser i Vänersborg</h2>
-<ul class="cols"><li><a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> (153 annonser)</li><li><a href="/myndighet/vanersborgs-kommun.html">VÄNERSBORGS KOMMUN</a> (3 annonser)</li><li>kunskapsförbundet väst (2 annonser)</li><li>ab vänersborgsbostäder (2 annonser)</li></ul>
+<p>Visar de 40 senaste av 197.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a> (7 kontrakt)</li><li><a href="/leverantor/molnlycke-health-care-ab.html">Mölnlycke Health Care AB</a> (7 kontrakt)</li><li><a href="/leverantor/mediplast-ab.html">Mediplast AB</a> (6 kontrakt)</li><li><a href="/leverantor/vingmed-ab.html">Vingmed AB</a> (6 kontrakt)</li><li><a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a> (5 kontrakt)</li><li><a href="/leverantor/codan-triplus-ab.html">Codan Triplus AB</a> (5 kontrakt)</li><li><a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a> (5 kontrakt)</li><li><a href="/leverantor/coloplast-aktiebolag.html">Coloplast Aktiebolag</a> (4 kontrakt)</li><li><a href="/leverantor/convatec-sweden-ab.html">ConvaTec (Sweden) AB</a> (4 kontrakt)</li><li><a href="/leverantor/etac-sverige-ab.html">Etac Sverige AB</a> (4 kontrakt)</li><li><a href="/leverantor/plandent-ab.html">Plandent AB</a> (4 kontrakt)</li><li><a href="/leverantor/roche-diagnostics-scandinavia-ab.html">Roche Diagnostics Scandinavia AB</a> (4 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> (303 annonser)</li><li><a href="/myndighet/vanersborgs-kommun.html">VÄNERSBORGS KOMMUN</a> (3 annonser)</li><li>Kunskapsförbundet Väst (2 annonser)</li><li>AB Vänersborgsbostäder (2 annonser)</li></ul>
 <h2>Vanligaste branscherna</h2>
-<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (36 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (11 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (10 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (9 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (8 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (7 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (6 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (4 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (4 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (3 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (116 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (28 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (26 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (22 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (19 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (18 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (14 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (8 annonser)</li><li><a href="/bransch/44-byggmaterial.html">Byggmaterial</a> (8 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (6 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -397,21 +192,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

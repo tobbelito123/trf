@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Upphandlingar bank och försäkring (CPV 66): 13 öppna | vembudar.se</title>
-  <meta name="description" content="Aktuella offentliga upphandlingar inom bank och försäkring (CPV 66) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen." />
+  <meta name="description" content="Aktuella offentliga upphandlingar inom bank och försäkring (CPV 66) i hela Sverige, avtal som snart går ut och vilka som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/bransch/66-bank-och-forsakring.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar inom bank och försäkring">
-  <meta property="og:description" content="Aktuella offentliga upphandlingar inom bank och försäkring (CPV 66) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.">
+  <meta property="og:description" content="Aktuella offentliga upphandlingar inom bank och försäkring (CPV 66) i hela Sverige, avtal som snart går ut och vilka som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/bransch/66-bank-och-forsakring.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom bank och försäkring", "description": "Aktuella offentliga upphandlingar inom bank och försäkring (CPV 66) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.", "url": "https://www.vembudar.se/bransch/66-bank-och-forsakring.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar inom bank och försäkring" href="/rss/bransch/66-bank-och-forsakring.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom bank och försäkring", "description": "Aktuella offentliga upphandlingar inom bank och försäkring (CPV 66) i hela Sverige, avtal som snart går ut och vilka som vunnit.", "url": "https://www.vembudar.se/bransch/66-bank-och-forsakring.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar inom bank och försäkring", "item": "https://www.vembudar.se/bransch/66-bank-och-forsakring.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,53 +49,106 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Upphandlingar inom bank och försäkring</p>
     <h1>Upphandlingar inom bank och försäkring</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>13</b><span>öppna för anbud</span></div><div class="stat"><b>67</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>21</b><span>tilldelningar</span></div></div>
+<div class="stats"><div class="stat"><b>13</b><span>öppna för anbud</span></div><div class="stat"><b>67</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>104</b><span>tilldelningar senaste året</span></div><div class="stat"><b>39</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där huvudsaklig CPV-kod börjar på 66, alltså bank och försäkring. En upphandling kan ha flera CPV-koder, så sök gärna även på fritext på <a href="/">startsidan</a> och läs mer om hur koderna fungerar i <a href="/cpv-koder.html">guiden om CPV-koder</a>.</p>
-<h2>Öppna upphandlingar: bank och försäkring</h2>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813210-2026/html" rel="nofollow noopener" target="_blank">Finansiell leasing för personbilar</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Uppskattat värde 253 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/851186-2026/html" rel="nofollow noopener" target="_blank">Finansiella rådgivare OPS</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882561-2026/html" rel="nofollow noopener" target="_blank">Finansiell leasing för personbilar</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Uppskattat värde 253 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866240-2026/html" rel="nofollow noopener" target="_blank">Personförsäkringar för PS Bolagen</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/836304-2026/html" rel="nofollow noopener" target="_blank">Finansiell leasing av fordon</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/skovde-kommun.html">SKÖVDE KOMMUN</a> · <a href="/upphandlingar/skovde.html">Skövde</a> · Uppskattat värde 15 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859672-2026/html" rel="nofollow noopener" target="_blank">Property insurance super computer</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/linkopings-universitet.html">Linköpings Universitet</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/858818-2026/html" rel="nofollow noopener" target="_blank">Banktjänster</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/falkopings-kommun.html">FALKÖPINGS KOMMUN</a> · <a href="/upphandlingar/falkoping.html">Falköping</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846399-2026/html" rel="nofollow noopener" target="_blank">Administrativa och betaltjänster gällande laddinfrastruktur</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Uppskattat värde 2 800 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872106-2026/html" rel="nofollow noopener" target="_blank">Saneringsförsäkring Mitthem AB</a></div><div class="m">Sista svarsdag 15 jan. 2027 · S.P. Försäkringshuset Provins AB · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 3 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854044-2026/html" rel="nofollow noopener" target="_blank">Löneförmedling</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856485-2026/html" rel="nofollow noopener" target="_blank">Utbetalningar till privatpersoner</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 2 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854942-2026/html" rel="nofollow noopener" target="_blank">Finansiell leasing av fordon</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/skovde-kommun.html">SKÖVDE KOMMUN</a> · <a href="/upphandlingar/skovde.html">Skövde</a> · Uppskattat värde 15 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/871938-2026/html" rel="nofollow noopener" target="_blank">Banktjänster</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/falkopings-kommun.html">FALKÖPINGS KOMMUN</a> · <a href="/upphandlingar/falkoping.html">Falköping</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/finansiell-leasing-for-personbilar-813210-2026.html">Finansiell leasing för personbilar</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Uppskattat värde 253 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/finansiella-radgivare-ops-851186-2026.html">Finansiella rådgivare OPS</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/finansiell-leasing-for-personbilar-882561-2026.html">Finansiell leasing för personbilar</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Uppskattat värde 253 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/personforsakringar-for-ps-bolagen-866240-2026.html">Personförsäkringar för PS Bolagen</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/finansiell-leasing-av-fordon-836304-2026.html">Finansiell leasing av fordon</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/skovde-kommun.html">SKÖVDE KOMMUN</a> · <a href="/upphandlingar/skovde.html">Skövde</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/property-insurance-super-computer-859672-2026.html">Property insurance super computer</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/linkopings-universitet.html">Linköpings Universitet</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/banktjanster-858818-2026.html">Banktjänster</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/falkopings-kommun.html">FALKÖPINGS KOMMUN</a> · <a href="/upphandlingar/falkoping.html">Falköping</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/administrativa-och-betaltjanster-gallande-laddinfrastruktur-846399-2026.html">Administrativa och betaltjänster gällande laddinfrastruktur</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Uppskattat värde 2 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/saneringsforsakring-mitthem-ab-872106-2026.html">Saneringsförsäkring Mitthem AB</a></div><div class="m">Sista svarsdag 15 jan. 2027 · S.P. Försäkringshuset Provins AB · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 3 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/loneformedling-854044-2026.html">Löneförmedling</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utbetalningar-till-privatpersoner-856485-2026.html">Utbetalningar till privatpersoner</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/finansiell-leasing-av-fordon-854942-2026.html">Finansiell leasing av fordon</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/skovde-kommun.html">SKÖVDE KOMMUN</a> · <a href="/upphandlingar/skovde.html">Skövde</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/banktjanster-871938-2026.html">Banktjänster</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/falkopings-kommun.html">FALKÖPINGS KOMMUN</a> · <a href="/upphandlingar/falkoping.html">Falköping</a> · Uppskattat värde 3 000 000 kr</div></li>
 </ul>
-<h2>Senaste tilldelningarna</h2>
+<section class="watch" data-kind="bransch" data-key="66" data-label="Bank och försäkring">
+  <h2>Bevaka upphandlingar inom bank och försäkring</h2>
+  <p>Få ett mejl när nya upphandlingar inom bank och försäkring publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/bransch/66-bank-och-forsakring.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/247200-2024/html" rel="nofollow noopener" target="_blank">TI 2024-1001 Banktjänster Katrineholms kommun</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 30 dec. 2026 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/10365-2024/html" rel="nofollow noopener" target="_blank">Facultative reinsurance of Crime combined with D&amp;O insurance for the City of Gothenburg on behalf of Försäkrings AB Göta Lejon</a></div><div class="w">Har avtalet: Hdi Global Specialty Se, Sverige Filial, DUAL Nordics, Moderna Försäkringar, Fil Till Tryg Forsikring A/S Danmark, Riskpoint AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/forsakrings-ab-gota-lejon.html">Försäkrings AB Göta Lejon</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/13754-2024/html" rel="nofollow noopener" target="_blank">Malmö Leasing AB - Motor</a></div><div class="w">Har avtalet: <a href="/leverantor/protector-forsikring-asa.html">Protector Forsikring ASA</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/malmo-leasing-ab.html">Malmö Leasing AB</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 27 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/16402-2024/html" rel="nofollow noopener" target="_blank">Kommunförsäkring, Sandvikens kommun</a></div><div class="w">Har avtalet: Länsförsäkringar Gävleborg</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/sandvikens-kommun.html">Sandvikens kommun</a> · <a href="/upphandlingar/sandviken.html">Sandviken</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/17247-2024/html" rel="nofollow noopener" target="_blank">Fastighets- och förvaltningsförsäkring, Högbo Bruks AB</a></div><div class="w">Har avtalet: Länsförsäkringar Gävleborg</div><div class="m">Går ut 31 dec. 2026 · Högbo Bruks AB · <a href="/upphandlingar/sandviken.html">Sandviken</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/17312-2024/html" rel="nofollow noopener" target="_blank">Fastighets- och förvaltningsförsäkring, Sandvikenhus AB</a></div><div class="w">Har avtalet: Länsförsäkringar Gävleborg</div><div class="m">Går ut 31 dec. 2026 · Sandvikenhus AB · <a href="/upphandlingar/sandviken.html">Sandviken</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/29188-2024/html" rel="nofollow noopener" target="_blank">Försäkring för företag och fastighet - Hyresbostäder i Norrköping AB 2024-01-01</a></div><div class="w">Har avtalet: Volante Underwriting Sweden AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/hyresbostader-i-norrkoping-aktiebolag.html">Hyresbostäder i Norrköping Aktiebolag</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 36 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/3725-2024/html" rel="nofollow noopener" target="_blank">Upphandling av försäkringsskydd</a></div><div class="w">Har avtalet: If Skadeförsäkring AB (publ)</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · Aktiebolaget Ystadbostäder · <a href="/upphandlingar/ystad.html">Ystad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/577553-2024/html" rel="nofollow noopener" target="_blank">TI 2024-1096 Banktjänster Katrineholms kommun</a></div><div class="w">Har avtalet: Sörmlands Sparbank AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/685101-2024/html" rel="nofollow noopener" target="_blank">Försäkringsupphandling kommunförsäkring</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/180040-2025/html" rel="nofollow noopener" target="_blank">Finansiell leasing - fordon</a></div><div class="w">Har avtalet: <a href="/leverantor/nordea-finans-sverige-ab.html">Nordea Finans Sverige AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 67 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/117706-2025/html" rel="nofollow noopener" target="_blank">Försäkringsförmedlare 2023</a></div><div class="w">Har avtalet: <a href="/leverantor/soderberg-partners-insurance-consulting-ab.html">Söderberg &amp; Partners Insurance Consulting AB</a></div><div class="m">Går ut 1 mars 2027 · kan förlängas · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/11144-2024/html" rel="nofollow noopener" target="_blank">Försäkringsupphandling Lidköping Energi AB</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 mars 2027 · <a href="/myndighet/lidkoping-energi-ab.html">Lidköping Energi AB</a> · <a href="/upphandlingar/lidkoping.html">Lidköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/197051-2024/html" rel="nofollow noopener" target="_blank">Fordonsförsäkring Luleå kommun</a></div><div class="w">Har avtalet: <a href="/leverantor/protector-forsikring-asa.html">Protector Forsikring ASA</a></div><div class="m">Går ut 31 mars 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/198664-2024/html" rel="nofollow noopener" target="_blank">Kommunförsäkring Luleå kommun</a></div><div class="w">Har avtalet: Länsförsäkringar Mäklarservice AB</div><div class="m">Går ut 31 mars 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/273799-2025/html" rel="nofollow noopener" target="_blank">Finansiell leasing - Fordon 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/nordea-finans-sverige-ab.html">Nordea Finans Sverige AB</a></div><div class="m">Går ut 31 mars 2027 · kan förlängas · <a href="/myndighet/trelleborgs-kommun.html">Trelleborgs kommun</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a> · Värde 1 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/316738-2025/html" rel="nofollow noopener" target="_blank">Egendoms- och ansvarsförsäkringsprogram</a></div><div class="w">Har avtalet: Trygg-Hansa Försäkring filial</div><div class="m">Går ut 31 mars 2027 · kan förlängas · Specialfastigheter Sverige Aktiebolag · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 4 700 602 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/212355-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster - kommunala bolag</a></div><div class="w">Har avtalet: <a href="/leverantor/kpmg-ab.html">KPMG AB</a></div><div class="m">Går ut 29 apr. 2027 · kan förlängas · <a href="/myndighet/kavlinge-kommun.html">Kävlinge kommun</a> · <a href="/upphandlingar/kavlinge.html">Kävlinge</a> · Värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/253693-2024/html" rel="nofollow noopener" target="_blank">Styrelseförsäkring</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 29 apr. 2027 · kan förlängas · STIFTELSEN HÖGSKOLAN I JÖNKÖPING · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/300563-2024/html" rel="nofollow noopener" target="_blank">Finansiella tjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/swedbank-ab.html">Swedbank AB</a></div><div class="m">Går ut 29 apr. 2027 · kan förlängas · <a href="/myndighet/vaxjo-kommun.html">Växjö kommun</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Värde 3 500 000 kr</div></li>
+</ul>
+<p>Och 19 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873276-2026/html" rel="nofollow noopener" target="_blank">Leksands kommunkoncern- Fordonsförsäkring</a></div><div class="w">Vann: Dalarnas Försäkringsbolag</div><div class="m">Beslut 15 dec. 2026 · Försäkringsmäklarna Skeppsbron AB · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 3 687 360 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/850648-2026/html" rel="nofollow noopener" target="_blank">Risk-, Säkerhet- och Skadeförebyggande arbete</a></div><div class="w">Vann: Willis Towers Watson Sweden AB, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a></div><div class="m">Publicerad 8 dec. 2026 · <a href="/myndighet/hbv.html">HBV</a> · <a href="/upphandlingar/johanneshov.html">Johanneshov</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808710-2026/html" rel="nofollow noopener" target="_blank">Finansiering av fordonsflotta via finansiell leasing</a></div><div class="w">Vann: Nordea Finans Sverige AB</div><div class="m">Publicerad 20 nov. 2026 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 2 750 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/801604-2026/html" rel="nofollow noopener" target="_blank">Försäkringar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 nov. 2026 · <a href="/myndighet/copenhagen-malmo-port-ab.html">Copenhagen Malmö Port AB</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860420-2026/html" rel="nofollow noopener" target="_blank">Sjukvårdsförsäkring</a></div><div class="w">Vann: Länsförsäkringar AB</div><div class="m">Beslut 16 nov. 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/750590-2026/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan Förmedling och rådgivning av vårdförsäkring</a></div><div class="w">Vann: Söderberg &amp; Partners Insurance Consulting AB</div><div class="m">Publicerad 29 okt. 2026 · <a href="/myndighet/tredje-ap-fonden.html">TREDJE AP-FONDEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 571 680 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/747189-2026/html" rel="nofollow noopener" target="_blank">Finansiell leasing av fordon för Södertälje kommun och dess dotterbolag</a></div><div class="w">Vann: DNB Finans AS, filial Sverige</div><div class="m">Publicerad 28 okt. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 150 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/732440-2026/html" rel="nofollow noopener" target="_blank">Hemförsäkring Allmännyttan</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 22 okt. 2026 · <a href="/myndighet/hbv.html">HBV</a> · <a href="/upphandlingar/johanneshov.html">Johanneshov</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/752449-2026/html" rel="nofollow noopener" target="_blank">Rådgivning och förmedling av Vårdförsäkring</a></div><div class="w">Vann: Säkra AB</div><div class="m">Beslut 16 okt. 2026 · <a href="/myndighet/hyresbostader-i-norrkoping-aktiebolag.html">Hyresbostäder i Norrköping Aktiebolag</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 5 142 500 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/802003-2026/html" rel="nofollow noopener" target="_blank">Korttidshyra av fordon</a></div><div class="w">Vann: Nordic MasterCar AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/682721-2026/html" rel="nofollow noopener" target="_blank">E-faktura till internetbank</a></div><div class="w">Vann: Swedbank AB</div><div class="m">Publicerad 5 okt. 2026 · Centrala studiestödsnämnden · <a href="/upphandlingar/sundsvall.html">Sundsvall</a> · Värde 190 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/725230-2026/html" rel="nofollow noopener" target="_blank">Motorfordonsförsäkring</a></div><div class="w">Vann: Protector Forsikring ASA</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/758667-2026/html" rel="nofollow noopener" target="_blank">Projektförsäkring till totalentreprenaden Kriminalvårdsanläggning i Kalmar</a></div><div class="w">Vann: Gjensidige Sverige</div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 4 362 775 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/739157-2026/html" rel="nofollow noopener" target="_blank">Beställarkontrollerad entreprenadförsäkring Projekt E22 Förbifart Söderköping</a></div><div class="w">Vann: Trygg-Hansa Försäkring filial</div><div class="m">Beslut 14 sep. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/713571-2026/html" rel="nofollow noopener" target="_blank">Försäkringsförmedlartjänst</a></div><div class="w">Vann: Söderberg &amp;amp; Partners Insurance Consulting AB</div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/681655-2026/html" rel="nofollow noopener" target="_blank">Ansvarsförsäkring</a></div><div class="w">Vann: Trygg-Hansa Försäkring filial</div><div class="m">Beslut 3 sep. 2026 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 6 150 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/684387-2026/html" rel="nofollow noopener" target="_blank">Egendom- och avbrottsförsäkring</a></div><div class="w">Vann: Dalarnas Försäkringsbolag</div><div class="m">Beslut 3 sep. 2026 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 25 944 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/754089-2026/html" rel="nofollow noopener" target="_blank">Betalväxeltjänster- Stockholms stad, 2026</a></div><div class="w">Vann: Swedbank Pay AB</div><div class="m">Beslut 25 aug. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840566-2026/html" rel="nofollow noopener" target="_blank">Procurement of CDR Brokering Services</a></div><div class="w">Vann: ReCarber AB</div><div class="m">Beslut 20 aug. 2026 · <a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 800 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/793796-2026/html" rel="nofollow noopener" target="_blank">Programme insurance for MAXIMA</a></div><div class="w">Vann: Swiss Re International, Filial af Swiss Re International SE, Luxembourg, SCOR EUROPE SE, Trygg-Hansa försäkring filial</div><div class="m">Beslut 25 juni 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 100 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/662316-2026/html" rel="nofollow noopener" target="_blank">Banktjänster</a></div><div class="w">Vann: Nordea Bank Abp, filial i Sverige</div><div class="m">Beslut 12 maj 2026 · <a href="/myndighet/region-halland.html">REGION HALLAND</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a></div></li>
+<li><div class="t"><a href="/upphandling/leksands-kommunkoncern-fordonsforsakring-873276-2026.html">Leksands kommunkoncern- Fordonsförsäkring</a></div><div class="w">Vann: Dalarnas Försäkringsbolag</div><div class="m">Beslut 15 dec. 2026 · <a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 3 687 360 kr</div></li>
+<li><div class="t"><a href="/upphandling/risk-sakerhet-och-skadeforebyggande-arbete-850648-2026.html">Risk-, Säkerhet- och Skadeförebyggande arbete</a></div><div class="w">Vann: Willis Towers Watson Sweden AB, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a></div><div class="m">Publicerad 8 dec. 2026 · <a href="/myndighet/hbv.html">HBV</a> · <a href="/upphandlingar/johanneshov.html">Johanneshov</a></div></li>
+<li><div class="t"><a href="/upphandling/finansiering-av-fordonsflotta-via-finansiell-leasing-808710-2026.html">Finansiering av fordonsflotta via finansiell leasing</a></div><div class="w">Vann: <a href="/leverantor/nordea-finans-sverige-ab.html">Nordea Finans Sverige AB</a></div><div class="m">Publicerad 20 nov. 2026 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 2 750 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/forsakringar-801604-2026.html">Försäkringar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 nov. 2026 · <a href="/myndighet/copenhagen-malmo-port-ab.html">Copenhagen Malmö Port AB</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/sjukvardsforsakring-860420-2026.html">Sjukvårdsförsäkring</a></div><div class="w">Vann: Länsförsäkringar AB</div><div class="m">Beslut 16 nov. 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="/upphandling/anbudsinbjudan-formedling-och-radgivning-av-vardforsakring-750590-2026.html">Anbudsinbjudan Förmedling och rådgivning av vårdförsäkring</a></div><div class="w">Vann: <a href="/leverantor/soderberg-partners-insurance-consulting-ab.html">Söderberg &amp; Partners Insurance Consulting AB</a></div><div class="m">Publicerad 29 okt. 2026 · <a href="/myndighet/tredje-ap-fonden.html">TREDJE AP-FONDEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 571 680 kr</div></li>
+<li><div class="t"><a href="/upphandling/finansiell-leasing-av-fordon-for-sodertalje-kommun-och-dess-747189-2026.html">Finansiell leasing av fordon för Södertälje kommun och dess dotterbolag</a></div><div class="w">Vann: DNB Finans AS, filial Sverige</div><div class="m">Publicerad 28 okt. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hemforsakring-allmannyttan-732440-2026.html">Hemförsäkring Allmännyttan</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 22 okt. 2026 · <a href="/myndighet/hbv.html">HBV</a> · <a href="/upphandlingar/johanneshov.html">Johanneshov</a></div></li>
+<li><div class="t"><a href="/upphandling/radgivning-och-formedling-av-vardforsakring-752449-2026.html">Rådgivning och förmedling av Vårdförsäkring</a></div><div class="w">Vann: Säkra AB</div><div class="m">Beslut 16 okt. 2026 · <a href="/myndighet/hyresbostader-i-norrkoping-aktiebolag.html">Hyresbostäder i Norrköping Aktiebolag</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 5 142 500 kr</div></li>
+<li><div class="t"><a href="/upphandling/korttidshyra-av-fordon-802003-2026.html">Korttidshyra av fordon</a></div><div class="w">Vann: <a href="/leverantor/nordic-mastercar-ab.html">Nordic MasterCar AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/e-faktura-till-internetbank-682721-2026.html">E-faktura till internetbank</a></div><div class="w">Vann: <a href="/leverantor/swedbank-ab.html">Swedbank AB</a></div><div class="m">Publicerad 5 okt. 2026 · <a href="/myndighet/centrala-studiestodsnamnden.html">Centrala studiestödsnämnden</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a> · Värde 190 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/motorfordonsforsakring-725230-2026.html">Motorfordonsförsäkring</a></div><div class="w">Vann: <a href="/leverantor/protector-forsikring-asa.html">Protector Forsikring ASA</a></div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="/upphandling/projektforsakring-till-totalentreprenaden-kriminalvardsanlag-758667-2026.html">Projektförsäkring till totalentreprenaden Kriminalvårdsanläggning i Kalmar</a></div><div class="w">Vann: Gjensidige Sverige</div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 4 362 775 kr</div></li>
+<li><div class="t"><a href="/upphandling/bestallarkontrollerad-entreprenadforsakring-projekt-e22-forb-739157-2026.html">Beställarkontrollerad entreprenadförsäkring Projekt E22 Förbifart Söderköping</a></div><div class="w">Vann: Trygg-Hansa Försäkring filial</div><div class="m">Beslut 14 sep. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ti-2026-0095-finansiell-leasning-av-fordon-for-flens-kommun-271903-2026.html">TI 2026-0095 Finansiell leasning av fordon för Flens kommun</a></div><div class="w">Vann: <a href="/leverantor/nordea-finans-sverige-ab.html">Nordea Finans Sverige AB</a></div><div class="m">Publicerad 9 sep. 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/forsakringsformedlartjanst-713571-2026.html">Försäkringsförmedlartjänst</a></div><div class="w">Vann: Söderberg &amp;amp; Partners Insurance Consulting AB</div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/ansvarsforsakring-681655-2026.html">Ansvarsförsäkring</a></div><div class="w">Vann: Trygg-Hansa Försäkring filial</div><div class="m">Beslut 3 sep. 2026 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 6 150 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/egendom-och-avbrottsforsakring-684387-2026.html">Egendom- och avbrottsförsäkring</a></div><div class="w">Vann: Dalarnas Försäkringsbolag</div><div class="m">Beslut 3 sep. 2026 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 25 944 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/betalvaxeltjanster-stockholms-stad-2026-754089-2026.html">Betalväxeltjänster- Stockholms stad, 2026</a></div><div class="w">Vann: <a href="/leverantor/swedbank-pay-ab.html">Swedbank Pay AB</a></div><div class="m">Beslut 25 aug. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/inkassotjanster-utomlands-samt-stod-i-rattsliga-atgarder-uto-384539-2026.html">Inkassotjänster utomlands samt stöd i rättsliga åtgärder utomlands</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 20 aug. 2026 · <a href="/myndighet/centrala-studiestodsnamnden.html">Centrala studiestödsnämnden</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a></div></li>
+<li><div class="t"><a href="/upphandling/procurement-of-cdr-brokering-services-840566-2026.html">Procurement of CDR Brokering Services</a></div><div class="w">Vann: ReCarber AB</div><div class="m">Beslut 20 aug. 2026 · <a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 800 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/foretagsforsakring-312721-2026.html">Företagsförsäkring</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 19 aug. 2026 · <a href="/myndighet/halmstads-energi-och-miljo-ab.html">Halmstads Energi och Miljö AB</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a></div></li>
+<li><div class="t"><a href="/upphandling/kop-av-digital-betalning-foretag-och-offentlig-marknad-b2b-o-564879-2026.html">Köp av digital betalning företag och offentlig marknad (B2B och B2P)</a></div><div class="w">Vann: Svea Bank AB</div><div class="m">Publicerad 14 aug. 2026 · <a href="/myndighet/aktiebolaget-ostgotatrafiken.html">Aktiebolaget Östgötatrafiken</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 4 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/formedling-av-tjanstepensioner-for-exekutiva-chefer-316867-2026.html">Förmedling av tjänstepensioner för exekutiva chefer</a></div><div class="w">Vann: Max Matthiessen AB</div><div class="m">Beslut 13 aug. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/sandvikens-kommun-kommunolycksfallsforsakring-314227-2026.html">Sandvikens Kommun - Kommunolycksfallsförsäkring</a></div><div class="w">Vann: Zurich Insurance Europe (Germany), Sweden Branch</div><div class="m">Beslut 12 aug. 2026 · <a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 2 544 120 kr</div></li>
+<li><div class="t"><a href="/upphandling/forsakringsformedlare-298391-2026.html">Försäkringsförmedlare</a></div><div class="w">Vann: <a href="/leverantor/soderberg-partners-insurance-consulting-ab.html">Söderberg &amp; Partners Insurance Consulting AB</a></div><div class="m">Publicerad 4 aug. 2026 · <a href="/myndighet/eksjo-kommun.html">Eksjö kommun</a> · <a href="/upphandlingar/eksjo.html">Eksjö</a> · Värde 84 132 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sjukvardsforsakring-364721-2026.html">Sjukvårdsförsäkring</a></div><div class="w">Vann: Fondförsäkringsaktiebolaget SEB Trygg Liv</div><div class="m">Beslut 3 juli 2026 · <a href="/myndighet/almi-ab.html">Almi AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 24 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/operationell-leasing-333029-2026.html">Operationell leasing</a></div><div class="w">Vann: Ziklo Bank AB</div><div class="m">Beslut 2 juli 2026 · <a href="/myndighet/almi-ab.html">Almi AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/programme-insurance-for-maxima-793796-2026.html">Programme insurance for MAXIMA</a></div><div class="w">Vann: Swiss Re International, Filial af Swiss Re International SE, Luxembourg, SCOR EUROPE SE, Trygg-Hansa försäkring filial</div><div class="m">Beslut 25 juni 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/forsakringsupphandling-goingehem-ab-fastighets-och-foretagsf-431584-2026.html">Försäkringsupphandling Göingehem AB Fastighets- och företagsförsäkring</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 24 juni 2026 · Göingehem AB · Sibbhult</div></li>
+<li><div class="t"><a href="/upphandling/finansiell-fordonsleasing-2026-346154-2026.html">Finansiell fordonsleasing 2026</a></div><div class="w">Vann: <a href="/leverantor/nordea-finans-sverige-ab.html">Nordea Finans Sverige AB</a></div><div class="m">Beslut 23 juni 2026 · <a href="/myndighet/skelleftea-kommun.html">Skellefteå kommun</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Värde 126 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/matkort-for-gymnasieskolor-579953-2026.html">Matkort för gymnasieskolor</a></div><div class="w">Vann: Edenred Sweden AB</div><div class="m">Beslut 12 juni 2026 · <a href="/myndighet/varmdo-kommun.html">Värmdö kommun</a> · <a href="/upphandlingar/gustavsberg.html">Gustavsberg</a></div></li>
+<li><div class="t"><a href="/upphandling/finans-och-forsakringstjanster-group-accident-and-death-insu-132808-2026.html">Finans- och försäkringstjänster – Group accident and death insurance for external and non-statutory staff of the institutions, bodies and agencies of the European Union</a></div><div class="w">Vann: CIGNA INTERNATIONAL HEALTH SERVICES, CLICE</div><div class="m">Beslut 10 juni 2026 · <a href="/myndighet/european-commission-pmo-office-for-the-administration-and-payment-of-i.html">European Commission, PMO - Office for the Administration and Payment of Individual Entitlements</a> · <a href="/upphandlingar/brussels.html">Brussels</a></div></li>
+<li><div class="t"><a href="/upphandling/tjansteavtal-gallande-pensionsadministration-267512-2026.html">Tjänsteavtal gällande Pensionsadministration</a></div><div class="w">Vann: <a href="/leverantor/kpa-pensionsservice-aktiebolag.html">KPA Pensionsservice Aktiebolag</a></div><div class="m">Beslut 8 juni 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/betallosning-264448-2026.html">Betallösning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 juni 2026 · <a href="/myndighet/kungliga-operan-aktiebolag.html">Kungliga Operan Aktiebolag</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/bilpoolstjanst-2026-370332-2026.html">Bilpoolstjänst 2026</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 29 maj 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/bilpoolstjanst-280133-2026.html">Bilpoolstjänst</a></div><div class="w">Vann: <a href="/leverantor/ok-q8-ab.html">OK-Q8 AB</a></div><div class="m">Beslut 28 maj 2026 · <a href="/myndighet/arbetsformedlingen-varor-tjanster.html">Arbetsförmedlingen Varor &amp; tjänster</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/borlange-kommun-kommunolycksfallsforsakring-135357-2026.html">Borlänge kommun, kommunolycksfallsförsäkring</a></div><div class="w">Vann: Svedea AB</div><div class="m">Beslut 25 maj 2026 · <a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 1 936 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/gagnefsbostader-ab-fastighets-och-foretagsforsakring-88778-2026.html">Gagnefsbostäder AB - Fastighets- och företagsförsäkring</a></div><div class="w">Vann: Dalarnas Försäkringsbolag</div><div class="m">Beslut 12 maj 2026 · <a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 3 548 682 kr</div></li>
+<li><div class="t"><a href="/upphandling/banktjanster-662316-2026.html">Banktjänster</a></div><div class="w">Vann: Nordea Bank Abp, filial i Sverige</div><div class="m">Beslut 12 maj 2026 · <a href="/myndighet/region-halland.html">REGION HALLAND</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a></div></li>
 </ul>
-<h2>Leverantörer som vunnit flest</h2>
-<ul class="cols"><li>Trygg-Hansa Försäkring filial (3)</li><li>Dalarnas Försäkringsbolag (2)</li><li>Willis Towers Watson Sweden AB (1)</li><li><a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a> (1)</li><li>Nordea Finans Sverige AB (1)</li><li>Länsförsäkringar AB (1)</li><li>Söderberg &amp; Partners Insurance Consulting AB (1)</li><li>DNB Finans AS, filial Sverige (1)</li><li>Säkra AB (1)</li><li>Nordic MasterCar AB (1)</li><li>Swedbank AB (1)</li><li>Protector Forsikring ASA (1)</li></ul>
+<p>Visar de 40 senaste av 104.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/protector-forsikring-asa.html">Protector Forsikring ASA</a> (6 kontrakt)</li><li>Nordea Bank Abp, filial i Sverige (6 kontrakt)</li><li><a href="/leverantor/swedbank-ab.html">Swedbank AB</a> (5 kontrakt)</li><li>Trygg-Hansa Försäkring filial (5 kontrakt)</li><li><a href="/leverantor/nordea-finans-sverige-ab.html">Nordea Finans Sverige AB</a> (4 kontrakt)</li><li><a href="/leverantor/kpa-pensionsservice-aktiebolag.html">KPA Pensionsservice Aktiebolag</a> (4 kontrakt)</li><li><a href="/leverantor/lansforsakringar-maklarservice-aktiebolag.html">Länsförsäkringar Mäklarservice Aktiebolag</a> (4 kontrakt)</li><li>Swiss Re Denmark International SE, filial af Swiss Re International (4 kontrakt)</li><li>Dalarnas Försäkringsbolag (3 kontrakt)</li><li><a href="/leverantor/soderberg-partners-insurance-consulting-ab.html">Söderberg &amp; Partners Insurance Consulting AB</a> (3 kontrakt)</li><li><a href="/leverantor/swedbank-pay-ab.html">Swedbank Pay AB</a> (3 kontrakt)</li><li>Zurich Insurance Europe (Germany), Sweden Branch (2 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/forsakrings-ab-gota-lejon.html">Försäkrings AB Göta Lejon</a> (8 annonser)</li><li><a href="/myndighet/willis-towers-watson-sweden-ab.html">Willis Towers Watson Sweden AB</a> (7 annonser)</li><li><a href="/myndighet/s-t-erik-forsakrings-ab.html">S:t Erik Försäkrings AB</a> (5 annonser)</li><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (5 annonser)</li><li><a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> (5 annonser)</li><li><a href="/myndighet/region-halland.html">Region Halland</a> (4 annonser)</li><li><a href="/myndighet/almi-ab.html">Almi AB</a> (4 annonser)</li><li><a href="/myndighet/european-commission-pmo-office-for-the-administration-and-payment-of-i.html">European Commission, PMO - Office for the Administration and Payment of Individual Entitlements</a> (4 annonser)</li><li><a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> (4 annonser)</li><li><a href="/myndighet/swedavia-ab.html">Swedavia AB</a> (3 annonser)</li></ul>
 <h2>Orter med flest annonser</h2>
-<ul class="cols"><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (14 annonser)</li><li><a href="/upphandlingar/halmstad.html">Halmstad</a> (4 annonser)</li><li><a href="/upphandlingar/skovde.html">Skövde</a> (3 annonser)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (3 annonser)</li><li><a href="/upphandlingar/orebro.html">Örebro</a> (3 annonser)</li><li><a href="/upphandlingar/vasteras.html">Västerås</a> (3 annonser)</li><li>luxembourg (3 annonser)</li><li>boxholm (2 annonser)</li><li><a href="/upphandlingar/gavle.html">Gävle</a> (2 annonser)</li><li><a href="/upphandlingar/malmo.html">Malmö</a> (2 annonser)</li><li><a href="/upphandlingar/harnosand.html">Härnösand</a> (2 annonser)</li><li><a href="/upphandlingar/lund.html">Lund</a> (2 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (14 annonser)</li><li><a href="/upphandlingar/halmstad.html">Halmstad</a> (4 annonser)</li><li><a href="/upphandlingar/skovde.html">Skövde</a> (3 annonser)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (3 annonser)</li><li><a href="/upphandlingar/orebro.html">Örebro</a> (3 annonser)</li><li><a href="/upphandlingar/vasteras.html">Västerås</a> (3 annonser)</li><li><a href="/upphandlingar/luxembourg.html">Luxembourg</a> (3 annonser)</li><li>Boxholm (2 annonser)</li><li><a href="/upphandlingar/gavle.html">Gävle</a> (2 annonser)</li><li><a href="/upphandlingar/malmo.html">Malmö</a> (2 annonser)</li><li><a href="/upphandlingar/harnosand.html">Härnösand</a> (2 annonser)</li><li><a href="/upphandlingar/lund.html">Lund</a> (2 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -361,21 +175,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

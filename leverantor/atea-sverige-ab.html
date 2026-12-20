@@ -4,259 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Atea Sverige AB: vunna offentliga upphandlingar | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar som Atea Sverige AB har vunnit enligt TED, med köpare, beslutsdatum och värde." />
+  <meta name="description" content="Offentliga upphandlingar som Atea Sverige AB har vunnit enligt TED, med köpare, värde och när avtalen går ut." />
   <link rel="canonical" href="https://www.vembudar.se/leverantor/atea-sverige-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar som Atea Sverige AB har vunnit">
-  <meta property="og:description" content="Offentliga upphandlingar som Atea Sverige AB har vunnit enligt TED, med köpare, beslutsdatum och värde.">
+  <meta property="og:description" content="Offentliga upphandlingar som Atea Sverige AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.">
   <meta property="og:url" content="https://www.vembudar.se/leverantor/atea-sverige-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Atea Sverige AB har vunnit", "description": "Offentliga upphandlingar som Atea Sverige AB har vunnit enligt TED, med köpare, beslutsdatum och värde.", "url": "https://www.vembudar.se/leverantor/atea-sverige-ab.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Atea Sverige AB har vunnit", "description": "Offentliga upphandlingar som Atea Sverige AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.", "url": "https://www.vembudar.se/leverantor/atea-sverige-ab.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann?", "item": "https://www.vembudar.se/vem-vann/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar som Atea Sverige AB har vunnit", "item": "https://www.vembudar.se/leverantor/atea-sverige-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +34,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,32 +48,118 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/vem-vann/">Vem vann?</a> › Upphandlingar som Atea Sverige AB har vunnit</p>
     <h1>Upphandlingar som Atea Sverige AB har vunnit</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>18</b><span>vunna upphandlingar senaste 90 dagarna</span></div></div>
+<div class="stats"><div class="stat"><b>61</b><span>vunna upphandlingar senaste året</span></div><div class="stat"><b>189</b><span>totalt sedan hösten 2023</span></div><div class="stat"><b>20</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där Atea Sverige AB står som vinnare i tilldelningsmeddelanden publicerade i TED. Värdet gäller hela upphandlingen. Har flera leverantörer fått kontrakt, till exempel i ett ramavtal, delas värdet mellan dem.</p>
+<h2>Avtal som går ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/770477-2024/html" rel="nofollow noopener" target="_blank">IT-partner</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/sveriges-lantbruksuniversitet.html">Sveriges Lantbruksuniversitet</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 300 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/753581-2024/html" rel="nofollow noopener" target="_blank">Klienter, elevdatorer, bildskärmar, mobiltelefoner och IT-tillbehör</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 15 jan. 2027 · kan förlängas · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
+<li><div class="t"><a href="/upphandling/mobiltelefoner-smartphones-och-tillbehor-163148-2026.html">Mobiltelefoner, smartphones och tillbehör</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 28 jan. 2027 · <a href="/myndighet/hassleholms-kommun.html">Hässleholms kommun</a> · <a href="/upphandlingar/hassleholm.html">Hässleholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/139240-2025/html" rel="nofollow noopener" target="_blank">Licensförsörjning 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 6 feb. 2027 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-it-konsulter-53587-2026.html">Ramavtal IT-Konsulter</a></div><div class="w">Har avtalet: <a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, Eccera Partner Network AB, InfoZone Sverige AB, itm8 Sverige AB, <a href="/leverantor/proact-it-sweden-ab.html">Proact IT Sweden AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/kustbevakningen.html">Kustbevakningen</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/184681-2025/html" rel="nofollow noopener" target="_blank">Upphandling IT-stöd signering av insatser inom hälso- och sjukvård</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/halmstads-kommun.html">Halmstads kommun</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/181394-2025/html" rel="nofollow noopener" target="_blank">TI 2024-1271 Licensförsörjning och rådgivning Södertälje, Telge, Nykvarn och SEOM</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 2 mars 2027 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/169780-2025/html" rel="nofollow noopener" target="_blank">Digital arbetsplats produkter</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 7 mars 2027 · kan förlängas · <a href="/myndighet/sveriges-kommuner-och-regioner.html">Sveriges Kommuner och Regioner</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/392210-2024/html" rel="nofollow noopener" target="_blank">IT-konsulter</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/castra-group-ab.html">Castra Group AB</a>, <a href="/leverantor/sogeti-sverige-ab.html">Sogeti Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Går ut 30 mars 2027 · kan förlängas · <a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 52 750 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/256032-2025/html" rel="nofollow noopener" target="_blank">Licenspartner</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 31 mars 2027 · kan förlängas · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/246248-2025/html" rel="nofollow noopener" target="_blank">Licenspartner</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 1 apr. 2027 · kan förlängas · <a href="/myndighet/myndigheten-for-digital-forvaltning-digg.html">Myndigheten för digital förvaltning - Digg</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/466889-2025/html" rel="nofollow noopener" target="_blank">Klient upphandling - IT produktförsörjning</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 2 apr. 2027 · kan förlängas · <a href="/myndighet/trelleborgs-kommun.html">Trelleborgs kommun</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/519559-2025/html" rel="nofollow noopener" target="_blank">Digitala mötesrum 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 1 juli 2027 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/518276-2025/html" rel="nofollow noopener" target="_blank">IT- arbetsplats 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 1 juli 2027 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/73765-2024/html" rel="nofollow noopener" target="_blank">Licensförsörjning</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 17 juli 2027 · kan förlängas · <a href="/myndighet/ornskoldsviks-kommun.html">Örnsköldsviks kommun</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a> · Värde 280 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/438987-2025/html" rel="nofollow noopener" target="_blank">Licenspartner</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 1 sep. 2027 · kan förlängas · <a href="/myndighet/sveriges-geologiska-undersokning.html">Sveriges geologiska undersökning</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/683884-2025/html" rel="nofollow noopener" target="_blank">Återtag och avveckling 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 14 sep. 2027 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/735162-2025/html" rel="nofollow noopener" target="_blank">Dokumentproduktion Multifunktionsskrivare (MFP) med tillhörande tjänster, SLL824</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/ricoh-sverige-ab.html">Ricoh Sverige AB</a>, <a href="/leverantor/canon-svenska-aktiebolag.html">Canon Svenska Aktiebolag</a></div><div class="m">Går ut 30 sep. 2027 · kan förlängas · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/104482-2025/html" rel="nofollow noopener" target="_blank">It-arbetsplatser, tillbehör och produktnära tjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 31 okt. 2027 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 325 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/553503-2024/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan IT-partner</a></div><div class="w">Har avtalet: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Går ut 30 nov. 2027 · kan förlängas · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Värde 7 000 000 kr</div></li>
+</ul>
 <h2>Vunna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/853394-2026/html" rel="nofollow noopener" target="_blank">Videokonferenssystem och utrustning till Sveriges domstolar</a></div><div class="w">Vann: FORTÉ Sweden AB, <a href="/leverantor/telia-cygate-ab.html">Telia Cygate AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea sverige ab</a></div><div class="m">Publicerad 8 dec. 2026 · <a href="/myndighet/sveriges-domstolar.html">SVERIGES DOMSTOLAR</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 100 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/884176-2026/html" rel="nofollow noopener" target="_blank">Ramavtal för Datacenter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/finansinspektionen.html">FINANSINSPEKTIONEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882596-2026/html" rel="nofollow noopener" target="_blank">Switchar inklusive tillhörande utrustning och tjänster</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/skelleftea-kraft-ab.html">Skellefteå Kraft AB</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Värde 5 544 622 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/864501-2026/html" rel="nofollow noopener" target="_blank">Klienter-och kringutrustning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/797476-2026/html" rel="nofollow noopener" target="_blank">Datacenterlösningar</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Publicerad 17 nov. 2026 · <a href="/myndighet/lakemedelsverket.html">Läkemedelsverket</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/853605-2026/html" rel="nofollow noopener" target="_blank">Strategisk licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/794468-2026/html" rel="nofollow noopener" target="_blank">IT-partner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea sverige ab</a></div><div class="m">Publicerad 16 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825706-2026/html" rel="nofollow noopener" target="_blank">Partner för Klient och kringutrustning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 9 nov. 2026 · <a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841253-2026/html" rel="nofollow noopener" target="_blank">IT-infrastruktur</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/788319-2026/html" rel="nofollow noopener" target="_blank">IT-produkter och tillhörande tjänster</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 12 okt. 2026 · Naturhistoriska riksmuseet · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 13 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/870171-2026/html" rel="nofollow noopener" target="_blank">IT-konsulttjänster</a></div><div class="w">Vann: <a href="/leverantor/ework-group-ab.html">Ework Group AB</a>, <a href="/leverantor/castra-group-ab.html">Castra Group AB</a>, Sigma Technology IT Group AB, SOLIDBEANS AB, Koalitionen Engineering &amp; Business AB, <a href="/leverantor/consid-ab.html">Consid AB</a>, Eccera Professionals AB, TechSeed AB, Knightec Group Software and Cloud AB, Precio Fishbone AB, <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (Publ.)</a>, SkillCore AB, Kvadrat Göteborg AB, <a href="/leverantor/nexer-ab.html">Nexer AB</a>, Knowit AB (Publ), Capgemini Sverige AB, Adwise Consulting West AB, FUJITSU Sweden AB, <a href="/leverantor/cgi-sverige-ab.html">Cgi Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, Nexer Infrastructure AB, <a href="/leverantor/chas-visual-management-ab.html">Chas visual management AB</a>, Hiq Göteborg AB, Security Solution Scandinavia AB, <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a>, incubit AB, Viati Konsult AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, Eningo, Sigma</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/736912-2026/html" rel="nofollow noopener" target="_blank">Strategisk IT-partner med produkter och tillhörande tjänster</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/720455-2026/html" rel="nofollow noopener" target="_blank">Konsultavtal för applikations och plattformsdrift</a></div><div class="w">Vann: Rely IT Norrtelje AB, 2MNordic IT Consulting AB, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/mittuniversitetet.html">Mittuniversitetet</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/796535-2026/html" rel="nofollow noopener" target="_blank">Nätverksprodukter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> · <a href="/upphandlingar/kungsbacka.html">Kungsbacka</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/687469-2026/html" rel="nofollow noopener" target="_blank">IT-partner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 121 196 815 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834667-2026/html" rel="nofollow noopener" target="_blank">Programvarulösningar och licenser</a></div><div class="w">Vann: Accenture AB, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/chas-visual-management-ab.html">Chas visual management AB</a>, Crayon AB, Pulsen AB, Redpill Linpro AB, <a href="/leverantor/telia-cygate-ab.html">Telia Cygate AB</a></div><div class="m">Beslut 14 aug. 2026 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/755043-2026/html" rel="nofollow noopener" target="_blank">Skrivare 2027</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, Ricoh Sverige AB, Perfect Print Sverige AB, Toshiba TEC Nordic AB, Canon Svenska Aktiebolag, Citedo AB</div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 4 880 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/652737-2026/html" rel="nofollow noopener" target="_blank">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 12 juni 2026 · <a href="/myndighet/eslovs-kommun.html">Eslövs kommun</a> · <a href="/upphandlingar/eslov.html">Eslöv</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/videokonferenssystem-och-utrustning-till-sveriges-domstolar-853394-2026.html">Videokonferenssystem och utrustning till Sveriges domstolar</a></div><div class="w">Vann: <a href="/leverantor/forte-sweden-ab.html">FORTÉ Sweden AB</a>, <a href="/leverantor/telia-cygate-ab.html">Telia Cygate AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea sverige ab</a></div><div class="m">Publicerad 8 dec. 2026 · <a href="/myndighet/sveriges-domstolar.html">SVERIGES DOMSTOLAR</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-datacenter-884176-2026.html">Ramavtal för Datacenter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/finansinspektionen.html">FINANSINSPEKTIONEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/switchar-inklusive-tillhorande-utrustning-och-tjanster-882596-2026.html">Switchar inklusive tillhörande utrustning och tjänster</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/skelleftea-kraft-ab.html">Skellefteå Kraft AB</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Värde 5 544 622 kr</div></li>
+<li><div class="t"><a href="/upphandling/klienter-och-kringutrustning-864501-2026.html">Klienter-och kringutrustning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="/upphandling/datacenterlosningar-797476-2026.html">Datacenterlösningar</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Publicerad 17 nov. 2026 · <a href="/myndighet/lakemedelsverket.html">Läkemedelsverket</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/strategisk-licenspartner-853605-2026.html">Strategisk licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/it-partner-794468-2026.html">IT-partner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea sverige ab</a></div><div class="m">Publicerad 16 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/partner-for-klient-och-kringutrustning-825706-2026.html">Partner för Klient och kringutrustning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 9 nov. 2026 · <a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a></div></li>
+<li><div class="t"><a href="/upphandling/it-infrastruktur-841253-2026.html">IT-infrastruktur</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/it-produkter-och-tillhorande-tjanster-788319-2026.html">IT-produkter och tillhörande tjänster</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/naturhistoriska-riksmuseet.html">Naturhistoriska riksmuseet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 13 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/it-konsulttjanster-870171-2026.html">IT-konsulttjänster</a></div><div class="w">Vann: <a href="/leverantor/ework-group-ab.html">Ework Group AB</a>, <a href="/leverantor/castra-group-ab.html">Castra Group AB</a>, <a href="/leverantor/sigma-technology-it-group-ab.html">Sigma Technology IT Group AB</a>, SOLIDBEANS AB, Koalitionen Engineering &amp; Business AB, <a href="/leverantor/consid-ab.html">Consid AB</a>, <a href="/leverantor/eccera-professionals-ab.html">Eccera Professionals AB</a>, TechSeed AB, Knightec Group Software and Cloud AB, <a href="/leverantor/precio-fishbone-ab.html">Precio Fishbone AB</a>, <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (Publ.)</a>, SkillCore AB, Kvadrat Göteborg AB, <a href="/leverantor/nexer-ab.html">Nexer AB</a>, Knowit AB (Publ), Capgemini Sverige AB, Adwise Consulting West AB, FUJITSU Sweden AB, <a href="/leverantor/cgi-sverige-ab.html">Cgi Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, Nexer Infrastructure AB, <a href="/leverantor/chas-visual-management-ab.html">Chas visual management AB</a>, Hiq Göteborg AB, Security Solution Scandinavia AB, <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a>, incubit AB, Viati Konsult AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, Eningo, Sigma</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/strategisk-it-partner-med-produkter-och-tillhorande-tjanster-736912-2026.html">Strategisk IT-partner med produkter och tillhörande tjänster</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/konsultavtal-for-applikations-och-plattformsdrift-720455-2026.html">Konsultavtal för applikations och plattformsdrift</a></div><div class="w">Vann: Rely IT Norrtelje AB, <a href="/leverantor/2mnordic-it-consulting-ab.html">2MNordic IT Consulting AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/mittuniversitetet.html">Mittuniversitetet</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a></div></li>
+<li><div class="t"><a href="/upphandling/natverksprodukter-796535-2026.html">Nätverksprodukter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> · <a href="/upphandlingar/kungsbacka.html">Kungsbacka</a></div></li>
+<li><div class="t"><a href="/upphandling/it-partner-687469-2026.html">IT-partner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 121 196 815 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-it-sakerhetskonsulter-for-nationell-kartlaggning-av-245222-2026.html">Ramavtal IT säkerhetskonsulter för nationell kartläggning av kommuners tekniska cybersäkerhetsförmåga</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Publicerad 31 aug. 2026 · <a href="/myndighet/myndigheten-for-civilt-forsvar.html">Myndigheten för Civilt Försvar</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-it-partner-323007-2026.html">Upphandling av IT-partner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/roslagsvatten.html">Roslagsvatten</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a></div></li>
+<li><div class="t"><a href="/upphandling/programvarulosningar-och-licenser-834667-2026.html">Programvarulösningar och licenser</a></div><div class="w">Vann: Accenture AB, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/chas-visual-management-ab.html">Chas visual management AB</a>, <a href="/leverantor/crayon-ab.html">Crayon AB</a>, Pulsen AB, <a href="/leverantor/redpill-linpro-ab.html">Redpill Linpro AB</a>, <a href="/leverantor/telia-cygate-ab.html">Telia Cygate AB</a></div><div class="m">Beslut 14 aug. 2026 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/skrivare-2027-755043-2026.html">Skrivare 2027</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/ricoh-sverige-ab.html">Ricoh Sverige AB</a>, Perfect Print Sverige AB, <a href="/leverantor/toshiba-tec-nordic-ab.html">Toshiba TEC Nordic AB</a>, <a href="/leverantor/canon-svenska-aktiebolag.html">Canon Svenska Aktiebolag</a>, Citedo AB</div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 4 880 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/licenspartner-290625-2026.html">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 13 juli 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/it-utrustning-for-datacenter-326678-2026.html">IT-utrustning för datacenter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 25 juni 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
+<li><div class="t"><a href="/upphandling/av-produkter-och-tjanster-2026-298051-2026.html">AV-produkter och tjänster 2026</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 17 juni 2026 · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
+<li><div class="t"><a href="/upphandling/systemtekniker-inom-applikation-server-och-cloud-289075-2026.html">Systemtekniker inom applikation, server och cloud</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 12 juni 2026 · <a href="/myndighet/jonkopings-kommun.html">Jönköpings kommun</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="/upphandling/av-entreprenad-ave-1-154321-2026.html">AV-Entreprenad (AVE-1)</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 12 juni 2026 · <a href="/myndighet/goteborgs-universitet.html">Göteborgs universitet</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 11 030 665 kr</div></li>
+<li><div class="t"><a href="/upphandling/licenspartner-652737-2026.html">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 12 juni 2026 · <a href="/myndighet/eslovs-kommun.html">Eslövs kommun</a> · <a href="/upphandlingar/eslov.html">Eslöv</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mobiltelefoner-samt-tillbehor-2026-258959-2026.html">Mobiltelefoner samt tillbehör 2026</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 27 maj 2026 · <a href="/myndighet/lidingo-stad.html">Lidingö stad</a> · <a href="/upphandlingar/lidingo.html">Lidingö</a></div></li>
+<li><div class="t"><a href="/upphandling/server-och-datalagring-229225-2026.html">Server och Datalagring</a></div><div class="w">Vann: <a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, WinCore AB</div><div class="m">Beslut 27 maj 2026 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a></div></li>
+<li><div class="t"><a href="/upphandling/server-och-lagring-261941-2026.html">Server och lagring</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">ATEA Sverige AB</a></div><div class="m">Beslut 26 maj 2026 · <a href="/myndighet/tullverket.html">Tullverket</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/datacenter-server-lagrings-och-natverksprodukter-ramavtal-268905-2026.html">Datacenter, server-, lagrings- och nätverksprodukter, ramavtal</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 25 maj 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-it-konsulttjanster-157165-2026.html">Ramavtal IT-konsulttjänster</a></div><div class="w">Vann: Acino AB, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/castra-group-ab.html">Castra Group AB</a>, <a href="/leverantor/consid-ab.html">Consid AB</a>, <a href="/leverantor/deploja-ab.html">Deploja AB</a>, EDGE Associates AB, IT-Huset i Norden AB, Knowit Aktiebolag, <a href="/leverantor/precio-fishbone-ab.html">Precio Fishbone AB</a>, Pure IT North AB, Sigma Technology North solutions AB, <a href="/leverantor/soulmate-sundsvall-ab.html">Soulmate Sundsvall AB</a>, TeamTech Sverige Aktiebolag, <a href="/leverantor/viati-konsult-aktiebolag.html">Viati Konsult Aktiebolag</a>, Visionite Umeå AB, <a href="/leverantor/data-ductus-ab.html">Data Ductus AB</a>, Kvadrat Umeå AB, Lemontree Enterprise Solutions AB, <a href="/leverantor/omegapoint-stockholm-ab.html">Omegapoint Stockholm AB</a>, UmeCon AB, XLENT Umeå AB, <a href="/leverantor/ework-group-ab.html">Ework Group AB</a>, <a href="/leverantor/regent-ab.html">Regent AB</a>, <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a>, <a href="/leverantor/cgi-sverige-ab.html">CGI Sverige AB</a>, <a href="/leverantor/sogeti-sverige-ab.html">Sogeti Sverige AB</a></div><div class="m">Beslut 22 maj 2026 · <a href="/myndighet/umea-universitet.html">Umeå universitet</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/partner-for-strategisk-it-produktforsorjning-203636-2026.html">Partner för strategisk IT-Produktförsörjning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 20 maj 2026 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 240 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/licenshanteringstjanst-610044-2026.html">Licenshanteringstjänst</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 11 maj 2026 · <a href="/myndighet/almi-ab.html">Almi AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/it-och-digitaliseringspartner-139388-2026.html">IT- och digitaliseringspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 7 maj 2026 · <a href="/myndighet/sundbybergs-kommun.html">Sundbybergs kommun</a> · <a href="/upphandlingar/sundbyberg.html">Sundbyberg</a> · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/produktnara-tjanster-for-digital-arbetsplats-855233-2025.html">Produktnära Tjänster för digital arbetsplats</a></div><div class="w">Vann: <a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a>, Foxway AB, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 17 apr. 2026 · <a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/licenspartner-76198-2026.html">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 9 apr. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/toner-och-forbrukningsmaterial-sydostra-j-853740-2025.html">Toner och Förbrukningsmaterial (Sydöstra - J)</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea sverige ab</a></div><div class="m">Publicerad 3 apr. 2026 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 412 500 kr</div></li>
+<li><div class="t"><a href="/upphandling/licenspartner-116260-2026.html">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 1 apr. 2026 · <a href="/myndighet/taby-kommun.html">Täby kommun</a> · <a href="/upphandlingar/taby.html">Täby</a></div></li>
+<li><div class="t"><a href="/upphandling/programlicensforsorjning-110039-2026.html">Programlicensförsörjning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 27 mars 2026 · <a href="/myndighet/lomma-kommun.html">Lomma kommun</a> · <a href="/upphandlingar/lomma.html">Lomma</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/persondatorer-71923-2026.html">Persondatorer</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 24 mars 2026 · <a href="/myndighet/ornskoldsviks-kommun.html">Örnsköldsviks kommun</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a></div></li>
+<li><div class="t"><a href="/upphandling/it-utrustning-till-forvarstagna-24063-2026.html">IT-utrustning till förvarstagna</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 19 mars 2026 · <a href="/myndighet/migrationsverket.html">Migrationsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 1 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lakemedelsautomater-18173-2026.html">Läkemedelsautomater</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/dignio-ab.html">Dignio AB</a></div><div class="m">Beslut 16 mars 2026 · <a href="/myndighet/vasterviks-kommun.html">Västerviks kommun</a> · <a href="/upphandlingar/vastervik.html">Västervik</a></div></li>
+<li><div class="t"><a href="/upphandling/kringutrustning-till-datorer-och-forbrukningsmaterial-for-it-56055-2026.html">Kringutrustning till datorer och förbrukningsmaterial för IT-produkter</a></div><div class="w">Vann: <a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a>, <a href="/leverantor/dustin-sverige-ab.html">Dustin Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 13 mars 2026 · <a href="/myndighet/umea-universitet.html">Umeå universitet</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-av-partner-2-861871-2025.html">Ramavtal AV-partner 2</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 27 feb. 2026 · <a href="/myndighet/riksarkivet.html">Riksarkivet</a> · <a href="/upphandlingar/taby.html">Täby</a></div></li>
+<li><div class="t"><a href="/upphandling/it-konsulttjanster-ramavtal-region-varmland-2026-2030-249446-2026.html">IT- KONSULTTJÄNSTER RAMAVTAL Region Värmland 2026 - 2030</a></div><div class="w">Vann: Askk AB, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a>, <a href="/leverantor/castra-group-ab.html">Castra Group AB</a>, <a href="/leverantor/cgi-sverige-ab.html">CGI Sverige AB</a>, <a href="/leverantor/chas-visual-management-ab.html">Chas Visual Management AB</a>, Confidence Studio AB, <a href="/leverantor/consid-ab.html">Consid AB</a>, <a href="/leverantor/deploja-ab.html">Deploja AB</a>, <a href="/leverantor/eccera-professionals-ab.html">Eccera Professionals AB</a>, EDGE Associates AB, Frontit AB, Frontyard AB, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, Integrio Integration solutions i Karlstad AB, Midagon AB, Point AB, <a href="/leverantor/precio-fishbone-ab.html">Precio Fishbone AB</a>, <a href="/leverantor/redpill-linpro-ab.html">Redpill Linpro AB</a>, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, <a href="/leverantor/softronic-ab.html">Softronic AB</a>, <a href="/leverantor/sogeti-sverige-ab.html">Sogeti Sverige AB</a>, <a href="/leverantor/soleil-ab.html">Soleil AB</a>, SwedQ AB, <a href="/leverantor/ten10-ab.html">TEN10 AB</a>, Tietoevry, Visionite Karlstad AB, Xmentor Management AB, <a href="/leverantor/2mnordic-it-consulting-ab.html">2MNordic IT Consulting AB</a>, <a href="/leverantor/acceptus-aktiebolag.html">Acceptus Aktiebolag</a>, <a href="/leverantor/arkivit-ab.html">ArkivIT AB</a></div><div class="m">Beslut 20 feb. 2026 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a> · Värde 155 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/informationssakerhet-och-it-och-cybersakerhet-som-tjanst-tea-258804-2026.html">Informationssäkerhet och IT - och cybersäkerhet som tjänst (Teamleverans)</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 19 feb. 2026 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a> · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-it-konsulter-260783-2026.html">Upphandling av IT-konsulter</a></div><div class="w">Vann: <a href="/leverantor/afry-digital-solutions-ab.html">AFRY Digital Solutions AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/castra-group-ab.html">Castra Group AB</a>, <a href="/leverantor/consid-ab.html">Consid AB</a>, <a href="/leverantor/knowit-connectivity-ab.html">Knowit Connectivity AB</a>, Knowit Solutions Datalytics AB, Netlight Consulting AB, <a href="/leverantor/sogeti-sverige-ab.html">Sogeti Sverige AB</a>, Solita AB</div><div class="m">Beslut 17 feb. 2026 · <a href="/myndighet/svenska-kraftnat.html">Svenska Kraftnät</a> · <a href="/upphandlingar/sundbyberg.html">Sundbyberg</a></div></li>
+<li><div class="t"><a href="/upphandling/mobiltelefoner-smartphones-och-tillbehor-163148-2026.html">Mobiltelefoner, smartphones och tillbehör</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 30 jan. 2026 · <a href="/myndighet/hassleholms-kommun.html">Hässleholms kommun</a> · <a href="/upphandlingar/hassleholm.html">Hässleholm</a></div></li>
+<li><div class="t"><a href="/upphandling/av-och-distansmoten-2024-594001-2026.html">AV och distansmöten 2024</a></div><div class="w">Vann: AudicomPendax AB, <a href="/leverantor/avs-i-sverige-ab.html">AVS i Sverige AB</a>, Logic IT i Stockholm AB, <a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a>, <a href="/leverantor/forte-sweden-ab.html">FORTÉ Sweden AB</a>, <a href="/leverantor/dustin-sverige-ab.html">Dustin Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 30 jan. 2026 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/iam-identity-provider-idp-151292-2026.html">IAM - Identity Provider (IdP)</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 7 jan. 2026 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/it-tjanster-22098-2026.html">IT-tjänster</a></div><div class="w">Vann: Just Name IT AB, Lemontree Enterprise Solutions AB, <a href="/leverantor/omegapoint-stockholm-ab.html">Omegapoint Stockholm AB</a>, <a href="/leverantor/consid-ab.html">Consid AB</a>, <a href="/leverantor/regent-ab.html">Regent AB</a>, NetNordic Sweden AB, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a></div><div class="m">Beslut 19 dec. 2025 · <a href="/myndighet/sinfra-svensk-inkopscentral-for-infrastruktur-ekonomisk-forening.html">Sinfra, Svensk Inköpscentral för Infrastruktur Ekonomisk förening</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/datacenter-och-serverhallsdrift-10156-2026.html">Datacenter och serverhallsdrift</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 9 dec. 2025 · <a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/mobiltelefoner-och-tillbehor-11873-2026.html">Mobiltelefoner och tillbehör</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 5 dec. 2025 · <a href="/myndighet/ronneby-kommun.html">Ronneby kommun</a> · <a href="/upphandlingar/ronneby.html">Ronneby</a> · Värde 4 504 265 kr</div></li>
+<li><div class="t"><a href="/upphandling/mobiltelefoner-klienter-med-tillbehor-samt-servrar-lagring-o-63545-2026.html">Mobiltelefoner, klienter med tillbehör, samt servrar, lagring och nätverksutrustning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 5 dec. 2025 · <a href="/myndighet/strangnas-kommun.html">Strängnäs kommun</a> · <a href="/upphandlingar/strangnas.html">Strängnäs</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/845989-2025/html" rel="nofollow noopener" target="_blank">IT-arbetsplats som tjänst</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 5 dec. 2025 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a> · Värde 249 028 674 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849441-2025/html" rel="nofollow noopener" target="_blank">Digitala enheter/arbetsplats - Datorer, Telefoner, tillbehör och tjänster</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 4 dec. 2025 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/ti-2025-1044-datorer-surfplattor-mobiltelefoner-och-tillbeho-20958-2026.html">TI 2025-1044 Datorer, surfplattor, mobiltelefoner och tillbehör för flera kommuner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 2 dec. 2025 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849282-2025/html" rel="nofollow noopener" target="_blank">Ny UEM arkitektur</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 1 dec. 2025 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 21 236 400 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-licensforsorjning-282711-2026.html">Ramavtal licensförsörjning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 21 nov. 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/824479-2025/html" rel="nofollow noopener" target="_blank">Nätverksprodukter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 21 nov. 2025 · <a href="/myndighet/kristianstads-kommun.html">Kristianstads kommun</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/804615-2025/html" rel="nofollow noopener" target="_blank">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 12 nov. 2025 · <a href="/myndighet/sollentuna-kommun.html">Sollentuna kommun</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a></div></li>
+<li><div class="t"><a href="/upphandling/it-partner-svensk-luftambulans-113426-2026.html">IT-partner Svensk Luftambulans</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 10 nov. 2025 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/digital-signering-av-lakemedel-hedemora-70717-2026.html">Digital signering av läkemedel - Hedemora</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 10 nov. 2025 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Värde 4 212 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/it-partner-2026-6360-2026.html">IT-Partner 2026</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 6 nov. 2025 · <a href="/myndighet/oresundskraft-ab.html">Öresundskraft AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/769684-2025/html" rel="nofollow noopener" target="_blank">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 6 nov. 2025 · <a href="/myndighet/kinda-kommun.html">Kinda kommun</a> · <a href="/upphandlingar/kisa.html">Kisa</a></div></li>
+<li><div class="t"><a href="/upphandling/it-produktforsorjning-98627-2026.html">It-produktförsörjning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 30 okt. 2025 · <a href="/myndighet/region-halland.html">Region Halland</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 280 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/785506-2025/html" rel="nofollow noopener" target="_blank">IT-Arbetsplats</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 27 okt. 2025 · <a href="/myndighet/sollentuna-kommun.html">Sollentuna kommun</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/693314-2025/html" rel="nofollow noopener" target="_blank">Distansmötesutrustning - Förhandlat förfarande utan föregående annonseringen</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Publicerad 21 okt. 2025 · <a href="/myndighet/arbetsformedlingen-varor-tjanster.html">Arbetsförmedlingen Varor &amp; tjänster</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 47 549 756 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/756365-2025/html" rel="nofollow noopener" target="_blank">Mobiltelefoner 2025</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/telia-sverige-ab.html">Telia Sverige AB</a></div><div class="m">Beslut 21 okt. 2025 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/742408-2025/html" rel="nofollow noopener" target="_blank">LED Displays</a></div><div class="w">Vann: <a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 14 okt. 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="/upphandling/it-drift-580237-2026.html">IT-drift</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 13 okt. 2025 · <a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Värde 255 533 344 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/695716-2025/html" rel="nofollow noopener" target="_blank">IT-partner/Digital arbetsplats</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 1 okt. 2025 · <a href="/myndighet/taby-kommun.html">Täby kommun</a> · <a href="/upphandlingar/taby.html">Täby</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/735162-2025/html" rel="nofollow noopener" target="_blank">Dokumentproduktion Multifunktionsskrivare (MFP) med tillhörande tjänster, SLL824</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/ricoh-sverige-ab.html">Ricoh Sverige AB</a>, <a href="/leverantor/canon-svenska-aktiebolag.html">Canon Svenska Aktiebolag</a></div><div class="m">Beslut 10 sep. 2025 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/764202-2025/html" rel="nofollow noopener" target="_blank">Multifunktionsskrivare</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 2 sep. 2025 · <a href="/myndighet/migrationsverket.html">Migrationsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/576512-2025/html" rel="nofollow noopener" target="_blank">IT-arbetsplats - produkter och tjänster</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 20 aug. 2025 · <a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/567557-2025/html" rel="nofollow noopener" target="_blank">Licensförsörjning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 12 aug. 2025 · <a href="/myndighet/region-kronoberg.html">Region Kronoberg</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Värde 530 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/438987-2025/html" rel="nofollow noopener" target="_blank">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 juni 2025 · <a href="/myndighet/sveriges-geologiska-undersokning.html">Sveriges geologiska undersökning</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/429959-2025/html" rel="nofollow noopener" target="_blank">Klienter, mobiltelefoner och kringutrustning</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, <a href="/leverantor/dustin-sverige-ab.html">Dustin Sverige AB</a></div><div class="m">Beslut 5 juni 2025 · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/609103-2025/html" rel="nofollow noopener" target="_blank">IT drift Energimyndigheten</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 5 juni 2025 · <a href="/myndighet/statens-energimyndighet.html">STATENS ENERGIMYNDIGHET</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 160 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/786525-2025/html" rel="nofollow noopener" target="_blank">IT-produkter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 maj 2025 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Värde 300 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/575764-2025/html" rel="nofollow noopener" target="_blank">Mobiltelefoner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, Inrego AB</div><div class="m">Beslut 22 maj 2025 · <a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a> · Värde 6 870 000 kr</div></li>
 </ul>
+<p>Visar de 80 senaste av 189.</p>
 <h2>Köpare</h2>
-<ul class="cols"><li><a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> (2 kontrakt)</li><li><a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> (2 kontrakt)</li><li><a href="/myndighet/sveriges-domstolar.html">SVERIGES DOMSTOLAR</a> (1 kontrakt)</li><li><a href="/myndighet/finansinspektionen.html">FINANSINSPEKTIONEN</a> (1 kontrakt)</li><li><a href="/myndighet/skelleftea-kraft-ab.html">Skellefteå Kraft AB</a> (1 kontrakt)</li><li><a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> (1 kontrakt)</li><li><a href="/myndighet/lakemedelsverket.html">Läkemedelsverket</a> (1 kontrakt)</li><li><a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> (1 kontrakt)</li><li><a href="/myndighet/va-syd.html">VA SYD</a> (1 kontrakt)</li><li><a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> (1 kontrakt)</li><li>naturhistoriska riksmuseet (1 kontrakt)</li><li><a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> (1 kontrakt)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> (6 kontrakt)</li><li><a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> (5 kontrakt)</li><li><a href="/myndighet/region-varmland.html">Region Värmland</a> (5 kontrakt)</li><li><a href="/myndighet/domstolsverket.html">Domstolsverket</a> (4 kontrakt)</li><li><a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> (3 kontrakt)</li><li><a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> (3 kontrakt)</li><li><a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> (3 kontrakt)</li><li><a href="/myndighet/umea-universitet.html">Umeå universitet</a> (3 kontrakt)</li><li><a href="/myndighet/ornskoldsviks-kommun.html">Örnsköldsviks kommun</a> (3 kontrakt)</li><li><a href="/myndighet/migrationsverket.html">Migrationsverket</a> (3 kontrakt)</li><li><a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> (3 kontrakt)</li><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (3 kontrakt)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -340,21 +186,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

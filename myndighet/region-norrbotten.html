@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Region Norrbotten: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Region Norrbotten med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Region Norrbotten, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/region-norrbotten.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Region Norrbotten">
-  <meta property="og:description" content="Aktuella upphandlingar från Region Norrbotten med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Region Norrbotten, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/region-norrbotten.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Region Norrbotten", "description": "Aktuella upphandlingar från Region Norrbotten med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/region-norrbotten.html", "dateModified": "2026-12-04", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Region Norrbotten" href="/rss/myndighet/region-norrbotten.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Region Norrbotten", "description": "Aktuella upphandlingar från Region Norrbotten, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/region-norrbotten.html", "dateModified": "2026-12-04", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Region Norrbotten", "item": "https://www.vembudar.se/myndighet/region-norrbotten.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,33 +49,82 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Region Norrbotten</p>
     <h1>Upphandlingar från Region Norrbotten</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-04">4 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>2</b><span>öppna för anbud</span></div><div class="stat"><b>14</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>12</b><span>tilldelningar</span></div></div>
-<p>Region Norrbotten i <a href="/upphandlingar/lulea.html">Luleå</a> har publicerat 26 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>6</b><span>öppna för anbud</span></div><div class="stat"><b>14</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>45</b><span>tilldelningar senaste året</span></div><div class="stat"><b>6</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Region Norrbotten i <a href="/upphandlingar/lulea.html">Luleå</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/829710-2026/html" rel="nofollow noopener" target="_blank">Effektiva utskrifter Region Norrbotten</a></div><div class="m">Sista svarsdag 30 dec. 2026 · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826995-2026/html" rel="nofollow noopener" target="_blank">2026 Ambuss, Region Norrbotten</a></div><div class="m">Sista svarsdag 16 jan. 2027 · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 7 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/effektiva-utskrifter-region-norrbotten-829710-2026.html">Effektiva utskrifter Region Norrbotten</a></div><div class="m">Sista svarsdag 30 dec. 2026 · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-ambuss-region-norrbotten-826995-2026.html">2026 Ambuss, Region Norrbotten</a></div><div class="m">Sista svarsdag 16 jan. 2027 · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 7 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-konsulttjanster-regional-utveckling-396224-2026.html">DIS – Konsulttjänster Regional Utveckling</a></div><div class="m">Sista svarsdag 29 aug. 2027 · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-tekniska-konsulttjanster-402434-2026.html">DIS - Tekniska konsulttjänster</a></div><div class="m">Sista svarsdag 29 aug. 2028 · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-konsulttjanster-inom-management-region-norrbotten-395881-2026.html">DIS - Konsulttjänster inom management Region Norrbotten</a></div><div class="m">Sista svarsdag 18 feb. 2029 · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-vardtjanster-429142-2026.html">DIS - Vårdtjänster</a></div><div class="m">Sista svarsdag 21 juni 2031 · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 50 000 000 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Region Norrbotten?</h2>
+<section class="watch" data-kind="myndighet" data-key="region norrbotten" data-label="Region Norrbotten">
+  <h2>Bevaka upphandlingar från Region Norrbotten</h2>
+  <p>Få ett mejl när nya upphandlingar från Region Norrbotten publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/region-norrbotten.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/intensivutbildning-i-svenska-och-svensk-sjukvardsterminologi-149434-2026.html">Intensivutbildning i Svenska och Svensk sjukvårdsterminologi</a></div><div class="w">Har avtalet: Yrkessvenska Norr AB, Folkuniversitetet, Stiftelsen Kursverksamheten vid Umeå Universitet, Grow Internationals AB</div><div class="m">Går ut 1 jan. 2027</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/84811-2025/html" rel="nofollow noopener" target="_blank">2024 Kontrastinjektorer CT Region Norrbotten</a></div><div class="w">Har avtalet: <a href="/leverantor/bayer-aktiebolag.html">Bayer Aktiebolag</a></div><div class="m">Går ut 3 feb. 2027 · kan förlängas · Värde 11 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2023-nutritionsprodukter-region-norrbotten-339765-2026.html">2023 Nutritionsprodukter Region Norrbotten</a></div><div class="w">Har avtalet: <a href="/leverantor/ast-medical-ab.html">AST Medical AB</a>, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/vygon-sweden-ab.html">Vygon (Sweden) AB</a>, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, Avanos Medical Sverige AB</div><div class="m">Går ut 30 apr. 2027</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/326290-2025/html" rel="nofollow noopener" target="_blank">2024 Upphandling av Leverantör som tillhandahåller läkarresurser för radiologisk granskning RN</a></div><div class="w">Har avtalet: Teleconsult, European Telemedicine Clinic S.L.</div><div class="m">Går ut 31 maj 2027 · kan förlängas · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/625304-2025/html" rel="nofollow noopener" target="_blank">2023 Upphandling ramavtal endoskopiutrustning Region Norrbotten</a></div><div class="w">Har avtalet: <a href="/leverantor/linvatec-conmed-sweden-ab.html">Linvatec Conmed Sweden AB</a>, <a href="/leverantor/olympus-sverige-ab.html">Olympus Sverige AB</a>, <a href="/leverantor/arthrex-sverige-ab.html">Arthrex Sverige AB</a>, <a href="/leverantor/medu-sverige-ab.html">Medu Sverige AB</a>, <a href="/leverantor/kungshusen-medicinska-ab.html">Kungshusen Medicinska AB</a>, <a href="/leverantor/karl-storz-endoskop-sverige-ab.html">Karl Storz Endoskop Sverige AB</a></div><div class="m">Går ut 16 juni 2027 · kan förlängas · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/441119-2025/html" rel="nofollow noopener" target="_blank">2025 Navigationsutrustning, Region Norrbotten</a></div><div class="w">Har avtalet: <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a></div><div class="m">Går ut 18 juni 2027 · kan förlängas · Värde 3 500 000 kr</div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818056-2026/html" rel="nofollow noopener" target="_blank">FFI Analyslösning för rutinkemi och virologi Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 23 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/764878-2026/html" rel="nofollow noopener" target="_blank">FFI Patogenreducerande instrument</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 30 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844631-2026/html" rel="nofollow noopener" target="_blank">Ultraljud Obstetrik och Gynekologi Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a></div><div class="m">Beslut 26 okt. 2026 · Värde 23 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/789307-2026/html" rel="nofollow noopener" target="_blank">2026 Utredning kränkande särbehandling, Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a>, Starck &amp;amp; Partner AB, Söderström Psykologi AB</div><div class="m">Beslut 23 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830733-2026/html" rel="nofollow noopener" target="_blank">Fasadrenovering etapp 3 Björksskatan</a></div><div class="w">Vann: HÖ allbygg</div><div class="m">Beslut 23 okt. 2026 · Värde 12 259 300 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826638-2026/html" rel="nofollow noopener" target="_blank">Systemstöd för produktions- och kapacitetsstyrning (PKS)</a></div><div class="w">Vann: GOLI AB</div><div class="m">Beslut 21 okt. 2026 · Värde 9 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/772368-2026/html" rel="nofollow noopener" target="_blank">2026 Lokalvård Luleå</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a>, Coor Service Management AB</div><div class="m">Beslut 20 okt. 2026 · Värde 48 532 443 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826161-2026/html" rel="nofollow noopener" target="_blank">Nätstyr Sunderby sjukhus</a></div><div class="w">Vann: Johansson &amp;amp; Björnström Elinstallationer i Boden AB</div><div class="m">Beslut 13 okt. 2026 · Värde 7 890 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/827527-2026/html" rel="nofollow noopener" target="_blank">Nätstyr Sunderby sjukhus</a></div><div class="w">Vann: Johansson &amp;amp; Björnström Elinstallationer i Boden AB</div><div class="m">Beslut 13 okt. 2026 · Värde 8 408 600 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/706840-2026/html" rel="nofollow noopener" target="_blank">Meddelande om frivillig förhandsinsyn</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 9 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/653724-2026/html" rel="nofollow noopener" target="_blank">2026 Marknadsplatsen</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 22 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/787482-2026/html" rel="nofollow noopener" target="_blank">2026 Endoskopidiskdesinfektorer och Torkskåp</a></div><div class="w">Vann: Santax Medico AB, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a></div><div class="m">Beslut 17 sep. 2026 · Värde 4 237 973 kr</div></li>
+<li><div class="t"><a href="/upphandling/ffi-analyslosning-for-rutinkemi-och-virologi-region-norrbott-818056-2026.html">FFI Analyslösning för rutinkemi och virologi Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 23 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/ffi-patogenreducerande-instrument-764878-2026.html">FFI Patogenreducerande instrument</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 30 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/ultraljud-obstetrik-och-gynekologi-region-norrbotten-844631-2026.html">Ultraljud Obstetrik och Gynekologi Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a></div><div class="m">Beslut 26 okt. 2026 · Värde 23 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-utredning-krankande-sarbehandling-region-norrbotten-789307-2026.html">2026 Utredning kränkande särbehandling, Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a>, Starck &amp;amp; Partner AB, Söderström Psykologi AB</div><div class="m">Beslut 23 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/fasadrenovering-etapp-3-bjorksskatan-830733-2026.html">Fasadrenovering etapp 3 Björksskatan</a></div><div class="w">Vann: HÖ allbygg</div><div class="m">Beslut 23 okt. 2026 · Värde 12 259 300 kr</div></li>
+<li><div class="t"><a href="/upphandling/systemstod-for-produktions-och-kapacitetsstyrning-pks-826638-2026.html">Systemstöd för produktions- och kapacitetsstyrning (PKS)</a></div><div class="w">Vann: GOLI AB</div><div class="m">Beslut 21 okt. 2026 · Värde 9 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-lokalvard-lulea-772368-2026.html">2026 Lokalvård Luleå</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a>, <a href="/leverantor/coor-service-management-ab.html">Coor Service Management AB</a></div><div class="m">Beslut 20 okt. 2026 · Värde 48 532 443 kr</div></li>
+<li><div class="t"><a href="/upphandling/natstyr-sunderby-sjukhus-826161-2026.html">Nätstyr Sunderby sjukhus</a></div><div class="w">Vann: Johansson &amp;amp; Björnström Elinstallationer i Boden AB</div><div class="m">Beslut 13 okt. 2026 · Värde 7 890 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/natstyr-sunderby-sjukhus-827527-2026.html">Nätstyr Sunderby sjukhus</a></div><div class="w">Vann: Johansson &amp;amp; Björnström Elinstallationer i Boden AB</div><div class="m">Beslut 13 okt. 2026 · Värde 8 408 600 kr</div></li>
+<li><div class="t"><a href="/upphandling/meddelande-om-frivillig-forhandsinsyn-706840-2026.html">Meddelande om frivillig förhandsinsyn</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 9 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/2026-marknadsplatsen-653724-2026.html">2026 Marknadsplatsen</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 22 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/2026-endoskopidiskdesinfektorer-och-torkskap-787482-2026.html">2026 Endoskopidiskdesinfektorer och Torkskåp</a></div><div class="w">Vann: Santax Medico AB, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a></div><div class="m">Beslut 17 sep. 2026 · Värde 4 237 973 kr</div></li>
+<li><div class="t"><a href="/upphandling/madrasser-hjalpmedel-region-del-2-557746-2026.html">Madrasser, hjälpmedel, Region Del 2</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/2026-telemetrisandare-till-ambulanser-626642-2026.html">2026 Telemetrisändare till Ambulanser</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 9 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/2026-telemetrisandare-till-ambulanser-626642-2026.html">2026 Telemetrisändare till Ambulanser</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 9 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/restaurang-solsidan-403988-2026.html">Restaurang Solsidan</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 8 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/2026-lokalvard-arvidsjaur-pajala-och-norrbottensmusiken-270170-2026.html">2026 Lokalvård Arvidsjaur, Pajala och Norrbottensmusiken</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a>, NanoClean World AB</div><div class="m">Beslut 18 juni 2026 · Värde 13 021 602 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-serologiinstrument-region-norrbotten-357065-2026.html">2025 Serologiinstrument Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 22 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/mikrotomer-cryostat-dehydreringsinstrument-och-kasettskrivar-225542-2026.html">Mikrotomer, cryostat, dehydreringsinstrument och kasettskrivare till klinisk patologi</a></div><div class="w">Vann: Cellab Nordia AB, <a href="/leverantor/triolab-ab.html">Triolab AB</a>, <a href="/leverantor/sakura-finetek-sweden-ab.html">Sakura Finetek Sweden AB</a></div><div class="m">Beslut 19 maj 2026 · Värde 7 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/transporttjanster-material-och-hjalpmedel-region-norrbotten-486018-2026.html">Transporttjänster Material och Hjälpmedel, Region Norrbotten</a></div><div class="w">Vann: Schenker AB</div><div class="m">Beslut 4 maj 2026 · Värde 111 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-diarie-och-arendehanteringssystem-region-norrbotten-78421-2026.html">2026 Diarie- och ärendehanteringssystem Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/formpipe-sverige-ab.html">Formpipe Sverige AB</a></div><div class="m">Beslut 23 apr. 2026 · Värde 5 296 550 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-regionens-nya-sjukhus-i-kiruna-rnsik-283601-2026.html">2025 Regionens Nya Sjukhus i Kiruna (RNSIK)</a></div><div class="w">Vann: <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a></div><div class="m">Beslut 31 mars 2026 · Värde 3 500 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-ramavtal-entreprenad-bygg-kiruna-58070-2026.html">2026 Ramavtal Entreprenad Bygg Kiruna</a></div><div class="w">Vann: <a href="/leverantor/tn-bygg-anlaggning-ab.html">TN Bygg &amp; Anläggning AB</a>, Bygg &amp; Måleritjänst i Kiruna AB, Länsbygg i Malmfälten AB</div><div class="m">Beslut 31 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/2025-akutambulans-kat-iii-region-norrbotten-14425-2026.html">2025 Akutambulans Kat III, Region Norrbotten</a></div><div class="w">Vann: Nilsson Special Vehicles Aktiebolag (publ)</div><div class="m">Beslut 30 mars 2026 · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/projektledningsstod-rnsik-302072-2026.html">Projektledningsstöd RNSiK</a></div><div class="w">Vann: Projectmind Sverige AB</div><div class="m">Beslut 26 mars 2026 · Värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-rekryteringssystem-region-norrbotten-47262-2026.html">2025 Rekryteringssystem, Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/grade-varbi-ab.html">Grade Varbi AB</a></div><div class="m">Beslut 23 mars 2026 · Värde 2 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-ultraljud-for-transperineala-prostatabiopsier-med-mr-fu-215916-2026.html">2025 Ultraljud för transperineala prostatabiopsier med MR fusion</a></div><div class="w">Vann: <a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a></div><div class="m">Beslut 16 mars 2026 · Värde 3 418 124 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-blododlingsskap-region-norrbotten-156590-2026.html">2025 Blododlingsskåp Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 6 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-2026-mammograf-region-norrbotten-145525-2026.html">Frivillig förhandsinsyn - 2026 Mammograf, Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 1 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/2025-upphandling-digital-patologi-bildvisare-lagring-region-300521-2026.html">2025 Upphandling Digital Patologi Bildvisare Lagring Region Norrbotten.</a></div><div class="w">Vann: <a href="/leverantor/cgi-sverige-ab.html">CGI Sverige AB</a></div><div class="m">Beslut 20 feb. 2026 · Värde 18 956 788 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-system-for-kapselendoskopi-region-norrbotten-4069-2026.html">2025 System för kapselendoskopi, Region Norrbotten</a></div><div class="w">Vann: Gothia Medical AB</div><div class="m">Beslut 16 feb. 2026 · Värde 2 336 400 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-personlyftar-region-338850-2026.html">2025 Personlyftar, Region</a></div><div class="w">Vann: <a href="/leverantor/direct-healthcare-group-sverige-ab.html">Direct Healthcare Group Sverige AB</a>, <a href="/leverantor/invacare-ab.html">Invacare AB</a>, <a href="/leverantor/human-care-hc-ab-publ.html">Human Care HC AB (publ)</a>, <a href="/leverantor/etac-sverige-ab.html">Etac Sverige AB</a>, <a href="/leverantor/guldmann-sverige-aktiebolag.html">Guldmann Sverige Aktiebolag</a>, <a href="/leverantor/liko-aktiebolag.html">Liko Aktiebolag</a></div><div class="m">Beslut 12 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/2025-psykologutredningar-och-neuropsykiatriska-teamutredning-160359-2026.html">2025 Psykologutredningar och neuropsykiatriska teamutredningar barnsjukvården</a></div><div class="w">Vann: Nepoteket AB, SMART Psykiatri i Sverige AB, <a href="/leverantor/modigo-ab.html">Modigo AB</a>, Aleris Psykiatri AB, Speare Sweden AB, Evidentia Psykologi AB, Läkarhuset Hermelinen AB, NPF-gruppen AB</div><div class="m">Beslut 6 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/2025-revisionstjanster-region-norrbotten-177797-2026.html">2025 Revisionstjänster Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 29 jan. 2026 · Värde 3 926 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-2025-co2-laser-region-norrbotten-74518-2026.html">Frivillig Förhandsinsyn-2025 Co2 Laser Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 29 jan. 2026 · Värde 2 361 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-2025-co2-laser-region-norrbotten-74518-2026.html">Frivillig Förhandsinsyn-2025 Co2 Laser Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 29 jan. 2026 · Värde 2 361 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-konsulter-301215-2026.html">Ramavtal konsulter</a></div><div class="w">Vann: <a href="/leverantor/sakerhetspartner-norden-aktiebolag.html">Säkerhetspartner Norden Aktiebolag</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, Nordprojektering i Luleå VVS AB, <a href="/leverantor/wels-sverige-ab.html">WELS Sverige AB</a>, <a href="/leverantor/funkia-ab.html">Funkia AB</a>, <a href="/leverantor/tengbomgruppen-ab.html">Tengbomgruppen AB</a></div><div class="m">Beslut 28 jan. 2026 · Värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-tandtekniska-tjanster-inom-protetik-folktandvarden-regi-423063-2026.html">2025 Tandtekniska tjänster inom protetik, Folktandvården Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/tumba-dental-ab.html">Tumba Dental AB</a>, Sun Dental Laboratories AB, <a href="/leverantor/cdi-dental-ab.html">CDI Dental AB</a>, Kjells Tandteknik, BN Dental AB, <a href="/leverantor/tandtekniska-laboratoriet-i-ystad-ab.html">Tandtekniska Laboratoriet i Ystad AB</a>, Sams Dental Lab AB, Corona dental AB, <a href="/leverantor/corus-dental-technology-ab.html">Corus Dental Technology AB</a>, <a href="/leverantor/corus-dental-labs-ab.html">Corus Dental Labs AB</a>, <a href="/leverantor/dental-syd-service-ab.html">Dental Syd service AB</a>, <a href="/leverantor/boxholm-dental-aktiebolag.html">Boxholm Dental Aktiebolag</a>, Nya Ulmbrants Dentallaboratorium Aktiebolag, Cervident Aktiebolag</div><div class="m">Beslut 27 jan. 2026 · Värde 32 166 643 kr</div></li>
+<li><div class="t"><a href="/upphandling/flytt-och-transporttjanster-region-norrbotten-2025-128297-2026.html">Flytt- och transporttjänster, Region Norrbotten 2025</a></div><div class="w">Vann: Freys Express i Stockholm AB, Kalles Bud &amp; Transport i Norr Aktiebolag, <a href="/leverantor/vagsak-ab.html">VägSäk AB</a>, Umeå Stadsbud AB</div><div class="m">Beslut 8 dec. 2025</div></li>
+<li><div class="t"><a href="/upphandling/2025-horapparater-region-norr-225396-2026.html">2025 Hörapparater region norr</a></div><div class="w">Vann: GN Hearing Sverige AB, <a href="/leverantor/demant-sweden-ab.html">Demant Sweden AB</a>, Sonova Nordic AB</div><div class="m">Beslut 27 nov. 2025</div></li>
 </ul>
+<p>Visar de 40 senaste av 45.</p>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li>Johansson &amp;amp; Björnström Elinstallationer i Boden AB (2)</li><li><a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a> (1)</li><li><a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a> (1)</li><li>Starck &amp;amp; Partner AB (1)</li><li>Söderström Psykologi AB (1)</li><li>HÖ allbygg (1)</li><li>GOLI AB (1)</li><li><a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a> (1)</li><li>Coor Service Management AB (1)</li><li>Santax Medico AB (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (11 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (4 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (2 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (2 annonser)</li><li><a href="/bransch/15-livsmedel-och-drycker.html">Livsmedel och drycker</a> (1 annonser)</li><li><a href="/bransch/98-ovriga-tjanster.html">Övriga tjänster</a> (1 annonser)</li><li><a href="/bransch/63-logistik-och-resetjanster.html">Logistik och resetjänster</a> (1 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a> (2 kontrakt)</li><li>Johansson &amp;amp; Björnström Elinstallationer i Boden AB (2 kontrakt)</li><li><a href="/leverantor/vingmed-ab.html">Vingmed AB</a> (2 kontrakt)</li><li><a href="/leverantor/tn-bygg-anlaggning-ab.html">TN Bygg &amp; Anläggning AB</a> (2 kontrakt)</li><li><a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a> (1 kontrakt)</li><li>Starck &amp;amp; Partner AB (1 kontrakt)</li><li>Söderström Psykologi AB (1 kontrakt)</li><li>HÖ allbygg (1 kontrakt)</li><li>GOLI AB (1 kontrakt)</li><li><a href="/leverantor/coor-service-management-ab.html">Coor Service Management AB</a> (1 kontrakt)</li><li>Santax Medico AB (1 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (23 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (6 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (5 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (3 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (3 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (3 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (3 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (2 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (2 annonser)</li><li><a href="/bransch/60-transporttjanster.html">Transporttjänster</a> (2 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -341,21 +151,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

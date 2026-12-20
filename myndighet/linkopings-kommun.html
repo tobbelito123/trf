@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Linköpings kommun: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Linköpings kommun med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Linköpings kommun, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/linkopings-kommun.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Linköpings kommun">
-  <meta property="og:description" content="Aktuella upphandlingar från Linköpings kommun med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Linköpings kommun, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/linkopings-kommun.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Linköpings kommun", "description": "Aktuella upphandlingar från Linköpings kommun med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/linkopings-kommun.html", "dateModified": "2026-12-16", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Linköpings kommun" href="/rss/myndighet/linkopings-kommun.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Linköpings kommun", "description": "Aktuella upphandlingar från Linköpings kommun, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/linkopings-kommun.html", "dateModified": "2026-12-16", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Linköpings kommun", "item": "https://www.vembudar.se/myndighet/linkopings-kommun.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,36 +49,79 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Linköpings kommun</p>
     <h1>Upphandlingar från Linköpings kommun</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-16">16 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>6</b><span>öppna för anbud</span></div><div class="stat"><b>23</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>11</b><span>tilldelningar</span></div></div>
-<p>Linköpings kommun i <a href="/upphandlingar/linkoping.html">Linköping</a> har publicerat 34 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>6</b><span>öppna för anbud</span></div><div class="stat"><b>23</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>64</b><span>tilldelningar senaste året</span></div><div class="stat"><b>3</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Linköpings kommun i <a href="/upphandlingar/linkoping.html">Linköping</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814391-2026/html" rel="nofollow noopener" target="_blank">Bostäder med särskild service LSS Yrkesvägen 2-4</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/815410-2026/html" rel="nofollow noopener" target="_blank">Bostäder med särskild service LSS Valthornsgatan 3</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843644-2026/html" rel="nofollow noopener" target="_blank">Konsult DP</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847800-2026/html" rel="nofollow noopener" target="_blank">Blomsterlökar, tulpaner och lökmixar</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 1 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873903-2026/html" rel="nofollow noopener" target="_blank">Ramavtal byggledning broreparationer</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865066-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Förstudie arkitektur och stadsbyggnad</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-yrkesvagen-2-4-814391-2026.html">Bostäder med särskild service LSS Yrkesvägen 2-4</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-valthornsgatan-3-815410-2026.html">Bostäder med särskild service LSS Valthornsgatan 3</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsult-dp-843644-2026.html">Konsult DP</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/blomsterlokar-tulpaner-och-lokmixar-847800-2026.html">Blomsterlökar, tulpaner och lökmixar</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 1 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-byggledning-broreparationer-873903-2026.html">Ramavtal byggledning broreparationer</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-forstudie-arkitektur-och-stadsbyggnad-865066-2026.html">Ramavtal Förstudie arkitektur och stadsbyggnad</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 3 000 000 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Linköpings kommun?</h2>
+<section class="watch" data-kind="myndighet" data-key="linköpings kommun" data-label="Linköpings kommun">
+  <h2>Bevaka upphandlingar från Linköpings kommun</h2>
+  <p>Få ett mejl när nya upphandlingar från Linköpings kommun publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/linkopings-kommun.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/165826-2024/html" rel="nofollow noopener" target="_blank">Preparedness provision: Freeze dryers procurement for in-house food production and storage</a></div><div class="w">Har avtalet: wave trockensysteme GmbH</div><div class="m">Går ut 6 mars 2027 · Värde 8 480 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/523532-2024/html" rel="nofollow noopener" target="_blank">Uthyrare av mätinstrument</a></div><div class="w">Har avtalet: TRIMTEC AB</div><div class="m">Går ut 2 sep. 2027 · kan förlängas · Värde 4 596 156 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/315507-2024/html" rel="nofollow noopener" target="_blank">Markskötselentreprenad för för gata och park, driftområde 3 i Linköpings kommun</a></div><div class="w">Har avtalet: Baltazar Agro AB</div><div class="m">Går ut 30 sep. 2027 · Värde 140 000 000 kr</div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/792253-2026/html" rel="nofollow noopener" target="_blank">Drift av Vårdbostäderna Berga och Kärna</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 13 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/771404-2026/html" rel="nofollow noopener" target="_blank">Byggledning bro</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 6 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812180-2026/html" rel="nofollow noopener" target="_blank">Tankstation inklusive bränsle HVO100</a></div><div class="w">Vann: Energifabriken i Sverige AB</div><div class="m">Beslut 6 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/850477-2026/html" rel="nofollow noopener" target="_blank">Ramavtal trädvård ver. 2</a></div><div class="w">Vann: Arboteket AB</div><div class="m">Beslut 6 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/749204-2026/html" rel="nofollow noopener" target="_blank">Blomsterlökar, tulpaner, amaryllis och lökmixar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 29 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/729725-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Mark- och exploateringskonsulter</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, Tibvik AB, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 9 okt. 2026 · Värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832897-2026/html" rel="nofollow noopener" target="_blank">Svetsbås</a></div><div class="w">Vann: Etra</div><div class="m">Beslut 7 okt. 2026 · Värde 657 786 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/745051-2026/html" rel="nofollow noopener" target="_blank">Bostäder med särskild service LSS Alarp</a></div><div class="w">Vann: <a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a></div><div class="m">Beslut 29 sep. 2026 · Värde 6 706 550 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/648787-2026/html" rel="nofollow noopener" target="_blank">Upphandlingskonsult</a></div><div class="w">Vann: Anderberg konsult i Bergkvara AB, EasyKnowledge Sverige AB, <a href="/leverantor/ecenea-region-syd-ab.html">Ecenea Region Syd AB</a>, <a href="/leverantor/antirio-ab.html">Antirio AB</a></div><div class="m">Beslut 4 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/731688-2026/html" rel="nofollow noopener" target="_blank">Skol och lokalskjuts Linköpings kommun</a></div><div class="w">Vann: <a href="/leverantor/vikbolands-taxi-160-000-aktiebolag.html">Vikbolands Taxi 160 000 Aktiebolag</a></div><div class="m">Beslut 18 juni 2026 · Värde 284 967 072 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/654297-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Fastighetsförvaltning</a></div><div class="w">Vann: Pema Partner</div><div class="m">Beslut 30 mars 2026 · Värde 216 002 kr</div></li>
+<li><div class="t"><a href="/upphandling/drift-av-vardbostaderna-berga-och-karna-792253-2026.html">Drift av Vårdbostäderna Berga och Kärna</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 13 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/byggledning-bro-771404-2026.html">Byggledning bro</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 6 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/tankstation-inklusive-bransle-hvo100-812180-2026.html">Tankstation inklusive bränsle HVO100</a></div><div class="w">Vann: <a href="/leverantor/energifabriken-i-sverige-ab.html">Energifabriken i Sverige AB</a></div><div class="m">Beslut 6 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-tradvard-ver-2-850477-2026.html">Ramavtal trädvård ver. 2</a></div><div class="w">Vann: <a href="/leverantor/arboteket-ab.html">Arboteket AB</a></div><div class="m">Beslut 6 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/blomsterlokar-tulpaner-amaryllis-och-lokmixar-749204-2026.html">Blomsterlökar, tulpaner, amaryllis och lökmixar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 29 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-mark-och-exploateringskonsulter-729725-2026.html">Ramavtal Mark- och exploateringskonsulter</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/tibvik-ab.html">Tibvik AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 9 okt. 2026 · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/svetsbas-832897-2026.html">Svetsbås</a></div><div class="w">Vann: Etra</div><div class="m">Beslut 7 okt. 2026 · Värde 657 786 kr</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-alarp-745051-2026.html">Bostäder med särskild service LSS Alarp</a></div><div class="w">Vann: <a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a></div><div class="m">Beslut 29 sep. 2026 · Värde 6 706 550 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-tradvard-378104-2026.html">Ramavtal trädvård</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 8 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/upphandlingskonsult-648787-2026.html">Upphandlingskonsult</a></div><div class="w">Vann: Anderberg konsult i Bergkvara AB, <a href="/leverantor/easyknowledge-sverige-ab.html">EasyKnowledge Sverige AB</a>, <a href="/leverantor/ecenea-region-syd-ab.html">Ecenea Region Syd AB</a>, <a href="/leverantor/antirio-ab.html">Antirio AB</a></div><div class="m">Beslut 4 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/handledningstjanster-for-chefer-och-hr-specialister-275274-2026.html">Handledningstjänster för chefer och HR-specialister</a></div><div class="w">Vann: Accurate Consulting Sweden AB</div><div class="m">Beslut 23 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/konsulter-inom-studie-och-yrkesvagledning-341262-2026.html">Konsulter inom studie- och yrkesvägledning</a></div><div class="w">Vann: Vägledningskompetens i Östergötland AB</div><div class="m">Beslut 23 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/strategisk-partner-for-digital-arbetsplats-325357-2026.html">Strategisk partner för digital arbetsplats</a></div><div class="w">Vann: <a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a></div><div class="m">Beslut 23 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/handledningstjanster-317169-2026.html">Handledningstjänster</a></div><div class="w">Vann: <a href="/leverantor/acceptus-ab.html">Acceptus AB</a>, Boquist Psykoterapi AB, GINNING, LISE-LOTTE, Gråbrödragatans handlednings och psykoterapimottagning AB, HJORT, ERIK, Klara Tanken Psykologi AB, Leoson Psykoterapi &amp;amp; Utbildning AB, <a href="/leverantor/psykologpartners-w-amp-w-ab.html">Psykologpartners W &amp;amp; W AB</a>, Psykoterapi&amp;amp;Handledning Carolina Dufmats AB, VIDA VISION AB, <a href="/leverantor/bonliva-ab.html">Bonliva AB</a>, KOMPETENTA Psykolog &amp;amp; KBT-Centrum AB, Quam Utbildning AB</div><div class="m">Beslut 22 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/system-for-fardtjanst-riksfardtjanst-parkeringstillstand-for-337606-2026.html">System för färdtjänst, riksfärdtjänst, parkeringstillstånd för rörelsehindrade, mobilitetsstöd och skolskjuts</a></div><div class="w">Vann: ABoard</div><div class="m">Beslut 22 juni 2026 · Värde 2 670 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skol-och-lokalskjuts-linkopings-kommun-731688-2026.html">Skol och lokalskjuts Linköpings kommun</a></div><div class="w">Vann: <a href="/leverantor/vikbolands-taxi-160-000-aktiebolag.html">Vikbolands Taxi 160 000 Aktiebolag</a></div><div class="m">Beslut 18 juni 2026 · Värde 284 967 072 kr</div></li>
+<li><div class="t"><a href="/upphandling/profilprodukter-211500-2026.html">Profilprodukter</a></div><div class="w">Vann: <a href="/leverantor/lyreco-sverige-ab.html">Lyreco Sverige AB</a>, <a href="/leverantor/voky-ab.html">Voky AB</a></div><div class="m">Beslut 16 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-hemmansgatan-284795-2026.html">Bostäder med särskild service LSS Hemmansgatan</a></div><div class="w">Vann: <a href="/leverantor/nytida-ab.html">Nytida AB</a></div><div class="m">Beslut 16 juni 2026 · Värde 5 016 925 kr</div></li>
+<li><div class="t"><a href="/upphandling/samordnad-varudistribution-amp-beredskapslager-i-linkopings-321046-2026.html">Samordnad varudistribution &amp;amp; beredskapslager i Linköpings kommun</a></div><div class="w">Vann: GDL AB</div><div class="m">Beslut 16 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-254029-2026.html">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/conectura-ab.html">Conectura AB</a></div><div class="m">Beslut 15 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/belaggningsplanering-och-gatudata-236733-2026.html">Beläggningsplanering och gatudata</a></div><div class="w">Vann: Norconsult Astando Aktiebolag</div><div class="m">Beslut 15 juni 2026 · Värde 3 588 500 kr</div></li>
+<li><div class="t"><a href="/upphandling/marknadsundersokningstjanster-275510-2026.html">Marknadsundersökningstjänster</a></div><div class="w">Vann: <a href="/leverantor/mantle-sweden-ab.html">Mantle Sweden AB</a></div><div class="m">Beslut 11 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/hyrbilar-296022-2026.html">Hyrbilar</a></div><div class="w">Vann: Holmgrens Hyrbil AB</div><div class="m">Beslut 9 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/projektering-us-269729-2026.html">Projektering US</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-matkonsult-254906-2026.html">Ramavtal mätkonsult</a></div><div class="w">Vann: Mergruppen AB, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/teodoliten-matteknik-ab.html">Teodoliten Mätteknik AB</a></div><div class="m">Beslut 5 juni 2026 · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-faltkok-284855-2026.html">Ramavtal fältkök</a></div><div class="w">Vann: Fältkök Sverige AB</div><div class="m">Beslut 5 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/licenspartner-249096-2026.html">Licenspartner</a></div><div class="w">Vann: <a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a></div><div class="m">Beslut 2 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/stadtjanster-skolor-och-forskolor-i-lambohov-och-innerstaden-243010-2026.html">Städtjänster skolor och förskolor i Lambohov och innerstaden</a></div><div class="w">Vann: <a href="/leverantor/ostgota-elitstad-ab.html">Östgöta Elitstäd AB</a></div><div class="m">Beslut 26 maj 2026 · Värde 8 599 705 kr</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-vasterlosa-199293-2026.html">Bostäder med särskild service LSS Västerlösa</a></div><div class="w">Vann: <a href="/leverantor/nytida-ab.html">Nytida AB</a></div><div class="m">Beslut 19 maj 2026 · Värde 6 283 110 kr</div></li>
+<li><div class="t"><a href="/upphandling/brandskyddsprodukter-och-hjartstartare-228429-2026.html">Brandskyddsprodukter och hjärtstartare</a></div><div class="w">Vann: Securitas</div><div class="m">Beslut 11 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/skolvalssystem-grundskolan-212491-2026.html">Skolvalssystem - grundskolan</a></div><div class="w">Vann: Svensk utbildningsteknologi AB</div><div class="m">Beslut 6 maj 2026 · Värde 2 469 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/snittblommor-krukvaxter-och-tillhorande-produkter-206475-2026.html">Snittblommor, krukväxter och tillhörande produkter</a></div><div class="w">Vann: Blomstertorget i Linköping AB</div><div class="m">Beslut 6 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/snittblommor-krukvaxter-och-tillhorande-produkter-206475-2026.html">Snittblommor, krukväxter och tillhörande produkter</a></div><div class="w">Vann: Blomstertorget i Linköping AB</div><div class="m">Beslut 6 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/riskanalys-och-vibrationsmatning-ii-170008-2026.html">Riskanalys och Vibrationsmätning (II)</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/tv-spel-och-film-204858-2026.html">TV-spel och film</a></div><div class="w">Vann: FörlagEtt AB</div><div class="m">Beslut 28 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/tv-spel-och-film-204858-2026.html">TV-spel och film</a></div><div class="w">Vann: FörlagEtt AB</div><div class="m">Beslut 28 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/kop-av-dagligvaror-i-webbutik-butik-168918-2026.html">Köp av dagligvaror i webbutik/butik</a></div><div class="w">Vann: <a href="/leverantor/coop-ostra-forsaljning-ab.html">Coop Östra Försäljning AB</a></div><div class="m">Beslut 28 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/sanerings-och-flyttstad-168502-2026.html">Sanerings- och flyttstäd</a></div><div class="w">Vann: <a href="/leverantor/ostgota-elitstad-ab.html">Östgöta Elitstäd AB</a></div><div class="m">Beslut 24 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/medarbetarundersokning-128648-2026.html">Medarbetarundersökning</a></div><div class="w">Vann: Stromder AB</div><div class="m">Beslut 22 apr. 2026 · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stadtjanster-himnaskolan-med-narliggande-forskolor-154277-2026.html">Städtjänster Himnaskolan med närliggande förskolor</a></div><div class="w">Vann: <a href="/leverantor/ostgota-elitstad-ab.html">Östgöta Elitstäd AB</a></div><div class="m">Beslut 20 apr. 2026 · Värde 2 864 072 kr</div></li>
 </ul>
+<p>Visar de 40 senaste av 64.</p>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li>Energifabriken i Sverige AB (1)</li><li>Arboteket AB (1)</li><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (1)</li><li>Tibvik AB (1)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (1)</li><li>Etra (1)</li><li><a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a> (1)</li><li>Anderberg konsult i Bergkvara AB (1)</li><li>EasyKnowledge Sverige AB (1)</li><li><a href="/leverantor/ecenea-region-syd-ab.html">Ecenea Region Syd AB</a> (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (7 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (5 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (4 annonser)</li><li><a href="/bransch/09-bransle-el-och-energi.html">Bränsle, el och energi</a> (3 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (3 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (2 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (2 annonser)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (2 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/ostgota-elitstad-ab.html">Östgöta Elitstäd AB</a> (4 kontrakt)</li><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (3 kontrakt)</li><li><a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/nytida-ab.html">Nytida AB</a> (2 kontrakt)</li><li>Blomstertorget i Linköping AB (2 kontrakt)</li><li>FörlagEtt AB (2 kontrakt)</li><li>Ostgota Care AB (2 kontrakt)</li><li><a href="/leverantor/energifabriken-i-sverige-ab.html">Energifabriken i Sverige AB</a> (1 kontrakt)</li><li><a href="/leverantor/arboteket-ab.html">Arboteket AB</a> (1 kontrakt)</li><li><a href="/leverantor/tibvik-ab.html">Tibvik AB</a> (1 kontrakt)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (1 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (16 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (12 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (8 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (7 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (5 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (5 annonser)</li><li><a href="/bransch/03-jordbruk-skogsbruk-och-fiske.html">Jordbruk, skogsbruk och fiske</a> (5 annonser)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (4 annonser)</li><li><a href="/bransch/09-bransle-el-och-energi.html">Bränsle, el och energi</a> (3 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (3 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -344,21 +148,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

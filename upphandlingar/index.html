@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Offentliga upphandlingar per ort och bransch | vembudar.se</title>
-  <meta name="description" content="1154 öppna offentliga upphandlingar i Sverige just nu, sorterade per ort och bransch. Uppdateras varje dag från TED." />
+  <meta name="description" content="1309 öppna offentliga upphandlingar i Sverige just nu, sorterade per ort och bransch. Uppdateras varje dag från TED." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar per ort och bransch">
-  <meta property="og:description" content="1154 öppna offentliga upphandlingar i Sverige just nu, sorterade per ort och bransch. Uppdateras varje dag från TED.">
+  <meta property="og:description" content="1309 öppna offentliga upphandlingar i Sverige just nu, sorterade per ort och bransch. Uppdateras varje dag från TED.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar per ort och bransch", "description": "1154 öppna offentliga upphandlingar i Sverige just nu, sorterade per ort och bransch. Uppdateras varje dag från TED.", "url": "https://www.vembudar.se/upphandlingar/", "dateModified": "2026-12-20", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar per ort och bransch" href="/rss/alla.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar per ort och bransch", "description": "1309 öppna offentliga upphandlingar i Sverige just nu, sorterade per ort och bransch. Uppdateras varje dag från TED.", "url": "https://www.vembudar.se/upphandlingar/", "dateModified": "2026-12-20", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,13 +49,13 @@
     <p class="crumbs"><a href="/">Start</a> › Upphandlingar per ort och bransch</p>
     <h1>Upphandlingar per ort och bransch</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-20">20 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>1154</b><span>öppna för anbud i hela Sverige</span></div><div class="stat"><b>165</b><span>orter</span></div><div class="stat"><b>2503</b><span>tilldelningar senaste 90 dagarna</span></div></div>
-<p>Välj en ort eller bransch för att se vad som går att lämna anbud på just nu, med sista svarsdag och länk till annonsen. Vill du hellre filtrera själv finns <a href="/">sökningen på startsidan</a>. Vill du se vilka företag som vinner, gå till <a href="/vem-vann/">Vem vann?</a>.</p>
+<div class="stats"><div class="stat"><b>1309</b><span>öppna för anbud i hela Sverige</span></div><div class="stat"><b>212</b><span>orter</span></div><div class="stat"><b>9478</b><span>tilldelningar senaste året</span></div></div>
+<p>Välj en ort eller bransch för att se vad som går att lämna anbud på just nu, med sista svarsdag och länk till annonsen. Vill du hellre filtrera själv finns <a href="/">sökningen på startsidan</a>. Vilka företag som vinner ser du under <a href="/vem-vann/">Vem vann?</a>, och vilka avtal som snart ska upphandlas igen under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
 <h2>Branscher</h2>
-<ul class="cols"><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (154 öppna)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (65 öppna)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (13 öppna)</li><li><a href="/bransch/09-bransle-el-och-energi.html">Bränsle, el och energi</a> (6 öppna)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (180 öppna)</li><li><a href="/bransch/44-byggmaterial.html">Byggmaterial</a> (17 öppna)</li><li><a href="/bransch/65-el-gas-och-vatten-drift.html">El, gas och vatten (drift)</a> (4 öppna)</li><li><a href="/bransch/31-elutrustning-och-belysning.html">Elutrustning och belysning</a> (17 öppna)</li><li><a href="/bransch/70-fastighetstjanster.html">Fastighetstjänster</a> (5 öppna)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (52 öppna)</li><li><a href="/bransch/73-forskning-och-utveckling.html">Forskning och utveckling</a> (4 öppna)</li><li><a href="/bransch/43-gruv-och-anlaggningsmaskiner.html">Gruv- och anläggningsmaskiner</a> (1 öppna)</li><li><a href="/bransch/14-gruvdrift-och-mineraler.html">Gruvdrift och mineraler</a> (4 öppna)</li><li><a href="/bransch/55-hotell-restaurang-och-catering.html">Hotell, restaurang och catering</a> (6 öppna)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (67 öppna)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (14 öppna)</li><li><a href="/bransch/51-installation.html">Installation</a> (2 öppna)</li><li><a href="/bransch/03-jordbruk-skogsbruk-och-fiske.html">Jordbruk, skogsbruk och fiske</a> (13 öppna)</li><li><a href="/bransch/16-jordbruksmaskiner.html">Jordbruksmaskiner</a> (3 öppna)</li><li><a href="/bransch/24-kemikalier.html">Kemikalier</a> (13 öppna)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (12 öppna)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (77 öppna)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (14 öppna)</li><li><a href="/bransch/92-kultur-fritid-och-sport.html">Kultur, fritid och sport</a> (10 öppna)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (22 öppna)</li><li><a href="/bransch/15-livsmedel-och-drycker.html">Livsmedel och drycker</a> (23 öppna)</li><li><a href="/bransch/63-logistik-och-resetjanster.html">Logistik och resetjänster</a> (8 öppna)</li><li><a href="/bransch/19-lader-textil-och-plast.html">Läder, textil och plast</a> (7 öppna)</li><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (77 öppna)</li><li><a href="/bransch/39-mobler-och-inredning.html">Möbler och inredning</a> (21 öppna)</li><li><a href="/bransch/75-offentlig-forvaltning.html">Offentlig förvaltning</a> (1 öppna)</li><li><a href="/bransch/76-olje-och-gastjanster.html">Olje- och gastjänster</a> (0 öppna)</li><li><a href="/bransch/64-post-och-telekom.html">Post och telekom</a> (5 öppna)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (29 öppna)</li><li><a href="/bransch/32-radio-tv-och-telekomutrustning.html">Radio, tv och telekomutrustning</a> (19 öppna)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (36 öppna)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (41 öppna)</li><li><a href="/bransch/37-sport-lek-och-musikinstrument.html">Sport, lek och musikinstrument</a> (3 öppna)</li><li><a href="/bransch/35-sakerhets-och-raddningsutrustning.html">Säkerhets- och räddningsutrustning</a> (14 öppna)</li><li><a href="/bransch/60-transporttjanster.html">Transporttjänster</a> (35 öppna)</li><li><a href="/bransch/22-trycksaker-och-bocker.html">Trycksaker och böcker</a> (2 öppna)</li><li><a href="/bransch/80-utbildning.html">Utbildning</a> (15 öppna)</li><li><a href="/bransch/41-vatten.html">Vatten</a> (0 öppna)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (33 öppna)</li><li><a href="/bransch/98-ovriga-tjanster.html">Övriga tjänster</a> (10 öppna)</li></ul>
+<ul class="cols"><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (191 öppna)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (67 öppna)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (13 öppna)</li><li><a href="/bransch/09-bransle-el-och-energi.html">Bränsle, el och energi</a> (6 öppna)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (189 öppna)</li><li><a href="/bransch/44-byggmaterial.html">Byggmaterial</a> (18 öppna)</li><li><a href="/bransch/65-el-gas-och-vatten-drift.html">El, gas och vatten (drift)</a> (4 öppna)</li><li><a href="/bransch/31-elutrustning-och-belysning.html">Elutrustning och belysning</a> (17 öppna)</li><li><a href="/bransch/70-fastighetstjanster.html">Fastighetstjänster</a> (5 öppna)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (62 öppna)</li><li><a href="/bransch/73-forskning-och-utveckling.html">Forskning och utveckling</a> (5 öppna)</li><li><a href="/bransch/43-gruv-och-anlaggningsmaskiner.html">Gruv- och anläggningsmaskiner</a> (1 öppna)</li><li><a href="/bransch/14-gruvdrift-och-mineraler.html">Gruvdrift och mineraler</a> (4 öppna)</li><li><a href="/bransch/55-hotell-restaurang-och-catering.html">Hotell, restaurang och catering</a> (7 öppna)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (81 öppna)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (18 öppna)</li><li><a href="/bransch/51-installation.html">Installation</a> (2 öppna)</li><li><a href="/bransch/03-jordbruk-skogsbruk-och-fiske.html">Jordbruk, skogsbruk och fiske</a> (15 öppna)</li><li><a href="/bransch/16-jordbruksmaskiner.html">Jordbruksmaskiner</a> (5 öppna)</li><li><a href="/bransch/24-kemikalier.html">Kemikalier</a> (13 öppna)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (13 öppna)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (93 öppna)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (16 öppna)</li><li><a href="/bransch/92-kultur-fritid-och-sport.html">Kultur, fritid och sport</a> (10 öppna)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (24 öppna)</li><li><a href="/bransch/15-livsmedel-och-drycker.html">Livsmedel och drycker</a> (25 öppna)</li><li><a href="/bransch/63-logistik-och-resetjanster.html">Logistik och resetjänster</a> (12 öppna)</li><li><a href="/bransch/19-lader-textil-och-plast.html">Läder, textil och plast</a> (7 öppna)</li><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (86 öppna)</li><li><a href="/bransch/39-mobler-och-inredning.html">Möbler och inredning</a> (24 öppna)</li><li><a href="/bransch/75-offentlig-forvaltning.html">Offentlig förvaltning</a> (1 öppna)</li><li><a href="/bransch/76-olje-och-gastjanster.html">Olje- och gastjänster</a> (0 öppna)</li><li><a href="/bransch/64-post-och-telekom.html">Post och telekom</a> (5 öppna)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (29 öppna)</li><li><a href="/bransch/32-radio-tv-och-telekomutrustning.html">Radio, tv och telekomutrustning</a> (19 öppna)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (38 öppna)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (44 öppna)</li><li><a href="/bransch/37-sport-lek-och-musikinstrument.html">Sport, lek och musikinstrument</a> (3 öppna)</li><li><a href="/bransch/35-sakerhets-och-raddningsutrustning.html">Säkerhets- och räddningsutrustning</a> (14 öppna)</li><li><a href="/bransch/60-transporttjanster.html">Transporttjänster</a> (37 öppna)</li><li><a href="/bransch/22-trycksaker-och-bocker.html">Trycksaker och böcker</a> (4 öppna)</li><li><a href="/bransch/80-utbildning.html">Utbildning</a> (22 öppna)</li><li><a href="/bransch/41-vatten.html">Vatten</a> (0 öppna)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (48 öppna)</li><li><a href="/bransch/98-ovriga-tjanster.html">Övriga tjänster</a> (12 öppna)</li></ul>
 <h2>Orter</h2>
-<ul class="cols"><li><a href="/upphandlingar/alafors.html">Alafors</a> (1 öppna)</li><li><a href="/upphandlingar/alingsas.html">Alingsås</a> (1 öppna)</li><li><a href="/upphandlingar/alvesta.html">Alvesta</a> (3 öppna)</li><li><a href="/upphandlingar/angered.html">Angered</a> (1 öppna)</li><li><a href="/upphandlingar/arendal.html">Arendal</a> (0 öppna)</li><li><a href="/upphandlingar/arlov.html">Arlöv</a> (0 öppna)</li><li><a href="/upphandlingar/arvika.html">Arvika</a> (5 öppna)</li><li><a href="/upphandlingar/boden.html">Boden</a> (3 öppna)</li><li><a href="/upphandlingar/bollnas.html">Bollnäs</a> (5 öppna)</li><li><a href="/upphandlingar/borgholm.html">Borgholm</a> (0 öppna)</li><li><a href="/upphandlingar/borlange.html">Borlänge</a> (101 öppna)</li><li><a href="/upphandlingar/boras.html">Borås</a> (17 öppna)</li><li><a href="/upphandlingar/broby.html">Broby</a> (3 öppna)</li><li><a href="/upphandlingar/bromma.html">Bromma</a> (1 öppna)</li><li><a href="/upphandlingar/brussels.html">Brussels</a> (2 öppna)</li><li><a href="/upphandlingar/djursholm.html">Djursholm</a> (4 öppna)</li><li><a href="/upphandlingar/ekero.html">Ekerö</a> (0 öppna)</li><li><a href="/upphandlingar/eksjo.html">Eksjö</a> (2 öppna)</li><li><a href="/upphandlingar/enkoping.html">Enköping</a> (4 öppna)</li><li><a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> (14 öppna)</li><li><a href="/upphandlingar/eslov.html">Eslöv</a> (0 öppna)</li><li><a href="/upphandlingar/falkenberg.html">Falkenberg</a> (6 öppna)</li><li><a href="/upphandlingar/falkoping.html">Falköping</a> (3 öppna)</li><li><a href="/upphandlingar/falun.html">Falun</a> (1 öppna)</li><li><a href="/upphandlingar/finspang.html">Finspång</a> (0 öppna)</li><li><a href="/upphandlingar/forshaga.html">Forshaga</a> (0 öppna)</li><li><a href="/upphandlingar/gislaved.html">Gislaved</a> (1 öppna)</li><li><a href="/upphandlingar/gustavsberg.html">Gustavsberg</a> (0 öppna)</li><li><a href="/upphandlingar/gavle.html">Gävle</a> (14 öppna)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (47 öppna)</li><li><a href="/upphandlingar/hallsberg.html">Hallsberg</a> (3 öppna)</li><li><a href="/upphandlingar/halmstad.html">Halmstad</a> (13 öppna)</li><li><a href="/upphandlingar/haninge.html">Haninge</a> (4 öppna)</li><li><a href="/upphandlingar/helsingborg.html">Helsingborg</a> (15 öppna)</li><li><a href="/upphandlingar/henan.html">Henån</a> (2 öppna)</li><li><a href="/upphandlingar/huddinge.html">Huddinge</a> (10 öppna)</li><li><a href="/upphandlingar/hudiksvall.html">Hudiksvall</a> (2 öppna)</li><li><a href="/upphandlingar/hyltebruk.html">Hyltebruk</a> (0 öppna)</li><li><a href="/upphandlingar/harnosand.html">Härnösand</a> (11 öppna)</li><li><a href="/upphandlingar/hassleholm.html">Hässleholm</a> (1 öppna)</li><li><a href="/upphandlingar/hoganas.html">Höganäs</a> (1 öppna)</li><li><a href="/upphandlingar/johanneshov.html">Johanneshov</a> (1 öppna)</li><li><a href="/upphandlingar/jarfalla.html">Järfälla</a> (3 öppna)</li><li><a href="/upphandlingar/jarpen.html">Järpen</a> (0 öppna)</li><li><a href="/upphandlingar/jonkoping.html">Jönköping</a> (18 öppna)</li><li><a href="/upphandlingar/kalmar.html">Kalmar</a> (21 öppna)</li><li><a href="/upphandlingar/karlshamn.html">Karlshamn</a> (3 öppna)</li><li><a href="/upphandlingar/karlskoga.html">Karlskoga</a> (3 öppna)</li><li><a href="/upphandlingar/karlskrona.html">Karlskrona</a> (10 öppna)</li><li><a href="/upphandlingar/karlstad.html">Karlstad</a> (9 öppna)</li><li><a href="/upphandlingar/katrineholm.html">Katrineholm</a> (0 öppna)</li><li><a href="/upphandlingar/kinna.html">Kinna</a> (1 öppna)</li><li><a href="/upphandlingar/kiruna.html">Kiruna</a> (5 öppna)</li><li><a href="/upphandlingar/kista.html">Kista</a> (0 öppna)</li><li><a href="/upphandlingar/klippan.html">Klippan</a> (4 öppna)</li><li><a href="/upphandlingar/kramfors.html">Kramfors</a> (2 öppna)</li><li><a href="/upphandlingar/kristianstad.html">Kristianstad</a> (18 öppna)</li><li><a href="/upphandlingar/kristinehamn.html">Kristinehamn</a> (0 öppna)</li><li><a href="/upphandlingar/kumla.html">Kumla</a> (0 öppna)</li><li><a href="/upphandlingar/kungsbacka.html">Kungsbacka</a> (4 öppna)</li><li><a href="/upphandlingar/kungshamn.html">Kungshamn</a> (0 öppna)</li><li><a href="/upphandlingar/kungsangen.html">Kungsängen</a> (2 öppna)</li><li><a href="/upphandlingar/kungalv.html">Kungälv</a> (3 öppna)</li><li><a href="/upphandlingar/kavlinge.html">Kävlinge</a> (1 öppna)</li><li><a href="/upphandlingar/koping.html">Köping</a> (2 öppna)</li><li><a href="/upphandlingar/laholm.html">Laholm</a> (0 öppna)</li><li><a href="/upphandlingar/landskrona.html">Landskrona</a> (2 öppna)</li><li><a href="/upphandlingar/leksand.html">Leksand</a> (1 öppna)</li><li><a href="/upphandlingar/lerum.html">Lerum</a> (3 öppna)</li><li><a href="/upphandlingar/lidingo.html">Lidingö</a> (3 öppna)</li><li><a href="/upphandlingar/lidkoping.html">Lidköping</a> (3 öppna)</li><li><a href="/upphandlingar/lindesberg.html">Lindesberg</a> (2 öppna)</li><li><a href="/upphandlingar/linkoping.html">Linköping</a> (32 öppna)</li><li><a href="/upphandlingar/ljungby.html">Ljungby</a> (1 öppna)</li><li><a href="/upphandlingar/ljusdal.html">Ljusdal</a> (0 öppna)</li><li><a href="/upphandlingar/lomma.html">Lomma</a> (1 öppna)</li><li><a href="/upphandlingar/ludvika.html">Ludvika</a> (12 öppna)</li><li><a href="/upphandlingar/lulea.html">Luleå</a> (10 öppna)</li><li><a href="/upphandlingar/lund.html">Lund</a> (20 öppna)</li><li><a href="/upphandlingar/lycksele.html">Lycksele</a> (2 öppna)</li><li><a href="/upphandlingar/lysekil.html">Lysekil</a> (5 öppna)</li><li><a href="/upphandlingar/malmo.html">Malmö</a> (27 öppna)</li><li><a href="/upphandlingar/mariestad.html">Mariestad</a> (2 öppna)</li><li><a href="/upphandlingar/mora.html">Mora</a> (2 öppna)</li><li><a href="/upphandlingar/motala.html">Motala</a> (5 öppna)</li><li><a href="/upphandlingar/marsta.html">Märsta</a> (3 öppna)</li><li><a href="/upphandlingar/molndal.html">Mölndal</a> (1 öppna)</li><li><a href="/upphandlingar/molnlycke.html">Mölnlycke</a> (3 öppna)</li><li><a href="/upphandlingar/monsteras.html">Mönsterås</a> (2 öppna)</li><li><a href="/upphandlingar/nacka.html">Nacka</a> (5 öppna)</li><li><a href="/upphandlingar/norrkoping.html">Norrköping</a> (23 öppna)</li><li><a href="/upphandlingar/norrtalje.html">Norrtälje</a> (4 öppna)</li><li><a href="/upphandlingar/nybro.html">Nybro</a> (1 öppna)</li><li><a href="/upphandlingar/nykoping.html">Nyköping</a> (11 öppna)</li><li><a href="/upphandlingar/nynas.html">Nynäs</a> (0 öppna)</li><li><a href="/upphandlingar/nassjo.html">Nässjö</a> (4 öppna)</li><li><a href="/upphandlingar/oskarshamn.html">Oskarshamn</a> (3 öppna)</li><li><a href="/upphandlingar/pajala.html">Pajala</a> (4 öppna)</li><li><a href="/upphandlingar/partille.html">Partille</a> (0 öppna)</li><li><a href="/upphandlingar/pitea.html">Piteå</a> (3 öppna)</li><li><a href="/upphandlingar/ronneby.html">Ronneby</a> (1 öppna)</li><li><a href="/upphandlingar/sala.html">Sala</a> (0 öppna)</li><li><a href="/upphandlingar/sandviken.html">Sandviken</a> (2 öppna)</li><li><a href="/upphandlingar/sandoverken.html">Sandöverken</a> (0 öppna)</li><li><a href="/upphandlingar/simrishamn.html">Simrishamn</a> (1 öppna)</li><li><a href="/upphandlingar/sjobo.html">Sjöbo</a> (1 öppna)</li><li><a href="/upphandlingar/skelleftea.html">Skellefteå</a> (4 öppna)</li><li><a href="/upphandlingar/skillingaryd.html">Skillingaryd</a> (3 öppna)</li><li><a href="/upphandlingar/skutskar.html">Skutskär</a> (2 öppna)</li><li><a href="/upphandlingar/skovde.html">Skövde</a> (8 öppna)</li><li><a href="/upphandlingar/sockholm.html">Sockholm</a> (6 öppna)</li><li><a href="/upphandlingar/solleftea.html">Sollefteå</a> (0 öppna)</li><li><a href="/upphandlingar/sollentuna.html">Sollentuna</a> (5 öppna)</li><li><a href="/upphandlingar/solna.html">Solna</a> (8 öppna)</li><li><a href="/upphandlingar/stenungsund.html">Stenungsund</a> (1 öppna)</li><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (165 öppna)</li><li><a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> (13 öppna)</li><li><a href="/upphandlingar/stockholm-globen.html">Stockholm-Globen</a> (1 öppna)</li><li><a href="/upphandlingar/strangnas.html">Strängnäs</a> (6 öppna)</li><li><a href="/upphandlingar/sundbyberg.html">Sundbyberg</a> (3 öppna)</li><li><a href="/upphandlingar/sundsvall.html">Sundsvall</a> (6 öppna)</li><li><a href="/upphandlingar/svalov.html">Svalöv</a> (1 öppna)</li><li><a href="/upphandlingar/svedala.html">Svedala</a> (0 öppna)</li><li><a href="/upphandlingar/sveg.html">Sveg</a> (4 öppna)</li><li><a href="/upphandlingar/saffle.html">Säffle</a> (1 öppna)</li><li><a href="/upphandlingar/savsjo.html">Sävsjö</a> (2 öppna)</li><li><a href="/upphandlingar/soderhamn.html">Söderhamn</a> (3 öppna)</li><li><a href="/upphandlingar/sodertalje.html">Södertälje</a> (16 öppna)</li><li><a href="/upphandlingar/solvesborg.html">Sölvesborg</a> (3 öppna)</li><li><a href="/upphandlingar/tierp.html">Tierp</a> (1 öppna)</li><li><a href="/upphandlingar/timra.html">Timrå</a> (2 öppna)</li><li><a href="/upphandlingar/tomelilla.html">Tomelilla</a> (0 öppna)</li><li><a href="/upphandlingar/tranas.html">Tranås</a> (0 öppna)</li><li><a href="/upphandlingar/trelleborg.html">Trelleborg</a> (4 öppna)</li><li><a href="/upphandlingar/trollhattan.html">Trollhättan</a> (9 öppna)</li><li><a href="/upphandlingar/trosa.html">Trosa</a> (1 öppna)</li><li><a href="/upphandlingar/tumba.html">Tumba</a> (4 öppna)</li><li><a href="/upphandlingar/tyreso.html">Tyresö</a> (4 öppna)</li><li><a href="/upphandlingar/taby.html">Täby</a> (3 öppna)</li><li><a href="/upphandlingar/uddevalla.html">Uddevalla</a> (4 öppna)</li><li><a href="/upphandlingar/ulricehamn.html">Ulricehamn</a> (4 öppna)</li><li><a href="/upphandlingar/umea.html">Umeå</a> (29 öppna)</li><li><a href="/upphandlingar/uppsala.html">Uppsala</a> (30 öppna)</li><li><a href="/upphandlingar/uppssala.html">Uppssala</a> (3 öppna)</li><li><a href="/upphandlingar/valdemarsvik.html">Valdemarsvik</a> (0 öppna)</li><li><a href="/upphandlingar/vallentuna.html">Vallentuna</a> (1 öppna)</li><li><a href="/upphandlingar/varberg.html">Varberg</a> (7 öppna)</li><li><a href="/upphandlingar/vellinge.html">Vellinge</a> (3 öppna)</li><li><a href="/upphandlingar/vetlanda.html">Vetlanda</a> (0 öppna)</li><li><a href="/upphandlingar/visby.html">Visby</a> (12 öppna)</li><li><a href="/upphandlingar/vallingby.html">Vällingby</a> (0 öppna)</li><li><a href="/upphandlingar/vanersborg.html">Vänersborg</a> (30 öppna)</li><li><a href="/upphandlingar/varnamo.html">Värnamo</a> (8 öppna)</li><li><a href="/upphandlingar/vastervik.html">Västervik</a> (3 öppna)</li><li><a href="/upphandlingar/vasteras.html">Västerås</a> (7 öppna)</li><li><a href="/upphandlingar/vaxjo.html">Växjö</a> (14 öppna)</li><li><a href="/upphandlingar/vargarda.html">Vårgårda</a> (0 öppna)</li><li><a href="/upphandlingar/ystad.html">Ystad</a> (5 öppna)</li><li><a href="/upphandlingar/almhult.html">Älmhult</a> (3 öppna)</li><li><a href="/upphandlingar/angelholm.html">Ängelholm</a> (8 öppna)</li><li><a href="/upphandlingar/akersberga.html">Åkersberga</a> (2 öppna)</li><li><a href="/upphandlingar/orebro.html">Örebro</a> (17 öppna)</li><li><a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a> (2 öppna)</li><li><a href="/upphandlingar/ostersund.html">Östersund</a> (9 öppna)</li><li><a href="/upphandlingar/osthammar.html">Östhammar</a> (3 öppna)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/upphandlingar/alafors.html">Alafors</a> (1 öppna)</li><li><a href="/upphandlingar/alingsas.html">Alingsås</a> (1 öppna)</li><li><a href="/upphandlingar/alvesta.html">Alvesta</a> (3 öppna)</li><li><a href="/upphandlingar/angered.html">Angered</a> (1 öppna)</li><li><a href="/upphandlingar/arboga.html">Arboga</a> (0 öppna)</li><li><a href="/upphandlingar/arendal.html">Arendal</a> (0 öppna)</li><li><a href="/upphandlingar/arlov.html">Arlöv</a> (0 öppna)</li><li><a href="/upphandlingar/arvidsjaur.html">Arvidsjaur</a> (0 öppna)</li><li><a href="/upphandlingar/arvika.html">Arvika</a> (5 öppna)</li><li><a href="/upphandlingar/boden.html">Boden</a> (3 öppna)</li><li><a href="/upphandlingar/bollnas.html">Bollnäs</a> (5 öppna)</li><li><a href="/upphandlingar/borgholm.html">Borgholm</a> (0 öppna)</li><li><a href="/upphandlingar/borlange.html">Borlänge</a> (107 öppna)</li><li><a href="/upphandlingar/boras.html">Borås</a> (17 öppna)</li><li><a href="/upphandlingar/broby.html">Broby</a> (3 öppna)</li><li><a href="/upphandlingar/bromma.html">Bromma</a> (1 öppna)</li><li><a href="/upphandlingar/bromolla.html">Bromölla</a> (0 öppna)</li><li><a href="/upphandlingar/brussels.html">Brussels</a> (2 öppna)</li><li><a href="/upphandlingar/balsta.html">Bålsta</a> (1 öppna)</li><li><a href="/upphandlingar/bastad.html">Båstad</a> (1 öppna)</li><li><a href="/upphandlingar/degerfors.html">Degerfors</a> (0 öppna)</li><li><a href="/upphandlingar/djursholm.html">Djursholm</a> (4 öppna)</li><li><a href="/upphandlingar/edsbyn.html">Edsbyn</a> (0 öppna)</li><li><a href="/upphandlingar/ekero.html">Ekerö</a> (0 öppna)</li><li><a href="/upphandlingar/eksjo.html">Eksjö</a> (2 öppna)</li><li><a href="/upphandlingar/enkoping.html">Enköping</a> (8 öppna)</li><li><a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> (14 öppna)</li><li><a href="/upphandlingar/eslov.html">Eslöv</a> (0 öppna)</li><li><a href="/upphandlingar/fagersta.html">Fagersta</a> (0 öppna)</li><li><a href="/upphandlingar/falkenberg.html">Falkenberg</a> (6 öppna)</li><li><a href="/upphandlingar/falkoping.html">Falköping</a> (3 öppna)</li><li><a href="/upphandlingar/falun.html">Falun</a> (1 öppna)</li><li><a href="/upphandlingar/finspang.html">Finspång</a> (0 öppna)</li><li><a href="/upphandlingar/forshaga.html">Forshaga</a> (1 öppna)</li><li><a href="/upphandlingar/fargelanda.html">Färgelanda</a> (0 öppna)</li><li><a href="/upphandlingar/gimo.html">Gimo</a> (0 öppna)</li><li><a href="/upphandlingar/gislaved.html">Gislaved</a> (1 öppna)</li><li><a href="/upphandlingar/gnesta.html">Gnesta</a> (0 öppna)</li><li><a href="/upphandlingar/grums.html">Grums</a> (1 öppna)</li><li><a href="/upphandlingar/gustavsberg.html">Gustavsberg</a> (4 öppna)</li><li><a href="/upphandlingar/gallivare.html">Gällivare</a> (4 öppna)</li><li><a href="/upphandlingar/gavle.html">Gävle</a> (15 öppna)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (49 öppna)</li><li><a href="/upphandlingar/habo.html">Habo</a> (0 öppna)</li><li><a href="/upphandlingar/hallsberg.html">Hallsberg</a> (3 öppna)</li><li><a href="/upphandlingar/hallstahammar.html">Hallstahammar</a> (0 öppna)</li><li><a href="/upphandlingar/halmstad.html">Halmstad</a> (24 öppna)</li><li><a href="/upphandlingar/haninge.html">Haninge</a> (4 öppna)</li><li><a href="/upphandlingar/helsingborg.html">Helsingborg</a> (15 öppna)</li><li><a href="/upphandlingar/henan.html">Henån</a> (2 öppna)</li><li><a href="/upphandlingar/hisings-backa.html">Hisings Backa</a> (2 öppna)</li><li><a href="/upphandlingar/hjo.html">Hjo</a> (1 öppna)</li><li><a href="/upphandlingar/huddinge.html">Huddinge</a> (11 öppna)</li><li><a href="/upphandlingar/hudiksvall.html">Hudiksvall</a> (2 öppna)</li><li><a href="/upphandlingar/hultsfred.html">Hultsfred</a> (2 öppna)</li><li><a href="/upphandlingar/hyltebruk.html">Hyltebruk</a> (0 öppna)</li><li><a href="/upphandlingar/harnosand.html">Härnösand</a> (13 öppna)</li><li><a href="/upphandlingar/hassleholm.html">Hässleholm</a> (1 öppna)</li><li><a href="/upphandlingar/hoganas.html">Höganäs</a> (1 öppna)</li><li><a href="/upphandlingar/horby.html">Hörby</a> (0 öppna)</li><li><a href="/upphandlingar/hoor.html">Höör</a> (0 öppna)</li><li><a href="/upphandlingar/johanneshov.html">Johanneshov</a> (4 öppna)</li><li><a href="/upphandlingar/jokkmokk.html">Jokkmokk</a> (1 öppna)</li><li><a href="/upphandlingar/jarfalla.html">Järfälla</a> (3 öppna)</li><li><a href="/upphandlingar/jarpen.html">Järpen</a> (0 öppna)</li><li><a href="/upphandlingar/jonkoping.html">Jönköping</a> (20 öppna)</li><li><a href="/upphandlingar/kalmar.html">Kalmar</a> (22 öppna)</li><li><a href="/upphandlingar/karlshamn.html">Karlshamn</a> (3 öppna)</li><li><a href="/upphandlingar/karlskoga.html">Karlskoga</a> (3 öppna)</li><li><a href="/upphandlingar/karlskrona.html">Karlskrona</a> (11 öppna)</li><li><a href="/upphandlingar/karlstad.html">Karlstad</a> (14 öppna)</li><li><a href="/upphandlingar/katrineholm.html">Katrineholm</a> (0 öppna)</li><li><a href="/upphandlingar/kinna.html">Kinna</a> (1 öppna)</li><li><a href="/upphandlingar/kiruna.html">Kiruna</a> (6 öppna)</li><li><a href="/upphandlingar/kisa.html">Kisa</a> (0 öppna)</li><li><a href="/upphandlingar/kista.html">Kista</a> (0 öppna)</li><li><a href="/upphandlingar/klippan.html">Klippan</a> (4 öppna)</li><li><a href="/upphandlingar/knivsta.html">Knivsta</a> (1 öppna)</li><li><a href="/upphandlingar/kramfors.html">Kramfors</a> (2 öppna)</li><li><a href="/upphandlingar/kristianstad.html">Kristianstad</a> (19 öppna)</li><li><a href="/upphandlingar/kristinehamn.html">Kristinehamn</a> (0 öppna)</li><li><a href="/upphandlingar/kumla.html">Kumla</a> (0 öppna)</li><li><a href="/upphandlingar/kungsbacka.html">Kungsbacka</a> (4 öppna)</li><li><a href="/upphandlingar/kungshamn.html">Kungshamn</a> (1 öppna)</li><li><a href="/upphandlingar/kungsangen.html">Kungsängen</a> (2 öppna)</li><li><a href="/upphandlingar/kungalv.html">Kungälv</a> (3 öppna)</li><li><a href="/upphandlingar/kavlinge.html">Kävlinge</a> (1 öppna)</li><li><a href="/upphandlingar/koping.html">Köping</a> (2 öppna)</li><li><a href="/upphandlingar/laholm.html">Laholm</a> (0 öppna)</li><li><a href="/upphandlingar/landskrona.html">Landskrona</a> (2 öppna)</li><li><a href="/upphandlingar/leksand.html">Leksand</a> (1 öppna)</li><li><a href="/upphandlingar/lerum.html">Lerum</a> (3 öppna)</li><li><a href="/upphandlingar/lidingo.html">Lidingö</a> (4 öppna)</li><li><a href="/upphandlingar/lidkoping.html">Lidköping</a> (4 öppna)</li><li><a href="/upphandlingar/lilla-edet.html">Lilla Edet</a> (0 öppna)</li><li><a href="/upphandlingar/lindesberg.html">Lindesberg</a> (2 öppna)</li><li><a href="/upphandlingar/linkoping.html">Linköping</a> (41 öppna)</li><li><a href="/upphandlingar/ljungby.html">Ljungby</a> (1 öppna)</li><li><a href="/upphandlingar/ljusdal.html">Ljusdal</a> (0 öppna)</li><li><a href="/upphandlingar/lomma.html">Lomma</a> (2 öppna)</li><li><a href="/upphandlingar/ludvika.html">Ludvika</a> (13 öppna)</li><li><a href="/upphandlingar/lulea.html">Luleå</a> (17 öppna)</li><li><a href="/upphandlingar/lund.html">Lund</a> (21 öppna)</li><li><a href="/upphandlingar/luxembourg.html">Luxembourg</a> (0 öppna)</li><li><a href="/upphandlingar/lycksele.html">Lycksele</a> (2 öppna)</li><li><a href="/upphandlingar/lysekil.html">Lysekil</a> (5 öppna)</li><li><a href="/upphandlingar/malmo.html">Malmö</a> (27 öppna)</li><li><a href="/upphandlingar/mariestad.html">Mariestad</a> (2 öppna)</li><li><a href="/upphandlingar/mellerud.html">Mellerud</a> (0 öppna)</li><li><a href="/upphandlingar/mora.html">Mora</a> (2 öppna)</li><li><a href="/upphandlingar/motala.html">Motala</a> (5 öppna)</li><li><a href="/upphandlingar/marsta.html">Märsta</a> (5 öppna)</li><li><a href="/upphandlingar/molndal.html">Mölndal</a> (1 öppna)</li><li><a href="/upphandlingar/molnlycke.html">Mölnlycke</a> (3 öppna)</li><li><a href="/upphandlingar/monsteras.html">Mönsterås</a> (2 öppna)</li><li><a href="/upphandlingar/morrum.html">Mörrum</a> (1 öppna)</li><li><a href="/upphandlingar/nacka.html">Nacka</a> (5 öppna)</li><li><a href="/upphandlingar/norrkoping.html">Norrköping</a> (24 öppna)</li><li><a href="/upphandlingar/norrtalje.html">Norrtälje</a> (4 öppna)</li><li><a href="/upphandlingar/norsjo.html">Norsjö</a> (0 öppna)</li><li><a href="/upphandlingar/nybro.html">Nybro</a> (1 öppna)</li><li><a href="/upphandlingar/nykoping.html">Nyköping</a> (12 öppna)</li><li><a href="/upphandlingar/nynas.html">Nynäs</a> (0 öppna)</li><li><a href="/upphandlingar/nynashamn.html">Nynäshamn</a> (0 öppna)</li><li><a href="/upphandlingar/nassjo.html">Nässjö</a> (4 öppna)</li><li><a href="/upphandlingar/olofstrom.html">Olofström</a> (1 öppna)</li><li><a href="/upphandlingar/osby.html">Osby</a> (1 öppna)</li><li><a href="/upphandlingar/oskarshamn.html">Oskarshamn</a> (3 öppna)</li><li><a href="/upphandlingar/pajala.html">Pajala</a> (4 öppna)</li><li><a href="/upphandlingar/partille.html">Partille</a> (0 öppna)</li><li><a href="/upphandlingar/perstorp.html">Perstorp</a> (0 öppna)</li><li><a href="/upphandlingar/pitea.html">Piteå</a> (4 öppna)</li><li><a href="/upphandlingar/ronneby.html">Ronneby</a> (1 öppna)</li><li><a href="/upphandlingar/rattvik.html">Rättvik</a> (1 öppna)</li><li><a href="/upphandlingar/sala.html">Sala</a> (0 öppna)</li><li><a href="/upphandlingar/sandviken.html">Sandviken</a> (2 öppna)</li><li><a href="/upphandlingar/sandoverken.html">Sandöverken</a> (0 öppna)</li><li><a href="/upphandlingar/simrishamn.html">Simrishamn</a> (1 öppna)</li><li><a href="/upphandlingar/sjobo.html">Sjöbo</a> (1 öppna)</li><li><a href="/upphandlingar/skelleftea.html">Skellefteå</a> (8 öppna)</li><li><a href="/upphandlingar/skillingaryd.html">Skillingaryd</a> (4 öppna)</li><li><a href="/upphandlingar/skoghall.html">Skoghall</a> (0 öppna)</li><li><a href="/upphandlingar/skurup.html">Skurup</a> (0 öppna)</li><li><a href="/upphandlingar/skutskar.html">Skutskär</a> (2 öppna)</li><li><a href="/upphandlingar/skovde.html">Skövde</a> (8 öppna)</li><li><a href="/upphandlingar/smedjebacken.html">Smedjebacken</a> (0 öppna)</li><li><a href="/upphandlingar/sockholm.html">Sockholm</a> (8 öppna)</li><li><a href="/upphandlingar/solleftea.html">Sollefteå</a> (0 öppna)</li><li><a href="/upphandlingar/sollentuna.html">Sollentuna</a> (6 öppna)</li><li><a href="/upphandlingar/solna.html">Solna</a> (14 öppna)</li><li><a href="/upphandlingar/stenungsund.html">Stenungsund</a> (1 öppna)</li><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (174 öppna)</li><li><a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> (14 öppna)</li><li><a href="/upphandlingar/stockholm-globen.html">Stockholm-Globen</a> (1 öppna)</li><li><a href="/upphandlingar/strangnas.html">Strängnäs</a> (7 öppna)</li><li><a href="/upphandlingar/stromstad.html">Strömstad</a> (0 öppna)</li><li><a href="/upphandlingar/sundbyberg.html">Sundbyberg</a> (4 öppna)</li><li><a href="/upphandlingar/sundsvall.html">Sundsvall</a> (6 öppna)</li><li><a href="/upphandlingar/sunne.html">Sunne</a> (1 öppna)</li><li><a href="/upphandlingar/svalov.html">Svalöv</a> (1 öppna)</li><li><a href="/upphandlingar/svedala.html">Svedala</a> (1 öppna)</li><li><a href="/upphandlingar/sveg.html">Sveg</a> (4 öppna)</li><li><a href="/upphandlingar/saffle.html">Säffle</a> (1 öppna)</li><li><a href="/upphandlingar/savsjo.html">Sävsjö</a> (2 öppna)</li><li><a href="/upphandlingar/soderhamn.html">Söderhamn</a> (3 öppna)</li><li><a href="/upphandlingar/sodertalje.html">Södertälje</a> (17 öppna)</li><li><a href="/upphandlingar/solvesborg.html">Sölvesborg</a> (4 öppna)</li><li><a href="/upphandlingar/tanumshede.html">Tanumshede</a> (1 öppna)</li><li><a href="/upphandlingar/tierp.html">Tierp</a> (21 öppna)</li><li><a href="/upphandlingar/timra.html">Timrå</a> (2 öppna)</li><li><a href="/upphandlingar/tingsryd.html">Tingsryd</a> (1 öppna)</li><li><a href="/upphandlingar/tomelilla.html">Tomelilla</a> (3 öppna)</li><li><a href="/upphandlingar/torsby.html">Torsby</a> (0 öppna)</li><li><a href="/upphandlingar/tranemo.html">Tranemo</a> (0 öppna)</li><li><a href="/upphandlingar/tranas.html">Tranås</a> (0 öppna)</li><li><a href="/upphandlingar/trelleborg.html">Trelleborg</a> (4 öppna)</li><li><a href="/upphandlingar/trollhattan.html">Trollhättan</a> (10 öppna)</li><li><a href="/upphandlingar/trosa.html">Trosa</a> (1 öppna)</li><li><a href="/upphandlingar/tumba.html">Tumba</a> (5 öppna)</li><li><a href="/upphandlingar/tyreso.html">Tyresö</a> (4 öppna)</li><li><a href="/upphandlingar/taby.html">Täby</a> (5 öppna)</li><li><a href="/upphandlingar/uddevalla.html">Uddevalla</a> (6 öppna)</li><li><a href="/upphandlingar/ulricehamn.html">Ulricehamn</a> (4 öppna)</li><li><a href="/upphandlingar/umea.html">Umeå</a> (31 öppna)</li><li><a href="/upphandlingar/uppsala.html">Uppsala</a> (34 öppna)</li><li><a href="/upphandlingar/uppssala.html">Uppssala</a> (3 öppna)</li><li><a href="/upphandlingar/valdemarsvik.html">Valdemarsvik</a> (2 öppna)</li><li><a href="/upphandlingar/vallentuna.html">Vallentuna</a> (2 öppna)</li><li><a href="/upphandlingar/varberg.html">Varberg</a> (7 öppna)</li><li><a href="/upphandlingar/vaxholm.html">Vaxholm</a> (1 öppna)</li><li><a href="/upphandlingar/vellinge.html">Vellinge</a> (3 öppna)</li><li><a href="/upphandlingar/vetlanda.html">Vetlanda</a> (0 öppna)</li><li><a href="/upphandlingar/visby.html">Visby</a> (12 öppna)</li><li><a href="/upphandlingar/vallingby.html">Vällingby</a> (1 öppna)</li><li><a href="/upphandlingar/vanersborg.html">Vänersborg</a> (30 öppna)</li><li><a href="/upphandlingar/varnamo.html">Värnamo</a> (8 öppna)</li><li><a href="/upphandlingar/vastervik.html">Västervik</a> (3 öppna)</li><li><a href="/upphandlingar/vasteras.html">Västerås</a> (7 öppna)</li><li><a href="/upphandlingar/vaxjo.html">Växjö</a> (15 öppna)</li><li><a href="/upphandlingar/vargarda.html">Vårgårda</a> (0 öppna)</li><li><a href="/upphandlingar/ystad.html">Ystad</a> (5 öppna)</li><li><a href="/upphandlingar/almhult.html">Älmhult</a> (3 öppna)</li><li><a href="/upphandlingar/angelholm.html">Ängelholm</a> (8 öppna)</li><li><a href="/upphandlingar/akersberga.html">Åkersberga</a> (2 öppna)</li><li><a href="/upphandlingar/ange.html">Ånge</a> (2 öppna)</li><li><a href="/upphandlingar/atvidaberg.html">Åtvidaberg</a> (0 öppna)</li><li><a href="/upphandlingar/ockero.html">Öckerö</a> (1 öppna)</li><li><a href="/upphandlingar/orebro.html">Örebro</a> (17 öppna)</li><li><a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a> (2 öppna)</li><li><a href="/upphandlingar/ostersund.html">Östersund</a> (11 öppna)</li><li><a href="/upphandlingar/osthammar.html">Östhammar</a> (3 öppna)</li><li><a href="/upphandlingar/overalix.html">Överalix</a> (6 öppna)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -321,21 +82,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

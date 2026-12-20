@@ -4,259 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Menigo Foodservice AB: vunna offentliga upphandlingar | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar som Menigo Foodservice AB har vunnit enligt TED, med köpare, beslutsdatum och värde." />
+  <meta name="description" content="Offentliga upphandlingar som Menigo Foodservice AB har vunnit enligt TED, med köpare, värde och när avtalen går ut." />
   <link rel="canonical" href="https://www.vembudar.se/leverantor/menigo-foodservice-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar som Menigo Foodservice AB har vunnit">
-  <meta property="og:description" content="Offentliga upphandlingar som Menigo Foodservice AB har vunnit enligt TED, med köpare, beslutsdatum och värde.">
+  <meta property="og:description" content="Offentliga upphandlingar som Menigo Foodservice AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.">
   <meta property="og:url" content="https://www.vembudar.se/leverantor/menigo-foodservice-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Menigo Foodservice AB har vunnit", "description": "Offentliga upphandlingar som Menigo Foodservice AB har vunnit enligt TED, med köpare, beslutsdatum och värde.", "url": "https://www.vembudar.se/leverantor/menigo-foodservice-ab.html", "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Menigo Foodservice AB har vunnit", "description": "Offentliga upphandlingar som Menigo Foodservice AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.", "url": "https://www.vembudar.se/leverantor/menigo-foodservice-ab.html", "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann?", "item": "https://www.vembudar.se/vem-vann/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar som Menigo Foodservice AB har vunnit", "item": "https://www.vembudar.se/leverantor/menigo-foodservice-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +34,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,19 +48,82 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/vem-vann/">Vem vann?</a> › Upphandlingar som Menigo Foodservice AB har vunnit</p>
     <h1>Upphandlingar som Menigo Foodservice AB har vunnit</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-15">15 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>5</b><span>vunna upphandlingar senaste 90 dagarna</span></div></div>
+<div class="stats"><div class="stat"><b>23</b><span>vunna upphandlingar senaste året</span></div><div class="stat"><b>58</b><span>totalt sedan hösten 2023</span></div><div class="stat"><b>7</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där Menigo Foodservice AB står som vinnare i tilldelningsmeddelanden publicerade i TED. Värdet gäller hela upphandlingen. Har flera leverantörer fått kontrakt, till exempel i ett ramavtal, delas värdet mellan dem.</p>
+<h2>Avtal som går ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/koksutrustning-512598-2026.html">Köksutrustning</a></div><div class="w">Har avtalet: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Går ut 19 jan. 2027 · kan förlängas · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/128214-2025/html" rel="nofollow noopener" target="_blank">Köksutensilier VästUpp 2024</a></div><div class="w">Har avtalet: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/vanersborgs-kommun.html">Vänersborgs kommun</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/59041-2025/html" rel="nofollow noopener" target="_blank">Livsmedel 2023</a></div><div class="w">Har avtalet: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/kristinehamns-kommun.html">Kristinehamns kommun</a> · <a href="/upphandlingar/kristinehamn.html">Kristinehamn</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/316452-2025/html" rel="nofollow noopener" target="_blank">Livsmedel 2025, SLL900</a></div><div class="w">Har avtalet: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Går ut 15 maj 2027 · kan förlängas · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-huvudgrossist-kolonial-djupfryst-farskvaror-mejeri-152466-2026.html">Ramavtal Huvudgrossist (kolonial, djupfryst, färskvaror, mejeri, bryggeri, frukt &amp; grönt)</a></div><div class="w">Har avtalet: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Går ut 30 juni 2027 · kan förlängas · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/505136-2025/html" rel="nofollow noopener" target="_blank">Kolonial, kyl och djupfryst samt frukt och grönt 2024</a></div><div class="w">Har avtalet: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a>, <a href="/leverantor/gronsakshallen-sorunda-aktiebolag.html">Grönsakshallen Sorunda Aktiebolag</a></div><div class="m">Går ut 30 sep. 2027 · kan förlängas · <a href="/myndighet/simrishamns-kommun.html">Simrishamns kommun</a> · <a href="/upphandlingar/simrishamn.html">Simrishamn</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ti-2025-1090-livsmedel-35708-2026.html">TI 2025-1090 Livsmedel</a></div><div class="w">Har avtalet: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Går ut 31 okt. 2027 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a></div></li>
+</ul>
 <h2>Vunna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868307-2026/html" rel="nofollow noopener" target="_blank">Livsmedel - Kolonialt med div färska produkter</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a> · Värde 19 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/870573-2026/html" rel="nofollow noopener" target="_blank">Livsmedel - Djupfryst</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a> · Värde 12 800 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860398-2026/html" rel="nofollow noopener" target="_blank">Djupfrysta produkter samt Kolonial</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 9 nov. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/695463-2026/html" rel="nofollow noopener" target="_blank">Husgeråd</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 21 aug. 2026 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/743213-2026/html" rel="nofollow noopener" target="_blank">Stora Livsmedelsupphandlingen</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 20 mars 2026 · <a href="/myndighet/fargelanda-kommun.html">Färgelanda kommun</a> · Färgelanda</div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-kolonialt-med-div-farska-produkter-868307-2026.html">Livsmedel - Kolonialt med div färska produkter</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a> · Värde 19 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-djupfryst-870573-2026.html">Livsmedel - Djupfryst</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a> · Värde 12 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/djupfrysta-produkter-samt-kolonial-860398-2026.html">Djupfrysta produkter samt Kolonial</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 9 nov. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/husgerad-695463-2026.html">Husgeråd</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 21 aug. 2026 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="/upphandling/koksutrustning-512598-2026.html">Köksutrustning</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Publicerad 24 juli 2026 · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-storkok-142963-2026.html">Livsmedel - Storkök</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 14 juli 2026 · <a href="/myndighet/sundsvalls-kommun.html">Sundsvalls kommun</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a></div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-grossist-till-kommunerna-essunga-gotene-skara-och-123597-2026.html">Livsmedel - grossist till kommunerna Essunga, Götene, Skara och Vara</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 22 juni 2026 · <a href="/myndighet/lidkopings-kommun.html">Lidköpings kommun</a> · <a href="/upphandlingar/lidkoping.html">Lidköping</a></div></li>
+<li><div class="t"><a href="/upphandling/samlad-livsmedelsupphandling-2025-172145-2026.html">Samlad Livsmedelsupphandling 2025</a></div><div class="w">Vann: <a href="/leverantor/charkett-aktiebolag.html">Charkett Aktiebolag</a>, <a href="/leverantor/gronsakshallen-sorunda-aktiebolag.html">Grönsakshallen Sorunda Aktiebolag</a>, <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 22 maj 2026 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-grossist-115334-2026.html">Livsmedel - Grossist</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 4 maj 2026 · <a href="/myndighet/ekero-kommun.html">Ekerö kommun</a> · <a href="/upphandlingar/ekero.html">Ekerö</a></div></li>
+<li><div class="t"><a href="/upphandling/koks-och-serveringsutrustning-2025-103849-2026.html">Köks- och serveringsutrustning 2025</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 27 apr. 2026 · <a href="/myndighet/ostra-goinge-kommun.html">Östra Göinge kommun</a> · <a href="/upphandlingar/broby.html">Broby</a></div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-kolonial-kyl-och-frysvaror-15245-2026.html">Livsmedel- Kolonial, kyl-och frysvaror</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 10 apr. 2026 · <a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> · <a href="/upphandlingar/kungsbacka.html">Kungsbacka</a></div></li>
+<li><div class="t"><a href="/upphandling/stora-livsmedelsupphandlingen-743213-2026.html">Stora Livsmedelsupphandlingen</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 20 mars 2026 · <a href="/myndighet/fargelanda-kommun.html">Färgelanda kommun</a> · <a href="/upphandlingar/fargelanda.html">Färgelanda</a></div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-623751-2026.html">Livsmedel</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 12 mars 2026 · <a href="/myndighet/olofstroms-kommun.html">Olofströms kommun</a> · <a href="/upphandlingar/olofstrom.html">Olofström</a> · Värde 44 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/cafe-och-kiosk-ramavtal-38467-2026.html">Café- och kiosk, ramavtal</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 2 mars 2026 · <a href="/myndighet/norrtalje-kommun.html">Norrtälje kommun</a> · <a href="/upphandlingar/norrtalje.html">Norrtälje</a></div></li>
+<li><div class="t"><a href="/upphandling/grossist-boxholm-vadstena-ydre-odeshog-215111-2026.html">Grossist Boxholm,Vadstena,Ydre,Ödeshög</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 17 feb. 2026 · <a href="/myndighet/inkopssamverkan-motala.html">Inköpssamverkan Motala</a> · <a href="/upphandlingar/motala.html">Motala</a></div></li>
+<li><div class="t"><a href="/upphandling/koksutensilier-190283-2026.html">Köksutensilier</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 13 feb. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-huvudgrossist-kolonial-djupfryst-farskvaror-mejeri-152466-2026.html">Ramavtal Huvudgrossist (kolonial, djupfryst, färskvaror, mejeri, bryggeri, frukt &amp; grönt)</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 16 jan. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-huvudgrossist-och-farskt-kott-och-chark-2026-122515-2026.html">Livsmedel huvudgrossist och färskt kött och chark 2026</a></div><div class="w">Vann: <a href="/leverantor/charkett-aktiebolag.html">Charkett Aktiebolag</a>, <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 16 dec. 2025 · <a href="/myndighet/karlskrona-kommun.html">Karlskrona kommun</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
+<li><div class="t"><a href="/upphandling/husgerad-koksutrustning-mindre-koksmaskiner-61614-2026.html">Husgeråd - köksutrustning &amp; mindre köksmaskiner</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 12 dec. 2025 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/koksutrustning-utensilier-och-husgerad-27216-2026.html">Köksutrustning, utensilier och husgeråd</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 3 dec. 2025 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826877-2025/html" rel="nofollow noopener" target="_blank">Köksutrustning förhandlat förfarande utan föregående annonsering</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 24 nov. 2025 · <a href="/myndighet/varmdo-kommun.html">Värmdö kommun</a> · <a href="/upphandlingar/gustavsberg.html">Gustavsberg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/804187-2025/html" rel="nofollow noopener" target="_blank">Kioskvaror</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 6 nov. 2025 · <a href="/myndighet/kalmar-kommun.html">Kalmar kommun</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/769969-2025/html" rel="nofollow noopener" target="_blank">livsmedel-huvudgrossist samt färsk frukt och grönt</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 21 okt. 2025 · <a href="/myndighet/upplands-bro-kommun.html">Upplands-Bro kommun</a> · <a href="/upphandlingar/kungsangen.html">Kungsängen</a></div></li>
+<li><div class="t"><a href="/upphandling/skafferiavtal-495731-2026.html">Skafferiavtal</a></div><div class="w">Vann: Coop Värmland, Filipstad Stormarknad AB, ICA Maxi Stormarknad AB, MAKSY AB ICA Nära Deje, <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a>, Shirdell Food AB, Träffpunkten i forshaga AB (ICA), <a href="/leverantor/martin-amp-servera-restauranghandel-ab.html">Martin &amp;amp; Servera Restauranghandel AB</a></div><div class="m">Beslut 26 sep. 2025 · VÄRMLANDS LÄNS VÅRDFÖRBUND · <a href="/upphandlingar/karlstad.html">Karlstad</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/629930-2025/html" rel="nofollow noopener" target="_blank">Livsmedel</a></div><div class="w">Vann: <a href="/leverantor/martin-servera-restauranghandel-ab.html">Martin &amp; Servera Restauranghandel AB</a>, <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Publicerad 26 sep. 2025 · <a href="/myndighet/savsjo-kommun.html">Sävsjö kommun</a> · <a href="/upphandlingar/savsjo.html">Sävsjö</a> · Värde 60 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/671562-2025/html" rel="nofollow noopener" target="_blank">Livsmedel - Kolonial, kylvaror och djupfryst</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 8 sep. 2025 · <a href="/myndighet/ystad-kommun.html">Ystad Kommun</a> · <a href="/upphandlingar/ystad.html">Ystad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/665843-2025/html" rel="nofollow noopener" target="_blank">Upphandling av livsmedel åt Solna stad</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 3 sep. 2025 · <a href="/myndighet/solna-stad.html">Solna stad</a> · <a href="/upphandlingar/solna.html">Solna</a></div></li>
+<li><div class="t"><a href="/upphandling/ti-2025-1090-livsmedel-35708-2026.html">TI 2025-1090 Livsmedel</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 2 sep. 2025 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/613485-2025/html" rel="nofollow noopener" target="_blank">Livsmedel - Kolonial/djupfryst samt frukt och grönt</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 26 aug. 2025 · <a href="/myndighet/upphandlingsenheten-mora-orsa-och-alvdalen.html">Upphandlingsenheten Mora, Orsa och Älvdalen</a> · <a href="/upphandlingar/mora.html">Mora</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/600880-2025/html" rel="nofollow noopener" target="_blank">Livsmedel huvudgrossist och kött</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 15 aug. 2025 · <a href="/myndighet/leksands-kommun.html">Leksands kommun</a> · <a href="/upphandlingar/leksand.html">Leksand</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/768735-2025/html" rel="nofollow noopener" target="_blank">Kolonialt, djupfryst och färskvaror</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 16 juli 2025 · <a href="/myndighet/skovde-kommun.html">Skövde kommun</a> · <a href="/upphandlingar/skovde.html">Skövde</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/505136-2025/html" rel="nofollow noopener" target="_blank">Kolonial, kyl och djupfryst samt frukt och grönt 2024</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a>, <a href="/leverantor/gronsakshallen-sorunda-aktiebolag.html">Grönsakshallen Sorunda Aktiebolag</a></div><div class="m">Beslut 2 juni 2025 · <a href="/myndighet/simrishamns-kommun.html">Simrishamns kommun</a> · <a href="/upphandlingar/simrishamn.html">Simrishamn</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/602032-2025/html" rel="nofollow noopener" target="_blank">Livsmedelsupphandling</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 28 apr. 2025 · <a href="/myndighet/torsby-kommun.html">Torsby kommun</a> · <a href="/upphandlingar/torsby.html">Torsby</a> · Värde 154 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/316452-2025/html" rel="nofollow noopener" target="_blank">Livsmedel 2025, SLL900</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 16 apr. 2025 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/232311-2025/html" rel="nofollow noopener" target="_blank">Livsmedel grossist</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 14 mars 2025 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 372 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/252796-2025/html" rel="nofollow noopener" target="_blank">Huvudgrossist</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 14 mars 2025 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="/upphandling/koksutrustning-187117-2026.html">Köksutrustning</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 3 feb. 2025 · <a href="/myndighet/migrationsverket.html">Migrationsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 36 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/405987-2025/html" rel="nofollow noopener" target="_blank">Husgerådsartiklar 2025, SLL720</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 20 jan. 2025 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/128214-2025/html" rel="nofollow noopener" target="_blank">Köksutensilier VästUpp 2024</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 16 jan. 2025 · <a href="/myndighet/vanersborgs-kommun.html">Vänersborgs kommun</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/75627-2025/html" rel="nofollow noopener" target="_blank">Livsmedelsgrossist</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 27 nov. 2024 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 640 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/753911-2024/html" rel="nofollow noopener" target="_blank">Konfektyr, mellanmål, snacks och dryck till kioskverksamhet</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 18 nov. 2024 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/726461-2024/html" rel="nofollow noopener" target="_blank">Livsmedel-huvudgrossist</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 6 nov. 2024 · <a href="/myndighet/vaggeryds-kommun.html">Vaggeryds kommun</a> · <a href="/upphandlingar/skillingaryd.html">Skillingaryd</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/729322-2024/html" rel="nofollow noopener" target="_blank">Husgeråd</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 29 okt. 2024 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/687097-2024/html" rel="nofollow noopener" target="_blank">Frukt och Grönt</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 16 okt. 2024 · <a href="/myndighet/upplands-bro-kommun.html">Upplands-Bro kommun</a> · <a href="/upphandlingar/kungsangen.html">Kungsängen</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/647578-2024/html" rel="nofollow noopener" target="_blank">Stora Grossisten med kaffe - Livsmedelsupphandling ramavtal 2024-2028</a></div><div class="w">Vann: Löfbergs lila Ab, <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 20 sep. 2024 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/647099-2024/html" rel="nofollow noopener" target="_blank">Livsmedel till produktionskök</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 23 aug. 2024 · <a href="/myndighet/stockholms-lans-sjukvardsomrade.html">Stockholms läns sjukvårdsområde</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/612980-2024/html" rel="nofollow noopener" target="_blank">Livsmedel - Färskt kött och charkprodukter 2024</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 25 juli 2024 · <a href="/myndighet/ystad-kommun.html">Ystad Kommun</a> · <a href="/upphandlingar/ystad.html">Ystad</a> · Värde 25 630 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/381819-2024/html" rel="nofollow noopener" target="_blank">Utensilier</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 14 juni 2024 · <a href="/myndighet/trelleborgs-kommun.html">Trelleborgs kommun</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a> · Värde 4 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/503245-2024/html" rel="nofollow noopener" target="_blank">Livsmedel</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 12 juni 2024 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/665693-2024/html" rel="nofollow noopener" target="_blank">Restaurangutrustning</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 30 maj 2024 · <a href="/myndighet/sundbybergs-kommun.html">Sundbybergs kommun</a> · <a href="/upphandlingar/sundbyberg.html">Sundbyberg</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/456344-2025/html" rel="nofollow noopener" target="_blank">Livsmedel, grossistsortiment</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 6 maj 2024 · <a href="/myndighet/bastads-kommun.html">Båstads Kommun</a> · <a href="/upphandlingar/bastad.html">Båstad</a> · Värde 32 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/382249-2024/html" rel="nofollow noopener" target="_blank">Köksutrustning</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 29 apr. 2024 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings Län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 1 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/275485-2024/html" rel="nofollow noopener" target="_blank">Café-, kiosk- och butikssortiment</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 23 apr. 2024 · <a href="/myndighet/region-dalarna.html">Region Dalarna</a> · <a href="/upphandlingar/falun.html">Falun</a> · Värde 10 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/302900-2024/html" rel="nofollow noopener" target="_blank">Livsmedel Huvudgrossist</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 15 apr. 2024 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/59041-2025/html" rel="nofollow noopener" target="_blank">Livsmedel 2023</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 6 feb. 2024 · <a href="/myndighet/kristinehamns-kommun.html">Kristinehamns kommun</a> · <a href="/upphandlingar/kristinehamn.html">Kristinehamn</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/190055-2024/html" rel="nofollow noopener" target="_blank">Restaurangutrustning</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 31 jan. 2024 · <a href="/myndighet/falkenbergs-kommun.html">Falkenbergs kommun</a> · <a href="/upphandlingar/falkenberg.html">Falkenberg</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/95807-2024/html" rel="nofollow noopener" target="_blank">Huvudgrossist för livsmedel</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 23 jan. 2024 · <a href="/myndighet/strangnas-kommun.html">Strängnäs kommun</a> · <a href="/upphandlingar/strangnas.html">Strängnäs</a> · Värde 120 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/33351-2024/html" rel="nofollow noopener" target="_blank">Upphandling Livsmedel</a></div><div class="w">Vann: <a href="/leverantor/menigo-foodservice-ab.html">Menigo Foodservice AB</a></div><div class="m">Beslut 23 nov. 2023 · <a href="/myndighet/solna-stad.html">Solna stad</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 30 000 000 kr</div></li>
 </ul>
 <h2>Köpare</h2>
-<ul class="cols"><li><a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> (2 kontrakt)</li><li><a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> (1 kontrakt)</li><li><a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> (1 kontrakt)</li><li><a href="/myndighet/fargelanda-kommun.html">Färgelanda kommun</a> (1 kontrakt)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> (2 kontrakt)</li><li><a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> (2 kontrakt)</li><li><a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> (2 kontrakt)</li><li><a href="/myndighet/upplands-bro-kommun.html">Upplands-Bro kommun</a> (2 kontrakt)</li><li><a href="/myndighet/ystad-kommun.html">Ystad Kommun</a> (2 kontrakt)</li><li><a href="/myndighet/solna-stad.html">Solna stad</a> (2 kontrakt)</li><li><a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> (2 kontrakt)</li><li><a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> (1 kontrakt)</li><li><a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> (1 kontrakt)</li><li><a href="/myndighet/sundsvalls-kommun.html">Sundsvalls kommun</a> (1 kontrakt)</li><li><a href="/myndighet/lidkopings-kommun.html">LIDKÖPINGS KOMMUN</a> (1 kontrakt)</li><li><a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> (1 kontrakt)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -327,21 +150,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar i Luleå: 10 öppna just nu | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar i Luleå från TED: 10 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen." />
+  <title>Upphandlingar i Luleå: 17 öppna just nu | vembudar.se</title>
+  <meta name="description" content="Offentliga upphandlingar i Luleå från TED: 17 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/lulea.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Offentliga upphandlingar i Luleå">
-  <meta property="og:description" content="Offentliga upphandlingar i Luleå från TED: 10 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.">
+  <meta property="og:description" content="Offentliga upphandlingar i Luleå från TED: 17 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/lulea.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Luleå", "description": "Offentliga upphandlingar i Luleå från TED: 10 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.", "url": "https://www.vembudar.se/upphandlingar/lulea.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Offentliga upphandlingar i Luleå" href="/rss/ort/lulea.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Luleå", "description": "Offentliga upphandlingar i Luleå från TED: 17 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.", "url": "https://www.vembudar.se/upphandlingar/lulea.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Offentliga upphandlingar i Luleå", "item": "https://www.vembudar.se/upphandlingar/lulea.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,54 +49,110 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Offentliga upphandlingar i Luleå</p>
     <h1>Offentliga upphandlingar i Luleå</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>10</b><span>öppna för anbud</span></div><div class="stat"><b>53</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>25</b><span>tilldelningar</span></div></div>
-<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Luleå har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka företag som vunnit de senaste upphandlingarna, vilket ger en bra bild av vilka du konkurrerar med.</p>
-<h2>Öppna upphandlingar i Luleå</h2>
+<div class="stats"><div class="stat"><b>17</b><span>öppna för anbud</span></div><div class="stat"><b>53</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>123</b><span>tilldelningar senaste året</span></div><div class="stat"><b>65</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Luleå har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka avtal som går ut det närmaste året och vilka företag som vunnit, vilket ger en bra bild av vem du konkurrerar med.</p>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/793110-2026/html" rel="nofollow noopener" target="_blank">Lek- och Skapandematerial</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Uppskattat värde 15 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830329-2026/html" rel="nofollow noopener" target="_blank">Skeppsteknisk kompetens (2026-253)</a></div><div class="m">Sista svarsdag 26 dec. 2026 · Polarforskningssekretariatet · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/829710-2026/html" rel="nofollow noopener" target="_blank">Effektiva utskrifter Region Norrbotten</a></div><div class="m">Sista svarsdag 30 dec. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826995-2026/html" rel="nofollow noopener" target="_blank">2026 Ambuss, Region Norrbotten</a></div><div class="m">Sista svarsdag 16 jan. 2027 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Uppskattat värde 7 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/838036-2026/html" rel="nofollow noopener" target="_blank">Teknikstöd - Vetenskapens Hus</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863962-2026/html" rel="nofollow noopener" target="_blank">Bekämpning av invasiva växtarter</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860908-2026/html" rel="nofollow noopener" target="_blank">ARAMIS Adjustable 24M system</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Uppskattat värde 1 300 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881647-2026/html" rel="nofollow noopener" target="_blank">Engångsartiklar och förbrukningsvaror</a></div><div class="m">Sista svarsdag 27 jan. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879431-2026/html" rel="nofollow noopener" target="_blank">High-resolution stereo digital image correlation system</a></div><div class="m">Sista svarsdag 1 feb. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Uppskattat värde 1 300 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883520-2026/html" rel="nofollow noopener" target="_blank">Dynamisk inköpsystem Konsulttjänster Luleå Energi Koncernen</a></div><div class="m">Sista svarsdag 14 dec. 2036 · Luleå Energi Aktiebolag · Uppskattat värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lek-och-skapandematerial-793110-2026.html">Lek- och Skapandematerial</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skeppsteknisk-kompetens-2026-253-830329-2026.html">Skeppsteknisk kompetens (2026-253)</a></div><div class="m">Sista svarsdag 26 dec. 2026 · Polarforskningssekretariatet · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/effektiva-utskrifter-region-norrbotten-829710-2026.html">Effektiva utskrifter Region Norrbotten</a></div><div class="m">Sista svarsdag 30 dec. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-ambuss-region-norrbotten-826995-2026.html">2026 Ambuss, Region Norrbotten</a></div><div class="m">Sista svarsdag 16 jan. 2027 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Uppskattat värde 7 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teknikstod-vetenskapens-hus-838036-2026.html">Teknikstöd - Vetenskapens Hus</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bekampning-av-invasiva-vaxtarter-863962-2026.html">Bekämpning av invasiva växtarter</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/aramis-adjustable-24m-system-860908-2026.html">ARAMIS Adjustable 24M system</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Uppskattat värde 1 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/engangsartiklar-och-forbrukningsvaror-881647-2026.html">Engångsartiklar och förbrukningsvaror</a></div><div class="m">Sista svarsdag 27 jan. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/high-resolution-stereo-digital-image-correlation-system-879431-2026.html">High-resolution stereo digital image correlation system</a></div><div class="m">Sista svarsdag 1 feb. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Uppskattat värde 1 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-konsulttjanster-regional-utveckling-396224-2026.html">DIS – Konsulttjänster Regional Utveckling</a></div><div class="m">Sista svarsdag 29 aug. 2027 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utvarderare-externfinansierade-projekt-via-dynamiskt-inkopss-141624-2026.html">Utvärderare externfinansierade projekt via dynamiskt inköpssystem</a></div><div class="m">Sista svarsdag 6 apr. 2028 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a></div></li>
+<li><div class="t"><a href="/upphandling/dis-tekniska-konsulttjanster-402434-2026.html">DIS - Tekniska konsulttjänster</a></div><div class="m">Sista svarsdag 29 aug. 2028 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-konsulttjanster-inom-management-region-norrbotten-395881-2026.html">DIS - Konsulttjänster inom management Region Norrbotten</a></div><div class="m">Sista svarsdag 18 feb. 2029 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-vardtjanster-429142-2026.html">DIS - Vårdtjänster</a></div><div class="m">Sista svarsdag 21 juni 2031 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-for-generalkonsult-402593-2026.html">Dynamiskt inköpssystem (DIS) för generalkonsult</a></div><div class="m">Sista svarsdag 6 maj 2033 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-for-projektledare-byggledare-och-399464-2026.html">Dynamiskt inköpssystem (DIS) för projektledare, byggledare och kontrollansvarig</a></div><div class="m">Sista svarsdag 2 juni 2033 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamisk-inkopsystem-konsulttjanster-lulea-energi-koncernen-883520-2026.html">Dynamisk inköpsystem Konsulttjänster Luleå Energi Koncernen</a></div><div class="m">Sista svarsdag 14 dec. 2036 · Luleå Energi Aktiebolag · Uppskattat värde 80 000 000 kr</div></li>
 </ul>
-<h2>Vem vann upphandlingar i Luleå?</h2>
+<section class="watch" data-kind="ort" data-key="luleå" data-label="Luleå">
+  <h2>Bevaka upphandlingar i Luleå</h2>
+  <p>Få ett mejl när nya upphandlingar i Luleå publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/ort/lulea.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/gpu-lab-extension-855191-2025.html">GPU Lab Extension</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 23 dec. 2026 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a></div></li>
+<li><div class="t"><a href="/upphandling/ft-ir-toxicity-system-for-smoke-gas-analysis-853151-2025.html">FT-IR Toxicity System for Smoke Gas Analysis</a></div><div class="w">Har avtalet: Netzsch-Gerätebau GMBH Tyskland Filial</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Värde 1 300 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/295951-2024/html" rel="nofollow noopener" target="_blank">Avrop Dynamiskt inköpssystem (DIS) Tekniska konsulttjänster - Provtagning PFADS/PEFOS</a></div><div class="w">Har avtalet: <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/537988-2025/html" rel="nofollow noopener" target="_blank">Konsulttjänster för kommersialisering och projektledning 2024</a></div><div class="w">Har avtalet: Ltu Business AB, Stiftelsen Chalmers Industriteknik</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/599789-2024/html" rel="nofollow noopener" target="_blank">Systemstöd för hantering av anställningstider och kompetenser</a></div><div class="w">Har avtalet: WinLas AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Värde 4 460 970 kr</div></li>
+<li><div class="t"><a href="/upphandling/reparation-underhallsarbeten-bygg-76240-2026.html">Reparation- &amp; underhållsarbeten BYGG</a></div><div class="w">Har avtalet: Andersson Bygg i Luleå AB, <a href="/leverantor/tn-bygg-anlaggning-ab.html">TN Bygg &amp; Anläggning AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/765020-2024/html" rel="nofollow noopener" target="_blank">Mätningstekniska tjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/ornen-6-lulea-etapp-2-renovering-och-ombyggnad-hus-a-b-och-c-850719-2025.html">ÖRNEN 6, Luleå Etapp 2, Renovering och ombyggnad hus A, B OCH C</a></div><div class="w">Har avtalet: Andersson Bygg i Luleå AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/intensivutbildning-i-svenska-och-svensk-sjukvardsterminologi-149434-2026.html">Intensivutbildning i Svenska och Svensk sjukvårdsterminologi</a></div><div class="w">Har avtalet: Yrkessvenska Norr AB, Folkuniversitetet, Stiftelsen Kursverksamheten vid Umeå Universitet, Grow Internationals AB</div><div class="m">Går ut 1 jan. 2027 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/grus-och-kross-material-161880-2026.html">Grus- och kross material</a></div><div class="w">Har avtalet: <a href="/leverantor/swerock-aktiebolag.html">Swerock Aktiebolag</a>, <a href="/leverantor/skanska-industrial-solutions-ab.html">Skanska Industrial Solutions AB</a>, <a href="/leverantor/bdx-foretagen-ab.html">BDX Företagen AB</a></div><div class="m">Går ut 2 jan. 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/419266-2025/html" rel="nofollow noopener" target="_blank">Utskriftstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/tietoevry-ab.html">Tietoevry AB</a></div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/64554-2025/html" rel="nofollow noopener" target="_blank">Släckt kalk</a></div><div class="w">Har avtalet: <a href="/leverantor/nordkalk-aktiebolag.html">Nordkalk Aktiebolag</a></div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/84811-2025/html" rel="nofollow noopener" target="_blank">2024 Kontrastinjektorer CT Region Norrbotten</a></div><div class="w">Har avtalet: <a href="/leverantor/bayer-aktiebolag.html">Bayer Aktiebolag</a></div><div class="m">Går ut 3 feb. 2027 · kan förlängas · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 11 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stadtjanster-skelleftea-pitea-kiruna-2026-154955-2026.html">Städtjänster Skellefteå, Piteå, Kiruna 2026</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 19 feb. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/147720-2025/html" rel="nofollow noopener" target="_blank">Matavfallspåsar till Lumire, Boden, Kalix, Älvsbyn, Överkalix, Övertorneå och Pajala</a></div><div class="w">Har avtalet: <a href="/leverantor/san-sac-ab.html">San Sac AB</a></div><div class="m">Går ut 23 feb. 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/283744-2025/html" rel="nofollow noopener" target="_blank">Kemiska analyser och analyser av mikroplatser</a></div><div class="w">Har avtalet: <a href="/leverantor/sgs-analytics-sweden-ab.html">SGS Analytics Sweden AB</a>, Als Scandinavia Aktiebolag, Eurofins Water T Sweden AB</div><div class="m">Går ut 28 feb. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Värde 22 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bemanningstjanster-for-korttidsvikariat-54884-2026.html">Bemanningstjänster för korttidsvikariat</a></div><div class="w">Har avtalet: <a href="/leverantor/studentconsulting-sweden-ab-publ.html">StudentConsulting Sweden AB (publ)</a></div><div class="m">Går ut 28 feb. 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/411815-2025/html" rel="nofollow noopener" target="_blank">Upprustning järnväg 2025, Luleå hamn</a></div><div class="w">Har avtalet: Nåiden Infra AB</div><div class="m">Går ut 6 mars 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Värde 350 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/uppmarkning-av-fordon-och-tillverkning-av-skyltar-94979-2026.html">Uppmärkning av fordon och tillverkning av skyltar</a></div><div class="w">Har avtalet: HS Copy &amp; Skyltfabriken AB</div><div class="m">Går ut 23 mars 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/1537-2024/html" rel="nofollow noopener" target="_blank">Modulkontor Luleå hamn 2023</a></div><div class="w">Har avtalet: <a href="/leverantor/adapteo-ab.html">Adapteo AB</a></div><div class="m">Går ut 31 mars 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+</ul>
+<p>Och 45 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818056-2026/html" rel="nofollow noopener" target="_blank">FFI Analyslösning för rutinkemi och virologi Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/858469-2026/html" rel="nofollow noopener" target="_blank">Möbler till Tunaskolans nya lokaler</a></div><div class="w">Vann: Lekolar AB</div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Värde 3 480 998 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878570-2026/html" rel="nofollow noopener" target="_blank">Flyttjänster och magasinering</a></div><div class="w">Vann: Hedströms Lastmaskiner AB</div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855598-2026/html" rel="nofollow noopener" target="_blank">Utvändig fönsterputsning</a></div><div class="w">Vann: Välstädat i Norrland AB</div><div class="m">Beslut 10 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846100-2026/html" rel="nofollow noopener" target="_blank">Projektledning &amp; verksamhetsstöd skydd &amp; säkerhet LHAB</a></div><div class="w">Vann: Qlarius Group AB</div><div class="m">Beslut 5 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876034-2026/html" rel="nofollow noopener" target="_blank">RAMAVTAL FÖR ENTREPRENAD- OCH REPARATIONSARBETEN - STYR och ÖVERVAKNING</a></div><div class="w">Vann: Sandbäckens Installation i Luleå AB</div><div class="m">Beslut 4 nov. 2026 · Lulebo AB</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856605-2026/html" rel="nofollow noopener" target="_blank">Fukt- och saneringstjänster</a></div><div class="w">Vann: Ocab Norr AB</div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/764878-2026/html" rel="nofollow noopener" target="_blank">FFI Patogenreducerande instrument</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 30 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/810709-2026/html" rel="nofollow noopener" target="_blank">Utbildning för bassängdrift och utrustning för underhåll av badvattenrening</a></div><div class="w">Vann: <a href="/leverantor/enviroprocess-sweden-ab.html">Enviroprocess Sweden AB</a></div><div class="m">Beslut 26 okt. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844631-2026/html" rel="nofollow noopener" target="_blank">Ultraljud Obstetrik och Gynekologi Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a></div><div class="m">Beslut 26 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 23 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/789307-2026/html" rel="nofollow noopener" target="_blank">2026 Utredning kränkande särbehandling, Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a>, Starck &amp;amp; Partner AB, Söderström Psykologi AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830733-2026/html" rel="nofollow noopener" target="_blank">Fasadrenovering etapp 3 Björksskatan</a></div><div class="w">Vann: HÖ allbygg</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 12 259 300 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826638-2026/html" rel="nofollow noopener" target="_blank">Systemstöd för produktions- och kapacitetsstyrning (PKS)</a></div><div class="w">Vann: GOLI AB</div><div class="m">Beslut 21 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 9 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/772368-2026/html" rel="nofollow noopener" target="_blank">2026 Lokalvård Luleå</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a>, Coor Service Management AB</div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 48 532 443 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826161-2026/html" rel="nofollow noopener" target="_blank">Nätstyr Sunderby sjukhus</a></div><div class="w">Vann: Johansson &amp;amp; Björnström Elinstallationer i Boden AB</div><div class="m">Beslut 13 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 7 890 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/827527-2026/html" rel="nofollow noopener" target="_blank">Nätstyr Sunderby sjukhus</a></div><div class="w">Vann: Johansson &amp;amp; Björnström Elinstallationer i Boden AB</div><div class="m">Beslut 13 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 8 408 600 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/706840-2026/html" rel="nofollow noopener" target="_blank">Meddelande om frivillig förhandsinsyn</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/739279-2026/html" rel="nofollow noopener" target="_blank">Besiktning av portar, hissar, lyftanordningar samt tryckkärl</a></div><div class="w">Vann: <a href="/leverantor/kiwa-sweden-ab.html">Kiwa Sweden AB</a></div><div class="m">Beslut 7 okt. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/737973-2026/html" rel="nofollow noopener" target="_blank">Köp, service- och reparation av städmaskiner.</a></div><div class="w">Vann: SGA Trading AB</div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/653724-2026/html" rel="nofollow noopener" target="_blank">2026 Marknadsplatsen</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 22 sep. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/787482-2026/html" rel="nofollow noopener" target="_blank">2026 Endoskopidiskdesinfektorer och Torkskåp</a></div><div class="w">Vann: Santax Medico AB, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a></div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 4 237 973 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/767289-2026/html" rel="nofollow noopener" target="_blank">Ramavtal reparation, om- och nybyggnation av mindre VA-anläggningar</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 9 sep. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/648759-2026/html" rel="nofollow noopener" target="_blank">Medicinskt förbrukningsmaterial till kommunerna i Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a></div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/845767-2026/html" rel="nofollow noopener" target="_blank">Vinterväghållning Råneå och Sörbyar</a></div><div class="w">Vann: Jan Enbom Entreprenad AB, Northern Transport Group AB</div><div class="m">Beslut 18 maj 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Värde 14 340 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/782482-2026/html" rel="nofollow noopener" target="_blank">Lokalvård/konferenstjänst i Länsstyrelsens lokaler under ombyggnation</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 12 dec. 2022 · LÄNSSTYRELSEN I NORRBOTTENS LÄN</div></li>
+<li><div class="t"><a href="/upphandling/ffi-analyslosning-for-rutinkemi-och-virologi-region-norrbott-818056-2026.html">FFI Analyslösning för rutinkemi och virologi Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/mobler-till-tunaskolans-nya-lokaler-858469-2026.html">Möbler till Tunaskolans nya lokaler</a></div><div class="w">Vann: <a href="/leverantor/lekolar-ab.html">Lekolar AB</a></div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Värde 3 480 998 kr</div></li>
+<li><div class="t"><a href="/upphandling/flyttjanster-och-magasinering-878570-2026.html">Flyttjänster och magasinering</a></div><div class="w">Vann: Hedströms Lastmaskiner AB</div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/utvandig-fonsterputsning-855598-2026.html">Utvändig fönsterputsning</a></div><div class="w">Vann: Välstädat i Norrland AB</div><div class="m">Beslut 10 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/projektledning-verksamhetsstod-skydd-sakerhet-lhab-846100-2026.html">Projektledning &amp; verksamhetsstöd skydd &amp; säkerhet LHAB</a></div><div class="w">Vann: <a href="/leverantor/qlarius-group-ab.html">Qlarius Group AB</a></div><div class="m">Beslut 5 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-entreprenad-och-reparationsarbeten-styr-och-ove-876034-2026.html">RAMAVTAL FÖR ENTREPRENAD- OCH REPARATIONSARBETEN - STYR och ÖVERVAKNING</a></div><div class="w">Vann: <a href="/leverantor/sandbackens-installation-i-lulea-ab.html">Sandbäckens Installation i Luleå AB</a></div><div class="m">Beslut 4 nov. 2026 · <a href="/myndighet/lulebo-ab.html">Lulebo AB</a></div></li>
+<li><div class="t"><a href="/upphandling/fukt-och-saneringstjanster-856605-2026.html">Fukt- och saneringstjänster</a></div><div class="w">Vann: <a href="/leverantor/ocab-norr-ab.html">Ocab Norr AB</a></div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/ffi-patogenreducerande-instrument-764878-2026.html">FFI Patogenreducerande instrument</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 30 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/utbildning-for-bassangdrift-och-utrustning-for-underhall-av-810709-2026.html">Utbildning för bassängdrift och utrustning för underhåll av badvattenrening</a></div><div class="w">Vann: <a href="/leverantor/enviroprocess-sweden-ab.html">Enviroprocess Sweden AB</a></div><div class="m">Beslut 26 okt. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/ultraljud-obstetrik-och-gynekologi-region-norrbotten-844631-2026.html">Ultraljud Obstetrik och Gynekologi Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a></div><div class="m">Beslut 26 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 23 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-utredning-krankande-sarbehandling-region-norrbotten-789307-2026.html">2026 Utredning kränkande särbehandling, Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a>, Starck &amp;amp; Partner AB, Söderström Psykologi AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/fasadrenovering-etapp-3-bjorksskatan-830733-2026.html">Fasadrenovering etapp 3 Björksskatan</a></div><div class="w">Vann: HÖ allbygg</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 12 259 300 kr</div></li>
+<li><div class="t"><a href="/upphandling/systemstod-for-produktions-och-kapacitetsstyrning-pks-826638-2026.html">Systemstöd för produktions- och kapacitetsstyrning (PKS)</a></div><div class="w">Vann: GOLI AB</div><div class="m">Beslut 21 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 9 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-lokalvard-lulea-772368-2026.html">2026 Lokalvård Luleå</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a>, <a href="/leverantor/coor-service-management-ab.html">Coor Service Management AB</a></div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 48 532 443 kr</div></li>
+<li><div class="t"><a href="/upphandling/natstyr-sunderby-sjukhus-826161-2026.html">Nätstyr Sunderby sjukhus</a></div><div class="w">Vann: Johansson &amp;amp; Björnström Elinstallationer i Boden AB</div><div class="m">Beslut 13 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 7 890 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/natstyr-sunderby-sjukhus-827527-2026.html">Nätstyr Sunderby sjukhus</a></div><div class="w">Vann: Johansson &amp;amp; Björnström Elinstallationer i Boden AB</div><div class="m">Beslut 13 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 8 408 600 kr</div></li>
+<li><div class="t"><a href="/upphandling/meddelande-om-frivillig-forhandsinsyn-706840-2026.html">Meddelande om frivillig förhandsinsyn</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/besiktning-av-portar-hissar-lyftanordningar-samt-tryckkarl-739279-2026.html">Besiktning av portar, hissar, lyftanordningar samt tryckkärl</a></div><div class="w">Vann: <a href="/leverantor/kiwa-sweden-ab.html">Kiwa Sweden AB</a></div><div class="m">Beslut 7 okt. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/kop-service-och-reparation-av-stadmaskiner-737973-2026.html">Köp, service- och reparation av städmaskiner.</a></div><div class="w">Vann: SGA Trading AB</div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/2026-marknadsplatsen-653724-2026.html">2026 Marknadsplatsen</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 22 sep. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/2026-endoskopidiskdesinfektorer-och-torkskap-787482-2026.html">2026 Endoskopidiskdesinfektorer och Torkskåp</a></div><div class="w">Vann: Santax Medico AB, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a></div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 4 237 973 kr</div></li>
+<li><div class="t"><a href="/upphandling/madrasser-hjalpmedel-region-del-2-557746-2026.html">Madrasser, hjälpmedel, Region Del 2</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 sep. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/2026-telemetrisandare-till-ambulanser-626642-2026.html">2026 Telemetrisändare till Ambulanser</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 9 sep. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/2026-telemetrisandare-till-ambulanser-626642-2026.html">2026 Telemetrisändare till Ambulanser</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 9 sep. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-reparation-om-och-nybyggnation-av-mindre-va-anlaggn-767289-2026.html">Ramavtal reparation, om- och nybyggnation av mindre VA-anläggningar</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 9 sep. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/restaurang-solsidan-403988-2026.html">Restaurang Solsidan</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 8 sep. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/snorojning-och-sopning-av-lulea-hamns-omrade-363689-2026.html">Snöröjning och sopning av Luleå Hamns område</a></div><div class="w">Vann: Northern Transport Group AB</div><div class="m">Beslut 19 aug. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/tvatt-och-textilservice-178201-2026.html">Tvätt- och textilservice</a></div><div class="w">Vann: <a href="/leverantor/textilia-tvatt-textilservice-ab.html">Textilia Tvätt &amp; Textilservice AB</a></div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/medicinskt-forbrukningsmaterial-till-kommunerna-i-norrbotten-648759-2026.html">Medicinskt förbrukningsmaterial till kommunerna i Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a></div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/2026-dronarbesiktningar-lulea-energi-elnat-228526-2026.html">2026 Drönarbesiktningar Luleå Energi Elnät</a></div><div class="w">Vann: Airpelago AB</div><div class="m">Publicerad 11 aug. 2026 · Luleå Energi Elnät AB · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-tekniskt-sakkunnig-el-tele-las-larm-av-it-300790-2026.html">Upphandling av tekniskt sakkunnig El/Tele/Lås/Larm/AV/IT</a></div><div class="w">Vann: <a href="/leverantor/akori-ab.html">Akori AB</a>, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a>, Nordprojektering El AB, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, Cloudspin AB</div><div class="m">Beslut 29 juni 2026 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a></div></li>
+<li><div class="t"><a href="/upphandling/fordonsreservdelar-och-tillbehor-334228-2026.html">Fordonsreservdelar och tillbehör</a></div><div class="w">Vann: Laitis Handels Aktiebolag</div><div class="m">Beslut 26 juni 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/2026-lokalvard-arvidsjaur-pajala-och-norrbottensmusiken-270170-2026.html">2026 Lokalvård Arvidsjaur, Pajala och Norrbottensmusiken</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a>, NanoClean World AB</div><div class="m">Beslut 18 juni 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · Värde 13 021 602 kr</div></li>
+<li><div class="t"><a href="/upphandling/auktionsforetag-266915-2026.html">Auktionsföretag</a></div><div class="w">Vann: Kvdbil AB, <a href="/leverantor/fabeo-ab.html">Fabeo AB</a></div><div class="m">Beslut 9 juni 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/high-temperature-fretting-equipment-with-atmosphere-control-149714-2026.html">High-temperature fretting equipment with atmosphere control within the WiseEST grant</a></div><div class="w">Vann: Phoenix Tribology Ltd</div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · Värde 2 841 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ny-och-ombyggnation-av-stadsoskolan-208918-2026.html">Ny- och ombyggnation av Stadsöskolan</a></div><div class="w">Vann: Nåiden Bygg Aktiebolag</div><div class="m">Beslut 1 juni 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · Värde 279 870 130 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-service-och-reparationsarbeten-teknikomrade-15-240643-2026.html">RAMAVTAL FÖR SERVICE- OCH REPARATIONSARBETEN - Teknikområde 15 Service Hissar</a></div><div class="w">Vann: <a href="/leverantor/nelab-hiss-ab.html">NELAB Hiss AB</a>, <a href="/leverantor/schindler-hiss-ab.html">Schindler Hiss AB</a></div><div class="m">Beslut 29 maj 2026 · <a href="/myndighet/lulebo-ab.html">Lulebo AB</a></div></li>
+<li><div class="t"><a href="/upphandling/stadtjanster-skelleftea-pitea-kiruna-2026-154955-2026.html">Städtjänster Skellefteå, Piteå, Kiruna 2026</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 27 maj 2026 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a></div></li>
+<li><div class="t"><a href="/upphandling/2025-serologiinstrument-region-norrbotten-357065-2026.html">2025 Serologiinstrument Region Norrbotten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 22 maj 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a></div></li>
+<li><div class="t"><a href="/upphandling/projektsamordning-bygg-och-flyttprojekt-227039-2026.html">Projektsamordning bygg och flyttprojekt</a></div><div class="w">Vann: <a href="/leverantor/qlarius-group-ab.html">Qlarius Group AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, Aochd Arkitektkontor AB</div><div class="m">Beslut 19 maj 2026 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a></div></li>
 </ul>
-<h2>Flest annonser i Luleå</h2>
-<ul class="cols"><li><a href="/myndighet/lulea-kommun.html">Luleå kommun</a> (34 annonser)</li><li><a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> (26 annonser)</li><li><a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> (11 annonser)</li><li>polarforskningssekretariatet (2 annonser)</li><li>lulebo ab (2 annonser)</li><li>luleå energi aktiebolag (2 annonser)</li><li>länsstyrelsen i norrbottens län (1 annonser)</li></ul>
+<p>Visar de 40 senaste av 123.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (6 kontrakt)</li><li><a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a> (5 kontrakt)</li><li><a href="/leverantor/tn-bygg-anlaggning-ab.html">TN Bygg &amp; Anläggning AB</a> (4 kontrakt)</li><li><a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a> (4 kontrakt)</li><li><a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a> (3 kontrakt)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (3 kontrakt)</li><li><a href="/leverantor/nyab-sverige-ab.html">NYAB Sverige AB</a> (3 kontrakt)</li><li><a href="/leverantor/qlarius-group-ab.html">Qlarius Group AB</a> (2 kontrakt)</li><li><a href="/leverantor/sandbackens-installation-i-lulea-ab.html">Sandbäckens Installation i Luleå AB</a> (2 kontrakt)</li><li><a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a> (2 kontrakt)</li><li>Johansson &amp;amp; Björnström Elinstallationer i Boden AB (2 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/lulea-kommun.html">Luleå kommun</a> (78 annonser)</li><li><a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> (59 annonser)</li><li><a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> (25 annonser)</li><li><a href="/myndighet/lulebo-ab.html">Lulebo AB</a> (6 annonser)</li><li>Polarforskningssekretariatet (2 annonser)</li><li>Luleå Energi Aktiebolag (2 annonser)</li><li>Luleå Energi Elnät AB (1 annonser)</li><li>Förvaltningsrätten i Luleå (1 annonser)</li><li>Luleå Miljöresurs AB (1 annonser)</li><li>LÄNSSTYRELSEN I NORRBOTTENS LÄN (1 annonser)</li></ul>
 <h2>Vanligaste branscherna</h2>
-<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (6 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (4 annonser)</li><li><a href="/bransch/22-trycksaker-och-bocker.html">Trycksaker och böcker</a> (4 annonser)</li><li><a href="/bransch/39-mobler-och-inredning.html">Möbler och inredning</a> (3 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (3 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (3 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (3 annonser)</li><li><a href="/bransch/64-post-och-telekom.html">Post och telekom</a> (3 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (3 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (2 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (25 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (18 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (16 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (14 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (14 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (11 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (11 annonser)</li><li><a href="/bransch/39-mobler-och-inredning.html">Möbler och inredning</a> (6 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (6 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (5 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -362,21 +179,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

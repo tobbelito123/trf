@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar vård och omsorg (CPV 85): 33 öppna | vembudar.se</title>
-  <meta name="description" content="Aktuella offentliga upphandlingar inom vård och omsorg (CPV 85) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen." />
+  <title>Upphandlingar vård och omsorg (CPV 85): 48 öppna | vembudar.se</title>
+  <meta name="description" content="Aktuella offentliga upphandlingar inom vård och omsorg (CPV 85) i hela Sverige, avtal som snart går ut och vilka som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/bransch/85-vard-och-omsorg.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar inom vård och omsorg">
-  <meta property="og:description" content="Aktuella offentliga upphandlingar inom vård och omsorg (CPV 85) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.">
+  <meta property="og:description" content="Aktuella offentliga upphandlingar inom vård och omsorg (CPV 85) i hela Sverige, avtal som snart går ut och vilka som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/bransch/85-vard-och-omsorg.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom vård och omsorg", "description": "Aktuella offentliga upphandlingar inom vård och omsorg (CPV 85) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.", "url": "https://www.vembudar.se/bransch/85-vard-och-omsorg.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar inom vård och omsorg" href="/rss/bransch/85-vard-och-omsorg.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom vård och omsorg", "description": "Aktuella offentliga upphandlingar inom vård och omsorg (CPV 85) i hela Sverige, avtal som snart går ut och vilka som vunnit.", "url": "https://www.vembudar.se/bransch/85-vard-och-omsorg.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar inom vård och omsorg", "item": "https://www.vembudar.se/bransch/85-vard-och-omsorg.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,82 +49,141 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Upphandlingar inom vård och omsorg</p>
     <h1>Upphandlingar inom vård och omsorg</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>33</b><span>öppna för anbud</span></div><div class="stat"><b>108</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>65</b><span>tilldelningar</span></div></div>
+<div class="stats"><div class="stat"><b>48</b><span>öppna för anbud</span></div><div class="stat"><b>108</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>248</b><span>tilldelningar senaste året</span></div><div class="stat"><b>75</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där huvudsaklig CPV-kod börjar på 85, alltså vård och omsorg. En upphandling kan ha flera CPV-koder, så sök gärna även på fritext på <a href="/">startsidan</a> och läs mer om hur koderna fungerar i <a href="/cpv-koder.html">guiden om CPV-koder</a>.</p>
-<h2>Öppna upphandlingar: vård och omsorg</h2>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808851-2026/html" rel="nofollow noopener" target="_blank">Drift av Soltorp äldreboende</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/sollentuna-kommun.html">SOLLENTUNA KOMMUN</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a> · Uppskattat värde 322 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811122-2026/html" rel="nofollow noopener" target="_blank">Trygghetsvärdar</a></div><div class="m">Sista svarsdag 21 dec. 2026 · Socialförvaltningen Centrum · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 36 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811721-2026/html" rel="nofollow noopener" target="_blank">Sterila Beredningar</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/region-sormland.html">Region Sörmland</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/807101-2026/html" rel="nofollow noopener" target="_blank">Friskvård på arbetstid</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a> · Uppskattat värde 4 800 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814391-2026/html" rel="nofollow noopener" target="_blank">Bostäder med särskild service LSS Yrkesvägen 2-4</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/815410-2026/html" rel="nofollow noopener" target="_blank">Bostäder med särskild service LSS Valthornsgatan 3</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/816524-2026/html" rel="nofollow noopener" target="_blank">Företagshälsovård/krisstöd och Personalstöd</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a> · Uppskattat värde 6 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/809926-2026/html" rel="nofollow noopener" target="_blank">Upphandling av drift av särskilda boenden för äldre – Månstorps ängar och Postiljonen</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/vellinge-kommun.html">Vellinge kommun</a> · <a href="/upphandlingar/vellinge.html">Vellinge</a> · Uppskattat värde 500 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840564-2026/html" rel="nofollow noopener" target="_blank">Ekokardiografiska undersökningar Region Sörmland och Region Västmanland</a></div><div class="m">Sista svarsdag 26 dec. 2026 · <a href="/myndighet/region-sormland-och-region-vastmanland.html">Region Sörmland och Region Västmanland</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847507-2026/html" rel="nofollow noopener" target="_blank">Läkartjänster 2026:2</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 110 592 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/821635-2026/html" rel="nofollow noopener" target="_blank">Teleradiologiska tjänster, granskning nattetid</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Uppskattat värde 76 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/870541-2026/html" rel="nofollow noopener" target="_blank">Läkartjänster 2026:2</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 110 592 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855339-2026/html" rel="nofollow noopener" target="_blank">202627 Företagshälsovård</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856055-2026/html" rel="nofollow noopener" target="_blank">HVB - vuxna samt unga vuxna (18-21 år) med missbruksproblematik</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860455-2026/html" rel="nofollow noopener" target="_blank">Drift av Soltorp äldreboende</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/sollentuna-kommun.html">SOLLENTUNA KOMMUN</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a> · Uppskattat värde 322 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/862112-2026/html" rel="nofollow noopener" target="_blank">HVB - vuxna samt unga vuxna (18-21 år) med missbruksproblematik</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828175-2026/html" rel="nofollow noopener" target="_blank">Långtids EKG, Holter</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/region-vasternorrland.html">Region Västernorrland</a> · <a href="/upphandlingar/harnosand.html">Härnösand</a> · Uppskattat värde 11 300 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867726-2026/html" rel="nofollow noopener" target="_blank">HVB - vuxna samt unga vuxna (18-21 år) med missbruksproblematik</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/833046-2026/html" rel="nofollow noopener" target="_blank">Bemanningstjänster legitimerade sjuksköterskor</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 78 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847346-2026/html" rel="nofollow noopener" target="_blank">Hyra och service av gymutrustning</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/stockholm-vatten-ab.html">Stockholm Vatten AB</a> · <a href="/upphandlingar/bromma.html">Bromma</a> · Uppskattat värde 3 900 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/851839-2026/html" rel="nofollow noopener" target="_blank">Friskvårdsportal</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/sigtuna-kommun.html">Sigtuna kommun</a> · <a href="/upphandlingar/marsta.html">Märsta</a> · Uppskattat värde 14 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835769-2026/html" rel="nofollow noopener" target="_blank">Hyresvärdsupphandling av tre friliggande LSS-gruppbostäder</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 101 250 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832812-2026/html" rel="nofollow noopener" target="_blank">Bemanning Sjuksköterskor</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/sunne-kommun.html">Sunne kommun</a> · Sunne · Uppskattat värde 9 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/806043-2026/html" rel="nofollow noopener" target="_blank">OHD/260934 Support to a point prevalence survey of healthcare-associated infections and antimicrobial use in long-term care facilities, including data validation and analysis</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/european-centre-for-disease-prevention-and-control.html">European Centre for Disease Prevention and Control</a> · <a href="/upphandlingar/solna.html">Solna</a> · Uppskattat värde 500 000 EUR</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/871779-2026/html" rel="nofollow noopener" target="_blank">Dos Öppenvård 3-Klövern</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Uppskattat värde 1 300 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847703-2026/html" rel="nofollow noopener" target="_blank">Öppen förskola</a></div><div class="m">Sista svarsdag 31 jan. 2027 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Uppskattat värde 5 300 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841251-2026/html" rel="nofollow noopener" target="_blank">Omsorg på obekväm arbetstid</a></div><div class="m">Sista svarsdag 7 feb. 2027 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Uppskattat värde 45 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843634-2026/html" rel="nofollow noopener" target="_blank">Anhörigstöd</a></div><div class="m">Sista svarsdag 2 mars 2027 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Uppskattat värde 21 900 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830685-2026/html" rel="nofollow noopener" target="_blank">DIS Bemanning av sjuksköterskor</a></div><div class="m">Sista svarsdag 6 dec. 2030 · Sölvesborgs kommun · <a href="/upphandlingar/solvesborg.html">Sölvesborg</a> · Uppskattat värde 2 400 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/683896-2026/html" rel="nofollow noopener" target="_blank">Hem för vård eller boende (HVB) vuxna</a></div><div class="m">Sista svarsdag 31 okt. 2031 · <a href="/myndighet/jonkopings-kommun.html">Jönköpings kommun</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/685313-2026/html" rel="nofollow noopener" target="_blank">Stödboende barn och unga</a></div><div class="m">Sista svarsdag 31 okt. 2031 · <a href="/myndighet/jonkopings-kommun.html">Jönköpings kommun</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/798536-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem - Bemanning sjuksköterskor</a></div><div class="m">Sista svarsdag 24 okt. 2033 · <a href="/myndighet/vaxjo-kommun.html">Växjö kommun</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/742636-2026/html" rel="nofollow noopener" target="_blank">Hyrbemanning inom hälso- och sjukvården i samordnad upphandling för Sveriges regioner</a></div><div class="m">Sista svarsdag 31 dec. 2033 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 55 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/drift-av-soltorp-aldreboende-808851-2026.html">Drift av Soltorp äldreboende</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/sollentuna-kommun.html">SOLLENTUNA KOMMUN</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a> · Uppskattat värde 322 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/trygghetsvardar-811122-2026.html">Trygghetsvärdar</a></div><div class="m">Sista svarsdag 21 dec. 2026 · Socialförvaltningen Centrum · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 36 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sterila-beredningar-811721-2026.html">Sterila Beredningar</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/region-sormland.html">Region Sörmland</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/friskvard-pa-arbetstid-807101-2026.html">Friskvård på arbetstid</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a> · Uppskattat värde 4 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-yrkesvagen-2-4-814391-2026.html">Bostäder med särskild service LSS Yrkesvägen 2-4</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-valthornsgatan-3-815410-2026.html">Bostäder med särskild service LSS Valthornsgatan 3</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/foretagshalsovard-krisstod-och-personalstod-816524-2026.html">Företagshälsovård/krisstöd och Personalstöd</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a> · Uppskattat värde 6 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-drift-av-sarskilda-boenden-for-aldre-manstorp-809926-2026.html">Upphandling av drift av särskilda boenden för äldre – Månstorps ängar och Postiljonen</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/vellinge-kommun.html">Vellinge kommun</a> · <a href="/upphandlingar/vellinge.html">Vellinge</a> · Uppskattat värde 500 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ekokardiografiska-undersokningar-region-sormland-och-region-840564-2026.html">Ekokardiografiska undersökningar Region Sörmland och Region Västmanland</a></div><div class="m">Sista svarsdag 26 dec. 2026 · <a href="/myndighet/region-sormland-och-region-vastmanland.html">Region Sörmland och Region Västmanland</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lakartjanster-2026-2-847507-2026.html">Läkartjänster 2026:2</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 110 592 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teleradiologiska-tjanster-granskning-nattetid-821635-2026.html">Teleradiologiska tjänster, granskning nattetid</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Uppskattat värde 76 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lakartjanster-2026-2-870541-2026.html">Läkartjänster 2026:2</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 110 592 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/202627-foretagshalsovard-855339-2026.html">202627 Företagshälsovård</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hvb-vuxna-samt-unga-vuxna-18-21-ar-med-missbruksproblematik-856055-2026.html">HVB - vuxna samt unga vuxna (18-21 år) med missbruksproblematik</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/drift-av-soltorp-aldreboende-860455-2026.html">Drift av Soltorp äldreboende</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/sollentuna-kommun.html">SOLLENTUNA KOMMUN</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a> · Uppskattat värde 322 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hvb-vuxna-samt-unga-vuxna-18-21-ar-med-missbruksproblematik-862112-2026.html">HVB - vuxna samt unga vuxna (18-21 år) med missbruksproblematik</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/langtids-ekg-holter-828175-2026.html">Långtids EKG, Holter</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/region-vasternorrland.html">Region Västernorrland</a> · <a href="/upphandlingar/harnosand.html">Härnösand</a> · Uppskattat värde 11 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hvb-vuxna-samt-unga-vuxna-18-21-ar-med-missbruksproblematik-867726-2026.html">HVB - vuxna samt unga vuxna (18-21 år) med missbruksproblematik</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bemanningstjanster-legitimerade-sjukskoterskor-833046-2026.html">Bemanningstjänster legitimerade sjuksköterskor</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 78 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hyra-och-service-av-gymutrustning-847346-2026.html">Hyra och service av gymutrustning</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/stockholm-vatten-ab.html">Stockholm Vatten AB</a> · <a href="/upphandlingar/bromma.html">Bromma</a> · Uppskattat värde 3 900 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/friskvardsportal-851839-2026.html">Friskvårdsportal</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/sigtuna-kommun.html">Sigtuna kommun</a> · <a href="/upphandlingar/marsta.html">Märsta</a> · Uppskattat värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hyresvardsupphandling-av-tre-friliggande-lss-gruppbostader-835769-2026.html">Hyresvärdsupphandling av tre friliggande LSS-gruppbostäder</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 101 250 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bemanning-sjukskoterskor-832812-2026.html">Bemanning Sjuksköterskor</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/sunne-kommun.html">Sunne kommun</a> · <a href="/upphandlingar/sunne.html">Sunne</a> · Uppskattat värde 9 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ohd-260934-support-to-a-point-prevalence-survey-of-healthcar-806043-2026.html">OHD/260934 Support to a point prevalence survey of healthcare-associated infections and antimicrobial use in long-term care facilities, including data validation and analysis</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/european-centre-for-disease-prevention-and-control.html">European Centre for Disease Prevention and Control</a> · <a href="/upphandlingar/solna.html">Solna</a> · Uppskattat värde 500 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/dos-oppenvard-3-klovern-871779-2026.html">Dos Öppenvård 3-Klövern</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Uppskattat värde 1 300 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/oppen-forskola-847703-2026.html">Öppen förskola</a></div><div class="m">Sista svarsdag 31 jan. 2027 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Uppskattat värde 5 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/omsorg-pa-obekvam-arbetstid-841251-2026.html">Omsorg på obekväm arbetstid</a></div><div class="m">Sista svarsdag 7 feb. 2027 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Uppskattat värde 45 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/anhorigstod-843634-2026.html">Anhörigstöd</a></div><div class="m">Sista svarsdag 2 mars 2027 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Uppskattat värde 21 900 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-sabo-platser-152044-2026.html">DIS SÄBO-platser</a></div><div class="m">Sista svarsdag 28 nov. 2030 · <a href="/myndighet/enkopings-kommun.html">ENKÖPINGS KOMMUN</a> · <a href="/upphandlingar/enkoping.html">Enköping</a> · Uppskattat värde 170 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-avseende-lss-boendeplatser-151330-2026.html">Dynamiskt inköpssystem avseende LSS- boendeplatser</a></div><div class="m">Sista svarsdag 4 dec. 2030 · <a href="/myndighet/enkopings-kommun.html">ENKÖPINGS KOMMUN</a> · <a href="/upphandlingar/enkoping.html">Enköping</a> · Uppskattat värde 91 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-bemanning-av-sjukskoterskor-830685-2026.html">DIS Bemanning av sjuksköterskor</a></div><div class="m">Sista svarsdag 6 dec. 2030 · <a href="/myndighet/solvesborgs-kommun.html">Sölvesborgs kommun</a> · <a href="/upphandlingar/solvesborg.html">Sölvesborg</a> · Uppskattat värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-vardtjanster-429142-2026.html">DIS - Vårdtjänster</a></div><div class="m">Sista svarsdag 21 juni 2031 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hem-for-vard-eller-boende-hvb-vuxna-683896-2026.html">Hem för vård eller boende (HVB) vuxna</a></div><div class="m">Sista svarsdag 31 okt. 2031 · <a href="/myndighet/jonkopings-kommun.html">Jönköpings kommun</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stodboende-barn-och-unga-685313-2026.html">Stödboende barn och unga</a></div><div class="m">Sista svarsdag 31 okt. 2031 · <a href="/myndighet/jonkopings-kommun.html">Jönköpings kommun</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stodboende-2026-dynamiskt-ramavtal-348781-2026.html">Stödboende 2026 Dynamiskt ramavtal</a></div><div class="m">Sista svarsdag 31 jan. 2032 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 900 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hvb-barn-och-unga-2026-dynamiskt-ramavtal-343289-2026.html">HVB Barn och unga 2026 Dynamiskt ramavtal</a></div><div class="m">Sista svarsdag 29 feb. 2032 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 4 800 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsulttjanster-81051-2026.html">Konsulttjänster</a></div><div class="m">Sista svarsdag 8 mars 2032 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamisk-leverantorspool-for-bemanning-sjukskoterskor-456417-2026.html">Dynamisk leverantörspool för bemanning sjuksköterskor</a></div><div class="m">Sista svarsdag 30 sep. 2032 · <a href="/myndighet/tierps-och-heby-kommuns-inkopscentral-thic.html">Tierps och Heby kommuns inköpscentral (THIC)</a> · <a href="/upphandlingar/tierp.html">Tierp</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-bemanning-sjukskoterskor-798536-2026.html">Dynamiskt inköpssystem - Bemanning sjuksköterskor</a></div><div class="m">Sista svarsdag 24 okt. 2033 · <a href="/myndighet/vaxjo-kommun.html">Växjö kommun</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hyrbemanning-inom-halso-och-sjukvarden-i-samordnad-upphandli-742636-2026.html">Hyrbemanning inom hälso- och sjukvården i samordnad upphandling för Sveriges regioner</a></div><div class="m">Sista svarsdag 31 dec. 2033 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 55 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamisk-inkopssystem-expertstod-for-granskning-inom-halso-o-179997-2026.html">Dynamisk inköpssystem: Expertstöd för granskning inom hälso- och sjukvård samt tandvård.</a></div><div class="m">Sista svarsdag 13 mars 2034 · <a href="/myndighet/region-halland.html">REGION HALLAND</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Uppskattat värde 18 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-bemanningstjanster-arbetsterapeut-och-fysioterapeut-442153-2026.html">DIS bemanningstjänster arbetsterapeut och fysioterapeut</a></div><div class="m">Sista svarsdag 23 juni 2034 · <a href="/myndighet/tierps-och-heby-kommuns-inkopscentral-thic.html">Tierps och Heby kommuns inköpscentral (THIC)</a> · <a href="/upphandlingar/tierp.html">Tierp</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-sjukskoterskor-854929-2025.html">Dynamiskt inköpssystem Sjuksköterskor</a></div><div class="m">Sista svarsdag 31 jan. 2036 · <a href="/myndighet/skelleftea-kommun.html">Skellefteå kommun</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-sjukskoterskor-854929-2025.html">Dynamiskt inköpssystem Sjuksköterskor</a></div><div class="m">Sista svarsdag 31 jan. 2036 · <a href="/myndighet/skelleftea-kommun.html">Skellefteå kommun</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-sarskilt-boende-aldre-250414-2026.html">DIS Särskilt boende äldre</a></div><div class="m">Sista svarsdag 9 apr. 2036 · <a href="/myndighet/varmdo-kommun.html">Värmdö kommun</a> · <a href="/upphandlingar/gustavsberg.html">Gustavsberg</a> · Uppskattat värde 5 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/samordnat-dynamiskt-inkopssystem-avseende-bostad-med-sarskil-326499-2026.html">Samordnat Dynamiskt inköpssystem avseende bostad med särskild service för barn, ungdomar och vuxna enligt LSS</a></div><div class="m">Sista svarsdag 10 maj 2036 · <a href="/myndighet/taby-kommun.html">Täby kommun</a> · <a href="/upphandlingar/taby.html">Täby</a> · Uppskattat värde 3 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/samordnat-dynamiskt-inkopssystem-avseende-bostad-med-sarskil-326499-2026.html">Samordnat Dynamiskt inköpssystem avseende bostad med särskild service för barn, ungdomar och vuxna enligt 9 § 8 p. samt 9 p. LSS</a></div><div class="m">Sista svarsdag 10 maj 2036 · <a href="/myndighet/taby-kommun.html">Täby kommun</a> · <a href="/upphandlingar/taby.html">Täby</a> · Uppskattat värde 3 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/medicinsk-fotvard-602856-2026.html">Medicinsk fotvård</a></div><div class="m">Sista svarsdag 31 dec. 2036 · <a href="/myndighet/region-halland.html">REGION HALLAND</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Uppskattat värde 128 000 000 kr</div></li>
 </ul>
-<h2>Senaste tilldelningarna</h2>
+<section class="watch" data-kind="bransch" data-key="85" data-label="Vård och omsorg">
+  <h2>Bevaka upphandlingar inom vård och omsorg</h2>
+  <p>Få ett mejl när nya upphandlingar inom vård och omsorg publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/bransch/85-vard-och-omsorg.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/16536-2025/html" rel="nofollow noopener" target="_blank">Konsult inom området smittsamma sjukdomar</a></div><div class="w">Har avtalet: Jerker Jonsson</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/folkhalsomyndigheten.html">Folkhälsomyndigheten</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/170741-2025/html" rel="nofollow noopener" target="_blank">Ramavtal avseende konsultstöd/processtöd inom kompetenskrav, utbildningsplaner och validering</a></div><div class="w">Har avtalet: Region Västra Götaland, Valikomp AB, OP Consulting AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/19157-2025/html" rel="nofollow noopener" target="_blank">Vårdgarantiavtal Kardiologi</a></div><div class="w">Har avtalet: <a href="/leverantor/aleris-sjukvard-ab.html">Aleris Sjukvård AB</a>, Hallandsjouren AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-halland.html">Region Halland</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 27 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/268768-2025/html" rel="nofollow noopener" target="_blank">Ögonbottenscreening diabetiker Region Sörmland och Region Västmanland</a></div><div class="w">Har avtalet: Digifundus Oy</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-sormland-och-region-vastmanland.html">Region Sörmland och Region Västmanland</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 13 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/305395-2024/html" rel="nofollow noopener" target="_blank">Central upphandling av Stöd till medarbetare och outplacement- Stockholms stad 2025</a></div><div class="w">Har avtalet: Aventus AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/309842-2024/html" rel="nofollow noopener" target="_blank">Central upphandling- Stöd och utredning vid misstanke om kränkande särbehandling, Stockholms stad 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/starck-partner-ab.html">Starck &amp; Partner AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/357650-2025/html" rel="nofollow noopener" target="_blank">Försäkringsmedicinska utredninar 2026</a></div><div class="w">Har avtalet: <a href="/leverantor/kry-foretag-ab.html">Kry Företag AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/364005-2025/html" rel="nofollow noopener" target="_blank">Avrop DIS inom Greppa näringen rådgivning och gruppträffar Vattenförsörjning på gården 14 V, Energikollen 21C, Biogas 23 A, 23B, 23C, 23D, 23 E och sparsamkörning 22 A.</a></div><div class="w">Har avtalet: Växa Sverige</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · LÄNSSTYRELSEN I DALARNAS LÄN · <a href="/upphandlingar/falun.html">Falun</a> · Värde 12 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/482989-2024/html" rel="nofollow noopener" target="_blank">Företagshälsovård</a></div><div class="w">Har avtalet: <a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/hassleholms-kommun.html">Hässleholms kommun</a> · <a href="/upphandlingar/hassleholm.html">Hässleholm</a> · Värde 1 463 100 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/529009-2024/html" rel="nofollow noopener" target="_blank">Medicinska kontroller för rök- och kemdykning för utbildningar vid MSB</a></div><div class="w">Har avtalet: <a href="/leverantor/avonova-halsa-ab.html">Avonova Hälsa AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · Myndigheten för Samhällsskydd och Beredskap (Msb) · <a href="/upphandlingar/karlstad.html">Karlstad</a> · Värde 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/571147-2025/html" rel="nofollow noopener" target="_blank">Socialt boende med stöd för vuxna (från 21 år) 2024, Skåne, Halland, Kronoberg</a></div><div class="w">Har avtalet: Strandberg &amp; Strandberg AB, Mikael Anderson Rätt &amp; Fel AB, Melias Resurs AB, Positivum Vård och Behandling AB, Fogdaröd omsorg, vård &amp; utbildning, Luntertun Care AB, Samverket i Malmö AB, Dalafrid Förstärkt Stödboende i Dalarna AB, Ungdomsstödet Öppenvård Syd Hb, Västerbo social omsorg AB, Satin AB, Sikta AB, Ett Rum Skåne AB, Steget Vidare AB, Tamira Tryggaboenden AB, <a href="/leverantor/vardaga-nytida-omsorg-ab.html">Vardaga Nytida Omsorg AB</a>, SONA Connect AB, Human Support Lejongårdar AB, Prima Gruppen, BROFÄSTET- skånekooperativet Ek. för., Funkisgruppen AB, Adonia Omsorg AB, Patia AB, Consolida ajacis AB, Oblicon AB, Partnergruppen Svenska AB, Svea Boende AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/skanes-kommuner.html">Skånes Kommuner</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 640 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/761338-2024/html" rel="nofollow noopener" target="_blank">Lokalvårds- och kafeteriatjänster 2024</a></div><div class="w">Har avtalet: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a></div><div class="m">Går ut 1 jan. 2027 · kan förlängas · <a href="/myndighet/lansstyrelsen-i-jamtlands-lan.html">Länsstyrelsen i Jämtlands Län</a> · <a href="/upphandlingar/ostersund.html">Östersund</a> · Värde 1 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/individavtal-avseende-bostad-med-sarskild-service-enligt-11-28361-2026.html">Individavtal avseende bostad med särskild service enligt 11 § 1 SoL med inriktning huntington</a></div><div class="w">Har avtalet: <a href="/leverantor/vardaga-opalen-ab.html">Vardaga Opalen AB</a></div><div class="m">Går ut 11 jan. 2027 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/122338-2025/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom det organisatoriska och sociala arbetsmiljöområdet</a></div><div class="w">Har avtalet: Contactvis AB, ELSpsykologkonsult, EP i Örebro AB, <a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a>, Integrativa Psykologenheten, L K Wegelius AB, Lisa Kugelberg Psykologtjänst, Nystart i Örebro AB, Palmblad Utveckling AB, Psykolog Maria Klimkowicz AB</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/173626-2025/html" rel="nofollow noopener" target="_blank">Automatisk Peritoneal Dialys (APD) maskin</a></div><div class="w">Har avtalet: Vantive AB, <a href="/leverantor/fresenius-medical-care-sverige-ab.html">Fresenius Medical Care Sverige AB</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/182292-2025/html" rel="nofollow noopener" target="_blank">Skolpsykologtjänster</a></div><div class="w">Har avtalet: Bydlo AB, Mindcraft AB, T&amp;K Holmström AB, Bonliva Care AB, Otimator AB, Underfundarna Psykologi AB, Rova &amp; Sjögren Psykologi AB, <a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a>, psykologi Gamileh Nilsson AB, Inside Team AB, Funka psykologi ab, Lisa Ek psykolog AB, Careify AB, Klara SkolPool AB, <a href="/leverantor/modigo-ab.html">Modigo AB</a>, <a href="/leverantor/promediqa-group-sweden-ab.html">Promediqa Group Sweden AB</a>, 556630-5461, MEDCURA, ReTell psykologtjänster, <a href="/leverantor/psykologpartners-w-w-ab.html">Psykologpartners W &amp; W AB</a></div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/upplands-bro-kommun.html">Upplands-Bro kommun</a> · <a href="/upphandlingar/kungsangen.html">Kungsängen</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/698352-2024/html" rel="nofollow noopener" target="_blank">Läkemedelsautomater</a></div><div class="w">Har avtalet: Evondos AB</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 45 360 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/716924-2024/html" rel="nofollow noopener" target="_blank">Ortopedtekniska åtgärder på skor</a></div><div class="w">Har avtalet: Ortopedskoservice i Sibbhult AB</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/108017-2025/html" rel="nofollow noopener" target="_blank">Neuropsykiatriska utredningar 2025</a></div><div class="w">Har avtalet: Psykiatripartners i Östergötland AB, COPERIO AB, Bonliva Care AB, Cereb AB, <a href="/leverantor/modigo-ab.html">Modigo AB</a>, Rehn psykologi AB</div><div class="m">Går ut 28 feb. 2027 · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 1 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/14870-2025/html" rel="nofollow noopener" target="_blank">Lymfterapeutiska behandlingar Region Örebro län</a></div><div class="w">Har avtalet: Betty Hult i Hällefors, Lymfkliniken Karlskoga AB, Stenström &amp; Kullberg AB</div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/region-orebro-lan.html">Region Örebro Län</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Värde 12 500 000 kr</div></li>
+</ul>
+<p>Och 55 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868064-2026/html" rel="nofollow noopener" target="_blank">Behandlingsplacering HVB</a></div><div class="w">Vann: HVB A.R.T Tranås AB</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 1 416 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826881-2026/html" rel="nofollow noopener" target="_blank">Reproduktionsmedicin (IVF)</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 27 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868784-2026/html" rel="nofollow noopener" target="_blank">Specialistkompetens inom medicinområdet för järnväg</a></div><div class="w">Vann: <a href="/leverantor/promediqa-group-sweden-ab.html">Promediqa Group Sweden AB</a></div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/transportstyrelsen.html">Transportstyrelsen</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 2 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872913-2026/html" rel="nofollow noopener" target="_blank">Reserverad upphandling - Inhandling och distribution av dagligvaror</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a></div><div class="m">Beslut 25 nov. 2026 · <a href="/myndighet/upphandlingsenheten-mora-orsa-och-alvdalen.html">Upphandlingsenheten Mora, Orsa och Älvdalen</a> · <a href="/upphandlingar/mora.html">Mora</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/801928-2026/html" rel="nofollow noopener" target="_blank">Direktupphandling av HVB</a></div><div class="w">Vann: Prosperum HVB AB</div><div class="m">Publicerad 18 nov. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 429 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/858026-2026/html" rel="nofollow noopener" target="_blank">ÖNH tjänster</a></div><div class="w">Vann: Aleris Sjukvård AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/792253-2026/html" rel="nofollow noopener" target="_blank">Drift av Vårdbostäderna Berga och Kärna</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 13 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819202-2026/html" rel="nofollow noopener" target="_blank">Företagshälsovård</a></div><div class="w">Vann: <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a></div><div class="m">Beslut 9 nov. 2026 · <a href="/myndighet/skelleftea-kraft-ab.html">Skellefteå Kraft AB</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830766-2026/html" rel="nofollow noopener" target="_blank">Drift av mammografiverksamhet</a></div><div class="w">Vann: Evidia Sverige AB</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/764601-2026/html" rel="nofollow noopener" target="_blank">Teleradiologi Elektiv</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/766183-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem avseende bostad med särskild service för barn, ungdomar och vuxna enligt 9 § 8 p. samt 9 p. LSS</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 nov. 2026 · <a href="/myndighet/taby-kommun.html">Täby kommun</a> · <a href="/upphandlingar/taby.html">Täby</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/761906-2026/html" rel="nofollow noopener" target="_blank">SaaS tjänst för Hälsoundersökningar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812408-2026/html" rel="nofollow noopener" target="_blank">Pilfinksgårdens vård- och omsorgsboende</a></div><div class="w">Vann: Vardaga Äldreomsorg AB</div><div class="m">Beslut 3 nov. 2026 · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/755684-2026/html" rel="nofollow noopener" target="_blank">Jobbcoacher</a></div><div class="w">Vann: Arbetscentralen Sverige AB, Karriärkonsulten Sverige AB, Misa AB, Back to Future Sweden AB, Arbetslivsresurs AR AB, <a href="/leverantor/kc-group-leadership-development-ab.html">KC Group Leadership Development AB</a>, Jobyard sverige ab, JobRivers</div><div class="m">Publicerad 30 okt. 2026 · <a href="/myndighet/sollentuna-kommun.html">SOLLENTUNA KOMMUN</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/802910-2026/html" rel="nofollow noopener" target="_blank">Driftentreprenad bostad med särskild service Bokstigen och daglig verksamhet Handgruppen, enligt LSS</a></div><div class="w">Vann: <a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a></div><div class="m">Beslut 30 okt. 2026 · <a href="/myndighet/haninge-kommun.html">Haninge kommun</a> · <a href="/upphandlingar/haninge.html">Haninge</a> · Värde 119 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834322-2026/html" rel="nofollow noopener" target="_blank">Lagerhållning och distribution av inkontinenshjälpmedel</a></div><div class="w">Vann: <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a></div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875109-2026/html" rel="nofollow noopener" target="_blank">Medicinsk abstinensbehandling i slutenvården</a></div><div class="w">Vann: Lindalens Behandlingshem AB, Älvstorps Vård- och Behandlingshem AB</div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 108 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/789307-2026/html" rel="nofollow noopener" target="_blank">2026 Utredning kränkande särbehandling, Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a>, Starck &amp;amp; Partner AB, Söderström Psykologi AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/837029-2026/html" rel="nofollow noopener" target="_blank">Vård- och omsorgsplatser för somatisk vård</a></div><div class="w">Vann: Vardaga Bärnstenen AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/bastads-kommun.html">Båstads Kommun</a> · Båstad</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/795739-2026/html" rel="nofollow noopener" target="_blank">Företagshälsovård</a></div><div class="w">Vann: <a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a></div><div class="m">Beslut 19 okt. 2026 · <a href="/myndighet/forshaga-kommun-inkopscentral.html">Forshaga kommun (Inköpscentral)</a> · <a href="/upphandlingar/forshaga.html">Forshaga</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/815911-2026/html" rel="nofollow noopener" target="_blank">Sjuksköterskeinsatser LSS och Socialpsykiatrin</a></div><div class="w">Vann: Medpeople AB</div><div class="m">Beslut 16 okt. 2026 · <a href="/myndighet/tyreso-kommun.html">Tyresö kommun</a> · <a href="/upphandlingar/tyreso.html">Tyresö</a> · Värde 14 400 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/713625-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Sjuksköterskor, Sala kommun/Hallstahammars kommun</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 okt. 2026 · <a href="/myndighet/sala-kommun.html">Sala kommun</a> · <a href="/upphandlingar/sala.html">Sala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/746939-2026/html" rel="nofollow noopener" target="_blank">Bostad med särskild service 9§ 9p LSS och daglig verksamhet enligt 9 § 10 p. LSS</a></div><div class="w">Vann: Frösunda Omsorg AB</div><div class="m">Beslut 15 okt. 2026 · <a href="/myndighet/vaxholms-kommun.html">Vaxholms kommun</a> · Vaxholm · Värde 162 461 416 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/711276-2026/html" rel="nofollow noopener" target="_blank">Sjukskötersketjänster jourtid</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 okt. 2026 · <a href="/myndighet/haninge-kommun.html">Haninge kommun</a> · <a href="/upphandlingar/haninge.html">Haninge</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/747420-2026/html" rel="nofollow noopener" target="_blank">Undersköterskor till äldreomsorgen</a></div><div class="w">Vann: Fourmitech AB</div><div class="m">Beslut 5 okt. 2026 · Håbo kommun · Bålsta</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/680668-2026/html" rel="nofollow noopener" target="_blank">Skyddat Boende för våldsutsatta med eller utan missbruk</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 2 okt. 2026 · <a href="/myndighet/uddevalla-kommun.html">Uddevalla kommun</a> · <a href="/upphandlingar/uddevalla.html">Uddevalla</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/675210-2026/html" rel="nofollow noopener" target="_blank">Hyresvärdsupphandling av fristående LSS-gruppbostäder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 1 okt. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/675407-2026/html" rel="nofollow noopener" target="_blank">Direktupphandling HVB-behandling</a></div><div class="w">Vann: HVB Aktivitet struktuR Trygghet Tranås AB</div><div class="m">Publicerad 1 okt. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 1 377 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/735091-2026/html" rel="nofollow noopener" target="_blank">Bemanning socionomer</a></div><div class="w">Vann: <a href="/leverantor/novant-ab.html">Novant AB</a>, <a href="/leverantor/rentalcare-sverige-ab.html">RentalCare Sverige AB</a>, <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (publ.)</a>, Human Capital Socionomuthyrning Sverige AB, <a href="/leverantor/bonliva-ab.html">Bonliva AB</a>, <a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a>, <a href="/leverantor/careondemand-sociala-tjanster-ab.html">CareOnDemand Sociala Tjänster AB</a>, Acceptus AB, <a href="/leverantor/socionomera-bemanning-ab.html">Socionomera Bemanning AB</a>, LMO bemanning AB, <a href="/leverantor/socionomkraft-ab.html">Socionomkraft AB</a>, <a href="/leverantor/promediqa-group-sweden-ab.html">Promediqa Group Sweden AB</a>, <a href="/leverantor/avera-bemanning-ab.html">Avera Bemanning AB</a>, <a href="/leverantor/medlink-nordic-ab.html">Medlink Nordic AB</a>, Cura Nord bemanning &amp; rekrytering AB</div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/tyreso-kommun.html">Tyresö kommun</a> · <a href="/upphandlingar/tyreso.html">Tyresö</a> · Värde 94 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828932-2026/html" rel="nofollow noopener" target="_blank">Korttidsvistelse för personer med funktionsnedsättning</a></div><div class="w">Vann: Lyckans Backe AB, Ågrenska AB (svb), VÄSTSVENSKA HABILITERINGSGRUPPEN EK. FÖR.</div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/behandlingsplacering-hvb-868064-2026.html">Behandlingsplacering HVB</a></div><div class="w">Vann: HVB A.R.T Tranås AB</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 1 416 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/reproduktionsmedicin-ivf-826881-2026.html">Reproduktionsmedicin (IVF)</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 27 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/specialistkompetens-inom-medicinomradet-for-jarnvag-868784-2026.html">Specialistkompetens inom medicinområdet för järnväg</a></div><div class="w">Vann: <a href="/leverantor/promediqa-group-sweden-ab.html">Promediqa Group Sweden AB</a></div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/transportstyrelsen.html">Transportstyrelsen</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/reserverad-upphandling-inhandling-och-distribution-av-daglig-872913-2026.html">Reserverad upphandling - Inhandling och distribution av dagligvaror</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a></div><div class="m">Beslut 25 nov. 2026 · <a href="/myndighet/upphandlingsenheten-mora-orsa-och-alvdalen.html">Upphandlingsenheten Mora, Orsa och Älvdalen</a> · <a href="/upphandlingar/mora.html">Mora</a></div></li>
+<li><div class="t"><a href="/upphandling/direktupphandling-av-hvb-801928-2026.html">Direktupphandling av HVB</a></div><div class="w">Vann: Prosperum HVB AB</div><div class="m">Publicerad 18 nov. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 429 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/onh-tjanster-858026-2026.html">ÖNH tjänster</a></div><div class="w">Vann: <a href="/leverantor/aleris-sjukvard-ab.html">Aleris Sjukvård AB</a></div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/drift-av-vardbostaderna-berga-och-karna-792253-2026.html">Drift av Vårdbostäderna Berga och Kärna</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 13 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="/upphandling/foretagshalsovard-819202-2026.html">Företagshälsovård</a></div><div class="w">Vann: <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a></div><div class="m">Beslut 9 nov. 2026 · <a href="/myndighet/skelleftea-kraft-ab.html">Skellefteå Kraft AB</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a></div></li>
+<li><div class="t"><a href="/upphandling/drift-av-mammografiverksamhet-830766-2026.html">Drift av mammografiverksamhet</a></div><div class="w">Vann: <a href="/leverantor/evidia-sverige-ab.html">Evidia Sverige AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/teleradiologi-elektiv-764601-2026.html">Teleradiologi Elektiv</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-avseende-bostad-med-sarskild-service-766183-2026.html">Dynamiskt inköpssystem avseende bostad med särskild service för barn, ungdomar och vuxna enligt 9 § 8 p. samt 9 p. LSS</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 nov. 2026 · <a href="/myndighet/taby-kommun.html">Täby kommun</a> · <a href="/upphandlingar/taby.html">Täby</a></div></li>
+<li><div class="t"><a href="/upphandling/saas-tjanst-for-halsoundersokningar-761906-2026.html">SaaS tjänst för Hälsoundersökningar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/pilfinksgardens-vard-och-omsorgsboende-812408-2026.html">Pilfinksgårdens vård- och omsorgsboende</a></div><div class="w">Vann: <a href="/leverantor/vardaga-aldreomsorg-ab.html">Vardaga Äldreomsorg AB</a></div><div class="m">Beslut 3 nov. 2026 · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/jobbcoacher-755684-2026.html">Jobbcoacher</a></div><div class="w">Vann: Arbetscentralen Sverige AB, Karriärkonsulten Sverige AB, Misa AB, Back to Future Sweden AB, Arbetslivsresurs AR AB, <a href="/leverantor/kc-group-leadership-development-ab.html">KC Group Leadership Development AB</a>, Jobyard sverige ab, JobRivers</div><div class="m">Publicerad 30 okt. 2026 · <a href="/myndighet/sollentuna-kommun.html">SOLLENTUNA KOMMUN</a> · <a href="/upphandlingar/sollentuna.html">Sollentuna</a></div></li>
+<li><div class="t"><a href="/upphandling/driftentreprenad-bostad-med-sarskild-service-bokstigen-och-d-802910-2026.html">Driftentreprenad bostad med särskild service Bokstigen och daglig verksamhet Handgruppen, enligt LSS</a></div><div class="w">Vann: <a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a></div><div class="m">Beslut 30 okt. 2026 · <a href="/myndighet/haninge-kommun.html">Haninge kommun</a> · <a href="/upphandlingar/haninge.html">Haninge</a> · Värde 119 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lagerhallning-och-distribution-av-inkontinenshjalpmedel-834322-2026.html">Lagerhållning och distribution av inkontinenshjälpmedel</a></div><div class="w">Vann: <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a></div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="/upphandling/medicinsk-abstinensbehandling-i-slutenvarden-875109-2026.html">Medicinsk abstinensbehandling i slutenvården</a></div><div class="w">Vann: <a href="/leverantor/lindalens-behandlingshem-ab.html">Lindalens Behandlingshem AB</a>, Älvstorps Vård- och Behandlingshem AB</div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 108 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2026-utredning-krankande-sarbehandling-region-norrbotten-789307-2026.html">2026 Utredning kränkande särbehandling, Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a>, Starck &amp;amp; Partner AB, Söderström Psykologi AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="/upphandling/vard-och-omsorgsplatser-for-somatisk-vard-837029-2026.html">Vård- och omsorgsplatser för somatisk vård</a></div><div class="w">Vann: Vardaga Bärnstenen AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/bastads-kommun.html">Båstads Kommun</a> · <a href="/upphandlingar/bastad.html">Båstad</a></div></li>
+<li><div class="t"><a href="/upphandling/foretagshalsovard-795739-2026.html">Företagshälsovård</a></div><div class="w">Vann: <a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a></div><div class="m">Beslut 19 okt. 2026 · <a href="/myndighet/forshaga-kommun-inkopscentral.html">Forshaga kommun (Inköpscentral)</a> · <a href="/upphandlingar/forshaga.html">Forshaga</a></div></li>
+<li><div class="t"><a href="/upphandling/sjukskoterskeinsatser-lss-och-socialpsykiatrin-815911-2026.html">Sjuksköterskeinsatser LSS och Socialpsykiatrin</a></div><div class="w">Vann: <a href="/leverantor/medpeople-ab.html">Medpeople AB</a></div><div class="m">Beslut 16 okt. 2026 · <a href="/myndighet/tyreso-kommun.html">Tyresö kommun</a> · <a href="/upphandlingar/tyreso.html">Tyresö</a> · Värde 14 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-sjukskoterskor-sala-kommun-hallstahammars-kommun-713625-2026.html">Ramavtal Sjuksköterskor, Sala kommun/Hallstahammars kommun</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 okt. 2026 · <a href="/myndighet/sala-kommun.html">Sala kommun</a> · <a href="/upphandlingar/sala.html">Sala</a></div></li>
+<li><div class="t"><a href="/upphandling/bostad-med-sarskild-service-9-9p-lss-och-daglig-verksamhet-e-746939-2026.html">Bostad med särskild service 9§ 9p LSS och daglig verksamhet enligt 9 § 10 p. LSS</a></div><div class="w">Vann: <a href="/leverantor/frosunda-omsorg-ab.html">Frösunda Omsorg AB</a></div><div class="m">Beslut 15 okt. 2026 · <a href="/myndighet/vaxholms-kommun.html">Vaxholms kommun</a> · <a href="/upphandlingar/vaxholm.html">Vaxholm</a> · Värde 162 461 416 kr</div></li>
+<li><div class="t"><a href="/upphandling/sjukskotersketjanster-jourtid-711276-2026.html">Sjukskötersketjänster jourtid</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 okt. 2026 · <a href="/myndighet/haninge-kommun.html">Haninge kommun</a> · <a href="/upphandlingar/haninge.html">Haninge</a></div></li>
+<li><div class="t"><a href="/upphandling/underskoterskor-till-aldreomsorgen-747420-2026.html">Undersköterskor till äldreomsorgen</a></div><div class="w">Vann: Fourmitech AB</div><div class="m">Beslut 5 okt. 2026 · <a href="/myndighet/habo-kommun-2.html">Håbo kommun</a> · <a href="/upphandlingar/balsta.html">Bålsta</a></div></li>
+<li><div class="t"><a href="/upphandling/skyddat-boende-for-valdsutsatta-med-eller-utan-missbruk-680668-2026.html">Skyddat Boende för våldsutsatta med eller utan missbruk</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 2 okt. 2026 · <a href="/myndighet/uddevalla-kommun.html">Uddevalla kommun</a> · <a href="/upphandlingar/uddevalla.html">Uddevalla</a></div></li>
+<li><div class="t"><a href="/upphandling/hyresvardsupphandling-av-fristaende-lss-gruppbostader-675210-2026.html">Hyresvärdsupphandling av fristående LSS-gruppbostäder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 1 okt. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/direktupphandling-hvb-behandling-675407-2026.html">Direktupphandling HVB-behandling</a></div><div class="w">Vann: HVB Aktivitet struktuR Trygghet Tranås AB</div><div class="m">Publicerad 1 okt. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 1 377 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bemanning-socionomer-735091-2026.html">Bemanning socionomer</a></div><div class="w">Vann: <a href="/leverantor/novant-ab.html">Novant AB</a>, <a href="/leverantor/rentalcare-sverige-ab.html">RentalCare Sverige AB</a>, <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (publ.)</a>, Human Capital Socionomuthyrning Sverige AB, <a href="/leverantor/bonliva-ab.html">Bonliva AB</a>, <a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a>, <a href="/leverantor/careondemand-sociala-tjanster-ab.html">CareOnDemand Sociala Tjänster AB</a>, <a href="/leverantor/acceptus-ab.html">Acceptus AB</a>, <a href="/leverantor/socionomera-bemanning-ab.html">Socionomera Bemanning AB</a>, <a href="/leverantor/lmo-bemanning-ab.html">LMO bemanning AB</a>, <a href="/leverantor/socionomkraft-ab.html">Socionomkraft AB</a>, <a href="/leverantor/promediqa-group-sweden-ab.html">Promediqa Group Sweden AB</a>, <a href="/leverantor/avera-bemanning-ab.html">Avera Bemanning AB</a>, <a href="/leverantor/medlink-nordic-ab.html">Medlink Nordic AB</a>, Cura Nord bemanning &amp; rekrytering AB</div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/tyreso-kommun.html">Tyresö kommun</a> · <a href="/upphandlingar/tyreso.html">Tyresö</a> · Värde 94 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/korttidsvistelse-for-personer-med-funktionsnedsattning-828932-2026.html">Korttidsvistelse för personer med funktionsnedsättning</a></div><div class="w">Vann: Lyckans Backe AB, Ågrenska AB (svb), VÄSTSVENSKA HABILITERINGSGRUPPEN EK. FÖR.</div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-alarp-745051-2026.html">Bostäder med särskild service LSS Alarp</a></div><div class="w">Vann: <a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a></div><div class="m">Beslut 29 sep. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 6 706 550 kr</div></li>
+<li><div class="t"><a href="/upphandling/foretagshalsovard-723502-2026.html">Företagshälsovård</a></div><div class="w">Vann: Feelgood</div><div class="m">Beslut 25 sep. 2026 · <a href="/myndighet/eslovs-kommun.html">Eslövs kommun</a> · <a href="/upphandlingar/eslov.html">Eslöv</a></div></li>
+<li><div class="t"><a href="/upphandling/maskiner-for-automatisk-peritoneanalys-apd-678671-2026.html">Maskiner för automatisk peritoneanalys (APD)</a></div><div class="w">Vann: <a href="/leverantor/fresenius-medical-care-sverige-ab.html">Fresenius Medical Care Sverige AB</a></div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/region-dalarna.html">Region Dalarna</a> · <a href="/upphandlingar/falun.html">Falun</a></div></li>
+<li><div class="t"><a href="/upphandling/foretagshalsovard-722794-2026.html">Företagshälsovård</a></div><div class="w">Vann: <a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/ornskoldsviks-kommun.html">Örnsköldsviks kommun</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a></div></li>
+<li><div class="t"><a href="/upphandling/vard-och-omsorgsboende-758894-2026.html">Vård och Omsorgsboende</a></div><div class="w">Vann: <a href="/leverantor/attendo-sverige-ab.html">Attendo Sverige AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/kungalvs-kommun.html">Kungälvs kommun</a> · <a href="/upphandlingar/kungalv.html">Kungälv</a> · Värde 10 734 650 kr</div></li>
+<li><div class="t"><a href="/upphandling/teleradiologi-elektiv-605830-2026.html">Teleradiologi Elektiv</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/medicinsk-expert-akut-forgiftning-740677-2026.html">Medicinsk expert - Akut förgiftning</a></div><div class="w">Vann: Sune Forsberg Medicinska AB</div><div class="m">Beslut 14 sep. 2026 · <a href="/myndighet/lakemedelsverket.html">Läkemedelsverket</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/drift-av-bjorken-och-ekens-vard-och-omsorgsboenden-776187-2026.html">Drift av Björken och Ekens vård- och omsorgsboenden</a></div><div class="w">Vann: Humana Omsorg AB</div><div class="m">Beslut 13 sep. 2026 · <a href="/myndighet/jarfalla-kommun.html">Järfälla kommun</a> · <a href="/upphandlingar/jarfalla.html">Järfälla</a> · Värde 500 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/langtids-ekg-holter-564297-2026.html">Långtids EKG, Holter</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 10 sep. 2026 · <a href="/myndighet/region-vasternorrland.html">Region Västernorrland</a> · <a href="/upphandlingar/harnosand.html">Härnösand</a></div></li>
+<li><div class="t"><a href="/upphandling/drift-bostad-med-sarskilt-stod-enligt-sol-skogstappan-679291-2026.html">Drift Bostad med särskilt stöd enligt SoL Skogstäppan</a></div><div class="w">Vann: <a href="/leverantor/nytida-ab.html">Nytida AB</a></div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a> · Värde 50 000 000 kr</div></li>
 </ul>
-<h2>Leverantörer som vunnit flest</h2>
-<ul class="cols"><li><a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a> (5)</li><li><a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a> (4)</li><li><a href="/leverantor/bonliva-ab.html">Bonliva AB</a> (4)</li><li><a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a> (3)</li><li><a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a> (3)</li><li><a href="/leverantor/rentalcare-sverige-ab.html">RentalCare Sverige AB</a> (3)</li><li><a href="/leverantor/nytida-ab.html">Nytida AB</a> (3)</li><li><a href="/leverantor/promediqa-group-sweden-ab.html">Promediqa Group Sweden AB</a> (2)</li><li>Evidia Sverige AB (2)</li><li>Vardaga Äldreomsorg AB (2)</li><li>Frösunda Omsorg AB (2)</li><li><a href="/leverantor/novant-ab.html">Novant AB</a> (2)</li></ul>
+<p>Visar de 40 senaste av 248.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/nytida-ab.html">Nytida AB</a> (15 kontrakt)</li><li><a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a> (12 kontrakt)</li><li><a href="/leverantor/bonliva-ab.html">Bonliva AB</a> (12 kontrakt)</li><li><a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a> (11 kontrakt)</li><li><a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a> (9 kontrakt)</li><li><a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a> (9 kontrakt)</li><li><a href="/leverantor/viva-bemanning-ab.html">Viva Bemanning AB</a> (9 kontrakt)</li><li><a href="/leverantor/vardaga-nytida-omsorg-ab.html">Vardaga Nytida Omsorg AB</a> (9 kontrakt)</li><li><a href="/leverantor/rentalcare-sverige-ab.html">RentalCare Sverige AB</a> (7 kontrakt)</li><li><a href="/leverantor/medlink-nordic-ab.html">Medlink Nordic AB</a> (6 kontrakt)</li><li><a href="/leverantor/agila-fpa-ab.html">Agila FPA AB</a> (6 kontrakt)</li><li><a href="/leverantor/aleris-sjukvard-ab.html">Aleris Sjukvård AB</a> (5 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> (22 annonser)</li><li><a href="/myndighet/tierps-kommun.html">TIERPS KOMMUN</a> (22 annonser)</li><li><a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> (18 annonser)</li><li><a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> (16 annonser)</li><li><a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> (12 annonser)</li><li><a href="/myndighet/region-uppsala.html">Region Uppsala</a> (10 annonser)</li><li><a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> (8 annonser)</li><li><a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> (7 annonser)</li><li><a href="/myndighet/haninge-kommun.html">Haninge kommun</a> (7 annonser)</li><li><a href="/myndighet/region-sormland.html">Region Sörmland</a> (6 annonser)</li></ul>
 <h2>Orter med flest annonser</h2>
 <ul class="cols"><li><a href="/upphandlingar/vanersborg.html">Vänersborg</a> (8 annonser)</li><li><a href="/upphandlingar/linkoping.html">Linköping</a> (7 annonser)</li><li><a href="/upphandlingar/uppsala.html">Uppsala</a> (6 annonser)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (6 annonser)</li><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (6 annonser)</li><li><a href="/upphandlingar/norrkoping.html">Norrköping</a> (5 annonser)</li><li><a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> (5 annonser)</li><li><a href="/upphandlingar/haninge.html">Haninge</a> (4 annonser)</li><li><a href="/upphandlingar/jonkoping.html">Jönköping</a> (4 annonser)</li><li><a href="/upphandlingar/nykoping.html">Nyköping</a> (3 annonser)</li><li><a href="/upphandlingar/sollentuna.html">Sollentuna</a> (3 annonser)</li><li><a href="/upphandlingar/falun.html">Falun</a> (3 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -390,21 +210,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

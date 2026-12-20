@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Varuförsörjningen: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Varuförsörjningen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Varuförsörjningen, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/varuforsorjningen.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Varuförsörjningen">
-  <meta property="og:description" content="Aktuella upphandlingar från Varuförsörjningen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Varuförsörjningen, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/varuforsorjningen.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Varuförsörjningen", "description": "Aktuella upphandlingar från Varuförsörjningen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/varuforsorjningen.html", "dateModified": "2026-12-10", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Varuförsörjningen" href="/rss/myndighet/varuforsorjningen.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Varuförsörjningen", "description": "Aktuella upphandlingar från Varuförsörjningen, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/varuforsorjningen.html", "dateModified": "2026-12-10", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Varuförsörjningen", "item": "https://www.vembudar.se/myndighet/varuforsorjningen.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,27 +49,73 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Varuförsörjningen</p>
     <h1>Upphandlingar från Varuförsörjningen</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-10">10 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>3</b><span>öppna för anbud</span></div><div class="stat"><b>23</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>5</b><span>tilldelningar</span></div></div>
-<p>Varuförsörjningen i <a href="/upphandlingar/uppsala.html">Uppsala</a> har publicerat 28 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>3</b><span>öppna för anbud</span></div><div class="stat"><b>23</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>25</b><span>tilldelningar senaste året</span></div><div class="stat"><b>16</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Varuförsörjningen i <a href="/upphandlingar/uppsala.html">Uppsala</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830090-2026/html" rel="nofollow noopener" target="_blank">Injektions-, infusions- och transfusionsmaterial OMTAG</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 84 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825726-2026/html" rel="nofollow noopener" target="_blank">Urologiskt förbrukningsmaterial</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 600 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/857486-2026/html" rel="nofollow noopener" target="_blank">Inkontinensmaterial</a></div><div class="m">Sista svarsdag 17 feb. 2027 · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/injektions-infusions-och-transfusionsmaterial-omtag-830090-2026.html">Injektions-, infusions- och transfusionsmaterial OMTAG</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 84 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/urologiskt-forbrukningsmaterial-825726-2026.html">Urologiskt förbrukningsmaterial</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 600 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/inkontinensmaterial-857486-2026.html">Inkontinensmaterial</a></div><div class="m">Sista svarsdag 17 feb. 2027 · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 3 000 000 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Varuförsörjningen?</h2>
+<section class="watch" data-kind="myndighet" data-key="varuförsörjningen" data-label="Varuförsörjningen">
+  <h2>Bevaka upphandlingar från Varuförsörjningen</h2>
+  <p>Få ett mejl när nya upphandlingar från Varuförsörjningen publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/varuforsorjningen.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/167696-2025/html" rel="nofollow noopener" target="_blank">Hjärt- och lungmaskinmaterial</a></div><div class="w">Har avtalet: <a href="/leverantor/getinge-sverige-aktiebolag.html">Getinge Sverige Aktiebolag</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, Livanova Scandinavia AB, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · Värde 65 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/217501-2025/html" rel="nofollow noopener" target="_blank">Hjärtklaffar och grafter</a></div><div class="w">Har avtalet: <a href="/leverantor/abbott-medical-sweden-ab.html">Abbott Medical Sweden AB</a>, <a href="/leverantor/edwards-lifesciences-nordic-ab.html">Edwards Lifesciences Nordic AB</a>, <a href="/leverantor/getinge-sverige-aktiebolag.html">Getinge Sverige Aktiebolag</a>, Limedic AB, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · Värde 38 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/426162-2025/html" rel="nofollow noopener" target="_blank">Hjärt- och lungmaskinmaterial OMTAG</a></div><div class="w">Har avtalet: <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/169937-2025/html" rel="nofollow noopener" target="_blank">Intubering och tillbehör OMTAG</a></div><div class="w">Har avtalet: Intersurgical AB, ICU Medical Sverige AB, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, <a href="/leverantor/steripolar-ab.html">Steripolar AB</a></div><div class="m">Går ut 31 mars 2027 · kan förlängas · Värde 43 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/752223-2024/html" rel="nofollow noopener" target="_blank">Intubering och tillbehör</a></div><div class="w">Har avtalet: <a href="/leverantor/medu-sverige-ab.html">Medu Sverige AB</a>, AMBU A/S, Atos Medical AB, <a href="/leverantor/cook-sweden-ab.html">Cook Sweden AB</a>, <a href="/leverantor/hettich-labinstrument-ab.html">Hettich Labinstrument AB</a>, ICU Medical Sverige AB, Infiniti Medical AB, Intersurgical AB, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, <a href="/leverantor/steripolar-ab.html">Steripolar AB</a>, <a href="/leverantor/timik-ab.html">Timik AB</a>, <a href="/leverantor/vygon-sweden-ab.html">Vygon (Sweden) AB</a></div><div class="m">Går ut 31 mars 2027 · kan förlängas · Värde 5 100 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/180556-2025/html" rel="nofollow noopener" target="_blank">Steriliseringsmaterial upph.gr 400</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 30 apr. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/183617-2025/html" rel="nofollow noopener" target="_blank">Blanketter och broschyrer</a></div><div class="w">Har avtalet: Parajett Aktiebolag</div><div class="m">Går ut 31 maj 2027 · kan förlängas · Värde 1 300 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/313416-2025/html" rel="nofollow noopener" target="_blank">Blanketter och broschyrer OMTAG</a></div><div class="w">Har avtalet: Parajett Aktiebolag, Adda AB, <a href="/leverantor/stibo-complete-a-s.html">Stibo Complete A/S</a></div><div class="m">Går ut 31 maj 2027 · kan förlängas · Värde 300 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/322486-2025/html" rel="nofollow noopener" target="_blank">Trombocytaferes, patogenreduktion, övrigt material och ingående instrument</a></div><div class="w">Har avtalet: Macopharma Nordic Aktiebolag, Cerus B.V, Terumo BCT Europe N.V.</div><div class="m">Går ut 31 aug. 2027 · kan förlängas · Värde 65 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/325670-2025/html" rel="nofollow noopener" target="_blank">Laboratoriematerial, allmän</a></div><div class="w">Har avtalet: <a href="/leverantor/a-h-diagnostics-aktiebolag.html">A H diagnostics Aktiebolag</a>, <a href="/leverantor/sarstedt-aktiebolag.html">Sarstedt Aktiebolag</a></div><div class="m">Går ut 31 aug. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/396716-2025/html" rel="nofollow noopener" target="_blank">Laboratoriematerial allmän, omtag inklusive patologiska produkter</a></div><div class="w">Har avtalet: <a href="/leverantor/triolab-ab.html">Triolab AB</a>, <a href="/leverantor/sarstedt-aktiebolag.html">Sarstedt Aktiebolag</a>, <a href="/leverantor/solveco-ab.html">Solveco AB</a>, <a href="/leverantor/histolab-products-aktiebolag.html">Histolab Products Aktiebolag</a>, <a href="/leverantor/vwr-international-ab.html">VWR International AB</a>, <a href="/leverantor/hologic-sweden-ab.html">Hologic Sweden AB</a>, Cellab Nordia AB</div><div class="m">Går ut 31 aug. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/413257-2025/html" rel="nofollow noopener" target="_blank">Intervention TAVI</a></div><div class="w">Har avtalet: <a href="/leverantor/abbott-medical-sweden-ab.html">Abbott Medical Sweden AB</a>, <a href="/leverantor/balt-nordics-ab.html">Balt Nordics AB</a>, <a href="/leverantor/cardirad-sweden-ab.html">CardiRad Sweden AB</a>, <a href="/leverantor/edwards-lifesciences-nordic-ab.html">Edwards Lifesciences Nordic AB</a>, <a href="/leverantor/eps-vascular-ab.html">EPS Vascular AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, <a href="/leverantor/meril-nordic-ab.html">Meril Nordic AB</a>, <a href="/leverantor/mermaid-medical-a-s.html">Mermaid Medical A/S</a></div><div class="m">Går ut 31 aug. 2027 · kan förlängas · Värde 280 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/831177-2025/html" rel="nofollow noopener" target="_blank">Steriliseringsmaterial</a></div><div class="w">Har avtalet: <a href="/leverantor/ast-medical-ab.html">AST Medical AB</a>, <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a>, <a href="/leverantor/infection-prevention-solutions-sweden-ab.html">Infection Prevention Solutions, Sweden AB</a>, Diaspec Diagnostikspecialisten i Stockholm AB</div><div class="m">Går ut 31 aug. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/42081-2024/html" rel="nofollow noopener" target="_blank">Upphandling av tredjepartslogistik (3PL)</a></div><div class="w">Har avtalet: <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a></div><div class="m">Går ut 30 sep. 2027 · kan förlängas · Värde 263 559 391 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/240867-2025/html" rel="nofollow noopener" target="_blank">CRP, Patientnära analyser innehållande reagens, instrument samt kontroller</a></div><div class="w">Har avtalet: Abbott Rapid Diagnostics AB</div><div class="m">Går ut 14 nov. 2027 · kan förlängas · Värde 35 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/423807-2025/html" rel="nofollow noopener" target="_blank">Provtagningsmaterial inkl.vacuumrör</a></div><div class="w">Har avtalet: SSI Diagnostica A/S, <a href="/leverantor/timik-ab.html">Timik AB</a>, ICU Medical Sverige AB, <a href="/leverantor/nordic-biolabs-aktiebolag.html">Nordic Biolabs Aktiebolag</a>, <a href="/leverantor/sarstedt-aktiebolag.html">Sarstedt Aktiebolag</a>, <a href="/leverantor/triolab-ab.html">Triolab AB</a>, <a href="/leverantor/hettich-labinstrument-ab.html">Hettich Labinstrument AB</a>, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, Aidian Oy</div><div class="m">Går ut 30 nov. 2027 · kan förlängas</div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/831988-2026/html" rel="nofollow noopener" target="_blank">Enteralt nutritionsmaterial</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 1 dec. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/699075-2026/html" rel="nofollow noopener" target="_blank">Maskinbundet tillbehör infusion-aniva</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 8 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/688599-2026/html" rel="nofollow noopener" target="_blank">Nutritionspump med tillbehör och förbrukning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 6 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/765689-2026/html" rel="nofollow noopener" target="_blank">Regional anestesi</a></div><div class="w">Vann: Vygon (Sweden) AB, <a href="/leverantor/steripolar-ab.html">Steripolar AB</a>, Solann AB, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, KCI Medical AB, Mermaid Medical A/S</div><div class="m">Beslut 3 sep. 2026 · Värde 36 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/789250-2026/html" rel="nofollow noopener" target="_blank">Ögonoperationsmaterial och implantat - omtag</a></div><div class="w">Vann: JJSV Norden AB, ÅRGUS MEDICINTEKNIK Aktiebolag, Carl Zeiss AB, Glaukos Sweden AB, Medilens Nordic AB, Alcon Nordic A/S, BVI Sweden AB, Bausch &amp; Lomb Nordic AB, InnZ Medical, URGENTUM AKTIEBOLAG</div><div class="m">Beslut 19 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/enteralt-nutritionsmaterial-831988-2026.html">Enteralt nutritionsmaterial</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 1 dec. 2026</div></li>
+<li><div class="t"><a href="/upphandling/maskinbundet-tillbehor-infusion-aniva-699075-2026.html">Maskinbundet tillbehör infusion-aniva</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 8 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/nutritionspump-med-tillbehor-och-forbrukning-688599-2026.html">Nutritionspump med tillbehör och förbrukning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 6 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/blodgruppsserologiska-analyser-och-instrument-628938-2026.html">Blodgruppsserologiska analyser och instrument</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 11 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/regional-anestesi-765689-2026.html">Regional anestesi</a></div><div class="w">Vann: <a href="/leverantor/vygon-sweden-ab.html">Vygon (Sweden) AB</a>, <a href="/leverantor/steripolar-ab.html">Steripolar AB</a>, <a href="/leverantor/solann-ab.html">Solann AB</a>, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, KCI Medical AB, <a href="/leverantor/mermaid-medical-a-s.html">Mermaid Medical A/S</a></div><div class="m">Beslut 3 sep. 2026 · Värde 36 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ortopediska-implantat-hoft-och-kna-samt-bencement-335981-2026.html">Ortopediska implantat, höft och knä, samt bencement</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/regional-anestesi-och-centrala-infarter-393971-2026.html">Regional Anestesi och Centrala Infarter</a></div><div class="w">Vann: Anbudsgivare</div><div class="m">Publicerad 9 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/ogonoperationsmaterial-och-implantat-omtag-789250-2026.html">Ögonoperationsmaterial och implantat - omtag</a></div><div class="w">Vann: JJSV Norden AB, ÅRGUS MEDICINTEKNIK Aktiebolag, <a href="/leverantor/carl-zeiss-ab.html">Carl Zeiss AB</a>, Glaukos Sweden AB, <a href="/leverantor/medilens-nordic-ab.html">Medilens Nordic AB</a>, <a href="/leverantor/alcon-nordic-a-s.html">Alcon Nordic A/S</a>, BVI Sweden AB, <a href="/leverantor/bausch-lomb-nordic-ab.html">Bausch &amp; Lomb Nordic AB</a>, InnZ Medical, URGENTUM AKTIEBOLAG</div><div class="m">Beslut 19 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/diagnostikinstrument-492909-2026.html">Diagnostikinstrument</a></div><div class="w">Vann: <a href="/leverantor/aj-medical-kb.html">AJ Medical KB</a>, <a href="/leverantor/liko-aktiebolag.html">Liko Aktiebolag</a>, <a href="/leverantor/bluebird-medical-ab.html">Bluebird Medical AB</a>, <a href="/leverantor/instrumenta-diagnostiska-kirurgiska-ab.html">Instrumenta Diagnostiska &amp; Kirurgiska AB</a></div><div class="m">Beslut 5 maj 2026 · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/osteosyntes-kakkirurgi-109078-2026.html">Osteosyntes käkkirurgi</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 20 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/tandvardsmaterial-allmant-del-1-110785-2026.html">Tandvårdsmaterial, allmänt Del 1</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 2 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/baddmaterial-8563-2026.html">Bäddmaterial</a></div><div class="w">Vann: <a href="/leverantor/care-of-sweden-ab.html">Care of Sweden AB</a>, <a href="/leverantor/cellcomb-ab.html">Cellcomb AB</a>, <a href="/leverantor/comco-ab.html">COMCO AB</a>, Comfort Medical AB, <a href="/leverantor/direct-healthcare-group-sverige-ab.html">Direct Healthcare Group Sverige AB</a>, <a href="/leverantor/etac-sverige-ab.html">Etac Sverige AB</a>, <a href="/leverantor/gunnar-engstrand-aktiebolag.html">Gunnar Engstrand Aktiebolag</a>, <a href="/leverantor/harlequin-trade-ab.html">Harlequin Trade AB</a>, <a href="/leverantor/human-care-hc-ab-publ.html">Human Care HC AB (publ)</a>, <a href="/leverantor/invacare-ab.html">Invacare AB</a>, Järven Plast &amp; Smide Aktiebolag</div><div class="m">Beslut 12 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/gips-inkl-tillbehor-493392-2026.html">Gips inkl. tillbehör</a></div><div class="w">Vann: <a href="/leverantor/nordicare-ortopedi-rehab-ab.html">NordiCare Ortopedi &amp; Rehab AB</a>, <a href="/leverantor/essity-hygiene-and-health-aktiebolag.html">Essity Hygiene and Health Aktiebolag</a>, <a href="/leverantor/embreis-ab.html">Embreis AB</a>, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a></div><div class="m">Beslut 17 feb. 2026 · Värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/varmeprodukter-anestesi-242351-2026.html">Värmeprodukter anestesi</a></div><div class="w">Vann: <a href="/leverantor/duomed-scandinavia-a-s.html">Duomed Scandinavia A/S</a>, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, <a href="/leverantor/gunnar-engstrand-aktiebolag.html">Gunnar Engstrand Aktiebolag</a>, <a href="/leverantor/harlequin-trade-ab.html">Harlequin Trade AB</a>, <a href="/leverantor/medidyne-ab.html">Medidyne AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, Miramed - Hällöv &amp; Redare AB, <a href="/leverantor/molnlycke-health-care-ab.html">Mölnlycke Health Care AB</a>, <a href="/leverantor/steripolar-ab.html">Steripolar AB</a>, <a href="/leverantor/vygon-sweden-ab.html">Vygon (Sweden) AB</a></div><div class="m">Beslut 9 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/sjukvardsmaterial-omtag-197970-2026.html">Sjukvårdsmaterial OMTAG</a></div><div class="w">Vann: <a href="/leverantor/bluebird-medical-ab.html">Bluebird Medical AB</a>, <a href="/leverantor/l-b-medical-ab.html">L&amp;B Medical AB</a>, <a href="/leverantor/cetro-medical-ab.html">Cetro Medical AB</a>, <a href="/leverantor/ast-medical-ab.html">AST Medical AB</a>, Ewimed Sweden AB, <a href="/leverantor/harlequin-trade-ab.html">Harlequin Trade AB</a></div><div class="m">Beslut 6 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/blodgruppsserologiska-analyser-och-instrument-omtag-80035-2026.html">Blodgruppsserologiska analyser och instrument OMTAG</a></div><div class="w">Vann: <a href="/leverantor/svenska-labex-ab.html">Svenska Labex AB</a>, Ortho-Clinical Diagnostics Sweden AB</div><div class="m">Beslut 22 jan. 2026</div></li>
+<li><div class="t"><a href="/upphandling/gynekologiska-specialprodukter-omtag-407420-2026.html">Gynekologiska specialprodukter- Omtag</a></div><div class="w">Vann: <a href="/leverantor/cetro-medical-ab.html">Cetro Medical AB</a>, <a href="/leverantor/cortec-medical-aktiebolag.html">Cortec Medical Aktiebolag</a>, <a href="/leverantor/solann-ab.html">Solann AB</a>, Laborie / MEQnordic AS</div><div class="m">Beslut 12 jan. 2026 · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/anestesi-och-intensivvardsmaterial-omtag-417630-2026.html">Anestesi- och intensivvårdsmaterial OMTAG</a></div><div class="w">Vann: <a href="/leverantor/swereco-ab.html">Swereco AB</a></div><div class="m">Beslut 29 dec. 2025</div></li>
+<li><div class="t"><a href="/upphandling/mikrobiologiska-substrat-och-fardig-gjutna-plattor-77228-2026.html">Mikrobiologiska substrat och färdig gjutna plattor.</a></div><div class="w">Vann: <a href="/leverantor/svenska-laboratorieforsaljningen-aktiebolag-labfab.html">Svenska Laboratorieförsäljningen Aktiebolag, LABFAB</a>, <a href="/leverantor/emm-life-science-ab.html">EMM Life Science AB</a>, <a href="/leverantor/bio-rad-laboratories-aktiebolag.html">Bio-Rad Laboratories Aktiebolag</a>, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, <a href="/leverantor/biomerieux-sweden-ab.html">bioMérieux Sweden AB</a></div><div class="m">Beslut 24 nov. 2025</div></li>
+<li><div class="t"><a href="/upphandling/kondomer-410484-2026.html">Kondomer</a></div><div class="w">Vann: <a href="/leverantor/bonnevier-healthcare-ab.html">Bonnevier Healthcare AB</a>, Jewa Sweden AB, <a href="/leverantor/rfsu-ab.html">RFSU AB</a></div><div class="m">Beslut 27 okt. 2025</div></li>
+<li><div class="t"><a href="/upphandling/gynekologiska-specialprodukter-394045-2026.html">Gynekologiska specialprodukter</a></div><div class="w">Vann: <a href="/leverantor/solann-ab.html">Solann AB</a></div><div class="m">Beslut 20 okt. 2025</div></li>
+<li><div class="t"><a href="/upphandling/ogonoperationsmaterial-och-implantat-upph-gr-311-451383-2026.html">Ögonoperationsmaterial och implantat upph.gr 311</a></div><div class="w">Vann: <a href="/leverantor/alcon-nordic-a-s.html">Alcon Nordic A/S</a>, D.O.R.C. Scandinavia AB, <a href="/leverantor/molnlycke-health-care-ab.html">Mölnlycke Health Care AB</a>, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a></div><div class="m">Beslut 17 okt. 2025 · Värde 176 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/klader-och-skydd-for-avdelning-operation-omtag-8567-2026.html">Kläder och skydd för avdelning/operation OMTAG</a></div><div class="w">Vann: <a href="/leverantor/cetro-medical-ab.html">Cetro Medical AB</a></div><div class="m">Beslut 28 mars 2025</div></li>
+<li><div class="t"><a href="/upphandling/regional-anestesi-och-centrala-infarter-omtag-393261-2026.html">Regional anestesi och centrala infarter OMTAG</a></div><div class="w">Vann: <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/codan-triplus-ab.html">Codan Triplus AB</a>, <a href="/leverantor/edwards-lifesciences-nordic-ab.html">Edwards Lifesciences Nordic AB</a>, <a href="/leverantor/merit-medical-systems-ab.html">Merit Medical Systems AB</a>, <a href="/leverantor/smith-nephew-ab.html">Smith &amp; Nephew AB</a>, <a href="/leverantor/vygon-sweden-ab.html">Vygon (Sweden) AB</a></div><div class="m">Beslut 6 dec. 2022</div></li>
+<li><div class="t"><a href="/upphandling/injektions-infusions-och-transfusionsmaterial-omtag-392602-2026.html">Injektions-, infusions- och transfusionsmaterial OMTAG</a></div><div class="w">Vann: ICU Medical Sverige AB, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/codan-triplus-ab.html">Codan Triplus AB</a>, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a></div><div class="m">Beslut 8 nov. 2022 · Värde 2 000 000 kr</div></li>
 </ul>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li>Vygon (Sweden) AB (1)</li><li><a href="/leverantor/steripolar-ab.html">Steripolar AB</a> (1)</li><li>Solann AB (1)</li><li><a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a> (1)</li><li><a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a> (1)</li><li><a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a> (1)</li><li>KCI Medical AB (1)</li><li>Mermaid Medical A/S (1)</li><li>JJSV Norden AB (1)</li><li>ÅRGUS MEDICINTEKNIK Aktiebolag (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (25 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (1 annonser)</li><li><a href="/bransch/15-livsmedel-och-drycker.html">Livsmedel och drycker</a> (1 annonser)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/vygon-sweden-ab.html">Vygon (Sweden) AB</a> (3 kontrakt)</li><li><a href="/leverantor/solann-ab.html">Solann AB</a> (3 kontrakt)</li><li><a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a> (3 kontrakt)</li><li><a href="/leverantor/harlequin-trade-ab.html">Harlequin Trade AB</a> (3 kontrakt)</li><li><a href="/leverantor/cetro-medical-ab.html">Cetro Medical AB</a> (3 kontrakt)</li><li><a href="/leverantor/steripolar-ab.html">Steripolar AB</a> (2 kontrakt)</li><li><a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a> (2 kontrakt)</li><li><a href="/leverantor/alcon-nordic-a-s.html">Alcon Nordic A/S</a> (2 kontrakt)</li><li><a href="/leverantor/bluebird-medical-ab.html">Bluebird Medical AB</a> (2 kontrakt)</li><li><a href="/leverantor/gunnar-engstrand-aktiebolag.html">Gunnar Engstrand Aktiebolag</a> (2 kontrakt)</li><li><a href="/leverantor/mediplast-ab.html">Mediplast AB</a> (2 kontrakt)</li><li><a href="/leverantor/molnlycke-health-care-ab.html">Mölnlycke Health Care AB</a> (2 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (45 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (1 annonser)</li><li><a href="/bransch/15-livsmedel-och-drycker.html">Livsmedel och drycker</a> (1 annonser)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (1 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -335,21 +142,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

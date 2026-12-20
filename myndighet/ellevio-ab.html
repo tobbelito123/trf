@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Ellevio AB: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Ellevio AB med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Ellevio AB, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/ellevio-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Ellevio AB">
-  <meta property="og:description" content="Aktuella upphandlingar från Ellevio AB med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Ellevio AB, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/ellevio-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Ellevio AB", "description": "Aktuella upphandlingar från Ellevio AB med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/ellevio-ab.html", "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Ellevio AB" href="/rss/myndighet/ellevio-ab.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Ellevio AB", "description": "Aktuella upphandlingar från Ellevio AB, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/ellevio-ab.html", "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Ellevio AB", "item": "https://www.vembudar.se/myndighet/ellevio-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,34 +49,73 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Ellevio AB</p>
     <h1>Upphandlingar från Ellevio AB</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-15">15 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>3</b><span>öppna för anbud</span></div><div class="stat"><b>5</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>12</b><span>tilldelningar</span></div></div>
-<p>Ellevio AB i <a href="/upphandlingar/stockholm.html">Stockholm</a> har publicerat 17 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>2</b><span>öppna för anbud</span></div><div class="stat"><b>5</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>38</b><span>tilldelningar senaste året</span></div><div class="stat"><b>4</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Ellevio AB i <a href="/upphandlingar/stockholm.html">Stockholm</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868913-2026/html" rel="nofollow noopener" target="_blank">Frame agreement - cables 1-36 kV</a></div><div class="m">Sista svarsdag 16 jan. 2027 · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 1 800 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861864-2026/html" rel="nofollow noopener" target="_blank">Frame agreement - cables 1-36 kV</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 1 800 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855041-2026/html" rel="nofollow noopener" target="_blank">ELLEVIO POWERQ - Kvalificeringssystem</a></div><div class="m">Sista svarsdag 31 dec. 2030 · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/frame-agreement-cables-1-36-kv-868913-2026.html">Frame agreement - cables 1-36 kV</a></div><div class="m">Sista svarsdag 16 jan. 2027 · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 1 800 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frame-agreement-cables-1-36-kv-861864-2026.html">Frame agreement - cables 1-36 kV</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 1 800 000 000 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Ellevio AB?</h2>
+<section class="watch" data-kind="myndighet" data-key="ellevio ab" data-label="Ellevio AB">
+  <h2>Bevaka upphandlingar från Ellevio AB</h2>
+  <p>Få ett mejl när nya upphandlingar från Ellevio AB publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/ellevio-ab.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/378510-2024/html" rel="nofollow noopener" target="_blank">Frame agreement Low and Medium Voltage Switchgears</a></div><div class="w">Har avtalet: KL Industri AB</div><div class="m">Går ut 13 maj 2027 · kan förlängas · Värde 3 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/203351-2025/html" rel="nofollow noopener" target="_blank">TT60 Myggenäs 40 kV ställverk</a></div><div class="w">Har avtalet: Selectric Sverige AB</div><div class="m">Går ut 31 maj 2027 · Värde 1 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/226442-2024/html" rel="nofollow noopener" target="_blank">Reactors 40-100MVAr</a></div><div class="w">Har avtalet: Tamini Trasformatori S.r.l.</div><div class="m">Går ut 30 sep. 2027 · Värde 76 400 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/446735-2025/html" rel="nofollow noopener" target="_blank">SA 7095007 Kabelinstallationer Värtan 220 kV</a></div><div class="w">Har avtalet: Aktiebolaget Frijo</div><div class="m">Går ut 29 nov. 2027 · Värde 1 kr</div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868300-2026/html" rel="nofollow noopener" target="_blank">Frame agreement - cables 1-36 kV</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854713-2026/html" rel="nofollow noopener" target="_blank">Perstorp (Stockholm) 40 MVA transformer</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 dec. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869149-2026/html" rel="nofollow noopener" target="_blank">RNM VL33 Kvarnberg - Ölme ledning</a></div><div class="w">Vann: Linjemontage i Grästorp AB</div><div class="m">Beslut 27 nov. 2026 · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867784-2026/html" rel="nofollow noopener" target="_blank">Stationsprojekt Broby Kvarnberg</a></div><div class="w">Vann: Selectric Sverige AB</div><div class="m">Beslut 26 nov. 2026 · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/766325-2026/html" rel="nofollow noopener" target="_blank">AL209, AL210 Enån-Laforsen ledningsentreprenad inom program Nordsyd</a></div><div class="w">Vann: Kraftlänk AB</div><div class="m">Beslut 23 sep. 2026 · Värde 2 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/697748-2026/html" rel="nofollow noopener" target="_blank">Brownfield Station Repbäcken ombyggnad</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a></div><div class="m">Beslut 17 sep. 2026 · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/699246-2026/html" rel="nofollow noopener" target="_blank">Brownfield Station Repbäcken ombyggnad</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a></div><div class="m">Beslut 17 sep. 2026 · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/852008-2026/html" rel="nofollow noopener" target="_blank">Projekt V2030 apparatskåpsbyggnation</a></div><div class="w">Vann: Techinova AB</div><div class="m">Beslut 9 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/659776-2026/html" rel="nofollow noopener" target="_blank">Bollnästriangeln, stationerna Simessjön, Bolle, Prästnäset och Bränderna inom program NordSyd</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a></div><div class="m">Beslut 26 juni 2026 · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/836600-2026/html" rel="nofollow noopener" target="_blank">Utrullning RTU i nätstationer</a></div><div class="w">Vann: Linjelag Väst AB</div><div class="m">Beslut 17 juni 2026 · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/838371-2026/html" rel="nofollow noopener" target="_blank">EPROM RTU-utbytesprojekt i fördelningsstationer</a></div><div class="w">Vann: Eitech AB, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a>, Höglandets EnergiAutomatik AB</div><div class="m">Beslut 5 feb. 2026 · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/676006-2026/html" rel="nofollow noopener" target="_blank">Flexibilitetstjänster i elnät</a></div><div class="w">Vann: Flower Infrastructure Technologies AB, Rottneros AB</div><div class="m">Beslut 6 okt. 2025</div></li>
+<li><div class="t"><a href="/upphandling/frame-agreement-cables-1-36-kv-868300-2026.html">Frame agreement - cables 1-36 kV</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026</div></li>
+<li><div class="t"><a href="/upphandling/perstorp-stockholm-40-mva-transformer-854713-2026.html">Perstorp (Stockholm) 40 MVA transformer</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 dec. 2026</div></li>
+<li><div class="t"><a href="/upphandling/rnm-vl33-kvarnberg-olme-ledning-869149-2026.html">RNM VL33 Kvarnberg - Ölme ledning</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-ab.html">Linjemontage i Grästorp AB</a></div><div class="m">Beslut 27 nov. 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/stationsprojekt-broby-kvarnberg-867784-2026.html">Stationsprojekt Broby Kvarnberg</a></div><div class="w">Vann: Selectric Sverige AB</div><div class="m">Beslut 26 nov. 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/al209-al210-enan-laforsen-ledningsentreprenad-inom-program-n-766325-2026.html">AL209, AL210 Enån-Laforsen ledningsentreprenad inom program Nordsyd</a></div><div class="w">Vann: Kraftlänk AB</div><div class="m">Beslut 23 sep. 2026 · Värde 2 kr</div></li>
+<li><div class="t"><a href="/upphandling/brownfield-station-repbacken-ombyggnad-697748-2026.html">Brownfield Station Repbäcken ombyggnad</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a></div><div class="m">Beslut 17 sep. 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/brownfield-station-repbacken-ombyggnad-699246-2026.html">Brownfield Station Repbäcken ombyggnad</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a></div><div class="m">Beslut 17 sep. 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/projekt-v2030-apparatskapsbyggnation-852008-2026.html">Projekt V2030 apparatskåpsbyggnation</a></div><div class="w">Vann: Techinova AB</div><div class="m">Beslut 9 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-omradesskydd-390879-2026.html">Ramavtal Områdesskydd</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 28 juli 2026</div></li>
+<li><div class="t"><a href="/upphandling/projekt-eprom-apparatskapsbyggnation-225507-2026.html">Projekt EPROM apparatskåpsbyggnation</a></div><div class="w">Vann: AH Automation AB</div><div class="m">Beslut 3 juli 2026</div></li>
+<li><div class="t"><a href="/upphandling/bollnastriangeln-stationerna-simessjon-bolle-prastnaset-och-556250-2026.html">Bollnästriangeln, stationerna Simessjön, Bolle, Prästnäset och Bränderna inom program NordSyd</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a></div><div class="m">Beslut 26 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/bollnastriangeln-stationerna-simessjon-bolle-prastnaset-och-659776-2026.html">Bollnästriangeln, stationerna Simessjön, Bolle, Prästnäset och Bränderna inom program NordSyd</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a></div><div class="m">Beslut 26 juni 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/al1-norrange-njutanger-ombyggnad-inom-program-nordsyd-461253-2026.html">AL1 Norränge-Njutånger, ombyggnad inom program Nordsyd</a></div><div class="w">Vann: Kraftlänk AB</div><div class="m">Beslut 25 juni 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/station-enan-greenfield-och-station-laforsen-ombyggnad-inom-478748-2026.html">Station Enån Greenfield och Station Laforsen ombyggnad inom program NordSyd</a></div><div class="w">Vann: Vattenfall Service Nordic AB</div><div class="m">Beslut 17 juni 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/mv-vastmannagatan-dobelnsgatan-548450-2026.html">MV Västmannagatan-Döbelnsgatan</a></div><div class="w">Vann: PMA AB</div><div class="m">Beslut 17 juni 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/utrullning-rtu-i-natstationer-836600-2026.html">Utrullning RTU i nätstationer</a></div><div class="w">Vann: Linjelag Väst AB</div><div class="m">Beslut 17 juni 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/phaseshifter-vase-558812-2026.html">Phaseshifter Väse</a></div><div class="w">Vann: HD Hyundai Electric Co., Ltd.</div><div class="m">Beslut 12 juni 2026 · Värde 1 EUR</div></li>
+<li><div class="t"><a href="/upphandling/ellevio-business-operations-amp-automation-platform-570450-2026.html">Ellevio Business Operations &amp;amp; Automation Platform</a></div><div class="w">Vann: <a href="/leverantor/deloitte-ab.html">Deloitte AB</a></div><div class="m">Beslut 4 juni 2026 · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frame-agreement-distribution-transformers-584750-2026.html">Frame agreement Distribution transformers</a></div><div class="w">Vann: Ningbo AUX Smart Technology Co., Ltd., Wayon Energy Technology Co., Ltd., RE-Tech Oy, <a href="/leverantor/hitachi-energy-sweden-ab.html">Hitachi Energy Sweden AB</a>, CHINT Electric Co. Ltd.</div><div class="m">Beslut 28 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/luf-1-taby-ensta-myrangen-vallabrink-kyrkbyn-395254-2026.html">LUF 1 Täby Ensta/Myrängen – Vallabrink – Kyrkbyn</a></div><div class="w">Vann: <a href="/leverantor/craftor-ab.html">Craftor AB</a></div><div class="m">Beslut 21 maj 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/l1-130-kv-donje-soderala-inom-program-nordsyd-405974-2026.html">L1 130 kV Dönje-Söderala inom program Nordsyd</a></div><div class="w">Vann: <a href="/leverantor/craftor-ab.html">Craftor AB</a></div><div class="m">Beslut 8 maj 2026 · Värde 3 kr</div></li>
+<li><div class="t"><a href="/upphandling/package-no-3-pt-500-mva-stockholm-beckomberga-and-bredang-558048-2026.html">Package no 3 PT 500 MVA Stockholm Beckomberga and Bredäng</a></div><div class="w">Vann: Hyosung Heavy Industries Corporation</div><div class="m">Beslut 6 maj 2026 · Värde 1 EUR</div></li>
+<li><div class="t"><a href="/upphandling/rnm-ombyggnad-av-145-kv-ledningar-xl45-idala-fjaras-och-xl47-260897-2026.html">RNM OMBYGGNAD AV 145 KV LEDNINGAR XL45 IDALA-FJÄRÅS OCH XL47 IDALA - VÄRÖBACKA</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-ab.html">Linjemontage i Grästorp AB</a></div><div class="m">Beslut 1 apr. 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-regionnatsstolpar-av-komposit-ink-underhallsstolpar-330755-2026.html">Ramavtal regionnätsstolpar av komposit ink. underhållsstolpar</a></div><div class="w">Vann: Comrod AS</div><div class="m">Beslut 26 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/tt20-angas-och-bt23-grebbestad-ombyggnation-274962-2026.html">TT20 Ängås och BT23 Grebbestad Ombyggnation</a></div><div class="w">Vann: <a href="/leverantor/vattenfall-services-nordic-ab.html">Vattenfall Services Nordic AB</a></div><div class="m">Beslut 23 mars 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/rn-salen-brattstrommen-ll-145-kv-ny-ombyggnad-192866-2026.html">RN Sälen–Brattströmmen LL 145 kV Ny/Ombyggnad</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 19 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/meddelande-om-frivillig-forhandsinsyn-enligt-artikel-3a-dire-182528-2026.html">Meddelande om frivillig förhandsinsyn enligt artikel 3a direktiv 92/13/EEG</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 16 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/fs-perstorp-113562-2026.html">Fs Perstorp</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/eprom-rtu-utbytesprojekt-i-fordelningsstationer-169398-2026.html">EPROM RTU-utbytesprojekt i fördelningsstationer</a></div><div class="w">Vann: <a href="/leverantor/eitech-ab.html">Eitech AB</a>, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a>, Höglandets EnergiAutomatik AB</div><div class="m">Beslut 5 feb. 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/eprom-rtu-utbytesprojekt-i-fordelningsstationer-838371-2026.html">EPROM RTU-utbytesprojekt i fördelningsstationer</a></div><div class="w">Vann: <a href="/leverantor/eitech-ab.html">Eitech AB</a>, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a>, Höglandets EnergiAutomatik AB</div><div class="m">Beslut 5 feb. 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/karsta-t1-orkesta-t1-t2-and-uddra-t1-power-transformers-325609-2026.html">Kårsta T1, Orkesta T1-T2 and Uddra T1 Power Transformers</a></div><div class="w">Vann: Koncar Distribution and special transformers</div><div class="m">Beslut 30 jan. 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/ny-station-fs-bromsten-97119-2026.html">Ny station Fs Bromsten</a></div><div class="w">Vann: <a href="/leverantor/granitor-electro-ab.html">Granitor Electro AB</a></div><div class="m">Beslut 12 dec. 2025 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/rn-sthlm-fs-salo-station-4588-2026.html">RN Sthlm - Fs-Salo Station</a></div><div class="w">Vann: <a href="/leverantor/eitech-engineering-ab.html">Eitech Engineering AB</a></div><div class="m">Beslut 5 dec. 2025 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/underhallsrojning-uhr-2026-inkl-ramavtal-98961-2026.html">Underhållsröjning (UHR) 2026, inkl ramavtal</a></div><div class="w">Vann: <a href="/leverantor/acre-ab.html">Acre AB</a>, Ansjö Skog &amp;amp; Markkonsult AB, D Eriksson Forest Service, Dahlbergs Skogsvård AB, Finnerödja Skogstjänst AB, FOREST SWEDEN AB, Gross Garden Services, J E J Röjtjänst AB, JK Linjeröjning AB, LBS, Lule Building System Aktiebolag, Martin Spjuts Skog &amp;amp; Marktjänst AB, Maskinringen Örebro län, Ekonomisk förening, Rmv skog Ab, Skeri Skog &amp;amp; Trädgård AB, Svensk Skogsservice AB, Tifa Skog AB, Välsta skogstjänster AB, Värmlands Entreprenad AB, Värmlands Röj- och Linjetjänst AB</div><div class="m">Beslut 27 nov. 2025 · Värde 19 kr</div></li>
+<li><div class="t"><a href="/upphandling/bromsten-power-transfomer-30350-2026.html">Bromsten Power Transfomer</a></div><div class="w">Vann: Koncar Distribution and special transformers</div><div class="m">Beslut 26 nov. 2025 · Värde 1 EUR</div></li>
+<li><div class="t"><a href="/upphandling/flexibilitetstjanster-i-elnat-676006-2026.html">Flexibilitetstjänster i elnät</a></div><div class="w">Vann: Flower Infrastructure Technologies AB, Rottneros AB</div><div class="m">Beslut 6 okt. 2025</div></li>
+<li><div class="t"><a href="/upphandling/kvarnsveden-ombyggnad-223966-2026.html">Kvarnsveden ombyggnad</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-ab.html">Linjemontage i Grästorp AB</a></div><div class="m">Beslut 23 juni 2025 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/sa-7328-2005-ny-170-kv-ledning-tando-nyhusen-556977-2026.html">SA 7328 2005 Ny 170 kV ledning Tandö Nyhusen</a></div><div class="w">Vann: Laje AS</div><div class="m">Beslut 17 apr. 2025 · Värde 1 kr</div></li>
 </ul>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li><a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a> (3)</li><li>Linjemontage i Grästorp AB (1)</li><li>Selectric Sverige AB (1)</li><li>Kraftlänk AB (1)</li><li>Techinova AB (1)</li><li>Linjelag Väst AB (1)</li><li>Eitech AB (1)</li><li><a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a> (1)</li><li>Höglandets EnergiAutomatik AB (1)</li><li>Flower Infrastructure Technologies AB (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (9 annonser)</li><li><a href="/bransch/31-elutrustning-och-belysning.html">Elutrustning och belysning</a> (4 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (1 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (1 annonser)</li><li><a href="/bransch/32-radio-tv-och-telekomutrustning.html">Radio, tv och telekomutrustning</a> (1 annonser)</li><li><a href="/bransch/65-el-gas-och-vatten-drift.html">El, gas och vatten (drift)</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/linjemontage-i-grastorp-aktiebolag.html">Linjemontage i Grästorp Aktiebolag</a> (4 kontrakt)</li><li><a href="/leverantor/linjemontage-i-grastorp-ab.html">Linjemontage i Grästorp AB</a> (3 kontrakt)</li><li>Kraftlänk AB (2 kontrakt)</li><li><a href="/leverantor/craftor-ab.html">Craftor AB</a> (2 kontrakt)</li><li><a href="/leverantor/eitech-ab.html">Eitech AB</a> (2 kontrakt)</li><li><a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a> (2 kontrakt)</li><li>Höglandets EnergiAutomatik AB (2 kontrakt)</li><li>Koncar Distribution and special transformers (2 kontrakt)</li><li>Selectric Sverige AB (1 kontrakt)</li><li>Techinova AB (1 kontrakt)</li><li>AH Automation AB (1 kontrakt)</li><li>Vattenfall Service Nordic AB (1 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (25 annonser)</li><li><a href="/bransch/31-elutrustning-och-belysning.html">Elutrustning och belysning</a> (9 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (3 annonser)</li><li><a href="/bransch/32-radio-tv-och-telekomutrustning.html">Radio, tv och telekomutrustning</a> (2 annonser)</li><li><a href="/bransch/65-el-gas-och-vatten-drift.html">El, gas och vatten (drift)</a> (2 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (1 annonser)</li><li><a href="/bransch/44-byggmaterial.html">Byggmaterial</a> (1 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -342,21 +142,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

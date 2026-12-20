@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Upphandlingar i Helsingborg: 15 öppna just nu | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar i Helsingborg från TED: 15 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen." />
+  <meta name="description" content="Offentliga upphandlingar i Helsingborg från TED: 15 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/helsingborg.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Offentliga upphandlingar i Helsingborg">
-  <meta property="og:description" content="Offentliga upphandlingar i Helsingborg från TED: 15 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.">
+  <meta property="og:description" content="Offentliga upphandlingar i Helsingborg från TED: 15 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/helsingborg.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Helsingborg", "description": "Offentliga upphandlingar i Helsingborg från TED: 15 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.", "url": "https://www.vembudar.se/upphandlingar/helsingborg.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Offentliga upphandlingar i Helsingborg" href="/rss/ort/helsingborg.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Helsingborg", "description": "Offentliga upphandlingar i Helsingborg från TED: 15 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.", "url": "https://www.vembudar.se/upphandlingar/helsingborg.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Offentliga upphandlingar i Helsingborg", "item": "https://www.vembudar.se/upphandlingar/helsingborg.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,67 +49,108 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Offentliga upphandlingar i Helsingborg</p>
     <h1>Offentliga upphandlingar i Helsingborg</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>15</b><span>öppna för anbud</span></div><div class="stat"><b>51</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>33</b><span>tilldelningar</span></div></div>
-<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Helsingborg har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka företag som vunnit de senaste upphandlingarna, vilket ger en bra bild av vilka du konkurrerar med.</p>
-<h2>Öppna upphandlingar i Helsingborg</h2>
+<div class="stats"><div class="stat"><b>15</b><span>öppna för anbud</span></div><div class="stat"><b>51</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>136</b><span>tilldelningar senaste året</span></div><div class="stat"><b>48</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Helsingborg har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka avtal som går ut det närmaste året och vilka företag som vunnit, vilket ger en bra bild av vem du konkurrerar med.</p>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842110-2026/html" rel="nofollow noopener" target="_blank">Betesmarker i Helsingborg 2028</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841071-2026/html" rel="nofollow noopener" target="_blank">Markprojektörer</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 110 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856720-2026/html" rel="nofollow noopener" target="_blank">HRM-system och Lönesystem</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Uppskattat värde 11 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865305-2026/html" rel="nofollow noopener" target="_blank">Underhållstillsyn av skyddsrum</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · Uppskattat värde 1 600 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/838798-2026/html" rel="nofollow noopener" target="_blank">Automatikskåp ramavtal</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Uppskattat värde 35 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/851475-2026/html" rel="nofollow noopener" target="_blank">Markanläggningsarbeten</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 460 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859630-2026/html" rel="nofollow noopener" target="_blank">Defencetech Inkubator för Familjen Helsingborg</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863233-2026/html" rel="nofollow noopener" target="_blank">Gymnasial vuxenutbildning på distans</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 24 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867981-2026/html" rel="nofollow noopener" target="_blank">Ställningsbyggnadstjänster</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Uppskattat värde 130 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/857085-2026/html" rel="nofollow noopener" target="_blank">CO₂ Transport</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Uppskattat värde 500 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/838551-2026/html" rel="nofollow noopener" target="_blank">TE Renovering och ombyggnation av bostäder, Ernst 3</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · Uppskattat värde 80 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/845113-2026/html" rel="nofollow noopener" target="_blank">Renovering, Ombyggnation &amp;amp; Rivning av bostäder Rökulla</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · Uppskattat värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859616-2026/html" rel="nofollow noopener" target="_blank">SFI med yrkesspår och gymnasial yrkesutbildning</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 271 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/695880-2026/html" rel="nofollow noopener" target="_blank">Upphandlingskonsulttjänster</a></div><div class="m">Sista svarsdag 5 nov. 2032 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/707010-2026/html" rel="nofollow noopener" target="_blank">Tekniska projektörer</a></div><div class="m">Sista svarsdag 8 nov. 2032 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/betesmarker-i-helsingborg-2028-842110-2026.html">Betesmarker i Helsingborg 2028</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/markprojektorer-841071-2026.html">Markprojektörer</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 110 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hrm-system-och-lonesystem-856720-2026.html">HRM-system och Lönesystem</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Uppskattat värde 11 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/underhallstillsyn-av-skyddsrum-865305-2026.html">Underhållstillsyn av skyddsrum</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · Uppskattat värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/automatikskap-ramavtal-838798-2026.html">Automatikskåp ramavtal</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Uppskattat värde 35 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/markanlaggningsarbeten-851475-2026.html">Markanläggningsarbeten</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 460 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/defencetech-inkubator-for-familjen-helsingborg-859630-2026.html">Defencetech Inkubator för Familjen Helsingborg</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/gymnasial-vuxenutbildning-pa-distans-863233-2026.html">Gymnasial vuxenutbildning på distans</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 24 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stallningsbyggnadstjanster-867981-2026.html">Ställningsbyggnadstjänster</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Uppskattat värde 130 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/co-transport-857085-2026.html">CO₂ Transport</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Uppskattat värde 500 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/te-renovering-och-ombyggnation-av-bostader-ernst-3-838551-2026.html">TE Renovering och ombyggnation av bostäder, Ernst 3</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · Uppskattat värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/renovering-ombyggnation-amp-rivning-av-bostader-rokulla-845113-2026.html">Renovering, Ombyggnation &amp;amp; Rivning av bostäder Rökulla</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/sfi-med-yrkesspar-och-gymnasial-yrkesutbildning-859616-2026.html">SFI med yrkesspår och gymnasial yrkesutbildning</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Uppskattat värde 271 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandlingskonsulttjanster-695880-2026.html">Upphandlingskonsulttjänster</a></div><div class="m">Sista svarsdag 5 nov. 2032 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-projektorer-707010-2026.html">Tekniska projektörer</a></div><div class="m">Sista svarsdag 8 nov. 2032 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Uppskattat värde 8 000 000 kr</div></li>
 </ul>
-<h2>Vem vann upphandlingar i Helsingborg?</h2>
+<section class="watch" data-kind="ort" data-key="helsingborg" data-label="Helsingborg">
+  <h2>Bevaka upphandlingar i Helsingborg</h2>
+  <p>Få ett mejl när nya upphandlingar i Helsingborg publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/ort/helsingborg.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/kreativ-kommunikationsbyra-37115-2026.html">Kreativ kommunikationsbyrå</a></div><div class="w">Har avtalet: Off The Wall Communication AB</div><div class="m">Går ut 22 dec. 2026 · <a href="/myndighet/helsingborg-arena-och-scen-ab.html">Helsingborg Arena och Scen AB</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/580415-2024/html" rel="nofollow noopener" target="_blank">Avfallskärl</a></div><div class="w">Har avtalet: <a href="/leverantor/pws-nordic-ab.html">PWS Nordic AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-aktiebolag-nsr.html">Nordvästra Skånes Renhållnings Aktiebolag (NSR)</a> · Värde 37 755 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/611545-2024/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan för lokalvård och kökstjänster Allerums förskola</a></div><div class="w">Har avtalet: Lassila &amp; Tikanoja Service AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 2 900 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/674408-2024/html" rel="nofollow noopener" target="_blank">Grönkulla Etapp 4</a></div><div class="w">Har avtalet: Henrik Anderssons Byggservice AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · Värde 60 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/681890-2024/html" rel="nofollow noopener" target="_blank">Hyrbodar</a></div><div class="w">Har avtalet: Lyft &amp; Byggmaskiner i Ängelholm Aktiebolag, <a href="/leverantor/ramirent-ab.html">Ramirent AB</a>, <a href="/leverantor/renta-ab.html">Renta AB</a></div><div class="m">Går ut 31 dec. 2026 · Öresundskraft Kraft &amp; Värme Aktiebolag · Värde 6 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/694584-2023/html" rel="nofollow noopener" target="_blank">Tillfälliga lokaler för röstning till EU-valet 2024, allmänna val 2026 samt eventuella extra val, omval och folkomröstningar</a></div><div class="w">Har avtalet: <a href="/leverantor/lambertsson-sverige-ab.html">Lambertsson Sverige AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/713147-2024/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan för lokalvård och kökstjänster Ringstorps förskolor</a></div><div class="w">Har avtalet: Lassila &amp; Tikanoja Service AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 4 900 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/718293-2024/html" rel="nofollow noopener" target="_blank">NVSKK recipientkontrollprogram</a></div><div class="w">Har avtalet: <a href="/leverantor/niras-sweden-ab.html">Niras Sweden AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/732117-2025/html" rel="nofollow noopener" target="_blank">Service av brandgasventilation</a></div><div class="w">Har avtalet: BST Brandskyddsteamet AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/88817-2025/html" rel="nofollow noopener" target="_blank">Tryckta läromedel</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/790972-2024/html" rel="nofollow noopener" target="_blank">Ventilationsarbete</a></div><div class="w">Har avtalet: <a href="/leverantor/omangruppen-svenska-ab.html">Ömangruppen Svenska AB</a>, Bi-Vent AB, Veab Ventilation Entreprenad i Helsingborg AB</div><div class="m">Går ut 14 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-trafikkonsulter-495279-2026.html">Ramavtal-Trafikkonsulter</a></div><div class="w">Har avtalet: <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/soniqa-akustik-ab.html">Soniqa Akustik AB</a>, Wima Invest AB, <a href="/leverantor/afry-infrastructure-ab.html">Afry Infrastructure AB</a>, <a href="/leverantor/bouvier-sverige-ab.html">Bouvier Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a></div><div class="m">Går ut 15 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/465859-2024/html" rel="nofollow noopener" target="_blank">Service, underhåll mm hissar och lyftanordningar</a></div><div class="w">Har avtalet: <a href="/leverantor/schindler-hiss-ab.html">Schindler Hiss AB</a>, KONE AB, <a href="/leverantor/tk-elevator-sweden-ab.html">Tk Elevator Sweden AB</a></div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/568768-2024/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan för lokalvård International School of Helsingborg</a></div><div class="w">Har avtalet: <a href="/leverantor/miab-ab.html">Miab AB</a></div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 920 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/791319-2024/html" rel="nofollow noopener" target="_blank">Tekniska konsulter - Energikonsulter</a></div><div class="w">Har avtalet: <a href="/leverantor/energibolaget-fastighetskontroll-sverige-ab.html">Energibolaget Fastighetskontroll Sverige AB</a>, Öresundskraft Marknad AB</div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/650320-2025/html" rel="nofollow noopener" target="_blank">25470 Helsingborg, Bondeg, Hultberg-gata m fl. - separering och förnyelse av ledningar</a></div><div class="w">Har avtalet: Infrakraft Halmstad AB</div><div class="m">Går ut 1 mars 2027 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Värde 17 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/136446-2025/html" rel="nofollow noopener" target="_blank">Släckbilar</a></div><div class="w">Har avtalet: Autokaross Rescue Systems i Floby AB</div><div class="m">Går ut 2 mars 2027 · <a href="/myndighet/raddningstjansten-skane-nv.html">Räddningstjänsten Skåne NV</a> · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/50769-2025/html" rel="nofollow noopener" target="_blank">Revisionsbesiktning brandlarm och sprinklers</a></div><div class="w">Har avtalet: <a href="/leverantor/albacon-aktiebolag.html">Albacon Aktiebolag</a></div><div class="m">Går ut 14 mars 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/608470-2024/html" rel="nofollow noopener" target="_blank">Underhållssystem Öresundskraft</a></div><div class="w">Har avtalet: Idus AB</div><div class="m">Går ut 31 mars 2027 · Öresundskraft Kraft &amp; Värme Aktiebolag · Värde 2 770 200 kr</div></li>
+<li><div class="t"><a href="/upphandling/bemanningstjanster-for-stagehands-279530-2026.html">Bemanningstjänster för stagehands</a></div><div class="w">Har avtalet: Jobbklar Sverige AB</div><div class="m">Går ut 1 apr. 2027 · <a href="/myndighet/helsingborg-arena-och-scen-ab.html">Helsingborg Arena och Scen AB</a></div></li>
+</ul>
+<p>Och 28 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876147-2026/html" rel="nofollow noopener" target="_blank">Spolningstjänster</a></div><div class="w">Vann: Avloppsjouren Sverige AB, Norva24 Söderlindh AB</div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881595-2026/html" rel="nofollow noopener" target="_blank">Kranbilstjänster</a></div><div class="w">Vann: Skånes Kran &amp;amp; Entr AB</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Värde 2 081 250 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881615-2026/html" rel="nofollow noopener" target="_blank">Papperspåsar för matavfallsinsamling</a></div><div class="w">Vann: Svenco papperssäckar AB</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Värde 52 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/884582-2026/html" rel="nofollow noopener" target="_blank">Kranbilstjänster</a></div><div class="w">Vann: Skånes Kran &amp;amp; Entr AB</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Värde 2 081 250 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/799093-2026/html" rel="nofollow noopener" target="_blank">Byggledare VA och Markentreprenader</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 nov. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/771650-2026/html" rel="nofollow noopener" target="_blank">Automationskonsulter</a></div><div class="w">Vann: Init Industry, Demab AB, <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a></div><div class="m">Publicerad 6 nov. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/743134-2026/html" rel="nofollow noopener" target="_blank">Ramavtal för Projektering av VA, mark och gata</a></div><div class="w">Vann: <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a>, HAVA-Konsult AB, <a href="/leverantor/lektus-sweden-ab.html">Lektus Sweden AB</a>, <a href="/leverantor/bjerking-ab.html">Bjerking AB</a>, <a href="/leverantor/pontarius-ab.html">Pontarius AB</a>, MOVAK AB</div><div class="m">Publicerad 27 okt. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Värde 90 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/735304-2026/html" rel="nofollow noopener" target="_blank">Spolbilstjänster</a></div><div class="w">Vann: Norva24 Söderlindh AB, Vatten och avloppsteknik i Helsingborg AB</div><div class="m">Publicerad 23 okt. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Värde 575 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/733321-2026/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan för lokalvård Vård- och omsorgsförvaltningen</a></div><div class="w">Vann: Ledeb AB</div><div class="m">Beslut 15 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 19 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/704428-2026/html" rel="nofollow noopener" target="_blank">Utredning och projektering kopplat till VA-produktion och dess teknikområden</a></div><div class="w">Vann: Envidan AB, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, Ramboll</div><div class="m">Publicerad 13 okt. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/744182-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Växter för utemiljö</a></div><div class="w">Vann: Flyinge Plantshop AB</div><div class="m">Beslut 13 okt. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/721653-2026/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan för lokalvård Fritids</a></div><div class="w">Vann: Ledeb AB</div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 33 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/735822-2026/html" rel="nofollow noopener" target="_blank">Brandskyddskontroll och rengöring (sotning)</a></div><div class="w">Vann: Sotargruppen V. Skaraborg</div><div class="m">Beslut 8 okt. 2026 · Räddningstjänsten Skåne NV · Värde 178 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/683485-2026/html" rel="nofollow noopener" target="_blank">Projektledare och byggledare inom bygg och anläggning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/725230-2026/html" rel="nofollow noopener" target="_blank">Motorfordonsförsäkring</a></div><div class="w">Vann: Protector Forsikring ASA</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842764-2026/html" rel="nofollow noopener" target="_blank">Ramavtal - Golvarbeten</a></div><div class="w">Vann: W Entreprenad i Skåne AB, AB Ekbladhs Måleri</div><div class="m">Beslut 28 sep. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841730-2026/html" rel="nofollow noopener" target="_blank">Upphandling av hyresvärd - LSS-boende</a></div><div class="w">Vann: Rikshem AB (publ), Emrahus Projektutveckling AB</div><div class="m">Beslut 25 sep. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 67 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/653774-2026/html" rel="nofollow noopener" target="_blank">Fastighetsunderhåll och mindre byggservicearbeten</a></div><div class="w">Vann: <a href="/leverantor/bab-bygg-ab.html">BAB bygg AB</a></div><div class="m">Publicerad 23 sep. 2026 · Nordvästa Skånes Vatten och Avlopp</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/695804-2026/html" rel="nofollow noopener" target="_blank">Service och OVK-besiktningar</a></div><div class="w">Vann: OVKservice Syd AB, SIMAB Sotning &amp;amp; Brandskydd AB, <a href="/leverantor/energibolaget-fastighetskontroll-sverige-ab.html">Energibolaget Fastighetskontroll Sverige AB</a>, Ömangruppen Svenska AB</div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/700676-2026/html" rel="nofollow noopener" target="_blank">Ventilationsarbete</a></div><div class="w">Vann: CVC, Cleanvent &amp;amp; Control i Skåne AB, VEAB Ventilation Entreprenad i Helsingborg AB, Ömangruppen Svenska AB</div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/683682-2026/html" rel="nofollow noopener" target="_blank">Inkubator, accelerator och scaleupstöd</a></div><div class="w">Vann: Hetch AB (SVB)</div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 35 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/672921-2026/html" rel="nofollow noopener" target="_blank">Fordonsgas</a></div><div class="w">Vann: Preem Aktiebolag</div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/678102-2026/html" rel="nofollow noopener" target="_blank">Tvätt av sopkärl och miljöhus</a></div><div class="w">Vann: Fasadengruppen Partners i Sydsverige AB</div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/688980-2026/html" rel="nofollow noopener" target="_blank">Ombyggnad av en kontorsbyggnad och ett magasin</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/helsingborgs-hamn-aktiebolag.html">Helsingborgs Hamn Aktiebolag</a> · Värde 2 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/665157-2026/html" rel="nofollow noopener" target="_blank">Kostdatasystem</a></div><div class="w">Vann: Mateo Kostplattform AB</div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 1 800 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/672602-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Golvarbeten</a></div><div class="w">Vann: AB Ekbladhs Måleri, Interiörgolv i Helsingborg AB, W entreprenad i Skåne ab</div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/688596-2026/html" rel="nofollow noopener" target="_blank">Security enhancement for Import Container Handling</a></div><div class="w">Vann: T-Mining</div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/helsingborgs-hamn-aktiebolag.html">Helsingborgs Hamn Aktiebolag</a> · Värde 1 100 000 EUR</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/647029-2026/html" rel="nofollow noopener" target="_blank">Miljökonsulter - Förorenade områden, dagvatten, geoteknik etc.</a></div><div class="w">Vann: <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a></div><div class="m">Beslut 27 aug. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/795736-2026/html" rel="nofollow noopener" target="_blank">Geologisk lagring av koldioxid</a></div><div class="w">Vann: Northern Lights JV</div><div class="m">Beslut 27 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Värde 3 100 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/794605-2026/html" rel="nofollow noopener" target="_blank">Upphandling mellanlager/hubbverksamhet</a></div><div class="w">Vann: Linde Gas</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Värde 1 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844342-2026/html" rel="nofollow noopener" target="_blank">Upphandling mellanlager/hubbverksamhet</a></div><div class="w">Vann: Linde Gas</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Värde 1 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/810116-2026/html" rel="nofollow noopener" target="_blank">Elektriska Reachstackers</a></div><div class="w">Vann: Kalmar Solutions AB</div><div class="m">Beslut 20 maj 2026 · <a href="/myndighet/helsingborgs-hamn-aktiebolag.html">Helsingborgs Hamn Aktiebolag</a> · Värde 518 400 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/677093-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter - Akustik och buller, byggnad</a></div><div class="w">Vann: <a href="/leverantor/ensucon-ab.html">Ensucon AB</a>, Soniqa Akustik AB, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a></div><div class="m">Beslut 2 mars 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="/upphandling/spolningstjanster-876147-2026.html">Spolningstjänster</a></div><div class="w">Vann: Avloppsjouren Sverige AB, Norva24 Söderlindh AB</div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/kranbilstjanster-881595-2026.html">Kranbilstjänster</a></div><div class="w">Vann: Skånes Kran &amp;amp; Entr AB</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Värde 2 081 250 kr</div></li>
+<li><div class="t"><a href="/upphandling/papperspasar-for-matavfallsinsamling-881615-2026.html">Papperspåsar för matavfallsinsamling</a></div><div class="w">Vann: Svenco papperssäckar AB</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Värde 52 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kranbilstjanster-884582-2026.html">Kranbilstjänster</a></div><div class="w">Vann: Skånes Kran &amp;amp; Entr AB</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · Värde 2 081 250 kr</div></li>
+<li><div class="t"><a href="/upphandling/byggledare-va-och-markentreprenader-799093-2026.html">Byggledare VA och Markentreprenader</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 nov. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a></div></li>
+<li><div class="t"><a href="/upphandling/automationskonsulter-771650-2026.html">Automationskonsulter</a></div><div class="w">Vann: Init Industry, Demab AB, <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a></div><div class="m">Publicerad 6 nov. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-projektering-av-va-mark-och-gata-743134-2026.html">Ramavtal för Projektering av VA, mark och gata</a></div><div class="w">Vann: <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a>, HAVA-Konsult AB, <a href="/leverantor/lektus-sweden-ab.html">Lektus Sweden AB</a>, <a href="/leverantor/bjerking-ab.html">Bjerking AB</a>, <a href="/leverantor/pontarius-ab.html">Pontarius AB</a>, <a href="/leverantor/movak-ab.html">MOVAK AB</a></div><div class="m">Publicerad 27 okt. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Värde 90 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/spolbilstjanster-735304-2026.html">Spolbilstjänster</a></div><div class="w">Vann: Norva24 Söderlindh AB, Vatten och avloppsteknik i Helsingborg AB</div><div class="m">Publicerad 23 okt. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · Värde 575 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/anbudsinbjudan-for-lokalvard-vard-och-omsorgsforvaltningen-733321-2026.html">Anbudsinbjudan för lokalvård Vård- och omsorgsförvaltningen</a></div><div class="w">Vann: <a href="/leverantor/ledeb-ab.html">Ledeb AB</a></div><div class="m">Beslut 15 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 19 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utredning-och-projektering-kopplat-till-va-produktion-och-de-704428-2026.html">Utredning och projektering kopplat till VA-produktion och dess teknikområden</a></div><div class="w">Vann: <a href="/leverantor/envidan-ab.html">Envidan AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, Ramboll</div><div class="m">Publicerad 13 okt. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-vaxter-for-utemiljo-744182-2026.html">Ramavtal Växter för utemiljö</a></div><div class="w">Vann: Flyinge Plantshop AB</div><div class="m">Beslut 13 okt. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/anbudsinbjudan-for-lokalvard-fritids-721653-2026.html">Anbudsinbjudan för lokalvård Fritids</a></div><div class="w">Vann: <a href="/leverantor/ledeb-ab.html">Ledeb AB</a></div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 33 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/brandskyddskontroll-och-rengoring-sotning-735822-2026.html">Brandskyddskontroll och rengöring (sotning)</a></div><div class="w">Vann: Sotargruppen V. Skaraborg</div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/raddningstjansten-skane-nv.html">Räddningstjänsten Skåne NV</a> · Värde 178 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/projektledare-och-byggledare-inom-bygg-och-anlaggning-683485-2026.html">Projektledare och byggledare inom bygg och anläggning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="/upphandling/motorfordonsforsakring-725230-2026.html">Motorfordonsförsäkring</a></div><div class="w">Vann: <a href="/leverantor/protector-forsikring-asa.html">Protector Forsikring ASA</a></div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-golvarbeten-842764-2026.html">Ramavtal - Golvarbeten</a></div><div class="w">Vann: W Entreprenad i Skåne AB, <a href="/leverantor/ab-ekbladhs-maleri.html">AB Ekbladhs Måleri</a></div><div class="m">Beslut 28 sep. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-hyresvard-lss-boende-841730-2026.html">Upphandling av hyresvärd - LSS-boende</a></div><div class="w">Vann: Rikshem AB (publ), Emrahus Projektutveckling AB</div><div class="m">Beslut 25 sep. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 67 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/fastighetsunderhall-och-mindre-byggservicearbeten-653774-2026.html">Fastighetsunderhåll och mindre byggservicearbeten</a></div><div class="w">Vann: <a href="/leverantor/bab-bygg-ab.html">BAB bygg AB</a></div><div class="m">Publicerad 23 sep. 2026 · Nordvästa Skånes Vatten och Avlopp</div></li>
+<li><div class="t"><a href="/upphandling/service-och-ovk-besiktningar-695804-2026.html">Service och OVK-besiktningar</a></div><div class="w">Vann: OVKservice Syd AB, SIMAB Sotning &amp;amp; Brandskydd AB, <a href="/leverantor/energibolaget-fastighetskontroll-sverige-ab.html">Energibolaget Fastighetskontroll Sverige AB</a>, <a href="/leverantor/omangruppen-svenska-ab.html">Ömangruppen Svenska AB</a></div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/ventilationsarbete-700676-2026.html">Ventilationsarbete</a></div><div class="w">Vann: CVC, Cleanvent &amp;amp; Control i Skåne AB, VEAB Ventilation Entreprenad i Helsingborg AB, <a href="/leverantor/omangruppen-svenska-ab.html">Ömangruppen Svenska AB</a></div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/inkubator-accelerator-och-scaleupstod-683682-2026.html">Inkubator, accelerator och scaleupstöd</a></div><div class="w">Vann: Hetch AB (SVB)</div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 35 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/fordonsgas-672921-2026.html">Fordonsgas</a></div><div class="w">Vann: Preem Aktiebolag</div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/tvatt-av-sopkarl-och-miljohus-678102-2026.html">Tvätt av sopkärl och miljöhus</a></div><div class="w">Vann: Fasadengruppen Partners i Sydsverige AB</div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/ombyggnad-av-en-kontorsbyggnad-och-ett-magasin-688980-2026.html">Ombyggnad av en kontorsbyggnad och ett magasin</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/helsingborgs-hamn-aktiebolag.html">Helsingborgs Hamn Aktiebolag</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kostdatasystem-665157-2026.html">Kostdatasystem</a></div><div class="w">Vann: <a href="/leverantor/mateo-kostplattform-ab.html">Mateo Kostplattform AB</a></div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 1 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-golvarbeten-672602-2026.html">Ramavtal Golvarbeten</a></div><div class="w">Vann: <a href="/leverantor/ab-ekbladhs-maleri.html">AB Ekbladhs Måleri</a>, Interiörgolv i Helsingborg AB, W entreprenad i Skåne ab</div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/hrm-system-270453-2026.html">HRM-system</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 sep. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/security-enhancement-for-import-container-handling-688596-2026.html">Security enhancement for Import Container Handling</a></div><div class="w">Vann: T-Mining</div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/helsingborgs-hamn-aktiebolag.html">Helsingborgs Hamn Aktiebolag</a> · Värde 1 100 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/tvatt-av-fasad-mark-och-tak-544902-2026.html">Tvätt av fasad, mark och tak</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 28 aug. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/miljokonsulter-fororenade-omraden-dagvatten-geoteknik-etc-647029-2026.html">Miljökonsulter - Förorenade områden, dagvatten, geoteknik etc.</a></div><div class="w">Vann: <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a></div><div class="m">Beslut 27 aug. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
+<li><div class="t"><a href="/upphandling/geologisk-lagring-av-koldioxid-795736-2026.html">Geologisk lagring av koldioxid</a></div><div class="w">Vann: Northern Lights JV</div><div class="m">Beslut 27 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Värde 3 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/energikonsulter-338013-2026.html">Energikonsulter</a></div><div class="w">Vann: Aktea Energy AB, Ramboll Sweden</div><div class="m">Beslut 24 aug. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-mellanlager-hubbverksamhet-794605-2026.html">Upphandling mellanlager/hubbverksamhet</a></div><div class="w">Vann: Linde Gas</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Värde 1 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-mellanlager-hubbverksamhet-844342-2026.html">Upphandling mellanlager/hubbverksamhet</a></div><div class="w">Vann: Linde Gas</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · Värde 1 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/security-enhancement-for-import-container-handling-422009-2026.html">Security enhancement for Import Container Handling</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 aug. 2026 · <a href="/myndighet/helsingborgs-hamn-aktiebolag.html">Helsingborgs Hamn Aktiebolag</a></div></li>
+<li><div class="t"><a href="/upphandling/ledningsfordon-384444-2026.html">Ledningsfordon</a></div><div class="w">Vann: Landrins Bil AB</div><div class="m">Beslut 9 juli 2026 · <a href="/myndighet/raddningstjansten-skane-nv.html">Räddningstjänsten Skåne NV</a> · Värde 3 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/anbudsinbjudan-for-lokalvard-svenssgardsskolan-615394-2026.html">Anbudsinbjudan för lokalvård Svenssgårdsskolan</a></div><div class="w">Vann: <a href="/leverantor/gv-stadtjanster-skane-ab.html">Gv Städtjänster Skåne AB</a></div><div class="m">Beslut 2 juli 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · Värde 2 060 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-golvarbeten-302596-2026.html">Ramavtal golvarbeten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 25 juni 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a></div></li>
+<li><div class="t"><a href="/upphandling/stallningsbyggnadstjanster-211626-2026.html">Ställningsbyggnadstjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 juni 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a></div></li>
+<li><div class="t"><a href="/upphandling/destruktion-av-sekretessavfall-276846-2026.html">Destruktion av sekretessavfall</a></div><div class="w">Vann: <a href="/leverantor/stena-confidential-ab.html">Stena Confidential AB</a></div><div class="m">Beslut 12 juni 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a></div></li>
 </ul>
-<h2>Flest annonser i Helsingborg</h2>
-<ul class="cols"><li><a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> (25 annonser)</li><li><a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> (17 annonser)</li><li><a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> (16 annonser)</li><li><a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> (12 annonser)</li><li><a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> (6 annonser)</li><li><a href="/myndighet/helsingborgs-hamn-aktiebolag.html">Helsingborgs Hamn Aktiebolag</a> (3 annonser)</li><li>räddningstjänsten skåne nv (2 annonser)</li><li>nordvästra skånes vatten och avlopp (1 annonser)</li><li>öresundskraft ab (1 annonser)</li><li>nordvästa skånes vatten och avlopp (1 annonser)</li></ul>
+<p>Visar de 40 senaste av 136.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (6 kontrakt)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (5 kontrakt)</li><li><a href="/leverantor/ledeb-ab.html">Ledeb AB</a> (4 kontrakt)</li><li><a href="/leverantor/gv-stadtjanster-skane-ab.html">Gv Städtjänster Skåne AB</a> (4 kontrakt)</li><li><a href="/leverantor/miab-ab.html">MIAB AB</a> (4 kontrakt)</li><li>Norva24 Söderlindh AB (2 kontrakt)</li><li>Skånes Kran &amp;amp; Entr AB (2 kontrakt)</li><li>W entreprenad i Skåne ab (2 kontrakt)</li><li><a href="/leverantor/ab-ekbladhs-maleri.html">AB Ekbladhs Måleri</a> (2 kontrakt)</li><li><a href="/leverantor/omangruppen-svenska-ab.html">Ömangruppen Svenska AB</a> (2 kontrakt)</li><li><a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/norconsult-ab.html">Norconsult AB</a> (2 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> (72 annonser)</li><li><a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> (40 annonser)</li><li><a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> (17 annonser)</li><li><a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> (16 annonser)</li><li><a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> (12 annonser)</li><li><a href="/myndighet/helsingborgs-hamn-aktiebolag.html">Helsingborgs Hamn Aktiebolag</a> (9 annonser)</li><li><a href="/myndighet/raddningstjansten-skane-nv.html">Räddningstjänsten Skåne NV</a> (5 annonser)</li><li><a href="/myndighet/oresundskraft-ab.html">Öresundskraft AB</a> (4 annonser)</li><li><a href="/myndighet/nordvastra-skanes-renhallnings-aktiebolag-nsr.html">Nordvästra Skånes Renhållnings Aktiebolag (NSR)</a> (4 annonser)</li><li><a href="/myndighet/oresundskraft-elnat-ab.html">Öresundskraft Elnät AB</a> (3 annonser)</li></ul>
 <h2>Vanligaste branscherna</h2>
-<ul class="cols"><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (9 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (7 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (6 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (5 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (5 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (3 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (3 annonser)</li><li><a href="/bransch/60-transporttjanster.html">Transporttjänster</a> (2 annonser)</li><li><a href="/bransch/44-byggmaterial.html">Byggmaterial</a> (2 annonser)</li><li><a href="/bransch/80-utbildning.html">Utbildning</a> (2 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (34 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (23 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (16 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (13 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (13 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (13 annonser)</li><li><a href="/bransch/39-mobler-och-inredning.html">Möbler och inredning</a> (8 annonser)</li><li><a href="/bransch/60-transporttjanster.html">Transporttjänster</a> (5 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (4 annonser)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (4 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -375,21 +177,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

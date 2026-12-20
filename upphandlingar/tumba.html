@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar i Tumba: 4 öppna just nu | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar i Tumba från TED: 4 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen." />
+  <title>Upphandlingar i Tumba: 5 öppna just nu | vembudar.se</title>
+  <meta name="description" content="Offentliga upphandlingar i Tumba från TED: 5 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/tumba.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Offentliga upphandlingar i Tumba">
-  <meta property="og:description" content="Offentliga upphandlingar i Tumba från TED: 4 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.">
+  <meta property="og:description" content="Offentliga upphandlingar i Tumba från TED: 5 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/tumba.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Tumba", "description": "Offentliga upphandlingar i Tumba från TED: 4 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.", "url": "https://www.vembudar.se/upphandlingar/tumba.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Offentliga upphandlingar i Tumba" href="/rss/ort/tumba.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Tumba", "description": "Offentliga upphandlingar i Tumba från TED: 5 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.", "url": "https://www.vembudar.se/upphandlingar/tumba.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Offentliga upphandlingar i Tumba", "item": "https://www.vembudar.se/upphandlingar/tumba.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,53 +49,85 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Offentliga upphandlingar i Tumba</p>
     <h1>Offentliga upphandlingar i Tumba</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>4</b><span>öppna för anbud</span></div><div class="stat"><b>20</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>30</b><span>tilldelningar</span></div></div>
-<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Tumba har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka företag som vunnit de senaste upphandlingarna, vilket ger en bra bild av vilka du konkurrerar med.</p>
-<h2>Öppna upphandlingar i Tumba</h2>
+<div class="stats"><div class="stat"><b>5</b><span>öppna för anbud</span></div><div class="stat"><b>20</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>53</b><span>tilldelningar senaste året</span></div><div class="stat"><b>8</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Tumba har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka avtal som går ut det närmaste året och vilka företag som vunnit, vilket ger en bra bild av vem du konkurrerar med.</p>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811816-2026/html" rel="nofollow noopener" target="_blank">Markskötsel Botkyrkabyggen område södra, Tuna, Norsborg</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 60 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819845-2026/html" rel="nofollow noopener" target="_blank">Ramavtal avseende måleriarbeten</a></div><div class="m">Sista svarsdag 28 dec. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 64 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867720-2026/html" rel="nofollow noopener" target="_blank">Besiktning markanläggningar</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882805-2026/html" rel="nofollow noopener" target="_blank">Ramavtal ventilationsfilter</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/markskotsel-botkyrkabyggen-omrade-sodra-tuna-norsborg-811816-2026.html">Markskötsel Botkyrkabyggen område södra, Tuna, Norsborg</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 60 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-avseende-maleriarbeten-819845-2026.html">Ramavtal avseende måleriarbeten</a></div><div class="m">Sista svarsdag 28 dec. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 64 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/besiktning-markanlaggningar-867720-2026.html">Besiktning markanläggningar</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-ventilationsfilter-882805-2026.html">Ramavtal ventilationsfilter</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-it-konsulttjanster-406450-2026.html">Dynamiskt inköpssystem - IT-konsulttjänster</a></div><div class="m">Sista svarsdag 12 maj 2036 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Uppskattat värde 150 000 000 kr</div></li>
 </ul>
-<h2>Vem vann upphandlingar i Tumba?</h2>
+<section class="watch" data-kind="ort" data-key="tumba" data-label="Tumba">
+  <h2>Bevaka upphandlingar i Tumba</h2>
+  <p>Få ett mejl när nya upphandlingar i Tumba publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/ort/tumba.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/181410-2025/html" rel="nofollow noopener" target="_blank">Skyltar 2024</a></div><div class="w">Har avtalet: Skyltbolaget i Nykvarn AB</div><div class="m">Går ut 19 feb. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/parkanlaggningsarbeten-40529-2026.html">Parkanläggningsarbeten</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/spectra-stockholm-ab.html">Spectra Stockholm AB</a>, <a href="/leverantor/lestra-entreprenad-sverige-ab.html">Lestra Entreprenad Sverige AB</a>, <a href="/leverantor/nasselgrundet-anlaggning-ab.html">Nässelgrundet Anläggning AB</a></div><div class="m">Går ut 26 feb. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-larplattform-lms-313287-2026.html">Upphandling av Lärplattform (LMS)</a></div><div class="w">Har avtalet: <a href="/leverantor/grade-ab.html">Grade AB</a></div><div class="m">Går ut 5 mars 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/412394-2025/html" rel="nofollow noopener" target="_blank">Ramavtal service och felavhjälpande på värmepumpar och komfortkyla</a></div><div class="w">Har avtalet: <a href="/leverantor/bemt-ab.html">bemt AB</a></div><div class="m">Går ut 14 apr. 2027 · <a href="/myndighet/aktiebolaget-botkyrkabyggen.html">Aktiebolaget Botkyrkabyggen</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-arkitek-628881-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Arkitekter Hallunda C</a></div><div class="w">Har avtalet: <a href="/leverantor/landskapslaget-aktiebolag.html">Landskapslaget Aktiebolag</a></div><div class="m">Går ut 30 apr. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 700 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/669039-2025/html" rel="nofollow noopener" target="_blank">Nyckelskåp till hemtjänsten</a></div><div class="w">Har avtalet: <a href="/leverantor/alfa-ecare-ab.html">Alfa eCare AB</a></div><div class="m">Går ut 14 juli 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-belysni-645694-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Belysning</a></div><div class="w">Har avtalet: <a href="/leverantor/intec-projektstyrning-stockholm-ab.html">INTEC Projektstyrning Stockholm AB</a></div><div class="m">Går ut 15 dec. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 50 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/marknad-och-fastighetsvardering-botkyrkabyggen-11745-2026.html">Marknad- och fastighetsvärdering Botkyrkabyggen</a></div><div class="w">Har avtalet: <a href="/leverantor/newsec-advisory-sweden-ab.html">Newsec Advisory Sweden AB</a></div><div class="m">Går ut 20 dec. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/864763-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Förprojektering Slagstavägen</a></div><div class="w">Vann: <a href="/leverantor/lektus-sweden-ab.html">Lektus Sweden AB</a></div><div class="m">Beslut 10 dec. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 1 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844422-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Fastighetsutvecklare</a></div><div class="w">Vann: Zynka BIM AB</div><div class="m">Beslut 1 dec. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843994-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Mättekniker BoBy</a></div><div class="w">Vann: <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a></div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820326-2026/html" rel="nofollow noopener" target="_blank">E-arkiv</a></div><div class="w">Vann: ArkivIT AB</div><div class="m">Beslut 3 nov. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856289-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Arkitekt för tidiga skeden - utbildningsfastigheter</a></div><div class="w">Vann: Snidare Arkitekter AB</div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/758244-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Dagvattenutredning Tuna gård</a></div><div class="w">Vann: <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a></div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/760150-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Tullinge Skyfallsutredning</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 1 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/748266-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Granskning av projekterad belysningslösning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 28 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819089-2026/html" rel="nofollow noopener" target="_blank">Tjänster om civil beredskap</a></div><div class="w">Vann: <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a></div><div class="m">Beslut 27 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/720264-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Energideklaration</a></div><div class="w">Vann: <a href="/leverantor/ekselens-ab.html">Ekselens AB</a></div><div class="m">Beslut 14 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 2 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/709262-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Energiutredning och projektering av energieffektiviseringsåtgärder</a></div><div class="w">Vann: Zynka BIM AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 5 700 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/710424-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Radonmätning Botkyrkabyggen</a></div><div class="w">Vann: <a href="/leverantor/hifab-ab.html">Hifab AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 1 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/704084-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Sakkunnig inom tillgänglighet för bedömning av planerade åtgärder - Botkyrkabyggen</a></div><div class="w">Vann: <a href="/leverantor/ekselens-ab.html">Ekselens AB</a></div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 15 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/739328-2026/html" rel="nofollow noopener" target="_blank">Scanning av handlingar</a></div><div class="w">Vann: Astacus AB</div><div class="m">Beslut 7 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/694800-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Dagvattenutredning för resurscenter Moheden i Tullinge</a></div><div class="w">Vann: <a href="/leverantor/pontarius-ab.html">Pontarius AB</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/695114-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Naturvärdesinventering för projekt Moheden, Tullinge</a></div><div class="w">Vann: Naturcentrum Aktiebolag</div><div class="m">Beslut 5 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/695881-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Riskanalys samt mätning vibrationsalstrande arbeten</a></div><div class="w">Vann: <a href="/leverantor/nitro-consult-aktiebolag.html">Nitro Consult Aktiebolag</a></div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/739498-2026/html" rel="nofollow noopener" target="_blank">Mark- och VA arbeten</a></div><div class="w">Vann: Lestra Entreprenad Sverige AB, Järfälla VA- &amp; Byggentreprenad Aktiebolag</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/740025-2026/html" rel="nofollow noopener" target="_blank">Digital tillsyn</a></div><div class="w">Vann: Sensio Care AB</div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/720159-2026/html" rel="nofollow noopener" target="_blank">Vinterväghållning Tumba-Vårsta</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 30 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 28 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/675206-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Miljöteknisk markundersökning för resurscenter Moheden, Tullinge</a></div><div class="w">Vann: Structor Miljöpartner AB</div><div class="m">Beslut 29 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/738775-2026/html" rel="nofollow noopener" target="_blank">Telefoni som tjänst</a></div><div class="w">Vann: <a href="/leverantor/tele2-sverige-aktiebolag.html">Tele2 Sverige Aktiebolag</a></div><div class="m">Beslut 25 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 11 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/783643-2026/html" rel="nofollow noopener" target="_blank">Låssmedstjänster</a></div><div class="w">Vann: <a href="/leverantor/certego-ab.html">Certego AB</a></div><div class="m">Beslut 25 sep. 2026 · Aktiebolaget Botkyrkabyggen</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/665012-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Arkitekt BOSS-boende</a></div><div class="w">Vann: Cedervall Arkitekter AB</div><div class="m">Beslut 22 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/775631-2026/html" rel="nofollow noopener" target="_blank">Personalfruktkorgar</a></div><div class="w">Vann: Företagsväxter i Knivsta AB</div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/662989-2026/html" rel="nofollow noopener" target="_blank">Presentkort</a></div><div class="w">Vann: <a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a></div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/677647-2026/html" rel="nofollow noopener" target="_blank">Bemanning: sjuksköterskor</a></div><div class="w">Vann: <a href="/leverantor/lakarleasing-sverige-ab.html">LäkarLeasing Sverige AB</a>, Necessio AB, Viva Bemanning AB, Med Hjärta och Hjärna AB, Klara D AB, Nurse &amp; Doc Partner Scandinavia AB, <a href="/leverantor/adatocare-ab.html">AdatoCare AB</a>, Timmis Personal AB, AB Big Care, Colligo Vårdkompetens AB, <a href="/leverantor/bonliva-ab.html">Bonliva AB</a>, <a href="/leverantor/vardbemanning-sverige-ab.html">Vårdbemanning Sverige AB</a>, Qura Care AB, <a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a>, Curaliv AB, Commitmed Group AB</div><div class="m">Beslut 25 aug. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/676962-2026/html" rel="nofollow noopener" target="_blank">Skolpyskologtjänster</a></div><div class="w">Vann: Modigo AB, <a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a>, Rova &amp; Sjögren Psykologi AB, Inside Team AB</div><div class="m">Beslut 2 juli 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/682445-2026/html" rel="nofollow noopener" target="_blank">Externa platser enligt SoL</a></div><div class="w">Vann: Vardaga Äldreomsorg AB, Attendo Sverige AB, STIFTELSEN STORA SKÖNDAL, Nömmeberg AB, Vittsjö Omsorg AB, Vardaga Opalen AB, Norlandia Care Kosmo AB, Norlandia Äldreomsorg AB, Vardaga Nytida Omsorg AB, Vardaga Rosstorp AB, Villa Lunnagård AB</div><div class="m">Beslut 20 maj 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/678977-2026/html" rel="nofollow noopener" target="_blank">Färdtjänstbuss (3,5 ton) med påbyggnation</a></div><div class="w">Vann: Bilia Center Auto AB</div><div class="m">Beslut 14 apr. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-forproj-864763-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Förprojektering Slagstavägen</a></div><div class="w">Vann: <a href="/leverantor/lektus-sweden-ab.html">Lektus Sweden AB</a></div><div class="m">Beslut 10 dec. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 1 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-fastigh-844422-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Fastighetsutvecklare</a></div><div class="w">Vann: Zynka BIM AB</div><div class="m">Beslut 1 dec. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-mattekn-843994-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Mättekniker BoBy</a></div><div class="w">Vann: <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a></div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/e-arkiv-820326-2026.html">E-arkiv</a></div><div class="w">Vann: <a href="/leverantor/arkivit-ab.html">ArkivIT AB</a></div><div class="m">Beslut 3 nov. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-arkitek-856289-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Arkitekt för tidiga skeden - utbildningsfastigheter</a></div><div class="w">Vann: Snidare Arkitekter AB</div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-dagvatt-758244-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Dagvattenutredning Tuna gård</a></div><div class="w">Vann: <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a></div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-tulling-760150-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Tullinge Skyfallsutredning</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 1 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-granskn-748266-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Granskning av projekterad belysningslösning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 28 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/tjanster-om-civil-beredskap-819089-2026.html">Tjänster om civil beredskap</a></div><div class="w">Vann: <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a></div><div class="m">Beslut 27 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-energid-720264-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Energideklaration</a></div><div class="w">Vann: <a href="/leverantor/ekselens-ab.html">Ekselens AB</a></div><div class="m">Beslut 14 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-energiu-709262-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Energiutredning och projektering av energieffektiviseringsåtgärder</a></div><div class="w">Vann: Zynka BIM AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 5 700 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-radonma-710424-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Radonmätning Botkyrkabyggen</a></div><div class="w">Vann: <a href="/leverantor/hifab-ab.html">Hifab AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 1 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-sakkunn-704084-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Sakkunnig inom tillgänglighet för bedömning av planerade åtgärder - Botkyrkabyggen</a></div><div class="w">Vann: <a href="/leverantor/ekselens-ab.html">Ekselens AB</a></div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 15 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/scanning-av-handlingar-739328-2026.html">Scanning av handlingar</a></div><div class="w">Vann: Astacus AB</div><div class="m">Beslut 7 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-dagvatt-694800-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Dagvattenutredning för resurscenter Moheden i Tullinge</a></div><div class="w">Vann: <a href="/leverantor/pontarius-ab.html">Pontarius AB</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-naturva-695114-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Naturvärdesinventering för projekt Moheden, Tullinge</a></div><div class="w">Vann: Naturcentrum Aktiebolag</div><div class="m">Beslut 5 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-riskana-695881-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Riskanalys samt mätning vibrationsalstrande arbeten</a></div><div class="w">Vann: <a href="/leverantor/nitro-consult-aktiebolag.html">Nitro Consult Aktiebolag</a></div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mark-och-va-arbeten-739498-2026.html">Mark- och VA arbeten</a></div><div class="w">Vann: <a href="/leverantor/lestra-entreprenad-sverige-ab.html">Lestra Entreprenad Sverige AB</a>, <a href="/leverantor/jarfalla-va-byggentreprenad-aktiebolag.html">Järfälla VA- &amp; Byggentreprenad Aktiebolag</a></div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/digital-tillsyn-740025-2026.html">Digital tillsyn</a></div><div class="w">Vann: Sensio Care AB</div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/vintervaghallning-tumba-varsta-720159-2026.html">Vinterväghållning Tumba-Vårsta</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 30 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 28 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-miljote-675206-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Miljöteknisk markundersökning för resurscenter Moheden, Tullinge</a></div><div class="w">Vann: <a href="/leverantor/structor-miljopartner-ab.html">Structor Miljöpartner AB</a></div><div class="m">Beslut 29 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/telefoni-som-tjanst-738775-2026.html">Telefoni som tjänst</a></div><div class="w">Vann: <a href="/leverantor/tele2-sverige-aktiebolag.html">Tele2 Sverige Aktiebolag</a></div><div class="m">Beslut 25 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 11 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lassmedstjanster-783643-2026.html">Låssmedstjänster</a></div><div class="w">Vann: <a href="/leverantor/certego-ab.html">Certego AB</a></div><div class="m">Beslut 25 sep. 2026 · <a href="/myndighet/aktiebolaget-botkyrkabyggen.html">Aktiebolaget Botkyrkabyggen</a></div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-arkitek-665012-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Arkitekt BOSS-boende</a></div><div class="w">Vann: <a href="/leverantor/cedervall-arkitekter-ab.html">Cedervall Arkitekter AB</a></div><div class="m">Beslut 22 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/personalfruktkorgar-775631-2026.html">Personalfruktkorgar</a></div><div class="w">Vann: <a href="/leverantor/foretagsvaxter-i-knivsta-ab.html">Företagsväxter i Knivsta AB</a></div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-belysni-645694-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Belysning</a></div><div class="w">Vann: <a href="/leverantor/intec-projektstyrning-stockholm-ab.html">INTEC Projektstyrning Stockholm AB</a></div><div class="m">Beslut 11 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 50 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/presentkort-662989-2026.html">Presentkort</a></div><div class="w">Vann: <a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a></div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/yrkesforberedande-och-yrkesinriktade-insatser-397718-2026.html">Yrkesförberedande och yrkesinriktade insatser</a></div><div class="w">Vann: JobYard Sverige AB, <a href="/leverantor/miljonbemanning-ab.html">Miljonbemanning AB</a></div><div class="m">Beslut 28 aug. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/ombyggnad-botkyrka-kommunhus-57583-2026.html">Ombyggnad Botkyrka kommunhus</a></div><div class="w">Vann: <a href="/leverantor/peab-sverige-ab.html">Peab Sverige AB</a></div><div class="m">Beslut 26 aug. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 440 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bemanning-sjukskoterskor-677647-2026.html">Bemanning: sjuksköterskor</a></div><div class="w">Vann: <a href="/leverantor/lakarleasing-sverige-ab.html">LäkarLeasing Sverige AB</a>, <a href="/leverantor/necessio-ab.html">Necessio AB</a>, <a href="/leverantor/viva-bemanning-ab.html">Viva Bemanning AB</a>, Med Hjärta och Hjärna AB, <a href="/leverantor/klara-d-ab.html">Klara D AB</a>, <a href="/leverantor/nurse-doc-partner-scandinavia-ab.html">Nurse &amp; Doc Partner Scandinavia AB</a>, <a href="/leverantor/adatocare-ab.html">AdatoCare AB</a>, Timmis Personal AB, AB Big Care, <a href="/leverantor/colligo-vardkompetens-ab.html">Colligo Vårdkompetens AB</a>, <a href="/leverantor/bonliva-ab.html">Bonliva AB</a>, <a href="/leverantor/vardbemanning-sverige-ab.html">Vårdbemanning Sverige AB</a>, <a href="/leverantor/qura-care-ab.html">Qura Care AB</a>, <a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a>, Curaliv AB, <a href="/leverantor/commitmed-group-ab.html">Commitmed Group AB</a></div><div class="m">Beslut 25 aug. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dis-tekniska-konsulter-49848-arkitek-628881-2026.html">Konkurrensutsättning av DIS Tekniska Konsulter 49848, Arkitekter Hallunda C</a></div><div class="w">Vann: <a href="/leverantor/landskapslaget-aktiebolag.html">Landskapslaget Aktiebolag</a></div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 700 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skolpyskologtjanster-676962-2026.html">Skolpyskologtjänster</a></div><div class="w">Vann: <a href="/leverantor/modigo-ab.html">Modigo AB</a>, <a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a>, Rova &amp; Sjögren Psykologi AB, Inside Team AB</div><div class="m">Beslut 2 juli 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/digital-larmplattform-268524-2026.html">Digital larmplattform</a></div><div class="w">Vann: <a href="/leverantor/addsecure-smart-rescue-nordic-ab.html">AddSecure Smart Rescue Nordic AB</a></div><div class="m">Beslut 12 juni 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/oppen-fritidsverksamhet-i-botkyrka-kommun-220027-2026.html">Öppen fritidsverksamhet i Botkyrka kommun</a></div><div class="w">Vann: STUDIEFRÄMJANDET, Vigör (Vigörgruppen), Stiftelsen Fryshuset, Rädda Barnen välfärd AB</div><div class="m">Beslut 10 juni 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 261 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/externa-platser-enligt-sol-682445-2026.html">Externa platser enligt SoL</a></div><div class="w">Vann: <a href="/leverantor/vardaga-aldreomsorg-ab.html">Vardaga Äldreomsorg AB</a>, <a href="/leverantor/attendo-sverige-ab.html">Attendo Sverige AB</a>, STIFTELSEN STORA SKÖNDAL, Nömmeberg AB, Vittsjö Omsorg AB, <a href="/leverantor/vardaga-opalen-ab.html">Vardaga Opalen AB</a>, Norlandia Care Kosmo AB, Norlandia Äldreomsorg AB, <a href="/leverantor/vardaga-nytida-omsorg-ab.html">Vardaga Nytida Omsorg AB</a>, <a href="/leverantor/vardaga-rosstorp-ab.html">Vardaga Rosstorp AB</a>, Villa Lunnagård AB</div><div class="m">Beslut 20 maj 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/nyckelfri-hemtjanst-209787-2026.html">Nyckelfri hemtjänst</a></div><div class="w">Vann: Phoniro AB</div><div class="m">Beslut 8 maj 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 5 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/overgripande-styr-och-overvakningssystem-for-fastigheter-397447-2026.html">Övergripande styr- och övervakningssystem för fastigheter</a></div><div class="w">Vann: <a href="/leverantor/nordomatic-aktiebolag.html">Nordomatic Aktiebolag</a></div><div class="m">Beslut 5 maj 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 3 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lagervistelse-lss-74585-2026.html">Lägervistelse LSS</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 20 apr. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/fardtjanstbuss-3-5-ton-med-pabyggnation-678977-2026.html">Färdtjänstbuss (3,5 ton) med påbyggnation</a></div><div class="w">Vann: Bilia Center Auto AB</div><div class="m">Beslut 14 apr. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/digitalt-personalarkiv-294364-2026.html">Digitalt personalarkiv</a></div><div class="w">Vann: Micro Data Skandinavien AB</div><div class="m">Beslut 13 apr. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · Värde 9 000 000 kr</div></li>
 </ul>
-<h2>Flest annonser i Tumba</h2>
-<ul class="cols"><li><a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> (49 annonser)</li><li>aktiebolaget botkyrkabyggen (1 annonser)</li></ul>
+<p>Visar de 40 senaste av 53.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a> (3 kontrakt)</li><li>Zynka BIM AB (2 kontrakt)</li><li><a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/ekselens-ab.html">Ekselens AB</a> (2 kontrakt)</li><li><a href="/leverantor/lestra-entreprenad-sverige-ab.html">Lestra Entreprenad Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/dedicare-sverige-ab.html">Dedicare Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/vardaga-aldreomsorg-ab.html">Vardaga Äldreomsorg AB</a> (2 kontrakt)</li><li><a href="/leverantor/vardaga-nytida-omsorg-ab.html">Vardaga Nytida Omsorg AB</a> (2 kontrakt)</li><li><a href="/leverantor/lektus-sweden-ab.html">Lektus Sweden AB</a> (1 kontrakt)</li><li><a href="/leverantor/arkivit-ab.html">ArkivIT AB</a> (1 kontrakt)</li><li>Snidare Arkitekter AB (1 kontrakt)</li><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (1 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> (70 annonser)</li><li><a href="/myndighet/aktiebolaget-botkyrkabyggen.html">Aktiebolaget Botkyrkabyggen</a> (3 annonser)</li></ul>
 <h2>Vanligaste branscherna</h2>
-<ul class="cols"><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (3 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (3 annonser)</li><li><a href="/bransch/63-logistik-och-resetjanster.html">Logistik och resetjänster</a> (2 annonser)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (2 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (2 annonser)</li><li><a href="/bransch/75-offentlig-forvaltning.html">Offentlig förvaltning</a> (1 annonser)</li><li><a href="/bransch/80-utbildning.html">Utbildning</a> (1 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (1 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (1 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (19 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (8 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (7 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (5 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (4 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (4 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (4 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (3 annonser)</li><li><a href="/bransch/75-offentlig-forvaltning.html">Offentlig förvaltning</a> (2 annonser)</li><li><a href="/bransch/63-logistik-och-resetjanster.html">Logistik och resetjänster</a> (2 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -361,21 +154,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

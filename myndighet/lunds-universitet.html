@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Lunds universitet: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Lunds universitet med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Lunds universitet, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/lunds-universitet.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Lunds universitet">
-  <meta property="og:description" content="Aktuella upphandlingar från Lunds universitet med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Lunds universitet, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/lunds-universitet.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Lunds universitet", "description": "Aktuella upphandlingar från Lunds universitet med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/lunds-universitet.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Lunds universitet" href="/rss/myndighet/lunds-universitet.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Lunds universitet", "description": "Aktuella upphandlingar från Lunds universitet, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/lunds-universitet.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Lunds universitet", "item": "https://www.vembudar.se/myndighet/lunds-universitet.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,46 +49,98 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Lunds universitet</p>
     <h1>Upphandlingar från Lunds universitet</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>6</b><span>öppna för anbud</span></div><div class="stat"><b>16</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>21</b><span>tilldelningar</span></div></div>
-<p>Lunds universitet i <a href="/upphandlingar/lund.html">Lund</a> har publicerat 37 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>7</b><span>öppna för anbud</span></div><div class="stat"><b>16</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>80</b><span>tilldelningar senaste året</span></div><div class="stat"><b>51</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Lunds universitet i <a href="/upphandlingar/lund.html">Lund</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811623-2026/html" rel="nofollow noopener" target="_blank">Järnhandelssortiment inklusive arbetskläder och -skor</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878324-2026/html" rel="nofollow noopener" target="_blank">Double Multilayer Monochromator for TomoWISE</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826991-2026/html" rel="nofollow noopener" target="_blank">Golvvård samt storstädning, höghöjdsstädning och andra tjänster</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/838124-2026/html" rel="nofollow noopener" target="_blank">Fönsterputstjänster för Lunds universitet</a></div><div class="m">Sista svarsdag 24 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865459-2026/html" rel="nofollow noopener" target="_blank">Mikrobiologiska säkerhetsbänkar ny annons</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876953-2026/html" rel="nofollow noopener" target="_blank">RF Modulator</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/jarnhandelssortiment-inklusive-arbetsklader-och-skor-811623-2026.html">Järnhandelssortiment inklusive arbetskläder och -skor</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/double-multilayer-monochromator-for-tomowise-878324-2026.html">Double Multilayer Monochromator for TomoWISE</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/golvvard-samt-storstadning-hoghojdsstadning-och-andra-tjanst-826991-2026.html">Golvvård samt storstädning, höghöjdsstädning och andra tjänster</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/fonsterputstjanster-for-lunds-universitet-838124-2026.html">Fönsterputstjänster för Lunds universitet</a></div><div class="m">Sista svarsdag 24 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mikrobiologiska-sakerhetsbankar-ny-annons-865459-2026.html">Mikrobiologiska säkerhetsbänkar ny annons</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/rf-modulator-876953-2026.html">RF Modulator</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mekanisk-tillverkning-163336-2026.html">Mekanisk tillverkning</a></div><div class="m">Sista svarsdag 10 sep. 2033 · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 3 000 000 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Lunds universitet?</h2>
+<section class="watch" data-kind="myndighet" data-key="lunds universitet" data-label="Lunds universitet">
+  <h2>Bevaka upphandlingar från Lunds universitet</h2>
+  <p>Få ett mejl när nya upphandlingar från Lunds universitet publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/lunds-universitet.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/amplified-laser-system-16231-2026.html">Amplified laser system</a></div><div class="w">Har avtalet: LIGHT CONVERSION, UAB</div><div class="m">Går ut 27 dec. 2026 · Värde 2 238 199 kr</div></li>
+<li><div class="t"><a href="/upphandling/temperature-controlled-plate-incubation-with-automatic-imagi-259089-2026.html">Temperature-controlled plate incubation with automatic imaging system</a></div><div class="w">Har avtalet: Formulatrix Europe Ltd</div><div class="m">Går ut 31 dec. 2026 · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/769192-2025/html" rel="nofollow noopener" target="_blank">Förmedling av poänggivande akademisk uppdragsutbildning inom arbets- och arbetsmiljörätt</a></div><div class="w">Har avtalet: Metodicum AB</div><div class="m">Går ut 31 dec. 2026</div></li>
+<li><div class="t"><a href="/upphandling/fonsterputstjanster-851750-2025.html">Fönsterputstjänster</a></div><div class="w">Har avtalet: Städ o Fönsterputs dax, Ultraputs AB, Pima Syd AB</div><div class="m">Går ut 31 dec. 2026</div></li>
+<li><div class="t"><a href="/upphandling/upgrade-of-two-existing-nikon-ti2-inverted-light-microscopes-301523-2026.html">Upgrade of two existing Nikon Ti2 inverted light microscopes at LBIC</a></div><div class="w">Har avtalet: Bergman Labora AB</div><div class="m">Går ut 15 jan. 2027 · Värde 7 350 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frontend-for-the-tomowise-beamline-107766-2026.html">Frontend for the TomoWISE beamline</a></div><div class="w">Har avtalet: TOYAMA Co., Ltd.</div><div class="m">Går ut 22 jan. 2027 · Värde 5 700 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kits-quanterix-15247-2026.html">Kits Quanterix</a></div><div class="w">Har avtalet: QUANTERIX CORPORATION</div><div class="m">Går ut 30 jan. 2027</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/232404-2025/html" rel="nofollow noopener" target="_blank">S-Band Klystrons</a></div><div class="w">Har avtalet: Canon Medical Components Europe B.V.</div><div class="m">Går ut 13 feb. 2027</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/233320-2025/html" rel="nofollow noopener" target="_blank">Komponenter för High Voltage Modulators</a></div><div class="w">Har avtalet: Nodica Group AB</div><div class="m">Går ut 13 feb. 2027</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/760527-2025/html" rel="nofollow noopener" target="_blank">Advanced platform for live-cell imaging and real-time analysis</a></div><div class="w">Har avtalet: Sartorius Lab Instruments GmbH &amp; Co. KG</div><div class="m">Går ut 25 feb. 2027 · Värde 1 761 240 kr</div></li>
+<li><div class="t"><a href="/upphandling/massmontersystem-lunds-universitet-632194-2025.html">Mässmontersystem, Lunds universitet</a></div><div class="w">Har avtalet: Pilreklam Aktiebolag</div><div class="m">Går ut 28 feb. 2027</div></li>
+<li><div class="t"><a href="/upphandling/amplified-femtosecond-laser-system-850536-2025.html">Amplified femtosecond laser system</a></div><div class="w">Har avtalet: LIGHT CONVERSION, UAB</div><div class="m">Går ut 18 mars 2027 · Värde 264 510 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/453959-2025/html" rel="nofollow noopener" target="_blank">VVS konsulttjänster</a></div><div class="w">Har avtalet: Erelko AB</div><div class="m">Går ut 31 mars 2027</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/649360-2025/html" rel="nofollow noopener" target="_blank">Kylar och frysar för laboratoriebruk</a></div><div class="w">Har avtalet: <a href="/leverantor/vwr-international-ab.html">VWR International AB</a>, AB Ninolab, LabTeam Scandinavia AB, BUCH &amp; HOLM A/S</div><div class="m">Går ut 31 mars 2027</div></li>
+<li><div class="t"><a href="/upphandling/specialsnickeritjanster-322394-2026.html">Specialsnickeritjänster</a></div><div class="w">Har avtalet: Bröderna Persson Specialsnickeri AB, Thage i Skåne Aktiebolag, Borstahusen Bygg &amp; Montage AB</div><div class="m">Går ut 2 apr. 2027</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/260049-2025/html" rel="nofollow noopener" target="_blank">Fastighetsservice IIIEE- Internationella Miljöinstitutet, Lunds universitet</a></div><div class="w">Har avtalet: Öresund Fastighetsservice AB</div><div class="m">Går ut 9 apr. 2027 · Värde 565 200 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/683229-2025/html" rel="nofollow noopener" target="_blank">Academic book-publishing</a></div><div class="w">Har avtalet: Manchester University Press, University of Manchester</div><div class="m">Går ut 29 apr. 2027</div></li>
+<li><div class="t"><a href="/upphandling/rental-of-an-advanced-lc-ms-ms-analytical-instrument-193663-2026.html">Rental of an advanced LC‑MS/MS analytical instrument</a></div><div class="w">Har avtalet: A/B Sciex AB</div><div class="m">Går ut 30 apr. 2027 · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/twist-custom-panel-423975-2026.html">Twist Custom Panel</a></div><div class="w">Har avtalet: Twist Bioscience Corporation</div><div class="m">Går ut 7 maj 2027</div></li>
+<li><div class="t"><a href="/upphandling/mekanisk-tillverkning-dis-v-2025-2329-tillverkning-av-mechma-638467-2026.html">Mekanisk tillverkning - DIS V 2025/2329. Tillverkning av ”MechMan_293 R1 injection point shielding”</a></div><div class="w">Har avtalet: Produktionsteknik i Lund AB</div><div class="m">Går ut 22 maj 2027 · Värde 64 900 kr</div></li>
+</ul>
+<p>Och 31 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/871322-2026/html" rel="nofollow noopener" target="_blank">High throughput high resolution mass spectrometer system</a></div><div class="w">Vann: Thermo Electron Sweden AB</div><div class="m">Beslut 7 dec. 2026 · Värde 11 498 714 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867365-2026/html" rel="nofollow noopener" target="_blank">Eventteknik och tillhörande tjänster</a></div><div class="w">Vann: Lunds Ljud AB, Audio &amp; Lights Group Sweden AB, Evenemangsteknik i Malmö AB, Creative Technology Northern Europe AB, Eurosound International Aktiebolag, Pearl Street Production Support AB</div><div class="m">Beslut 24 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881022-2026/html" rel="nofollow noopener" target="_blank">Electron Beam Lithography (EBL) Tool</a></div><div class="w">Vann: SEMTech Solutions, Inc.</div><div class="m">Beslut 24 nov. 2026 · Värde 23 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/775995-2026/html" rel="nofollow noopener" target="_blank">Laser tracker</a></div><div class="w">Vann: Hexagon Manufacturing Intelligence Nordic AB</div><div class="m">Beslut 29 sep. 2026 · Värde 2 567 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/770690-2026/html" rel="nofollow noopener" target="_blank">Elinstallationsmaterial</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 28 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/770701-2026/html" rel="nofollow noopener" target="_blank">Prototype Magnet Block</a></div><div class="w">Vann: Scanditronix Magnet Aktiebolag</div><div class="m">Beslut 25 sep. 2026 · Värde 3 890 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/761327-2026/html" rel="nofollow noopener" target="_blank">In-situ temperature measurement and control equipment</a></div><div class="w">Vann: LayTec</div><div class="m">Beslut 23 sep. 2026 · Värde 1 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/759667-2026/html" rel="nofollow noopener" target="_blank">Schema- och resursbokningssystem</a></div><div class="w">Vann: Timeedit AB</div><div class="m">Beslut 22 sep. 2026 · Värde 21 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/677682-2026/html" rel="nofollow noopener" target="_blank">Tekniker till evenemang</a></div><div class="w">Vann: big eye, Leo Erdfelt, Ninja Produktion Aktiebolag, Hippmedia AB, Invest In Audio - Sweden AB, Sahlin &amp; Gällring AB, TLsound AB, Hans Olsson Musikproduktion AB, <a href="/leverantor/unistage-technology-group-ab.html">Unistage Technology Group AB</a></div><div class="m">Beslut 18 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/721394-2026/html" rel="nofollow noopener" target="_blank">Resebyråtjänster</a></div><div class="w">Vann: DIB Services AB</div><div class="m">Beslut 18 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880442-2026/html" rel="nofollow noopener" target="_blank">Inductively coupled plasma-RIE (ICP-RIE) system</a></div><div class="w">Vann: Oxford Instruments GmbH</div><div class="m">Beslut 18 sep. 2026 · Värde 9 800 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/682222-2026/html" rel="nofollow noopener" target="_blank">Direct Laser Writer</a></div><div class="w">Vann: RAITH GmbH</div><div class="m">Beslut 11 sep. 2026 · Värde 5 884 189 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/762280-2026/html" rel="nofollow noopener" target="_blank">Konsulttjänst inom innovation och kollektiv mobilitet till K2</a></div><div class="w">Vann: Zeto ab</div><div class="m">Beslut 10 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/744872-2026/html" rel="nofollow noopener" target="_blank">580 nm laser system based on sum frequency mixing</a></div><div class="w">Vann: 4 Photonics AB</div><div class="m">Beslut 9 sep. 2026 · Värde 3 292 674 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/719381-2026/html" rel="nofollow noopener" target="_blank">Upphandling av Ledarskapsutbildning -UGL/UL/IL/THE</a></div><div class="w">Vann: <a href="/leverantor/kc-group-leadership-development-ab.html">KC Group Leadership Development AB</a>, Gällöfsta Perlan Ledarskap AB, Leda20, Schneede AB</div><div class="m">Beslut 8 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/747345-2026/html" rel="nofollow noopener" target="_blank">Complete Unmanned Aerial System (UAS) with associated equipment</a></div><div class="w">Vann: UAVE LIMITED</div><div class="m">Beslut 1 sep. 2026 · Värde 49 666 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/762734-2026/html" rel="nofollow noopener" target="_blank">Time-Resolved Fluorescence Streak Camera</a></div><div class="w">Vann: Hamamatsu Photonics Norden AB</div><div class="m">Beslut 1 sep. 2026 · Värde 1 282 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/682618-2026/html" rel="nofollow noopener" target="_blank">Focused Ion Beam, Scanning Electron Microscope (FIB-SEM)</a></div><div class="w">Vann: FEI EUROPE BV</div><div class="m">Beslut 28 aug. 2026 · Värde 27 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/663383-2026/html" rel="nofollow noopener" target="_blank">Minibioreactors for physiological characterization of microorganism</a></div><div class="w">Vann: <a href="/leverantor/vwr-international-ab.html">VWR International AB</a></div><div class="m">Beslut 21 aug. 2026 · Värde 950 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/722469-2026/html" rel="nofollow noopener" target="_blank">Omhändertagande av farligt avfall</a></div><div class="w">Vann: Ragn sells</div><div class="m">Beslut 17 aug. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/769145-2026/html" rel="nofollow noopener" target="_blank">Kommunikationstjänster</a></div><div class="w">Vann: Make Thrive AB, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, VIVA Media AB, Kanmalmo AB, Oppo Studio AB</div><div class="m">Beslut 8 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/high-throughput-high-resolution-mass-spectrometer-system-871322-2026.html">High throughput high resolution mass spectrometer system</a></div><div class="w">Vann: <a href="/leverantor/thermo-electron-sweden-ab.html">Thermo Electron Sweden AB</a></div><div class="m">Beslut 7 dec. 2026 · Värde 11 498 714 kr</div></li>
+<li><div class="t"><a href="/upphandling/eventteknik-och-tillhorande-tjanster-867365-2026.html">Eventteknik och tillhörande tjänster</a></div><div class="w">Vann: Lunds Ljud AB, Audio &amp; Lights Group Sweden AB, Evenemangsteknik i Malmö AB, Creative Technology Northern Europe AB, Eurosound International Aktiebolag, Pearl Street Production Support AB</div><div class="m">Beslut 24 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/electron-beam-lithography-ebl-tool-881022-2026.html">Electron Beam Lithography (EBL) Tool</a></div><div class="w">Vann: SEMTech Solutions, Inc.</div><div class="m">Beslut 24 nov. 2026 · Värde 23 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/laser-tracker-775995-2026.html">Laser tracker</a></div><div class="w">Vann: Hexagon Manufacturing Intelligence Nordic AB</div><div class="m">Beslut 29 sep. 2026 · Värde 2 567 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/elinstallationsmaterial-770690-2026.html">Elinstallationsmaterial</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 28 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/prototype-magnet-block-770701-2026.html">Prototype Magnet Block</a></div><div class="w">Vann: Scanditronix Magnet Aktiebolag</div><div class="m">Beslut 25 sep. 2026 · Värde 3 890 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/in-situ-temperature-measurement-and-control-equipment-761327-2026.html">In-situ temperature measurement and control equipment</a></div><div class="w">Vann: LayTec</div><div class="m">Beslut 23 sep. 2026 · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/schema-och-resursbokningssystem-759667-2026.html">Schema- och resursbokningssystem</a></div><div class="w">Vann: Timeedit AB</div><div class="m">Beslut 22 sep. 2026 · Värde 21 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniker-till-evenemang-677682-2026.html">Tekniker till evenemang</a></div><div class="w">Vann: big eye, Leo Erdfelt, Ninja Produktion Aktiebolag, Hippmedia AB, Invest In Audio - Sweden AB, Sahlin &amp; Gällring AB, TLsound AB, Hans Olsson Musikproduktion AB, <a href="/leverantor/unistage-technology-group-ab.html">Unistage Technology Group AB</a></div><div class="m">Beslut 18 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-721394-2026.html">Resebyråtjänster</a></div><div class="w">Vann: DIB Services AB</div><div class="m">Beslut 18 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/inductively-coupled-plasma-rie-icp-rie-system-880442-2026.html">Inductively coupled plasma-RIE (ICP-RIE) system</a></div><div class="w">Vann: Oxford Instruments GmbH</div><div class="m">Beslut 18 sep. 2026 · Värde 9 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/advanced-lc-ms-ms-system-for-nanofluidic-and-single-cell-app-631715-2026.html">Advanced LC‑MS/MS System for Nanofluidic and Single‑Cell Applications</a></div><div class="w">Vann: Shimadzu Filial Sverige</div><div class="m">Publicerad 14 sep. 2026 · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/direct-laser-writer-682222-2026.html">Direct Laser Writer</a></div><div class="w">Vann: RAITH GmbH</div><div class="m">Beslut 11 sep. 2026 · Värde 5 884 189 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsulttjanst-inom-innovation-och-kollektiv-mobilitet-till-k-762280-2026.html">Konsulttjänst inom innovation och kollektiv mobilitet till K2</a></div><div class="w">Vann: Zeto ab</div><div class="m">Beslut 10 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/580-nm-laser-system-based-on-sum-frequency-mixing-744872-2026.html">580 nm laser system based on sum frequency mixing</a></div><div class="w">Vann: 4 Photonics AB</div><div class="m">Beslut 9 sep. 2026 · Värde 3 292 674 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-ledarskapsutbildning-ugl-ul-il-the-719381-2026.html">Upphandling av Ledarskapsutbildning -UGL/UL/IL/THE</a></div><div class="w">Vann: <a href="/leverantor/kc-group-leadership-development-ab.html">KC Group Leadership Development AB</a>, Gällöfsta Perlan Ledarskap AB, Leda20, Schneede AB</div><div class="m">Beslut 8 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/reactor-for-high-purity-aluminium-nitride-growth-605881-2026.html">Reactor for high purity aluminium nitride growth</a></div><div class="w">Vann: TES CO.,LTD</div><div class="m">Publicerad 2 sep. 2026 · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/complete-unmanned-aerial-system-uas-with-associated-equipmen-747345-2026.html">Complete Unmanned Aerial System (UAS) with associated equipment</a></div><div class="w">Vann: UAVE LIMITED</div><div class="m">Beslut 1 sep. 2026 · Värde 49 666 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/time-resolved-fluorescence-streak-camera-762734-2026.html">Time-Resolved Fluorescence Streak Camera</a></div><div class="w">Vann: Hamamatsu Photonics Norden AB</div><div class="m">Beslut 1 sep. 2026 · Värde 1 282 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/focused-ion-beam-scanning-electron-microscope-fib-sem-682618-2026.html">Focused Ion Beam, Scanning Electron Microscope (FIB-SEM)</a></div><div class="w">Vann: FEI EUROPE BV</div><div class="m">Beslut 28 aug. 2026 · Värde 27 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arkitekttjanster-90101-2026.html">Arkitekttjänster</a></div><div class="w">Vann: Kanozi Arkitektur och Design AB, <a href="/leverantor/white-arkitekter-aktiebolag.html">White arkitekter Aktiebolag</a>, <a href="/leverantor/c-f-moller-sverige-ab.html">C.F. Møller Sverige AB</a></div><div class="m">Beslut 21 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/minibioreactors-for-physiological-characterization-of-microo-663383-2026.html">Minibioreactors for physiological characterization of microorganism</a></div><div class="w">Vann: <a href="/leverantor/vwr-international-ab.html">VWR International AB</a></div><div class="m">Beslut 21 aug. 2026 · Värde 950 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/omhandertagande-av-farligt-avfall-722469-2026.html">Omhändertagande av farligt avfall</a></div><div class="w">Vann: Ragn sells</div><div class="m">Beslut 17 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/ultrasensitive-simoa-kits-for-measurements-v2024-454-477004-2026.html">Ultrasensitive Simoa kits for measurements (V2024/454)</a></div><div class="w">Vann: QUANTERIX CORPORATION</div><div class="m">Publicerad 10 juli 2026</div></li>
+<li><div class="t"><a href="/upphandling/prism-apparatur-for-isolering-av-langerhanska-oar-478569-2026.html">PRISM apparatur för isolering av langerhanska öar</a></div><div class="w">Vann: Biorep Technologies Inc</div><div class="m">Publicerad 10 juli 2026</div></li>
+<li><div class="t"><a href="/upphandling/tillbehor-rontgenutrustning-463690-2026.html">Tillbehör röntgenutrustning</a></div><div class="w">Vann: Scienta Omicron</div><div class="m">Publicerad 6 juli 2026 · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tillbehor-rontgenutrustning-463690-2026.html">Tillbehör röntgenutrustning</a></div><div class="w">Vann: Scienta Omicron</div><div class="m">Publicerad 6 juli 2026</div></li>
+<li><div class="t"><a href="/upphandling/iii-nitrid-mocvd-442513-2026.html">III-nitrid MOCVD</a></div><div class="w">Vann: <a href="/leverantor/aixtron-ltd.html">AIXTRON Ltd.</a></div><div class="m">Publicerad 29 juni 2026 · Värde 31 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/iii-nitrid-mocvd-442513-2026.html">III-nitrid MOCVD</a></div><div class="w">Vann: <a href="/leverantor/aixtron-ltd.html">AIXTRON Ltd.</a></div><div class="m">Publicerad 29 juni 2026 · Värde 31 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/iii-nitrid-mocvd-442513-2026.html">III-nitrid MOCVD</a></div><div class="w">Vann: <a href="/leverantor/aixtron-ltd.html">AIXTRON Ltd.</a></div><div class="m">Publicerad 29 juni 2026 · Värde 31 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/temperature-controlled-plate-incubation-with-automatic-imagi-259089-2026.html">Temperature-controlled plate incubation with automatic imaging system</a></div><div class="w">Vann: Formulatrix Europe Ltd</div><div class="m">Beslut 25 juni 2026 · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upgrade-of-two-existing-nikon-ti2-inverted-light-microscopes-301523-2026.html">Upgrade of two existing Nikon Ti2 inverted light microscopes at LBIC</a></div><div class="w">Vann: Bergman Labora AB</div><div class="m">Beslut 23 juni 2026 · Värde 7 350 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resurshanteringssystem-159773-2026.html">Resurshanteringssystem</a></div><div class="w">Vann: AR Internetplatsen Aktiebolag</div><div class="m">Beslut 22 juni 2026 · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/twist-custom-panel-423975-2026.html">Twist Custom Panel</a></div><div class="w">Vann: Twist Bioscience Corporation</div><div class="m">Publicerad 19 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/ios-macos-och-ipados-klienter-308415-2026.html">iOS-, macOS- och iPadOS-klienter</a></div><div class="w">Vann: <a href="/leverantor/dustin-sverige-ab.html">Dustin Sverige AB</a></div><div class="m">Beslut 12 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/advanced-platform-for-live-cell-imaging-and-real-time-analys-286290-2026.html">Advanced platform for live cell imaging and real-time analysis</a></div><div class="w">Vann: Sartorius Lab Instruments GmbH &amp; Co. KG</div><div class="m">Beslut 11 juni 2026 · Värde 3 049 898 kr</div></li>
+<li><div class="t"><a href="/upphandling/komponenter-till-gas-och-vatskeledningssystem-271296-2026.html">Komponenter till gas och vätskeledningssystem</a></div><div class="w">Vann: SVAFAB Stockholm Valve &amp; Fitting AB</div><div class="m">Beslut 10 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/bevakningstjanster-175233-2026.html">Bevakningstjänster</a></div><div class="w">Vann: <a href="/leverantor/tempest-security-sverige-ab.html">Tempest Security Sverige AB</a>, <a href="/leverantor/avarn-security-ab.html">Avarn Security AB</a></div><div class="m">Beslut 1 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/mekanisk-tillverkning-dis-v-2025-2329-tillverkning-av-mechma-638467-2026.html">Mekanisk tillverkning - DIS V 2025/2329. Tillverkning av ”MechMan_293 R1 injection point shielding”</a></div><div class="w">Vann: Produktionsteknik i Lund AB</div><div class="m">Beslut 27 maj 2026 · Värde 64 900 kr</div></li>
+<li><div class="t"><a href="/upphandling/driftentreprenad-max-iv-143841-2026.html">Driftentreprenad MAX IV</a></div><div class="w">Vann: <a href="/leverantor/caverion-sverige-ab.html">Caverion Sverige AB</a></div><div class="m">Beslut 25 maj 2026 · Värde 6 893 750 kr</div></li>
 </ul>
+<p>Visar de 40 senaste av 80.</p>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li>Thermo Electron Sweden AB (1)</li><li>Lunds Ljud AB (1)</li><li>Audio &amp; Lights Group Sweden AB (1)</li><li>Evenemangsteknik i Malmö AB (1)</li><li>Creative Technology Northern Europe AB (1)</li><li>Eurosound International Aktiebolag (1)</li><li>Pearl Street Production Support AB (1)</li><li>SEMTech Solutions, Inc. (1)</li><li>Hexagon Manufacturing Intelligence Nordic AB (1)</li><li><a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a> (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (15 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (6 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (3 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (3 annonser)</li><li><a href="/bransch/31-elutrustning-och-belysning.html">Elutrustning och belysning</a> (2 annonser)</li><li><a href="/bransch/65-el-gas-och-vatten-drift.html">El, gas och vatten (drift)</a> (1 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (1 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/aixtron-ltd.html">AIXTRON Ltd.</a> (3 kontrakt)</li><li><a href="/leverantor/vwr-international-ab.html">VWR International AB</a> (2 kontrakt)</li><li>QUANTERIX CORPORATION (2 kontrakt)</li><li>Biorep Technologies Inc (2 kontrakt)</li><li>Scienta Omicron (2 kontrakt)</li><li>Sartorius Lab Instruments GmbH &amp; Co. KG (2 kontrakt)</li><li>LIGHT CONVERSION, UAB (2 kontrakt)</li><li><a href="/leverantor/thermo-electron-sweden-ab.html">Thermo Electron Sweden AB</a> (1 kontrakt)</li><li>Lunds Ljud AB (1 kontrakt)</li><li>Audio &amp; Lights Group Sweden AB (1 kontrakt)</li><li>Evenemangsteknik i Malmö AB (1 kontrakt)</li><li>Creative Technology Northern Europe AB (1 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (39 annonser)</li><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (12 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (8 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (6 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (4 annonser)</li><li><a href="/bransch/44-byggmaterial.html">Byggmaterial</a> (3 annonser)</li><li><a href="/bransch/31-elutrustning-och-belysning.html">Elutrustning och belysning</a> (3 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (3 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (2 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (2 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -354,21 +167,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

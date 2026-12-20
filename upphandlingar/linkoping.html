@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar i Linköping: 32 öppna just nu | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar i Linköping från TED: 32 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen." />
+  <title>Upphandlingar i Linköping: 41 öppna just nu | vembudar.se</title>
+  <meta name="description" content="Offentliga upphandlingar i Linköping från TED: 41 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/linkoping.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Offentliga upphandlingar i Linköping">
-  <meta property="og:description" content="Offentliga upphandlingar i Linköping från TED: 32 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.">
+  <meta property="og:description" content="Offentliga upphandlingar i Linköping från TED: 41 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/linkoping.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Linköping", "description": "Offentliga upphandlingar i Linköping från TED: 32 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.", "url": "https://www.vembudar.se/upphandlingar/linkoping.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Offentliga upphandlingar i Linköping" href="/rss/ort/linkoping.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Linköping", "description": "Offentliga upphandlingar i Linköping från TED: 41 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.", "url": "https://www.vembudar.se/upphandlingar/linkoping.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Offentliga upphandlingar i Linköping", "item": "https://www.vembudar.se/upphandlingar/linkoping.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,91 +49,134 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Offentliga upphandlingar i Linköping</p>
     <h1>Offentliga upphandlingar i Linköping</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>32</b><span>öppna för anbud</span></div><div class="stat"><b>107</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>63</b><span>tilldelningar</span></div></div>
-<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Linköping har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka företag som vunnit de senaste upphandlingarna, vilket ger en bra bild av vilka du konkurrerar med.</p>
-<h2>Öppna upphandlingar i Linköping</h2>
+<div class="stats"><div class="stat"><b>41</b><span>öppna för anbud</span></div><div class="stat"><b>107</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>249</b><span>tilldelningar senaste året</span></div><div class="stat"><b>47</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Linköping har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka avtal som går ut det närmaste året och vilka företag som vunnit, vilket ger en bra bild av vem du konkurrerar med.</p>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/801536-2026/html" rel="nofollow noopener" target="_blank">IT-Infrastruktur</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Uppskattat värde 2 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808473-2026/html" rel="nofollow noopener" target="_blank">PICC-line set och tillbehör</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 9 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814391-2026/html" rel="nofollow noopener" target="_blank">Bostäder med särskild service LSS Yrkesvägen 2-4</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/815410-2026/html" rel="nofollow noopener" target="_blank">Bostäder med särskild service LSS Valthornsgatan 3</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/858020-2026/html" rel="nofollow noopener" target="_blank">Upphandling Ramavtal IT-arkitekt</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819008-2026/html" rel="nofollow noopener" target="_blank">Service- och underhållsavtal av säkerhetssystem på Rättspsykiatriska kliniken</a></div><div class="m">Sista svarsdag 30 dec. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/845269-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Ventilation</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a> · Uppskattat värde 70 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/790034-2026/html" rel="nofollow noopener" target="_blank">Renovering och ombyggnad av kontor, Stockholms län</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 400 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835457-2026/html" rel="nofollow noopener" target="_blank">Lagringssystem</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/kommunalforbundet-itsam.html">Kommunalförbundet Itsam</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842437-2026/html" rel="nofollow noopener" target="_blank">Mättjänster - kontroll av renrum, operationssalar och annan kontrollerad miljö</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859672-2026/html" rel="nofollow noopener" target="_blank">Property insurance super computer</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/linkopings-universitet.html">Linköpings Universitet</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825286-2026/html" rel="nofollow noopener" target="_blank">Korsbandsfixation</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841683-2026/html" rel="nofollow noopener" target="_blank">Förbrukningsmaterial Dialys</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808850-2026/html" rel="nofollow noopener" target="_blank">Ramavtal eventbyråtjänster</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/797844-2026/html" rel="nofollow noopener" target="_blank">Kryostater</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847643-2026/html" rel="nofollow noopener" target="_blank">BIM-viewer och informationsplattform för fastighetsförvaltning</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855836-2026/html" rel="nofollow noopener" target="_blank">BIM-viewer och informationsplattform för fastighetsförvaltning</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867929-2026/html" rel="nofollow noopener" target="_blank">Avancerad Spirometri</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859575-2026/html" rel="nofollow noopener" target="_blank">Transport och behandling av rökgasreningsrester från förbränningsanläggningar</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Uppskattat värde 35 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841217-2026/html" rel="nofollow noopener" target="_blank">Bentäthetsmätare</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843644-2026/html" rel="nofollow noopener" target="_blank">Konsult DP</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847800-2026/html" rel="nofollow noopener" target="_blank">Blomsterlökar, tulpaner och lökmixar</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 1 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873903-2026/html" rel="nofollow noopener" target="_blank">Ramavtal byggledning broreparationer</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865066-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Förstudie arkitektur och stadsbyggnad</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882351-2026/html" rel="nofollow noopener" target="_blank">Komplett terapeutiskt system för aferesbehandlingar</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866817-2026/html" rel="nofollow noopener" target="_blank">Koronar angio och PCI- produkter</a></div><div class="m">Sista svarsdag 30 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 80 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846953-2026/html" rel="nofollow noopener" target="_blank">Nybyggnation av flerbostadshus Kv. Idrottsföreningen 1</a></div><div class="m">Sista svarsdag 15 feb. 2027 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Uppskattat värde 180 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/742636-2026/html" rel="nofollow noopener" target="_blank">Hyrbemanning inom hälso- och sjukvården i samordnad upphandling för Sveriges regioner</a></div><div class="m">Sista svarsdag 31 dec. 2033 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 55 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813131-2026/html" rel="nofollow noopener" target="_blank">DIS Upphandlingskonsulter och avtalsförvaltare</a></div><div class="m">Sista svarsdag 31 okt. 2036 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 24 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/837152-2026/html" rel="nofollow noopener" target="_blank">DIS Serverutrustning</a></div><div class="m">Sista svarsdag 30 nov. 2036 · <a href="/myndighet/linkopings-universitet.html">Linköpings Universitet</a> · Uppskattat värde 100 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/776310-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem (DIS): Projekterings-, installationslednings- och entreprenadbesiktningsuppdrag Elkraftförsörjning</a></div><div class="m">Sista svarsdag 14 jan. 2037 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/791943-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem (DIS): Projekt- och byggledningsuppdrag, ledande roller</a></div><div class="m">Sista svarsdag 14 jan. 2037 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 200 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/it-infrastruktur-801536-2026.html">IT-Infrastruktur</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Uppskattat värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/picc-line-set-och-tillbehor-808473-2026.html">PICC-line set och tillbehör</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 9 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-yrkesvagen-2-4-814391-2026.html">Bostäder med särskild service LSS Yrkesvägen 2-4</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-valthornsgatan-3-815410-2026.html">Bostäder med särskild service LSS Valthornsgatan 3</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-ramavtal-it-arkitekt-858020-2026.html">Upphandling Ramavtal IT-arkitekt</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/service-och-underhallsavtal-av-sakerhetssystem-pa-rattspsyki-819008-2026.html">Service- och underhållsavtal av säkerhetssystem på Rättspsykiatriska kliniken</a></div><div class="m">Sista svarsdag 30 dec. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-ventilation-845269-2026.html">Ramavtal Ventilation</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a> · Uppskattat värde 70 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/renovering-och-ombyggnad-av-kontor-stockholms-lan-790034-2026.html">Renovering och ombyggnad av kontor, Stockholms län</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 400 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lagringssystem-835457-2026.html">Lagringssystem</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/kommunalforbundet-itsam.html">Kommunalförbundet Itsam</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mattjanster-kontroll-av-renrum-operationssalar-och-annan-kon-842437-2026.html">Mättjänster - kontroll av renrum, operationssalar och annan kontrollerad miljö</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/property-insurance-super-computer-859672-2026.html">Property insurance super computer</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/linkopings-universitet.html">Linköpings Universitet</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/korsbandsfixation-825286-2026.html">Korsbandsfixation</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/forbrukningsmaterial-dialys-841683-2026.html">Förbrukningsmaterial Dialys</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-eventbyratjanster-808850-2026.html">Ramavtal eventbyråtjänster</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kryostater-797844-2026.html">Kryostater</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bim-viewer-och-informationsplattform-for-fastighetsforvaltni-847643-2026.html">BIM-viewer och informationsplattform för fastighetsförvaltning</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bim-viewer-och-informationsplattform-for-fastighetsforvaltni-855836-2026.html">BIM-viewer och informationsplattform för fastighetsförvaltning</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/avancerad-spirometri-867929-2026.html">Avancerad Spirometri</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/transport-och-behandling-av-rokgasreningsrester-fran-forbran-859575-2026.html">Transport och behandling av rökgasreningsrester från förbränningsanläggningar</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Uppskattat värde 35 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bentathetsmatare-841217-2026.html">Bentäthetsmätare</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsult-dp-843644-2026.html">Konsult DP</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/blomsterlokar-tulpaner-och-lokmixar-847800-2026.html">Blomsterlökar, tulpaner och lökmixar</a></div><div class="m">Sista svarsdag 23 jan. 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 1 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-byggledning-broreparationer-873903-2026.html">Ramavtal byggledning broreparationer</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-forstudie-arkitektur-och-stadsbyggnad-865066-2026.html">Ramavtal Förstudie arkitektur och stadsbyggnad</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/komplett-terapeutiskt-system-for-aferesbehandlingar-882351-2026.html">Komplett terapeutiskt system för aferesbehandlingar</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/koronar-angio-och-pci-produkter-866817-2026.html">Koronar angio och PCI- produkter</a></div><div class="m">Sista svarsdag 30 jan. 2027 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/nybyggnation-av-flerbostadshus-kv-idrottsforeningen-1-846953-2026.html">Nybyggnation av flerbostadshus Kv. Idrottsföreningen 1</a></div><div class="m">Sista svarsdag 15 feb. 2027 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Uppskattat värde 180 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/endoskopiutrustning-340716-2026.html">Endoskopiutrustning</a></div><div class="m">Sista svarsdag 31 jan. 2028 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-hyra-av-nya-och-begagnade-naturbr-52139-2026.html">Dynamiskt inköpssystem (DIS) - Hyra av nya och begagnade naturbruksmaskiner samt jordbruksredskap</a></div><div class="m">Sista svarsdag 19 jan. 2031 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-nya-och-begagnade-naturbruksmaski-52470-2026.html">Dynamiskt inköpssystem (DIS) - Nya och begagnade naturbruksmaskiner samt jordbruksredskap</a></div><div class="m">Sista svarsdag 19 jan. 2031 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ultraljud-622662-2026.html">Ultraljud</a></div><div class="m">Sista svarsdag 7 okt. 2031 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsulttjanster-81051-2026.html">Konsulttjänster</a></div><div class="m">Sista svarsdag 8 mars 2032 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hyrbemanning-inom-halso-och-sjukvarden-i-samordnad-upphandli-742636-2026.html">Hyrbemanning inom hälso- och sjukvården i samordnad upphandling för Sveriges regioner</a></div><div class="m">Sista svarsdag 31 dec. 2033 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 55 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/it-konsulter-dynamiskt-inkopssystem-383349-2026.html">IT-konsulter - Dynamiskt inköpssystem</a></div><div class="m">Sista svarsdag 18 nov. 2035 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 110 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/medicinska-simulatorer-dynamiskt-inkopssystem-312160-2026.html">Medicinska simulatorer - Dynamiskt inköpssystem</a></div><div class="m">Sista svarsdag 5 maj 2036 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/3d-skrivare-dynamiskt-inkopssystem-387095-2026.html">3D-skrivare</a></div><div class="m">Sista svarsdag 3 juni 2036 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/3d-skrivare-dynamiskt-inkopssystem-387095-2026.html">3D-skrivare - dynamiskt inköpssystem</a></div><div class="m">Sista svarsdag 3 juni 2036 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Uppskattat värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-upphandlingskonsulter-och-avtalsforvaltare-813131-2026.html">DIS Upphandlingskonsulter och avtalsförvaltare</a></div><div class="m">Sista svarsdag 31 okt. 2036 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 24 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-serverutrustning-837152-2026.html">DIS Serverutrustning</a></div><div class="m">Sista svarsdag 30 nov. 2036 · <a href="/myndighet/linkopings-universitet.html">Linköpings Universitet</a> · Uppskattat värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-projekterings-installationslednin-776310-2026.html">Dynamiskt inköpssystem (DIS): Projekterings-, installationslednings- och entreprenadbesiktningsuppdrag Elkraftförsörjning</a></div><div class="m">Sista svarsdag 14 jan. 2037 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-projekt-och-byggledningsuppdrag-l-791943-2026.html">Dynamiskt inköpssystem (DIS): Projekt- och byggledningsuppdrag, ledande roller</a></div><div class="m">Sista svarsdag 14 jan. 2037 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Uppskattat värde 200 000 000 kr</div></li>
 </ul>
-<h2>Vem vann upphandlingar i Linköping?</h2>
+<section class="watch" data-kind="ort" data-key="linköping" data-label="Linköping">
+  <h2>Bevaka upphandlingar i Linköping</h2>
+  <p>Få ett mejl när nya upphandlingar i Linköping publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/ort/linkoping.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/340503-1504-omb-skogslyckegatan-11-17-242408-2026.html">340503 1504 OMB Skogslyckegatan 11-17</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-byggservice-ab.html">Peab Byggservice AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Värde 116 820 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/367995-2025/html" rel="nofollow noopener" target="_blank">Ombyggnad av Björnkärrsgatan 4-6, Ostkupan 16</a></div><div class="w">Har avtalet: BC Linköping AB</div><div class="m">Går ut 31 dec. 2026 · Studentbostäder i Linköping AB · Värde 80 997 585 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/666891-2024/html" rel="nofollow noopener" target="_blank">Nybyggnation förskola och vårdboende, Lägerbålet 1</a></div><div class="w">Har avtalet: Ro-Gruppen Östergötland AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a> · Värde 223 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/675780-2023/html" rel="nofollow noopener" target="_blank">Matlab</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/linkopings-universitet.html">Linköpings universitet</a> · Värde 450 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/e22-brand-och-utrymningslarm-halltorp-kalmar-566456-2026.html">E22 Brand-och utrymningslarm, Halltorp Kalmar</a></div><div class="w">Har avtalet: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Går ut 7 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 23 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bodetablering-skogome-104679-2026.html">Bodetablering Skogome</a></div><div class="w">Har avtalet: <a href="/leverantor/cramo-ab.html">Cramo AB</a></div><div class="m">Går ut 15 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/42260-2024/html" rel="nofollow noopener" target="_blank">Triageringssystem på akut/ambulans</a></div><div class="w">Har avtalet: Predicare AB</div><div class="m">Går ut 21 jan. 2027 · kan förlängas · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Värde 4 709 400 kr</div></li>
+<li><div class="t"><a href="/upphandling/e27-hiss-halltorp-kalmar-ny-upphandling-424095-2026.html">E27 Hiss, Halltorp Kalmar ny upphandling</a></div><div class="w">Har avtalet: <a href="/leverantor/alt-hiss-ab.html">ALT Hiss AB</a></div><div class="m">Går ut 27 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/683901-2025/html" rel="nofollow noopener" target="_blank">Avrop Projekt-/Byggledare DIS-avtal område 1</a></div><div class="w">Har avtalet: PlanProj AB, Projektteknik Kraft &amp; Automation Öst AB, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/90893-2025/html" rel="nofollow noopener" target="_blank">Service och underhåll av mätinstrument</a></div><div class="w">Har avtalet: Alnab Armatur Aktiebolag</div><div class="m">Går ut 2 feb. 2027 · kan förlängas · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/220697-2025/html" rel="nofollow noopener" target="_blank">Rekryteringstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/experis-ab.html">Experis AB</a>, Capus AB, <a href="/leverantor/randstad-ab.html">Randstad AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · Specialfastigheter Sverige Aktiebolag · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/237855-2025/html" rel="nofollow noopener" target="_blank">Inre Skötsel/städning Studentbostäder</a></div><div class="w">Har avtalet: <a href="/leverantor/coor-ilv-ab.html">Coor ILV AB</a>, <a href="/leverantor/iss-facility-services-ab.html">ISS Facility Services AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · Studentbostäder i Linköping AB · Värde 18 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsult-projektledning-347310-2026.html">Konsult Projektledning</a></div><div class="w">Har avtalet: Projektallians i Sverige AB, Ztreamline AB, Veiström Byggkonsult</div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/775665-2024/html" rel="nofollow noopener" target="_blank">Elarbeten</a></div><div class="w">Har avtalet: MJ Fjärrvärme &amp; vvs AB, Grebo El Aktiebolag, Ternstedt Invent, PLW Elteknik AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, El-Partner Linköping AB</div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/165826-2024/html" rel="nofollow noopener" target="_blank">Preparedness provision: Freeze dryers procurement for in-house food production and storage</a></div><div class="w">Har avtalet: wave trockensysteme GmbH</div><div class="m">Går ut 6 mars 2027 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Värde 8 480 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skogsbrandsbevakning-med-flyg-i-ostergotland-207577-2026.html">Skogsbrandsbevakning med flyg i Östergötland</a></div><div class="w">Har avtalet: FRIVILLIGA FLYGKÅREN</div><div class="m">Går ut 14 mars 2027 · kan förlängas · LÄNSSTYRELSEN I ÖSTERGÖTLANDS LÄN · Värde 6 880 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/602631-2024/html" rel="nofollow noopener" target="_blank">Industrisanering samt torr- och våtsugsarbeten</a></div><div class="w">Har avtalet: Buchen Sweden AB</div><div class="m">Går ut 14 mars 2027 · kan förlängas · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Värde 215 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/197932-2025/html" rel="nofollow noopener" target="_blank">Reparationer och service av containrar</a></div><div class="w">Har avtalet: HaMi AB, Bobic Allsvets Aktiebolag</div><div class="m">Går ut 17 mars 2027 · kan förlängas · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-el-15402-2026.html">Ramavtal El</a></div><div class="w">Har avtalet: Plw Elteknik AB, Vallacom AB, <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a></div><div class="m">Går ut 31 mars 2027 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/316738-2025/html" rel="nofollow noopener" target="_blank">Egendoms- och ansvarsförsäkringsprogram</a></div><div class="w">Har avtalet: Trygg-Hansa Försäkring filial</div><div class="m">Går ut 31 mars 2027 · kan förlängas · Specialfastigheter Sverige Aktiebolag · Värde 4 700 602 kr</div></li>
+</ul>
+<p>Och 27 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834587-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter till Berggården mark &amp; bygg (DIS 22/268 Konsulttjänster Mark och bygg)</a></div><div class="w">Vann: <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Värde 1 498 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/870526-2026/html" rel="nofollow noopener" target="_blank">Våtrumsrenovering</a></div><div class="w">Vann: BC Linköping Byggservice AB, Golvkomfort i Linköping Aktiebolag</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868925-2026/html" rel="nofollow noopener" target="_blank">Flexibel Endoskopi förbrukningsmaterial - Omtag</a></div><div class="w">Vann: <a href="/leverantor/vingmed-ab.html">Vingmed AB</a>, Cook Sweden Aktiebolag</div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/860868-2026/html" rel="nofollow noopener" target="_blank">Ramavtal besiktning - mindre entreprenader</a></div><div class="w">Vann: <a href="/leverantor/hifab-ab.html">Hifab AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">Afry Infrastructure AB</a></div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872256-2026/html" rel="nofollow noopener" target="_blank">Fysioterapimaterial</a></div><div class="w">Vann: Widi Sport AB, <a href="/leverantor/medema-physio-ab.html">Medema Physio AB</a>, Foba Motion AB, Fysioline Sweden AB, Mediroyal Nordic AB, Catell AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844240-2026/html" rel="nofollow noopener" target="_blank">IVA- och IMA-sängar</a></div><div class="w">Vann: <a href="/leverantor/linet-sweden-ab.html">LINET Sweden AB</a></div><div class="m">Beslut 19 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868035-2026/html" rel="nofollow noopener" target="_blank">Ögonprotes glas och akryl</a></div><div class="w">Vann: Ansiktsproteser Bergslagen AB, F. Ad. Müller Söhne AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/792253-2026/html" rel="nofollow noopener" target="_blank">Drift av Vårdbostäderna Berga och Kärna</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 13 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826739-2026/html" rel="nofollow noopener" target="_blank">Kalk</a></div><div class="w">Vann: Nordkalk Aktiebolag</div><div class="m">Beslut 12 nov. 2026 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/783004-2026/html" rel="nofollow noopener" target="_blank">IT-stöd för ersättning vid vård av asylsökande</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 11 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/771404-2026/html" rel="nofollow noopener" target="_blank">Byggledning bro</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 6 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812180-2026/html" rel="nofollow noopener" target="_blank">Tankstation inklusive bränsle HVO100</a></div><div class="w">Vann: Energifabriken i Sverige AB</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843379-2026/html" rel="nofollow noopener" target="_blank">Rekvisitionsläkemedel ATC-kod L 2027 (Sydöstra-Ö)</a></div><div class="w">Vann: <a href="/leverantor/fresenius-kabi-ab.html">Fresenius Kabi AB</a>, Accord Healthcare AB, Pfizer AB, Immedica Pharma AB, Roche AB, Celltrion Sweden AB, <a href="/leverantor/orifarm-ab.html">Orifarm AB</a>, Janssen-Cilag Aktiebolag</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/850477-2026/html" rel="nofollow noopener" target="_blank">Ramavtal trädvård ver. 2</a></div><div class="w">Vann: Arboteket AB</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859748-2026/html" rel="nofollow noopener" target="_blank">Tillsyn kyl- och värmepumpanläggningar</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861523-2026/html" rel="nofollow noopener" target="_blank">Närvärme Halltorp, Kalmar</a></div><div class="w">Vann: Solör Bioenergi Värme AB</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 150 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/768296-2026/html" rel="nofollow noopener" target="_blank">Kliniskt beslutsstöd</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825877-2026/html" rel="nofollow noopener" target="_blank">Konsulttjänster - IFS</a></div><div class="w">Vann: Xeamit AB, Addovation Sweden AB, Align Consulting AB</div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/822004-2026/html" rel="nofollow noopener" target="_blank">Dosinjektor av radiofarmaka till Pet/CT</a></div><div class="w">Vann: CardiRad Sweden AB</div><div class="m">Beslut 30 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Värde 5 679 282 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/749204-2026/html" rel="nofollow noopener" target="_blank">Blomsterlökar, tulpaner, amaryllis och lökmixar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 29 okt. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861763-2026/html" rel="nofollow noopener" target="_blank">Ramavtal besiktning - Större entreprenader</a></div><div class="w">Vann: <a href="/leverantor/hifab-ab.html">Hifab AB</a></div><div class="m">Beslut 27 okt. 2026 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/783287-2026/html" rel="nofollow noopener" target="_blank">Konsulter KV Kalmar Syd</a></div><div class="w">Vann: Ingenjörsfirman Sverige AB, Invento vvs konsult AB, Kapena Consulting AB, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, EWM Solution AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 35 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/803565-2026/html" rel="nofollow noopener" target="_blank">Patientsängar och sängbord</a></div><div class="w">Vann: <a href="/leverantor/linet-sweden-ab.html">LINET Sweden AB</a>, <a href="/leverantor/medema-physio-ab.html">Medema Physio AB</a>, Direct Healthcare Group Sverige AB, Caretec</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865389-2026/html" rel="nofollow noopener" target="_blank">Industrisanering samt torr- och våtsugsarbeten</a></div><div class="w">Vann: Sanero AB</div><div class="m">Beslut 22 okt. 2026 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Värde 430 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/775627-2026/html" rel="nofollow noopener" target="_blank">Hyra av Grävmaskin för utbildning inom anläggningsmaskiner</a></div><div class="w">Vann: <a href="/leverantor/axima-ab.html">Axima AB</a></div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/778633-2026/html" rel="nofollow noopener" target="_blank">Teckenspråks- och dövblindtolk och skriv- och TSS-tolk</a></div><div class="w">Vann: <a href="/leverantor/elmera-tolkservice-ab.html">Elmera Tolkservice AB</a>, Jessicas skriv &amp;amp; tecken AB, <a href="/leverantor/jtolkforall-ab.html">Jtolkforall AB</a>, Klartecken AB, Meningsbyggarna Sthlm AB, Renes Tolkservice AB</div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/784222-2026/html" rel="nofollow noopener" target="_blank">Nätverk och säkerhet</a></div><div class="w">Vann: Cygate AB</div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/719194-2026/html" rel="nofollow noopener" target="_blank">Städmaskinservice</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 19 okt. 2026 · <a href="/myndighet/linkopings-universitet.html">Linköpings universitet</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/767981-2026/html" rel="nofollow noopener" target="_blank">Elhandel</a></div><div class="w">Vann: Bixia AB</div><div class="m">Beslut 15 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Värde 260 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/729725-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Mark- och exploateringskonsulter</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, Tibvik AB, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/755746-2026/html" rel="nofollow noopener" target="_blank">Rekvisitionsläkemedel - Immunglobuliner (J06BA02 och J06BB01) (Sydöstra-Ö)</a></div><div class="w">Vann: CSL Behring AB, Accord Healthcare AB, Takeda Pharma AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832897-2026/html" rel="nofollow noopener" target="_blank">Svetsbås</a></div><div class="w">Vann: Etra</div><div class="m">Beslut 7 okt. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Värde 657 786 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/746951-2026/html" rel="nofollow noopener" target="_blank">Bildskärmsglasögon</a></div><div class="w">Vann: Glasögonmagasinet Optik Sweden AB, Kafas Optik AB, <a href="/leverantor/specsavers-sweden-ab.html">Specsavers Sweden AB</a>, Synsam Group Sweden AB</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/776281-2026/html" rel="nofollow noopener" target="_blank">Utförandeentreprenad Skogome E3 Byggnad 034, 035, 041, 042</a></div><div class="w">Vann: NCC Sverige AB (mark-anläggning)</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 292 789 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812379-2026/html" rel="nofollow noopener" target="_blank">KV Kalmar syd</a></div><div class="w">Vann: Multibygg Sydost AB, YLAB Larssons Bygg AB</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 1 900 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/732954-2026/html" rel="nofollow noopener" target="_blank">Steriliseringsprodukter</a></div><div class="w">Vann: <a href="/leverantor/vingmed-ab.html">Vingmed AB</a>, Milmedtek AB, <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a>, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, Infection Prevention Solutions, Sweden AB, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/ast-medical-ab.html">AST Medical AB</a></div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/745051-2026/html" rel="nofollow noopener" target="_blank">Bostäder med särskild service LSS Alarp</a></div><div class="w">Vann: <a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a></div><div class="m">Beslut 29 sep. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Värde 6 706 550 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/713614-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem - Rådgivning Greppa näringen - anbudsinbjudan 11</a></div><div class="w">Vann: Limnomarin, GGI Sweden AB, Lovang Lantbrukskonsult AB, Växa Sverige, Meeja AB, Hushållningssällskapet i Östergötlands Län, <a href="/leverantor/kalmarsund-energi-miljo-ab.html">Kalmarsund Energi &amp; Miljö AB</a>, Agrotektbyrån, WAILA Aktiebolag, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 24 sep. 2026 · LÄNSSTYRELSEN I ÖSTERGÖTLANDS LÄN · Värde 2 887 700 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/659619-2026/html" rel="nofollow noopener" target="_blank">2-photon Microscope</a></div><div class="w">Vann: Bruker Luxendo GmbH</div><div class="m">Beslut 22 sep. 2026 · <a href="/myndighet/linkopings-universitet.html">Linköpings universitet</a> · Värde 5 861 993 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/687469-2026/html" rel="nofollow noopener" target="_blank">IT-partner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Värde 121 196 815 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-till-berggarden-mark-bygg-dis-22-268-kons-834587-2026.html">Tekniska konsulter till Berggården mark &amp; bygg (DIS 22/268 Konsulttjänster Mark och bygg)</a></div><div class="w">Vann: <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Värde 1 498 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vatrumsrenovering-870526-2026.html">Våtrumsrenovering</a></div><div class="w">Vann: BC Linköping Byggservice AB, Golvkomfort i Linköping Aktiebolag</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a></div></li>
+<li><div class="t"><a href="/upphandling/flexibel-endoskopi-forbrukningsmaterial-omtag-868925-2026.html">Flexibel Endoskopi förbrukningsmaterial - Omtag</a></div><div class="w">Vann: <a href="/leverantor/vingmed-ab.html">Vingmed AB</a>, <a href="/leverantor/cook-sweden-aktiebolag.html">Cook Sweden Aktiebolag</a></div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-besiktning-mindre-entreprenader-860868-2026.html">Ramavtal besiktning - mindre entreprenader</a></div><div class="w">Vann: <a href="/leverantor/hifab-ab.html">Hifab AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">Afry Infrastructure AB</a></div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a></div></li>
+<li><div class="t"><a href="/upphandling/fysioterapimaterial-872256-2026.html">Fysioterapimaterial</a></div><div class="w">Vann: Widi Sport AB, <a href="/leverantor/medema-physio-ab.html">Medema Physio AB</a>, Foba Motion AB, <a href="/leverantor/fysioline-sweden-ab.html">Fysioline Sweden AB</a>, <a href="/leverantor/mediroyal-nordic-ab.html">Mediroyal Nordic AB</a>, <a href="/leverantor/catell-ab.html">Catell AB</a></div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/iva-och-ima-sangar-844240-2026.html">IVA- och IMA-sängar</a></div><div class="w">Vann: <a href="/leverantor/linet-sweden-ab.html">LINET Sweden AB</a></div><div class="m">Beslut 19 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/ogonprotes-glas-och-akryl-868035-2026.html">Ögonprotes glas och akryl</a></div><div class="w">Vann: Ansiktsproteser Bergslagen AB, F. Ad. Müller Söhne AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/drift-av-vardbostaderna-berga-och-karna-792253-2026.html">Drift av Vårdbostäderna Berga och Kärna</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 13 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/kalk-826739-2026.html">Kalk</a></div><div class="w">Vann: <a href="/leverantor/nordkalk-aktiebolag.html">Nordkalk Aktiebolag</a></div><div class="m">Beslut 12 nov. 2026 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a></div></li>
+<li><div class="t"><a href="/upphandling/it-stod-for-ersattning-vid-vard-av-asylsokande-783004-2026.html">IT-stöd för ersättning vid vård av asylsökande</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 11 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/byggledning-bro-771404-2026.html">Byggledning bro</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 6 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/tankstation-inklusive-bransle-hvo100-812180-2026.html">Tankstation inklusive bränsle HVO100</a></div><div class="w">Vann: <a href="/leverantor/energifabriken-i-sverige-ab.html">Energifabriken i Sverige AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/rekvisitionslakemedel-atc-kod-l-2027-sydostra-o-843379-2026.html">Rekvisitionsläkemedel ATC-kod L 2027 (Sydöstra-Ö)</a></div><div class="w">Vann: <a href="/leverantor/fresenius-kabi-ab.html">Fresenius Kabi AB</a>, <a href="/leverantor/accord-healthcare-ab.html">Accord Healthcare AB</a>, Pfizer AB, Immedica Pharma AB, <a href="/leverantor/roche-ab.html">Roche AB</a>, <a href="/leverantor/celltrion-sweden-ab.html">Celltrion Sweden AB</a>, <a href="/leverantor/orifarm-ab.html">Orifarm AB</a>, Janssen-Cilag Aktiebolag</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-tradvard-ver-2-850477-2026.html">Ramavtal trädvård ver. 2</a></div><div class="w">Vann: <a href="/leverantor/arboteket-ab.html">Arboteket AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/tillsyn-kyl-och-varmepumpanlaggningar-859748-2026.html">Tillsyn kyl- och värmepumpanläggningar</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/narvarme-halltorp-kalmar-861523-2026.html">Närvärme Halltorp, Kalmar</a></div><div class="w">Vann: Solör Bioenergi Värme AB</div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kliniskt-beslutsstod-768296-2026.html">Kliniskt beslutsstöd</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/konsulttjanster-ifs-825877-2026.html">Konsulttjänster - IFS</a></div><div class="w">Vann: Xeamit AB, Addovation Sweden AB, Align Consulting AB</div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a></div></li>
+<li><div class="t"><a href="/upphandling/dosinjektor-av-radiofarmaka-till-pet-ct-822004-2026.html">Dosinjektor av radiofarmaka till Pet/CT</a></div><div class="w">Vann: <a href="/leverantor/cardirad-sweden-ab.html">CardiRad Sweden AB</a></div><div class="m">Beslut 30 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Värde 5 679 282 kr</div></li>
+<li><div class="t"><a href="/upphandling/blomsterlokar-tulpaner-amaryllis-och-lokmixar-749204-2026.html">Blomsterlökar, tulpaner, amaryllis och lökmixar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 29 okt. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-besiktning-storre-entreprenader-861763-2026.html">Ramavtal besiktning - Större entreprenader</a></div><div class="w">Vann: <a href="/leverantor/hifab-ab.html">Hifab AB</a></div><div class="m">Beslut 27 okt. 2026 · <a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a></div></li>
+<li><div class="t"><a href="/upphandling/konsulter-kv-kalmar-syd-783287-2026.html">Konsulter KV Kalmar Syd</a></div><div class="w">Vann: Ingenjörsfirman Sverige AB, Invento vvs konsult AB, Kapena Consulting AB, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, EWM Solution AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 35 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/patientsangar-och-sangbord-803565-2026.html">Patientsängar och sängbord</a></div><div class="w">Vann: <a href="/leverantor/linet-sweden-ab.html">LINET Sweden AB</a>, <a href="/leverantor/medema-physio-ab.html">Medema Physio AB</a>, <a href="/leverantor/direct-healthcare-group-sverige-ab.html">Direct Healthcare Group Sverige AB</a>, Caretec</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/industrisanering-samt-torr-och-vatsugsarbeten-865389-2026.html">Industrisanering samt torr- och våtsugsarbeten</a></div><div class="w">Vann: Sanero AB</div><div class="m">Beslut 22 okt. 2026 · <a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> · Värde 430 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hyra-av-gravmaskin-for-utbildning-inom-anlaggningsmaskiner-775627-2026.html">Hyra av Grävmaskin för utbildning inom anläggningsmaskiner</a></div><div class="w">Vann: <a href="/leverantor/axima-ab.html">Axima AB</a></div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/teckenspraks-och-dovblindtolk-och-skriv-och-tss-tolk-778633-2026.html">Teckenspråks- och dövblindtolk och skriv- och TSS-tolk</a></div><div class="w">Vann: <a href="/leverantor/elmera-tolkservice-ab.html">Elmera Tolkservice AB</a>, Jessicas skriv &amp;amp; tecken AB, <a href="/leverantor/jtolkforall-ab.html">Jtolkforall AB</a>, Klartecken AB, Meningsbyggarna Sthlm AB, Renes Tolkservice AB</div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/natverk-och-sakerhet-784222-2026.html">Nätverk och säkerhet</a></div><div class="w">Vann: <a href="/leverantor/cygate-ab.html">Cygate AB</a></div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/stadmaskinservice-719194-2026.html">Städmaskinservice</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 19 okt. 2026 · <a href="/myndighet/linkopings-universitet.html">Linköpings universitet</a></div></li>
+<li><div class="t"><a href="/upphandling/elhandel-767981-2026.html">Elhandel</a></div><div class="w">Vann: <a href="/leverantor/bixia-ab.html">Bixia AB</a></div><div class="m">Beslut 15 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Värde 260 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-mark-och-exploateringskonsulter-729725-2026.html">Ramavtal Mark- och exploateringskonsulter</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/tibvik-ab.html">Tibvik AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/rekvisitionslakemedel-immunglobuliner-j06ba02-och-j06bb01-sy-755746-2026.html">Rekvisitionsläkemedel - Immunglobuliner (J06BA02 och J06BB01) (Sydöstra-Ö)</a></div><div class="w">Vann: <a href="/leverantor/csl-behring-ab.html">CSL Behring AB</a>, <a href="/leverantor/accord-healthcare-ab.html">Accord Healthcare AB</a>, <a href="/leverantor/takeda-pharma-ab.html">Takeda Pharma AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/svetsbas-832897-2026.html">Svetsbås</a></div><div class="w">Vann: Etra</div><div class="m">Beslut 7 okt. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Värde 657 786 kr</div></li>
+<li><div class="t"><a href="/upphandling/bildskarmsglasogon-746951-2026.html">Bildskärmsglasögon</a></div><div class="w">Vann: Glasögonmagasinet Optik Sweden AB, Kafas Optik AB, <a href="/leverantor/specsavers-sweden-ab.html">Specsavers Sweden AB</a>, Synsam Group Sweden AB</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/utforandeentreprenad-skogome-e3-byggnad-034-035-041-042-776281-2026.html">Utförandeentreprenad Skogome E3 Byggnad 034, 035, 041, 042</a></div><div class="w">Vann: NCC Sverige AB (mark-anläggning)</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 292 789 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kv-kalmar-syd-812379-2026.html">KV Kalmar syd</a></div><div class="w">Vann: Multibygg Sydost AB, YLAB Larssons Bygg AB</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · Värde 1 900 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/steriliseringsprodukter-732954-2026.html">Steriliseringsprodukter</a></div><div class="w">Vann: <a href="/leverantor/vingmed-ab.html">Vingmed AB</a>, Milmedtek AB, <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a>, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, <a href="/leverantor/infection-prevention-solutions-sweden-ab.html">Infection Prevention Solutions, Sweden AB</a>, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/ast-medical-ab.html">AST Medical AB</a></div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a></div></li>
+<li><div class="t"><a href="/upphandling/bostader-med-sarskild-service-lss-alarp-745051-2026.html">Bostäder med särskild service LSS Alarp</a></div><div class="w">Vann: <a href="/leverantor/unika-lss-omsorg-sverige-ab.html">Unika LSS Omsorg Sverige AB</a></div><div class="m">Beslut 29 sep. 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · Värde 6 706 550 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-radgivning-greppa-naringen-anbudsinbj-713614-2026.html">Dynamiskt inköpssystem - Rådgivning Greppa näringen - anbudsinbjudan 11</a></div><div class="w">Vann: Limnomarin, GGI Sweden AB, Lovang Lantbrukskonsult AB, Växa Sverige, <a href="/leverantor/meeja-ab.html">Meeja AB</a>, Hushållningssällskapet i Östergötlands Län, <a href="/leverantor/kalmarsund-energi-miljo-ab.html">Kalmarsund Energi &amp; Miljö AB</a>, Agrotektbyrån, <a href="/leverantor/waila-aktiebolag.html">WAILA Aktiebolag</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 24 sep. 2026 · LÄNSSTYRELSEN I ÖSTERGÖTLANDS LÄN · Värde 2 887 700 kr</div></li>
+<li><div class="t"><a href="/upphandling/2-photon-microscope-659619-2026.html">2-photon Microscope</a></div><div class="w">Vann: Bruker Luxendo GmbH</div><div class="m">Beslut 22 sep. 2026 · <a href="/myndighet/linkopings-universitet.html">Linköpings universitet</a> · Värde 5 861 993 kr</div></li>
+<li><div class="t"><a href="/upphandling/it-partner-687469-2026.html">IT-partner</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · Värde 121 196 815 kr</div></li>
 </ul>
-<h2>Flest annonser i Linköping</h2>
-<ul class="cols"><li><a href="/myndighet/region-ostergotland.html">Region Östergötland</a> (64 annonser)</li><li><a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> (34 annonser)</li><li><a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> (20 annonser)</li><li><a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> (15 annonser)</li><li><a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> (12 annonser)</li><li><a href="/myndighet/linkopings-universitet.html">Linköpings universitet</a> (9 annonser)</li><li><a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a> (8 annonser)</li><li><a href="/myndighet/kommunalforbundet-itsam.html">Kommunalförbundet Itsam</a> (3 annonser)</li><li>sankt kors fastighetsaktiebolag (2 annonser)</li><li>aktiebolaget östgötatrafiken (1 annonser)</li></ul>
+<p>Visar de 40 senaste av 249.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (9 kontrakt)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (5 kontrakt)</li><li><a href="/leverantor/forsen-ab.html">Forsen AB</a> (5 kontrakt)</li><li><a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a> (4 kontrakt)</li><li><a href="/leverantor/mediplast-ab.html">Mediplast AB</a> (4 kontrakt)</li><li><a href="/leverantor/boston-scientific-nordic-ab.html">Boston Scientific Nordic AB</a> (4 kontrakt)</li><li><a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a> (4 kontrakt)</li><li><a href="/leverantor/ostgota-elitstad-ab.html">Östgöta Elitstäd AB</a> (4 kontrakt)</li><li><a href="/leverantor/peab-sverige-ab.html">Peab Sverige AB</a> (4 kontrakt)</li><li><a href="/leverantor/vingmed-ab.html">Vingmed AB</a> (3 kontrakt)</li><li><a href="/leverantor/hifab-ab.html">Hifab AB</a> (3 kontrakt)</li><li><a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a> (3 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/region-ostergotland.html">Region Östergötland</a> (130 annonser)</li><li><a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> (87 annonser)</li><li><a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> (42 annonser)</li><li><a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> (26 annonser)</li><li><a href="/myndighet/tekniska-verken-i-linkoping-ab-publ.html">Tekniska verken i Linköping AB (publ)</a> (25 annonser)</li><li><a href="/myndighet/linkopings-universitet.html">Linköpings Universitet</a> (13 annonser)</li><li><a href="/myndighet/lejonfastigheter-ab.html">Lejonfastigheter AB</a> (12 annonser)</li><li><a href="/myndighet/aktiebolaget-ostgotatrafiken.html">Aktiebolaget Östgötatrafiken</a> (8 annonser)</li><li><a href="/myndighet/kommunalforbundet-itsam.html">Kommunalförbundet Itsam</a> (3 annonser)</li><li><a href="/myndighet/tekniska-verken-linkoping-nat-ab.html">Tekniska verken Linköping Nät AB</a> (3 annonser)</li></ul>
 <h2>Vanligaste branscherna</h2>
-<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (26 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (12 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (10 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (8 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (7 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (7 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (6 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (4 annonser)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (4 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (4 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (70 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (45 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (32 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (21 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (21 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (20 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (20 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (12 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (12 annonser)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (10 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -399,21 +203,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

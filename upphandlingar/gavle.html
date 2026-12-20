@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar i Gävle: 14 öppna just nu | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar i Gävle från TED: 14 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen." />
+  <title>Upphandlingar i Gävle: 15 öppna just nu | vembudar.se</title>
+  <meta name="description" content="Offentliga upphandlingar i Gävle från TED: 15 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/gavle.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Offentliga upphandlingar i Gävle">
-  <meta property="og:description" content="Offentliga upphandlingar i Gävle från TED: 14 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.">
+  <meta property="og:description" content="Offentliga upphandlingar i Gävle från TED: 15 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/gavle.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Gävle", "description": "Offentliga upphandlingar i Gävle från TED: 14 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.", "url": "https://www.vembudar.se/upphandlingar/gavle.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Offentliga upphandlingar i Gävle" href="/rss/ort/gavle.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Gävle", "description": "Offentliga upphandlingar i Gävle från TED: 15 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.", "url": "https://www.vembudar.se/upphandlingar/gavle.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Offentliga upphandlingar i Gävle", "item": "https://www.vembudar.se/upphandlingar/gavle.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,56 +49,108 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Offentliga upphandlingar i Gävle</p>
     <h1>Offentliga upphandlingar i Gävle</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>14</b><span>öppna för anbud</span></div><div class="stat"><b>48</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>23</b><span>tilldelningar</span></div></div>
-<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Gävle har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka företag som vunnit de senaste upphandlingarna, vilket ger en bra bild av vilka du konkurrerar med.</p>
-<h2>Öppna upphandlingar i Gävle</h2>
+<div class="stats"><div class="stat"><b>15</b><span>öppna för anbud</span></div><div class="stat"><b>48</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>91</b><span>tilldelningar senaste året</span></div><div class="stat"><b>59</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Gävle har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka avtal som går ut det närmaste året och vilka företag som vunnit, vilket ger en bra bild av vem du konkurrerar med.</p>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/805138-2026/html" rel="nofollow noopener" target="_blank">Formgjutna hårdsitsar med tillhörande tjänster</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Uppskattat värde 3 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/800766-2026/html" rel="nofollow noopener" target="_blank">Totalentreprenad (ABT06) i samverkan avseende nybyggnation vattenverk samt om- och utbyggnation avloppsreningsverk</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Uppskattat värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/815883-2026/html" rel="nofollow noopener" target="_blank">OMTAG - Konventionella röntgenutrustningar</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/816671-2026/html" rel="nofollow noopener" target="_blank">Ambulansdäck och däckservice</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820882-2026/html" rel="nofollow noopener" target="_blank">Träd och buskar</a></div><div class="m">Sista svarsdag 28 dec. 2026 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855723-2026/html" rel="nofollow noopener" target="_blank">Projektledare för utbyggnad av avloppsreningsverk - program VA utveckling Östra Östhammar</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Uppskattat värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/864457-2026/html" rel="nofollow noopener" target="_blank">Kommunikationsbyrå</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/lantmateriet.html">Lantmäteriet</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869738-2026/html" rel="nofollow noopener" target="_blank">Programledare - Program VA Utveckling Östra Östhammar</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Uppskattat värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/802347-2026/html" rel="nofollow noopener" target="_blank">Upphandling av fornvård, skötselåtgärder vid fornlämningar 2027-2031</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 1 600 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812416-2026/html" rel="nofollow noopener" target="_blank">Upphandling av uppstallning av häst</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/822754-2026/html" rel="nofollow noopener" target="_blank">CRM-konsult för administration av marknadsföringskampanjer inom kollektivtrafik</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883235-2026/html" rel="nofollow noopener" target="_blank">Automationskonsult Gästrike Vatten AB</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Uppskattat värde 48 000 002 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842913-2026/html" rel="nofollow noopener" target="_blank">Upphandling av två naturvårdsbränningar i Gävleborgs län</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 1 600 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/817235-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem (DIS) maskinell slåtter, stubbdragning och fräsning</a></div><div class="m">Sista svarsdag 4 maj 2036 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/formgjutna-hardsitsar-med-tillhorande-tjanster-805138-2026.html">Formgjutna hårdsitsar med tillhörande tjänster</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Uppskattat värde 3 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/totalentreprenad-abt06-i-samverkan-avseende-nybyggnation-vat-800766-2026.html">Totalentreprenad (ABT06) i samverkan avseende nybyggnation vattenverk samt om- och utbyggnation avloppsreningsverk</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/omtag-konventionella-rontgenutrustningar-815883-2026.html">OMTAG - Konventionella röntgenutrustningar</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ambulansdack-och-dackservice-816671-2026.html">Ambulansdäck och däckservice</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/trad-och-buskar-820882-2026.html">Träd och buskar</a></div><div class="m">Sista svarsdag 28 dec. 2026 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/projektledare-for-utbyggnad-av-avloppsreningsverk-program-va-855723-2026.html">Projektledare för utbyggnad av avloppsreningsverk - program VA utveckling Östra Östhammar</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/kommunikationsbyra-864457-2026.html">Kommunikationsbyrå</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/lantmateriet.html">Lantmäteriet</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/programledare-program-va-utveckling-ostra-osthammar-869738-2026.html">Programledare - Program VA Utveckling Östra Östhammar</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-fornvard-skotselatgarder-vid-fornlamningar-20-802347-2026.html">Upphandling av fornvård, skötselåtgärder vid fornlämningar 2027-2031</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-uppstallning-av-hast-812416-2026.html">Upphandling av uppstallning av häst</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/crm-konsult-for-administration-av-marknadsforingskampanjer-i-822754-2026.html">CRM-konsult för administration av marknadsföringskampanjer inom kollektivtrafik</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/automationskonsult-gastrike-vatten-ab-883235-2026.html">Automationskonsult Gästrike Vatten AB</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Uppskattat värde 48 000 002 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-tva-naturvardsbranningar-i-gavleborgs-lan-842913-2026.html">Upphandling av två naturvårdsbränningar i Gävleborgs län</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-maskinell-slatter-stubbdragning-o-315166-2026.html">Dynamiskt inköpssystem (DIS) maskinell slåtter, stubbdragning och fräsning</a></div><div class="m">Sista svarsdag 4 maj 2036 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-maskinell-slatter-stubbdragning-o-817235-2026.html">Dynamiskt inköpssystem (DIS) maskinell slåtter, stubbdragning och fräsning</a></div><div class="m">Sista svarsdag 4 maj 2036 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Uppskattat värde 10 000 000 kr</div></li>
 </ul>
-<h2>Vem vann upphandlingar i Gävle?</h2>
+<section class="watch" data-kind="ort" data-key="gävle" data-label="Gävle">
+  <h2>Bevaka upphandlingar i Gävle</h2>
+  <p>Få ett mejl när nya upphandlingar i Gävle publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/ort/gavle.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/21949-2025/html" rel="nofollow noopener" target="_blank">Bentäthetsmätningsmaskin</a></div><div class="w">Har avtalet: Tromp Medical AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 5 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/225397-2024/html" rel="nofollow noopener" target="_blank">Telefoni/växeltjänst - kontaktcenter - Gävle Kommun</a></div><div class="w">Har avtalet: <a href="/leverantor/tele2-sverige-aktiebolag.html">Tele2 Sverige Aktiebolag</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/329688-2025/html" rel="nofollow noopener" target="_blank">Upphandling av restaurering av Galvån, maskin och arbetsledare</a></div><div class="w">Har avtalet: Älv-design AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 1 369 400 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/389658-2024/html" rel="nofollow noopener" target="_blank">Lagring, montering och utkörning av kärl, Gästrike återvinnare</a></div><div class="w">Har avtalet: Wmt Consulting AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/gastrike-atervinnare.html">Gästrike återvinnare</a></div></li>
+<li><div class="t"><a href="/upphandling/lovskogsrestaurering-flera-naturreservat-dis-rojningstjanste-444989-2026.html">Lövskogsrestaurering flera naturreservat (DIS Röjningstjänster 9860-2021)</a></div><div class="w">Har avtalet: Viltstation Boda</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 1 146 875 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/47014-2025/html" rel="nofollow noopener" target="_blank">Genomförande av medarbetarundersökningar med tillhörande systemstöd</a></div><div class="w">Har avtalet: Believe in People Innovation AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 700 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/525837-2025/html" rel="nofollow noopener" target="_blank">Uppdrag inom vattendragrestaurering Rivers of LIFE (DIS Grävmaskintjänster 9122-2021)</a></div><div class="w">Har avtalet: Micke Svenssons Verkstad och Entreprenad AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 764 400 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/531904-2024/html" rel="nofollow noopener" target="_blank">Beredskapstält</a></div><div class="w">Har avtalet: ADCURIS AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 2 843 853 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/739269-2024/html" rel="nofollow noopener" target="_blank">Lokalvård - Lantmäteriet</a></div><div class="w">Har avtalet: <a href="/leverantor/coor-service-management-aktiebolag.html">COOR Service Management Aktiebolag</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/lantmateriet.html">Lantmäteriet</a> · Värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/76333-2024/html" rel="nofollow noopener" target="_blank">Inhyrning av entreprenadmaskiner och kranbilar med förare till Gävle Energi AB 2023</a></div><div class="w">Har avtalet: Björns Åkeri Gävle Aktiebolag, Martinsson Transport Ab, <a href="/leverantor/j-lundin-ab.html">J Lundin AB</a>, Sundgrens Åkeri Aktiebolag, Mb Gräv &amp; Last Aktiebolag, <a href="/leverantor/furuviks-gravtjanst-ab.html">Furuviks Grävtjänst AB</a>, <a href="/leverantor/maserfrakt-aktiebolag.html">Maserfrakt Aktiebolag</a>, S H Transporter Aktiebolag, <a href="/leverantor/maskinring-gavle-dala-ek-for.html">Maskinring Gävle Dala Ek. För.</a>, Östhammars Schakt AB, Lantz Anläggning AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/gavle-energi-ab.html">Gävle Energi AB</a></div></li>
+<li><div class="t"><a href="/upphandling/radgivningstjanster-avseende-modulgrupper-2-4-9-11-13-14-16-77520-2026.html">Rådgivningstjänster avseende modulgrupper 2-4, 9-11, 13-14, 16, 19 och 22 (DIS Utökat Greppa Näringen för sju länsstyrelser, 74939-2021)</a></div><div class="w">Har avtalet: Växa Sverige, <a href="/leverantor/kalmarsund-energi-miljo-ab.html">Kalmarsund Energi &amp; Miljö AB</a>, <a href="/leverantor/hs-konsult-ab.html">HS Konsult AB</a>, <a href="/leverantor/meeja-ab.html">Meeja AB</a>, <a href="/leverantor/lantbruksradgivning-i-vast-ab.html">Lantbruksrådgivning i Väst AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 740 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/87645-2025/html" rel="nofollow noopener" target="_blank">Multilab Bollnäs och Gävle sjukhus</a></div><div class="w">Har avtalet: <a href="/leverantor/mediel-ab.html">Mediel AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 11 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/687725-2025/html" rel="nofollow noopener" target="_blank">Ramavtal konsultstöd inom civilt försvar, säkerhetsskydd och systematiskt säkerhets- och säkerhetsskyddsarbete</a></div><div class="w">Har avtalet: <a href="/leverantor/combitech-aktiebolag.html">Combitech Aktiebolag</a></div><div class="m">Går ut 13 jan. 2027 · <a href="/myndighet/statens-servicecenter.html">Statens servicecenter</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/136491-2024/html" rel="nofollow noopener" target="_blank">Barmarksrenhållning och sandupptagning inom Gävle kommun</a></div><div class="w">Har avtalet: <a href="/leverantor/maserfrakt-aktiebolag.html">Maserfrakt Aktiebolag</a></div><div class="m">Går ut 29 jan. 2027 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/180369-2024/html" rel="nofollow noopener" target="_blank">Systemstöd för hantering av avrop (hyrpersonal)</a></div><div class="w">Har avtalet: Inkopio AB</div><div class="m">Går ut 30 jan. 2027 · kan förlängas · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 2 700 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/334275-2024/html" rel="nofollow noopener" target="_blank">Klusterutvärdering: Effektutvärdering Arbete och studier</a></div><div class="w">Har avtalet: Strategirådet AB, <a href="/leverantor/ramboll-management-consulting-ab.html">Ramboll Management Consulting AB</a></div><div class="m">Går ut 30 jan. 2027 · Svenska ESF-rådet · Värde 1 125 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/166374-2025/html" rel="nofollow noopener" target="_blank">Maskiner till ortopediska operationer</a></div><div class="w">Har avtalet: <a href="/leverantor/johnson-johnson-aktiebolag.html">Johnson &amp; Johnson Aktiebolag</a>, <a href="/leverantor/linvatec-conmed-sweden-ab.html">Linvatec Conmed Sweden AB</a>, <a href="/leverantor/arthrex-sverige-ab.html">Arthrex Sverige AB</a>, Link Sweden AB, <a href="/leverantor/stryker-ab.html">Stryker AB</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/22302-2025/html" rel="nofollow noopener" target="_blank">Kontroller till analysarbete</a></div><div class="w">Har avtalet: <a href="/leverantor/bio-rad-laboratories-aktiebolag.html">Bio-Rad Laboratories Aktiebolag</a>, Sysmex Nordic ApS Filial Sverige</div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/706863-2024/html" rel="nofollow noopener" target="_blank">Transport av PD-material</a></div><div class="w">Har avtalet: Håkan Perssons Åkeri Aktiebolag</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/756720-2024/html" rel="nofollow noopener" target="_blank">Läkemedelsautomat</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+</ul>
+<p>Och 39 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868881-2026/html" rel="nofollow noopener" target="_blank">Brandskyddsutrustning och service</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873276-2026/html" rel="nofollow noopener" target="_blank">Leksands kommunkoncern- Fordonsförsäkring</a></div><div class="w">Vann: Dalarnas Försäkringsbolag</div><div class="m">Beslut 15 dec. 2026 · Försäkringsmäklarna Skeppsbron AB · Värde 3 687 360 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832294-2026/html" rel="nofollow noopener" target="_blank">Tonometrar</a></div><div class="w">Vann: Medilens Nordic AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 2 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869517-2026/html" rel="nofollow noopener" target="_blank">Reagenser, kontrollmaterial samt tillhörande instrument för analys av HbA1c och CRP</a></div><div class="w">Vann: Abbott Rapid Diagnostics AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/836717-2026/html" rel="nofollow noopener" target="_blank">Rekryteringssystem till Region Gävleborg</a></div><div class="w">Vann: <a href="/leverantor/grade-varbi-ab.html">Grade Varbi AB</a></div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/781793-2026/html" rel="nofollow noopener" target="_blank">Konventionella röntgenutrustningar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 10 nov. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/763114-2026/html" rel="nofollow noopener" target="_blank">Kompletterande beställning datanätinstallation</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 nov. 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 817 327 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875109-2026/html" rel="nofollow noopener" target="_blank">Medicinsk abstinensbehandling i slutenvården</a></div><div class="w">Vann: Lindalens Behandlingshem AB, Älvstorps Vård- och Behandlingshem AB</div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 108 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812384-2026/html" rel="nofollow noopener" target="_blank">Ramavtal - Diatermiutrustning, tillbehör, förbrukningsvaror och reservdelar</a></div><div class="w">Vann: Medicvent Aktiebolag, <a href="/leverantor/linvatec-conmed-sweden-ab.html">Linvatec Conmed Sweden AB</a>, Applied Medical Sverige AB, Erbe Sweden AB, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, Cortec Medical Aktiebolag, Karl Storz Endoskop Sverige AB, IntraMedic AB, <a href="/leverantor/molnlycke-health-care-ab.html">Mölnlycke Health Care AB</a>, Kungshusen Medicinska AB, <a href="/leverantor/olympus-sverige-ab.html">Olympus Sverige AB</a>, Johnson &amp; Johnson Aktiebolag, <a href="/leverantor/stryker-ab.html">Stryker AB</a></div><div class="m">Beslut 26 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834695-2026/html" rel="nofollow noopener" target="_blank">E-arkiv med funktioner för digital processhantering och e-signering</a></div><div class="w">Vann: MicroData Skandinavien AB</div><div class="m">Beslut 21 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/750009-2026/html" rel="nofollow noopener" target="_blank">Lokalvårdstjänster och Facility Management till HIG</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a></div><div class="m">Beslut 16 okt. 2026 · Högskolan i Gävle · Värde 45 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866835-2026/html" rel="nofollow noopener" target="_blank">Förbrukningsmaterial för kateterburen intervention</a></div><div class="w">Vann: Bentley InnoMed GmbH, Getinge Sverige Aktiebolag, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, Merit Medical Systems AB, Terumo Sweden AB, <a href="/leverantor/bracco-imaging-scandinavia-ab.html">Bracco Imaging Scandinavia AB</a>, Cook Sweden AB, Abbott Medical Sweden AB, WL Gore &amp; Associates Scandinavia AB, CorAnimus Healthtech AB, Vred Medical, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, Philips Aktiebolag, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, Balt Nordics AB, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a>, CardiRad Sweden AB, Boston Scientific Nordic AB, EPS Vascular AB</div><div class="m">Beslut 16 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/691312-2026/html" rel="nofollow noopener" target="_blank">Förhandsinsyn - Inbäddningsrobot</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/763174-2026/html" rel="nofollow noopener" target="_blank">Hyresmoduler 8M till Hudiksvalls Sjukhus</a></div><div class="w">Vann: MG Link AB</div><div class="m">Beslut 5 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 23 302 861 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/754629-2026/html" rel="nofollow noopener" target="_blank">Akutbord med funktion som öppen kuvös för neonatal- och barnsjukvård</a></div><div class="w">Vann: <a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a></div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/682492-2026/html" rel="nofollow noopener" target="_blank">Anläggande av intagsledningar i Dalälven, råvattenstation samt ledningar till förbehandlingsverk i Skutskär</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning Ab</a></div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Värde 54 375 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843402-2026/html" rel="nofollow noopener" target="_blank">Rekryteringssystem</a></div><div class="w">Vann: Talentech AB</div><div class="m">Beslut 16 sep. 2026 · Statens servicecenter</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/704957-2026/html" rel="nofollow noopener" target="_blank">Behandling av avfallet impregnerat trä från Gästrike Återvinnares återvinningscentraler och separat insamlat</a></div><div class="w">Vann: <a href="/leverantor/prezero-recycling-ab.html">Prezero Recycling AB</a></div><div class="m">Beslut 11 sep. 2026 · Gästrike Återvinnare · Värde 3 188 220 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/719938-2026/html" rel="nofollow noopener" target="_blank">Mobila gaslager för Gästrike Ekogas AB</a></div><div class="w">Vann: <a href="/leverantor/euromekanik-ab.html">Euromekanik AB</a></div><div class="m">Beslut 11 sep. 2026 · Gästrike Ekogas · Värde 17 313 245 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/694307-2026/html" rel="nofollow noopener" target="_blank">Utdatatjänster för Gästrike återvinnare</a></div><div class="w">Vann: Idata AB</div><div class="m">Beslut 9 sep. 2026 · Gästrike Återvinnare · Värde 3 988 545 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/707172-2026/html" rel="nofollow noopener" target="_blank">Executive Search</a></div><div class="w">Vann: <a href="/leverantor/experis-ab.html">Experis AB</a></div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/lantmateriet.html">Lantmäteriet</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/673419-2026/html" rel="nofollow noopener" target="_blank">Livsmedel - Kött, ekologisk potatis och rotfrukter, fisk, hönsägg, honung</a></div><div class="w">Vann: Gävle Partiaffär AB</div><div class="m">Beslut 26 aug. 2026 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/779233-2026/html" rel="nofollow noopener" target="_blank">Larmcentraltjänster och personlarm</a></div><div class="w">Vann: Avarn Security AB</div><div class="m">Beslut 12 mars 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/brandskyddsutrustning-och-service-868881-2026.html">Brandskyddsutrustning och service</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/leksands-kommunkoncern-fordonsforsakring-873276-2026.html">Leksands kommunkoncern- Fordonsförsäkring</a></div><div class="w">Vann: Dalarnas Försäkringsbolag</div><div class="m">Beslut 15 dec. 2026 · <a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> · Värde 3 687 360 kr</div></li>
+<li><div class="t"><a href="/upphandling/tonometrar-832294-2026.html">Tonometrar</a></div><div class="w">Vann: <a href="/leverantor/medilens-nordic-ab.html">Medilens Nordic AB</a></div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/reagenser-kontrollmaterial-samt-tillhorande-instrument-for-a-869517-2026.html">Reagenser, kontrollmaterial samt tillhörande instrument för analys av HbA1c och CRP</a></div><div class="w">Vann: Abbott Rapid Diagnostics AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/rekryteringssystem-till-region-gavleborg-836717-2026.html">Rekryteringssystem till Region Gävleborg</a></div><div class="w">Vann: <a href="/leverantor/grade-varbi-ab.html">Grade Varbi AB</a></div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konventionella-rontgenutrustningar-781793-2026.html">Konventionella röntgenutrustningar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 10 nov. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/kompletterande-bestallning-datanatinstallation-763114-2026.html">Kompletterande beställning datanätinstallation</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 nov. 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 817 327 kr</div></li>
+<li><div class="t"><a href="/upphandling/medicinsk-abstinensbehandling-i-slutenvarden-875109-2026.html">Medicinsk abstinensbehandling i slutenvården</a></div><div class="w">Vann: <a href="/leverantor/lindalens-behandlingshem-ab.html">Lindalens Behandlingshem AB</a>, Älvstorps Vård- och Behandlingshem AB</div><div class="m">Beslut 29 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 108 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-diatermiutrustning-tillbehor-forbrukningsvaror-och-812384-2026.html">Ramavtal - Diatermiutrustning, tillbehör, förbrukningsvaror och reservdelar</a></div><div class="w">Vann: Medicvent Aktiebolag, <a href="/leverantor/linvatec-conmed-sweden-ab.html">Linvatec Conmed Sweden AB</a>, <a href="/leverantor/applied-medical-sverige-ab.html">Applied Medical Sverige AB</a>, <a href="/leverantor/erbe-sweden-ab.html">Erbe Sweden AB</a>, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, <a href="/leverantor/cortec-medical-aktiebolag.html">Cortec Medical Aktiebolag</a>, <a href="/leverantor/karl-storz-endoskop-sverige-ab.html">Karl Storz Endoskop Sverige AB</a>, <a href="/leverantor/intramedic-ab.html">IntraMedic AB</a>, <a href="/leverantor/molnlycke-health-care-ab.html">Mölnlycke Health Care AB</a>, <a href="/leverantor/kungshusen-medicinska-ab.html">Kungshusen Medicinska AB</a>, <a href="/leverantor/olympus-sverige-ab.html">Olympus Sverige AB</a>, <a href="/leverantor/johnson-johnson-aktiebolag.html">Johnson &amp; Johnson Aktiebolag</a>, <a href="/leverantor/stryker-ab.html">Stryker AB</a></div><div class="m">Beslut 26 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/e-arkiv-med-funktioner-for-digital-processhantering-och-e-si-834695-2026.html">E-arkiv med funktioner för digital processhantering och e-signering</a></div><div class="w">Vann: <a href="/leverantor/microdata-skandinavien-ab.html">MicroData Skandinavien AB</a></div><div class="m">Beslut 21 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lokalvardstjanster-och-facility-management-till-hig-750009-2026.html">Lokalvårdstjänster och Facility Management till HIG</a></div><div class="w">Vann: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a></div><div class="m">Beslut 16 okt. 2026 · Högskolan i Gävle · Värde 45 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/forbrukningsmaterial-for-kateterburen-intervention-866835-2026.html">Förbrukningsmaterial för kateterburen intervention</a></div><div class="w">Vann: Bentley InnoMed GmbH, <a href="/leverantor/getinge-sverige-aktiebolag.html">Getinge Sverige Aktiebolag</a>, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, <a href="/leverantor/merit-medical-systems-ab.html">Merit Medical Systems AB</a>, <a href="/leverantor/terumo-sweden-ab.html">Terumo Sweden AB</a>, <a href="/leverantor/bracco-imaging-scandinavia-ab.html">Bracco Imaging Scandinavia AB</a>, <a href="/leverantor/cook-sweden-ab.html">Cook Sweden AB</a>, <a href="/leverantor/abbott-medical-sweden-ab.html">Abbott Medical Sweden AB</a>, <a href="/leverantor/wl-gore-associates-scandinavia-ab.html">WL Gore &amp; Associates Scandinavia AB</a>, <a href="/leverantor/coranimus-healthtech-ab.html">CorAnimus Healthtech AB</a>, Vred Medical, <a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a>, <a href="/leverantor/philips-aktiebolag.html">Philips Aktiebolag</a>, <a href="/leverantor/mediplast-ab.html">Mediplast AB</a>, <a href="/leverantor/balt-nordics-ab.html">Balt Nordics AB</a>, <a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a>, <a href="/leverantor/vingmed-ab.html">Vingmed AB</a>, <a href="/leverantor/cardirad-sweden-ab.html">CardiRad Sweden AB</a>, <a href="/leverantor/boston-scientific-nordic-ab.html">Boston Scientific Nordic AB</a>, <a href="/leverantor/eps-vascular-ab.html">EPS Vascular AB</a></div><div class="m">Beslut 16 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/forhandsinsyn-inbaddningsrobot-691312-2026.html">Förhandsinsyn - Inbäddningsrobot</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/hyresmoduler-8m-till-hudiksvalls-sjukhus-763174-2026.html">Hyresmoduler 8M till Hudiksvalls Sjukhus</a></div><div class="w">Vann: MG Link AB</div><div class="m">Beslut 5 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 23 302 861 kr</div></li>
+<li><div class="t"><a href="/upphandling/akutbord-med-funktion-som-oppen-kuvos-for-neonatal-och-barns-754629-2026.html">Akutbord med funktion som öppen kuvös för neonatal- och barnsjukvård</a></div><div class="w">Vann: <a href="/leverantor/ge-healthcare-sverige-ab.html">GE Healthcare Sverige AB</a></div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/anlaggande-av-intagsledningar-i-dalalven-ravattenstation-sam-682492-2026.html">Anläggande av intagsledningar i Dalälven, råvattenstation samt ledningar till förbehandlingsverk i Skutskär</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning Ab</a></div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · Värde 54 375 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kompletterande-bestallning-till-restaurering-av-alvangar-ino-645787-2026.html">Kompletterande beställning till restaurering av älvängar inom naturreservatet Jordbärsmuren-Ålbo</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 16 sep. 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 76 800 kr</div></li>
+<li><div class="t"><a href="/upphandling/rekryteringssystem-843402-2026.html">Rekryteringssystem</a></div><div class="w">Vann: Talentech AB</div><div class="m">Beslut 16 sep. 2026 · <a href="/myndighet/statens-servicecenter.html">Statens servicecenter</a></div></li>
+<li><div class="t"><a href="/upphandling/behandling-av-avfallet-impregnerat-tra-fran-gastrike-atervin-704957-2026.html">Behandling av avfallet impregnerat trä från Gästrike Återvinnares återvinningscentraler och separat insamlat</a></div><div class="w">Vann: <a href="/leverantor/prezero-recycling-ab.html">Prezero Recycling AB</a></div><div class="m">Beslut 11 sep. 2026 · <a href="/myndighet/gastrike-atervinnare.html">Gästrike Återvinnare</a> · Värde 3 188 220 kr</div></li>
+<li><div class="t"><a href="/upphandling/mobila-gaslager-for-gastrike-ekogas-ab-719938-2026.html">Mobila gaslager för Gästrike Ekogas AB</a></div><div class="w">Vann: <a href="/leverantor/euromekanik-ab.html">Euromekanik AB</a></div><div class="m">Beslut 11 sep. 2026 · Gästrike Ekogas · Värde 17 313 245 kr</div></li>
+<li><div class="t"><a href="/upphandling/utdatatjanster-for-gastrike-atervinnare-694307-2026.html">Utdatatjänster för Gästrike återvinnare</a></div><div class="w">Vann: <a href="/leverantor/idata-ab.html">Idata AB</a></div><div class="m">Beslut 9 sep. 2026 · <a href="/myndighet/gastrike-atervinnare.html">Gästrike Återvinnare</a> · Värde 3 988 545 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-lokalvard-lansstyrelsen-gavleborg-423202-2026.html">Upphandling av lokalvård Länsstyrelsen Gävleborg</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 2 sep. 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a></div></li>
+<li><div class="t"><a href="/upphandling/executive-search-707172-2026.html">Executive Search</a></div><div class="w">Vann: <a href="/leverantor/experis-ab.html">Experis AB</a></div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/lantmateriet.html">Lantmäteriet</a></div></li>
+<li><div class="t"><a href="/upphandling/diskdesinfektorer-endoskopi-327819-2026.html">Diskdesinfektorer - Endoskopi</a></div><div class="w">Vann: <a href="/leverantor/olympus-sverige-ab.html">Olympus Sverige AB</a></div><div class="m">Beslut 28 aug. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-kott-ekologisk-potatis-och-rotfrukter-fisk-honsagg-673419-2026.html">Livsmedel - Kött, ekologisk potatis och rotfrukter, fisk, hönsägg, honung</a></div><div class="w">Vann: Gävle Partiaffär AB</div><div class="m">Beslut 26 aug. 2026 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/meddelande-om-andring-av-avtal-anropsstyrd-trafik-augusti-20-563733-2026.html">Meddelande om ändring av avtal, Anropsstyrd trafik augusti 2026</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 aug. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 1 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/laboratoriekemikalier-229643-2026.html">Laboratoriekemikalier</a></div><div class="w">Vann: <a href="/leverantor/vwr-international-ab.html">VWR International AB</a>, <a href="/leverantor/histolab-products-aktiebolag.html">Histolab Products Aktiebolag</a>, <a href="/leverantor/solveco-ab.html">Solveco AB</a></div><div class="m">Beslut 14 aug. 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/sandvikens-kommun-kommunolycksfallsforsakring-314227-2026.html">Sandvikens Kommun - Kommunolycksfallsförsäkring</a></div><div class="w">Vann: Zurich Insurance Europe (Germany), Sweden Branch</div><div class="m">Beslut 12 aug. 2026 · <a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> · Värde 2 544 120 kr</div></li>
+<li><div class="t"><a href="/upphandling/verksamhetssystem-bygg-samt-miljo-och-halsa-475500-2026.html">Verksamhetssystem Bygg samt miljö och hälsa</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 juli 2026 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a></div></li>
+<li><div class="t"><a href="/upphandling/lovskogsrestaurering-flera-naturreservat-dis-rojningstjanste-444989-2026.html">Lövskogsrestaurering flera naturreservat (DIS Röjningstjänster 9860-2021)</a></div><div class="w">Vann: Viltstation Boda</div><div class="m">Beslut 23 juni 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 1 146 875 kr</div></li>
+<li><div class="t"><a href="/upphandling/gasflak-for-gastrike-ekogas-ab-234250-2026.html">Gasflak för Gästrike Ekogas AB</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 19 juni 2026 · Gästrike Ekogas AB</div></li>
+<li><div class="t"><a href="/upphandling/behandling-av-hardplast-s-k-kommunplast-69509-2026.html">Behandling av hårdplast (s k kommunplast)</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 juni 2026 · <a href="/myndighet/gastrike-atervinnare.html">Gästrike Återvinnare</a></div></li>
+<li><div class="t"><a href="/upphandling/uppstallning-transport-och-infangning-av-hund-och-katt-forts-79426-2026.html">Uppstallning, transport och infångning av hund och katt fortsatt rangordning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 12 juni 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-konsultstod-for-planering-och-genomforande-av-301560-2026.html">Upphandling av konsultstöd för planering och genomförande av restaurering i vattendrag och våtmarker</a></div><div class="w">Vann: Älv-design AB</div><div class="m">Beslut 9 juni 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 1 350 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/system-for-molekylar-syndromisk-testning-av-cerebrospinalvat-252647-2026.html">System för molekylär syndromisk testning av cerebrospinalvätska och luftvägsprover</a></div><div class="w">Vann: <a href="/leverantor/biomerieux-sweden-ab.html">bioMérieux Sweden AB</a></div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/digital-larplattform-190005-2026.html">Digital lärplattform</a></div><div class="w">Vann: Entergate AB</div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/verksamhetssystem-bygglov-och-bostadsanpassningsbidrag-samt-114819-2026.html">Verksamhetssystem bygglov och bostadsanpassningsbidrag samt tillsyn enligt Plan- och bygglagen.</a></div><div class="w">Vann: <a href="/leverantor/sokigo-ab.html">Sokigo AB</a></div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a> · Värde 6 346 480 kr</div></li>
+<li><div class="t"><a href="/upphandling/kommunikationsplattform-fordonsdatorer-med-tillhorande-navig-253132-2026.html">Kommunikationsplattform/Fordonsdatorer med tillhörande navigation och statushantering mot larmcentral i Ambulans</a></div><div class="w">Vann: H&amp;E Solutions AB</div><div class="m">Beslut 1 juni 2026 · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · Värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/gravmaskin-och-maskinist-for-restaurering-av-vattendrag-och-436448-2026.html">Grävmaskin och maskinist för restaurering av vattendrag och dammar (DIS Grävmaskintjänster 9122-2021)</a></div><div class="w">Vann: <a href="/leverantor/sp-utemiljo-ab.html">SP Utemiljö AB</a></div><div class="m">Beslut 29 maj 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · Värde 733 800 kr</div></li>
+<li><div class="t"><a href="/upphandling/borlange-kommun-kommunolycksfallsforsakring-135357-2026.html">Borlänge kommun, kommunolycksfallsförsäkring</a></div><div class="w">Vann: Svedea AB</div><div class="m">Beslut 25 maj 2026 · <a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> · Värde 1 936 000 kr</div></li>
 </ul>
-<h2>Flest annonser i Gävle</h2>
-<ul class="cols"><li><a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> (28 annonser)</li><li><a href="/myndighet/gavle-kommun.html">Gävle kommun</a> (13 annonser)</li><li><a href="/myndighet/lantmateriet.html">Lantmäteriet</a> (7 annonser)</li><li><a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> (6 annonser)</li><li><a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> (5 annonser)</li><li><a href="/myndighet/ab-gavlegardarna.html">AB Gavlegårdarna</a> (3 annonser)</li><li>movexum (2 annonser)</li><li>gästrike återvinnare (2 annonser)</li><li>gävle energi ab (1 annonser)</li><li>försäkringsmäklarna skeppsbron ab (1 annonser)</li></ul>
+<p>Visar de 40 senaste av 91.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li>Dalarnas Försäkringsbolag (2 kontrakt)</li><li><a href="/leverantor/b-braun-medical-ab.html">B.Braun Medical AB</a> (2 kontrakt)</li><li><a href="/leverantor/medtronic-aktiebolag.html">Medtronic Aktiebolag</a> (2 kontrakt)</li><li><a href="/leverantor/olympus-sverige-ab.html">Olympus Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/getinge-sverige-aktiebolag.html">Getinge Sverige Aktiebolag</a> (2 kontrakt)</li><li><a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a> (2 kontrakt)</li><li><a href="/leverantor/prezero-recycling-ab.html">PreZero Recycling AB</a> (2 kontrakt)</li><li><a href="/leverantor/avarn-security-ab.html">Avarn Security AB</a> (2 kontrakt)</li><li><a href="/leverantor/mellansvenska-logistiktransporter-ab.html">Mellansvenska Logistiktransporter AB</a> (2 kontrakt)</li><li><a href="/leverantor/j-lundin-ab.html">J Lundin AB</a> (2 kontrakt)</li><li><a href="/leverantor/soderhamns-lbc-aktiebolag.html">Söderhamns Lbc Aktiebolag</a> (2 kontrakt)</li><li><a href="/leverantor/maserfrakt-aktiebolag.html">Maserfrakt Aktiebolag</a> (2 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> (42 annonser)</li><li><a href="/myndighet/gavle-kommun.html">Gävle kommun</a> (21 annonser)</li><li><a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> (17 annonser)</li><li><a href="/myndighet/lantmateriet.html">Lantmäteriet</a> (13 annonser)</li><li><a href="/myndighet/gastrike-atervinnare.html">Gästrike Återvinnare</a> (13 annonser)</li><li><a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> (10 annonser)</li><li><a href="/myndighet/gavle-energi-ab.html">Gävle Energi AB</a> (5 annonser)</li><li><a href="/myndighet/forsakringsmaklarna-skeppsbron-ab.html">Försäkringsmäklarna Skeppsbron AB</a> (4 annonser)</li><li><a href="/myndighet/movexum.html">Movexum</a> (3 annonser)</li><li><a href="/myndighet/ab-gavlegardarna.html">AB Gavlegårdarna</a> (3 annonser)</li></ul>
 <h2>Vanligaste branscherna</h2>
-<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (9 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (6 annonser)</li><li><a href="/bransch/98-ovriga-tjanster.html">Övriga tjänster</a> (5 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (5 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (5 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (4 annonser)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (2 annonser)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (2 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (2 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (2 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (20 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (16 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (12 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (11 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (10 annonser)</li><li><a href="/bransch/98-ovriga-tjanster.html">Övriga tjänster</a> (8 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (8 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (7 annonser)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (6 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (6 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -364,21 +177,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

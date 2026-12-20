@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar kläder, skor och arbetskläder (CPV 18): 12 öppna | vembudar.se</title>
-  <meta name="description" content="Aktuella offentliga upphandlingar inom kläder, skor och arbetskläder (CPV 18) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen." />
+  <title>Upphandlingar kläder, skor och arbetskläder (CPV 18): 13 öppna | vembudar.se</title>
+  <meta name="description" content="Aktuella offentliga upphandlingar inom kläder, skor och arbetskläder (CPV 18) i hela Sverige, avtal som snart går ut och vilka som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/bransch/18-klader-skor-och-arbetsklader.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar inom kläder, skor och arbetskläder">
-  <meta property="og:description" content="Aktuella offentliga upphandlingar inom kläder, skor och arbetskläder (CPV 18) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.">
+  <meta property="og:description" content="Aktuella offentliga upphandlingar inom kläder, skor och arbetskläder (CPV 18) i hela Sverige, avtal som snart går ut och vilka som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/bransch/18-klader-skor-och-arbetsklader.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom kläder, skor och arbetskläder", "description": "Aktuella offentliga upphandlingar inom kläder, skor och arbetskläder (CPV 18) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.", "url": "https://www.vembudar.se/bransch/18-klader-skor-och-arbetsklader.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar inom kläder, skor och arbetskläder" href="/rss/bransch/18-klader-skor-och-arbetsklader.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom kläder, skor och arbetskläder", "description": "Aktuella offentliga upphandlingar inom kläder, skor och arbetskläder (CPV 18) i hela Sverige, avtal som snart går ut och vilka som vunnit.", "url": "https://www.vembudar.se/bransch/18-klader-skor-och-arbetsklader.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar inom kläder, skor och arbetskläder", "item": "https://www.vembudar.se/bransch/18-klader-skor-och-arbetsklader.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,61 +49,106 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Upphandlingar inom kläder, skor och arbetskläder</p>
     <h1>Upphandlingar inom kläder, skor och arbetskläder</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>12</b><span>öppna för anbud</span></div><div class="stat"><b>54</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>32</b><span>tilldelningar</span></div></div>
+<div class="stats"><div class="stat"><b>13</b><span>öppna för anbud</span></div><div class="stat"><b>54</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>92</b><span>tilldelningar senaste året</span></div><div class="stat"><b>28</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där huvudsaklig CPV-kod börjar på 18, alltså kläder, skor och arbetskläder. En upphandling kan ha flera CPV-koder, så sök gärna även på fritext på <a href="/">startsidan</a> och läs mer om hur koderna fungerar i <a href="/cpv-koder.html">guiden om CPV-koder</a>.</p>
-<h2>Öppna upphandlingar: kläder, skor och arbetskläder</h2>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/804405-2026/html" rel="nofollow noopener" target="_blank">Matavfallspåsar 2027</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Uppskattat värde 44 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812314-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder Måltidsförvaltningen</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Uppskattat värde 7 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812855-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder Städverksamheten</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Uppskattat värde 14 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872259-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder Måltidsförvaltningen</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Uppskattat värde 7 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/794700-2026/html" rel="nofollow noopener" target="_blank">Stations- och personalkläder 2027</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/raddningstjansten-ostra-gotaland.html">Räddningstjänsten Östra Götaland</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 5 400 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808752-2026/html" rel="nofollow noopener" target="_blank">Skyddsutrustning PPE</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a> · Uppskattat värde 180 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841986-2026/html" rel="nofollow noopener" target="_blank">Ramavtal för uniformssystem och kroppsskydd</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843776-2026/html" rel="nofollow noopener" target="_blank">Ramavtal för uniformssystem och kroppsskydd</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830671-2026/html" rel="nofollow noopener" target="_blank">Väskor (ryggsäckar, laptop- och midjeväskor)</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/850646-2026/html" rel="nofollow noopener" target="_blank">Skyddskläder till gymnasielever på Dragonskolan</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Uppskattat värde 2 900 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/853863-2026/html" rel="nofollow noopener" target="_blank">Presentkort</a></div><div class="m">Sista svarsdag 27 jan. 2027 · <a href="/myndighet/ab-svenska-spel.html">AB Svenska Spel</a> · <a href="/upphandlingar/visby.html">Visby</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/831415-2026/html" rel="nofollow noopener" target="_blank">Framework Agreement woven uniforms and accessories with flame retardent and/or IR requirements</a></div><div class="m">Sista svarsdag 19 feb. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 700 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/matavfallspasar-2027-804405-2026.html">Matavfallspåsar 2027</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Uppskattat värde 44 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-maltidsforvaltningen-812314-2026.html">Arbetskläder Måltidsförvaltningen</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-stadverksamheten-812855-2026.html">Arbetskläder Städverksamheten</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Uppskattat värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-maltidsforvaltningen-872259-2026.html">Arbetskläder Måltidsförvaltningen</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stations-och-personalklader-2027-794700-2026.html">Stations- och personalkläder 2027</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/raddningstjansten-ostra-gotaland.html">Räddningstjänsten Östra Götaland</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 5 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skyddsutrustning-ppe-808752-2026.html">Skyddsutrustning PPE</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a> · Uppskattat värde 180 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-uniformssystem-och-kroppsskydd-841986-2026.html">Ramavtal för uniformssystem och kroppsskydd</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-uniformssystem-och-kroppsskydd-843776-2026.html">Ramavtal för uniformssystem och kroppsskydd</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vaskor-ryggsackar-laptop-och-midjevaskor-830671-2026.html">Väskor (ryggsäckar, laptop- och midjeväskor)</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skyddsklader-till-gymnasielever-pa-dragonskolan-850646-2026.html">Skyddskläder till gymnasielever på Dragonskolan</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Uppskattat värde 2 900 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/presentkort-853863-2026.html">Presentkort</a></div><div class="m">Sista svarsdag 27 jan. 2027 · <a href="/myndighet/ab-svenska-spel.html">AB Svenska Spel</a> · <a href="/upphandlingar/visby.html">Visby</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/framework-agreement-woven-uniforms-and-accessories-with-flam-831415-2026.html">Framework Agreement woven uniforms and accessories with flame retardent and/or IR requirements</a></div><div class="m">Sista svarsdag 19 feb. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 700 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-formgjutna-sulor-och-horselproppar-230034-2026.html">DIS - Formgjutna sulor och hörselproppar</a></div><div class="m">Sista svarsdag 4 maj 2033 · <a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a> · Uppskattat värde 70 000 000 kr</div></li>
 </ul>
-<h2>Senaste tilldelningarna</h2>
+<section class="watch" data-kind="bransch" data-key="18" data-label="Kläder, skor och arbetskläder">
+  <h2>Bevaka upphandlingar inom kläder, skor och arbetskläder</h2>
+  <p>Få ett mejl när nya upphandlingar inom kläder, skor och arbetskläder publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/bransch/18-klader-skor-och-arbetsklader.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/43526-2025/html" rel="nofollow noopener" target="_blank">Påsar och Säckar</a></div><div class="w">Har avtalet: J D Stenqvist Aktiebolag, <a href="/leverantor/san-sac-ab.html">San Sac AB</a>, Svenco Papperssäckar Aktiebolag</div><div class="m">Går ut 30 dec. 2026 · kan förlängas · <a href="/myndighet/vafabmiljo-kommunalforbund.html">Vafabmiljö Kommunalförbund</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/146086-2025/html" rel="nofollow noopener" target="_blank">Yrkeskläder &amp; skyddskläder Bollnäs kommun</a></div><div class="w">Har avtalet: BI-Lars AB, Present och Profil i Hälsingland AB, Skoglund Reklam i Bollnäs AB, <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a>, NCOY Collection Filial i Sverige</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/bollnas-kommun.html">Bollnäs kommun</a> · <a href="/upphandlingar/bollnas.html">Bollnäs</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/758794-2024/html" rel="nofollow noopener" target="_blank">Blodgivargåvor</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings Län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/559235-2024/html" rel="nofollow noopener" target="_blank">Underkläder dam</a></div><div class="w">Har avtalet: Bagheera Aktiebolag</div><div class="m">Går ut 1 jan. 2027 · kan förlängas · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/multilayered-seam-sealed-shell-garments-421960-2026.html">Multilayered, Seam sealed shell garments</a></div><div class="w">Har avtalet: Seyntex nv</div><div class="m">Går ut 9 jan. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/86510-2025/html" rel="nofollow noopener" target="_blank">Procurement of Bomb suits</a></div><div class="w">Har avtalet: MP Sec International AB</div><div class="m">Går ut 9 jan. 2027 · kan förlängas · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/78083-2025/html" rel="nofollow noopener" target="_blank">Heraldiska produkter</a></div><div class="w">Har avtalet: AB Sporrong</div><div class="m">Går ut 4 feb. 2027 · kan förlängas · <a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/129274-2025/html" rel="nofollow noopener" target="_blank">Arbetsskor</a></div><div class="w">Har avtalet: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Går ut 16 feb. 2027 · kan förlängas · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/284951-2025/html" rel="nofollow noopener" target="_blank">Profilprodukter och profilkläder</a></div><div class="w">Har avtalet: Company Line AB</div><div class="m">Går ut 31 mars 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/241803-2024/html" rel="nofollow noopener" target="_blank">Tjänstedräkt till Kriminalvården</a></div><div class="w">Har avtalet: Ted Bernhardtz At Work AB</div><div class="m">Går ut 7 apr. 2027 · kan förlängas · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 22 300 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/282712-2025/html" rel="nofollow noopener" target="_blank">Yrkeskläder, varsel- och skyddskläder samt arbetsskor Ljusdals kommun med bolag</a></div><div class="w">Har avtalet: XL-BYGG LJUSDAL AB, AB Karl Hedin Bygghandel, HudikProfil AB</div><div class="m">Går ut 30 apr. 2027 · <a href="/myndighet/ljusdals-kommun.html">Ljusdals kommun</a> · <a href="/upphandlingar/ljusdal.html">Ljusdal</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/245979-2025/html" rel="nofollow noopener" target="_blank">Arbetskläder 2025</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 maj 2027 · kan förlängas · <a href="/myndighet/storstockholms-brandforsvar.html">Storstockholms brandförsvar</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849930-2025/html" rel="nofollow noopener" target="_blank">Presentkort till anställda 2026, SLL 133</a></div><div class="w">Har avtalet: <a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a></div><div class="m">Går ut 9 juni 2027 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/386453-2025/html" rel="nofollow noopener" target="_blank">Förtjänsttecken</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 juli 2027 · kan förlängas · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/77524-2024/html" rel="nofollow noopener" target="_blank">Gåvokort</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 aug. 2027 · <a href="/myndighet/molndals-stad.html">Mölndals stad</a> · <a href="/upphandlingar/molndal.html">Mölndal</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/332766-2025/html" rel="nofollow noopener" target="_blank">Stationskläder 2025</a></div><div class="w">Har avtalet: A la Carte Identity Clothing Aktiebolag</div><div class="m">Går ut 15 sep. 2027 · kan förlängas · Södertörns Brandförsvarsförbund · Vårby · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/758213-2025/html" rel="nofollow noopener" target="_blank">Arbetskläder till Räddningstjänst</a></div><div class="w">Har avtalet: <a href="/leverantor/procurator-ab.html">Procurator AB</a></div><div class="m">Går ut 30 sep. 2027 · kan förlängas · <a href="/myndighet/storstockholms-brandforsvar.html">Storstockholms brandförsvar</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 4 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/773437-2023/html" rel="nofollow noopener" target="_blank">Presentkort som julklapp till personal</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 30 sep. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/607098-2025/html" rel="nofollow noopener" target="_blank">Räddningsdräkter Helikopterpiloter</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 9 okt. 2027 · kan förlängas · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/822509-2025/html" rel="nofollow noopener" target="_blank">Arbetskläder till ambulans och sjukresor</a></div><div class="w">Har avtalet: Taiga AB</div><div class="m">Går ut 14 okt. 2027 · kan förlängas · <a href="/myndighet/region-halland.html">Region Halland</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 3 500 000 kr</div></li>
+</ul>
+<p>Och 8 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843914-2026/html" rel="nofollow noopener" target="_blank">Kläder till frihetsberövade i arrest och arbetskläder till personal i laboratorier och verkstäder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866962-2026/html" rel="nofollow noopener" target="_blank">Presentkort som julgåva</a></div><div class="w">Vann: <a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a></div><div class="m">Beslut 2 dec. 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881615-2026/html" rel="nofollow noopener" target="_blank">Papperspåsar för matavfallsinsamling</a></div><div class="w">Vann: Svenco papperssäckar AB</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Värde 52 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812290-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder och personlig skyddsutrustning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 nov. 2026 · Mälarenergi AB · <a href="/upphandlingar/vasteras.html">Västerås</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/837987-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder till personal inom kost och lokalvård</a></div><div class="w">Vann: Nordic Textile Group AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/793210-2026/html" rel="nofollow noopener" target="_blank">Minnesgåvor och övriga gåvor i form av presentkort</a></div><div class="w">Vann: Cecilia Ståhle</div><div class="m">Publicerad 16 nov. 2026 · <a href="/myndighet/strangnas-kommun.html">Strängnäs Kommun</a> · <a href="/upphandlingar/strangnas.html">Strängnäs</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/788641-2026/html" rel="nofollow noopener" target="_blank">Upphandling Arbetskläder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 12 nov. 2026 · <a href="/myndighet/migrationsverket.html">Migrationsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/821527-2026/html" rel="nofollow noopener" target="_blank">Stationskläder</a></div><div class="w">Vann: Procurator AB</div><div class="m">Beslut 10 nov. 2026 · <a href="/myndighet/raddningstjansten-syd.html">Räddningstjänsten Syd</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/770101-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/770275-2026/html" rel="nofollow noopener" target="_blank">Presentkort som julgåva</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/770814-2026/html" rel="nofollow noopener" target="_blank">Arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/803723-2026/html" rel="nofollow noopener" target="_blank">Ambulanskläder 2026</a></div><div class="w">Vann: <a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a></div><div class="m">Beslut 5 nov. 2026 · <a href="/myndighet/region-blekinge.html">Region Blekinge</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/804518-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder och skor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/malmo-universitet.html">Malmö universitet</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819969-2026/html" rel="nofollow noopener" target="_blank">Tjänstekläder</a></div><div class="w">Vann: HejMar AB, ADT digitaltryck AB</div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/statens-institutionsstyrelse.html">Statens institutionsstyrelse</a> · <a href="/upphandlingar/solna.html">Solna</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/753289-2026/html" rel="nofollow noopener" target="_blank">Protective Clothing System</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 30 okt. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/741366-2026/html" rel="nofollow noopener" target="_blank">Presentkort</a></div><div class="w">Vann: Tranås United AB, Näringslivsutveckling i Vetlanda AB, Svensk Handel i Eksjö, Goloyal AB, Nässjö Köpmannaförening</div><div class="m">Publicerad 27 okt. 2026 · <a href="/myndighet/hoglandsforbundet.html">Höglandsförbundet</a> · <a href="/upphandlingar/eksjo.html">Eksjö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/734128-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder Måltidsförvaltningen och Städverksamheten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 okt. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/804254-2026/html" rel="nofollow noopener" target="_blank">Påsar, säckar och påshållare för matavfall</a></div><div class="w">Vann: <a href="/leverantor/san-sac-ab.html">San Sac AB</a></div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/timra-kommun.html">Timrå kommun</a> · <a href="/upphandlingar/timra.html">Timrå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/845216-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder</a></div><div class="w">Vann: HejMar AB, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Värde 22 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866726-2026/html" rel="nofollow noopener" target="_blank">Skyddskläder ambulanssjukvården</a></div><div class="w">Vann: Taiga AB</div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/region-sormland-och-region-vastmanland.html">Region Sörmland och Region Västmanland</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/704769-2026/html" rel="nofollow noopener" target="_blank">Studentmössor</a></div><div class="w">Vann: ABC-Gruppen</div><div class="m">Beslut 23 sep. 2026 · <a href="/myndighet/nykopings-kommun.html">Nyköpings kommun</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a> · Värde 1 187 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/685730-2026/html" rel="nofollow noopener" target="_blank">Hedersbelöningsgåva Guldur</a></div><div class="w">Vann: Epoch Stockholm AB</div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/704390-2026/html" rel="nofollow noopener" target="_blank">Hedersbelöningsgåva Pärlcollier</a></div><div class="w">Vann: Jarl Sandin &amp;amp; Söner Guld och Silver Aktiebolag</div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/731461-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder för yttre miljö</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/ale-kommun.html">Ale kommun</a> · <a href="/upphandlingar/alafors.html">Alafors</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/662989-2026/html" rel="nofollow noopener" target="_blank">Presentkort</a></div><div class="w">Vann: <a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a></div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · <a href="/upphandlingar/tumba.html">Tumba</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/654247-2026/html" rel="nofollow noopener" target="_blank">Ambulanskläder</a></div><div class="w">Vann: <a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a></div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-jamtland-harjedalen.html">Region Jämtland Härjedalen</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/718528-2026/html" rel="nofollow noopener" target="_blank">Engångshandskar</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/661388-2026/html" rel="nofollow noopener" target="_blank">Yrkes- och klinikkläder samt arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a>, Almedahls Alingsås AB</div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/statens-jordbruksverk.html">STATENS JORDBRUKSVERK</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/649272-2026/html" rel="nofollow noopener" target="_blank">Gåvor och presentartiklar</a></div><div class="w">Vann: MERi textil &amp; Reklam AB</div><div class="m">Beslut 6 aug. 2026 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/663172-2026/html" rel="nofollow noopener" target="_blank">Skyddskläder och -skor för ambulanspersonal</a></div><div class="w">Vann: <a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 24 juni 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/klader-till-frihetsberovade-i-arrest-och-arbetsklader-till-p-843914-2026.html">Kläder till frihetsberövade i arrest och arbetskläder till personal i laboratorier och verkstäder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/presentkort-som-julgava-866962-2026.html">Presentkort som julgåva</a></div><div class="w">Vann: <a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a></div><div class="m">Beslut 2 dec. 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
+<li><div class="t"><a href="/upphandling/papperspasar-for-matavfallsinsamling-881615-2026.html">Papperspåsar för matavfallsinsamling</a></div><div class="w">Vann: Svenco papperssäckar AB</div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/nordvastra-skanes-renhallnings-ab.html">Nordvästra Skånes Renhållnings AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Värde 52 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-och-personlig-skyddsutrustning-812290-2026.html">Arbetskläder och personlig skyddsutrustning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 nov. 2026 · <a href="/myndighet/malarenergi-ab.html">Mälarenergi AB</a> · <a href="/upphandlingar/vasteras.html">Västerås</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-till-personal-inom-kost-och-lokalvard-837987-2026.html">Arbetskläder till personal inom kost och lokalvård</a></div><div class="w">Vann: Nordic Textile Group AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/minnesgavor-och-ovriga-gavor-i-form-av-presentkort-793210-2026.html">Minnesgåvor och övriga gåvor i form av presentkort</a></div><div class="w">Vann: Cecilia Ståhle</div><div class="m">Publicerad 16 nov. 2026 · <a href="/myndighet/strangnas-kommun.html">Strängnäs Kommun</a> · <a href="/upphandlingar/strangnas.html">Strängnäs</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-arbetsklader-788641-2026.html">Upphandling Arbetskläder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 12 nov. 2026 · <a href="/myndighet/migrationsverket.html">Migrationsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/stationsklader-821527-2026.html">Stationskläder</a></div><div class="w">Vann: <a href="/leverantor/procurator-ab.html">Procurator AB</a></div><div class="m">Beslut 10 nov. 2026 · <a href="/myndighet/raddningstjansten-syd.html">Räddningstjänsten Syd</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-770101-2026.html">Arbetskläder</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/presentkort-som-julgava-770275-2026.html">Presentkort som julgåva</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsskor-770814-2026.html">Arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/ambulansklader-2026-803723-2026.html">Ambulanskläder 2026</a></div><div class="w">Vann: <a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a></div><div class="m">Beslut 5 nov. 2026 · <a href="/myndighet/region-blekinge.html">Region Blekinge</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-och-skor-804518-2026.html">Arbetskläder och skor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/malmo-universitet.html">Malmö universitet</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/tjansteklader-819969-2026.html">Tjänstekläder</a></div><div class="w">Vann: <a href="/leverantor/hejmar-ab.html">HejMar AB</a>, ADT digitaltryck AB</div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/statens-institutionsstyrelse.html">Statens institutionsstyrelse</a> · <a href="/upphandlingar/solna.html">Solna</a></div></li>
+<li><div class="t"><a href="/upphandling/protective-clothing-system-753289-2026.html">Protective Clothing System</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 30 okt. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/presentkort-741366-2026.html">Presentkort</a></div><div class="w">Vann: Tranås United AB, Näringslivsutveckling i Vetlanda AB, Svensk Handel i Eksjö, Goloyal AB, Nässjö Köpmannaförening</div><div class="m">Publicerad 27 okt. 2026 · <a href="/myndighet/hoglandsforbundet.html">Höglandsförbundet</a> · <a href="/upphandlingar/eksjo.html">Eksjö</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-maltidsforvaltningen-och-stadverksamheten-734128-2026.html">Arbetskläder Måltidsförvaltningen och Städverksamheten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 okt. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/pasar-sackar-och-pashallare-for-matavfall-804254-2026.html">Påsar, säckar och påshållare för matavfall</a></div><div class="w">Vann: <a href="/leverantor/san-sac-ab.html">San Sac AB</a></div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/timra-kommun.html">Timrå kommun</a> · <a href="/upphandlingar/timra.html">Timrå</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-845216-2026.html">Arbetskläder</a></div><div class="w">Vann: <a href="/leverantor/hejmar-ab.html">HejMar AB</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Värde 22 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skyddsklader-ambulanssjukvarden-866726-2026.html">Skyddskläder ambulanssjukvården</a></div><div class="w">Vann: Taiga AB</div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/region-sormland-och-region-vastmanland.html">Region Sörmland och Region Västmanland</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="/upphandling/studentmossor-704769-2026.html">Studentmössor</a></div><div class="w">Vann: ABC-Gruppen</div><div class="m">Beslut 23 sep. 2026 · <a href="/myndighet/nykopings-kommun.html">Nyköpings kommun</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a> · Värde 1 187 kr</div></li>
+<li><div class="t"><a href="/upphandling/klader-till-forsaljning-i-museibutiker-560351-2026.html">Kläder till försäljning i museibutiker</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 sep. 2026 · Statens museer för maritim-, transport- och försvarshistoria · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
+<li><div class="t"><a href="/upphandling/hedersbeloningsgava-guldur-685730-2026.html">Hedersbelöningsgåva Guldur</a></div><div class="w">Vann: Epoch Stockholm AB</div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/hedersbeloningsgava-parlcollier-704390-2026.html">Hedersbelöningsgåva Pärlcollier</a></div><div class="w">Vann: Jarl Sandin &amp;amp; Söner Guld och Silver Aktiebolag</div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-for-yttre-miljo-731461-2026.html">Arbetskläder för yttre miljö</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/ale-kommun.html">Ale kommun</a> · <a href="/upphandlingar/alafors.html">Alafors</a></div></li>
+<li><div class="t"><a href="/upphandling/presentkort-662989-2026.html">Presentkort</a></div><div class="w">Vann: <a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a></div><div class="m">Beslut 8 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · <a href="/upphandlingar/tumba.html">Tumba</a></div></li>
+<li><div class="t"><a href="/upphandling/ambulansklader-654247-2026.html">Ambulanskläder</a></div><div class="w">Vann: <a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a></div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-jamtland-harjedalen.html">Region Jämtland Härjedalen</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
+<li><div class="t"><a href="/upphandling/engangshandskar-718528-2026.html">Engångshandskar</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-bygg-varsel-116542-2026.html">Arbetskläder Bygg/varsel</a></div><div class="w">Vann: YP Yrkesbutiker AB</div><div class="m">Publicerad 24 aug. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · <a href="/upphandlingar/boras.html">Borås</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsskor-333579-2026.html">Arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 21 aug. 2026 · <a href="/myndighet/eslovs-kommun.html">Eslövs kommun</a> · <a href="/upphandlingar/eslov.html">Eslöv</a></div></li>
+<li><div class="t"><a href="/upphandling/larm-och-stationsklader-for-raddningstjanst-400741-2026.html">Larm- och stationskläder för räddningstjänst</a></div><div class="w">Vann: Idé-Mode Aktiebolag, Svenska Brandslangsfabriken Aktiebolag</div><div class="m">Beslut 14 aug. 2026 · <a href="/myndighet/halmstads-kommun.html">HALMSTADS KOMMUN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-bygg-varsel-skog-och-el-557497-2026.html">Arbetskläder Bygg/varsel, skog och el</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 12 aug. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · <a href="/upphandlingar/boras.html">Borås</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsskor-181588-2026.html">Arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/yrkes-och-klinikklader-samt-arbetsskor-661388-2026.html">Yrkes- och klinikkläder samt arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a>, <a href="/leverantor/almedahls-alingsas-ab.html">Almedahls Alingsås AB</a></div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/statens-jordbruksverk.html">STATENS JORDBRUKSVERK</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="/upphandling/gavor-och-presentartiklar-649272-2026.html">Gåvor och presentartiklar</a></div><div class="w">Vann: MERi textil &amp; Reklam AB</div><div class="m">Beslut 6 aug. 2026 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/arbets-och-profilklader-126351-2026.html">Arbets- och profilkläder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 juli 2026 · <a href="/myndighet/totalforsvarets-plikt-och-provningsverk.html">Totalförsvarets plikt- och prövningsverk</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a> · Värde 1 700 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stationsklader-raddningstjansten-317215-2026.html">Stationskläder Räddningstjänsten</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 30 juni 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/gavor-360728-2026.html">Gåvor</a></div><div class="w">Vann: <a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a></div><div class="m">Beslut 29 juni 2026 · <a href="/myndighet/bastads-kommun.html">Båstads Kommun</a> · <a href="/upphandlingar/bastad.html">Båstad</a></div></li>
+<li><div class="t"><a href="/upphandling/skyddsklader-och-skor-for-ambulanspersonal-663172-2026.html">Skyddskläder och -skor för ambulanspersonal</a></div><div class="w">Vann: <a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 24 juni 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/yrkesklader-och-arbetsskor-124774-2026.html">Yrkeskläder och arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/hejmar-ab.html">HejMar AB</a>, Skene Järn AB</div><div class="m">Publicerad 18 juni 2026 · <a href="/myndighet/marks-kommun.html">Marks kommun</a> · <a href="/upphandlingar/kinna.html">Kinna</a> · Värde 13 354 850 kr</div></li>
 </ul>
-<h2>Leverantörer som vunnit flest</h2>
-<ul class="cols"><li><a href="/leverantor/swedol-ab.html">Swedol AB</a> (6)</li><li><a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a> (3)</li><li><a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a> (2)</li><li>HejMar AB (2)</li><li><a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a> (2)</li><li>Svenco papperssäckar AB (1)</li><li>Nordic Textile Group AB (1)</li><li>Cecilia Ståhle (1)</li><li>Procurator AB (1)</li><li>ADT digitaltryck AB (1)</li><li>Tranås United AB (1)</li><li>Näringslivsutveckling i Vetlanda AB (1)</li></ul>
+<p>Visar de 40 senaste av 92.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/swedol-ab.html">Swedol AB</a> (11 kontrakt)</li><li><a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a> (11 kontrakt)</li><li><a href="/leverantor/hejmar-ab.html">HejMar AB</a> (4 kontrakt)</li><li><a href="/leverantor/the-gifted-company-ab.html">The Gifted Company AB</a> (3 kontrakt)</li><li><a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a> (3 kontrakt)</li><li><a href="/leverantor/almedahls-alingsas-ab.html">Almedahls Alingsås AB</a> (3 kontrakt)</li><li>Svenco papperssäckar AB (2 kontrakt)</li><li><a href="/leverantor/procurator-ab.html">Procurator AB</a> (2 kontrakt)</li><li>GoLoyal AB (2 kontrakt)</li><li><a href="/leverantor/san-sac-ab.html">San Sac AB</a> (2 kontrakt)</li><li>Taiga AB (2 kontrakt)</li><li>Uppskattade Upplevelser i Sverige AB (2 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/umea-kommun.html">Umeå kommun</a> (7 annonser)</li><li><a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> (6 annonser)</li><li><a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> (5 annonser)</li><li><a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> (5 annonser)</li><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (5 annonser)</li><li><a href="/myndighet/region-varmland.html">Region Värmland</a> (4 annonser)</li><li><a href="/myndighet/kriminalvarden.html">Kriminalvården</a> (4 annonser)</li><li><a href="/myndighet/sveriges-domstolar.html">SVERIGES DOMSTOLAR</a> (4 annonser)</li><li><a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> (4 annonser)</li><li><a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> (3 annonser)</li></ul>
 <h2>Orter med flest annonser</h2>
 <ul class="cols"><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (12 annonser)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (6 annonser)</li><li><a href="/upphandlingar/umea.html">Umeå</a> (5 annonser)</li><li><a href="/upphandlingar/jonkoping.html">Jönköping</a> (5 annonser)</li><li><a href="/upphandlingar/karlstad.html">Karlstad</a> (3 annonser)</li><li><a href="/upphandlingar/norrkoping.html">Norrköping</a> (3 annonser)</li><li><a href="/upphandlingar/ludvika.html">Ludvika</a> (3 annonser)</li><li><a href="/upphandlingar/gavle.html">Gävle</a> (2 annonser)</li><li><a href="/upphandlingar/sockholm.html">Sockholm</a> (2 annonser)</li><li><a href="/upphandlingar/kristianstad.html">Kristianstad</a> (2 annonser)</li><li><a href="/upphandlingar/angelholm.html">Ängelholm</a> (1 annonser)</li><li><a href="/upphandlingar/kalmar.html">Kalmar</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -369,21 +175,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

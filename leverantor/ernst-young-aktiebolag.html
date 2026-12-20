@@ -4,259 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Ernst &amp; Young Aktiebolag: vunna offentliga upphandlingar | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar som Ernst &amp; Young Aktiebolag har vunnit enligt TED, med köpare, beslutsdatum och värde." />
+  <meta name="description" content="Offentliga upphandlingar som Ernst &amp; Young Aktiebolag har vunnit enligt TED, med köpare, värde och när avtalen går ut." />
   <link rel="canonical" href="https://www.vembudar.se/leverantor/ernst-young-aktiebolag.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar som Ernst &amp; Young Aktiebolag har vunnit">
-  <meta property="og:description" content="Offentliga upphandlingar som Ernst &amp; Young Aktiebolag har vunnit enligt TED, med köpare, beslutsdatum och värde.">
+  <meta property="og:description" content="Offentliga upphandlingar som Ernst &amp; Young Aktiebolag har vunnit enligt TED, med köpare, värde och när avtalen går ut.">
   <meta property="og:url" content="https://www.vembudar.se/leverantor/ernst-young-aktiebolag.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Ernst & Young Aktiebolag har vunnit", "description": "Offentliga upphandlingar som Ernst & Young Aktiebolag har vunnit enligt TED, med köpare, beslutsdatum och värde.", "url": "https://www.vembudar.se/leverantor/ernst-young-aktiebolag.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Ernst & Young Aktiebolag har vunnit", "description": "Offentliga upphandlingar som Ernst & Young Aktiebolag har vunnit enligt TED, med köpare, värde och när avtalen går ut.", "url": "https://www.vembudar.se/leverantor/ernst-young-aktiebolag.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann?", "item": "https://www.vembudar.se/vem-vann/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar som Ernst & Young Aktiebolag har vunnit", "item": "https://www.vembudar.se/leverantor/ernst-young-aktiebolag.html"}]}</script>
 </head>
 <body>
@@ -275,6 +34,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,22 +48,108 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/vem-vann/">Vem vann?</a> › Upphandlingar som Ernst &amp; Young Aktiebolag har vunnit</p>
     <h1>Upphandlingar som Ernst &amp; Young Aktiebolag har vunnit</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>8</b><span>vunna upphandlingar senaste 90 dagarna</span></div></div>
+<div class="stats"><div class="stat"><b>22</b><span>vunna upphandlingar senaste året</span></div><div class="stat"><b>82</b><span>totalt sedan hösten 2023</span></div><div class="stat"><b>10</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där Ernst &amp; Young Aktiebolag står som vinnare i tilldelningsmeddelanden publicerade i TED. Värdet gäller hela upphandlingen. Har flera leverantörer fått kontrakt, till exempel i ett ramavtal, delas värdet mellan dem.</p>
+<h2>Avtal som går ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/2648-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/tranas-kommun.html">Tranås kommun</a> · <a href="/upphandlingar/tranas.html">Tranås</a> · Värde 2 700 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/9668-2025/html" rel="nofollow noopener" target="_blank">Upphandling av revisionstjänster - sakkunnigt biträde</a></div><div class="w">Har avtalet: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/bastads-kommun.html">Båstads Kommun</a> · <a href="/upphandlingar/bastad.html">Båstad</a> · Värde 3 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/609273-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster för Knivsta kommun och kommunala bolag</a></div><div class="w">Har avtalet: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/knivsta-kommun.html">Knivsta kommun</a> · <a href="/upphandlingar/knivsta.html">Knivsta</a> · Värde 4 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/79786-2024/html" rel="nofollow noopener" target="_blank">Revisonstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/valdemarsviks-kommun.html">Valdemarsviks kommun</a> · <a href="/upphandlingar/valdemarsvik.html">Valdemarsvik</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/323355-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster Upplands Väsby kommun</a></div><div class="w">Har avtalet: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/upplands-vasby-kommun.html">Upplands Väsby kommun</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/447902-2025/html" rel="nofollow noopener" target="_blank">Räkenskapsrevision 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 18 mars 2027 · <a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/285269-2025/html" rel="nofollow noopener" target="_blank">Intern-och IT-revisionstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 13 maj 2027 · kan förlängas · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/757755-2025/html" rel="nofollow noopener" target="_blank">Strategiska, ekonomiska och finansiella tjänster för statligt bolagsägande</a></div><div class="w">Har avtalet: Eidra Consulting AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, McKinsey, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, Accenture AB, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 2 juni 2027 · kan förlängas · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/582102-2025/html" rel="nofollow noopener" target="_blank">Upphandling räkenskapsrevision Landstingshuset i Stockholm AB</a></div><div class="w">Har avtalet: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 30 juni 2027 · kan förlängas · Region Stockholm - Regionrevisorerna · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/verksamhetskonsulter-390287-2026.html">Verksamhetskonsulter</a></div><div class="w">Har avtalet: <a href="/leverantor/acceptus-ab.html">Acceptus AB</a>, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, do-be consulting AB, <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Lumell Associates AB, <a href="/leverantor/prove-ab.html">Prové AB</a>, <a href="/leverantor/tietoevry-ab.html">Tietoevry AB</a>, Vergenta AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Går ut 1 sep. 2027 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Värde 18 kr</div></li>
+</ul>
 <h2>Vunna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881178-2026/html" rel="nofollow noopener" target="_blank">Rådgivning och stöd inom området arbetsplats och Real Estate/Facility management</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 26 nov. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834712-2026/html" rel="nofollow noopener" target="_blank">Fördjupad granskning inom revision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, Institutet för strategisk utveckling 1889 AB, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, Helseplan Consulting Group AB, Sirona AB</div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861479-2026/html" rel="nofollow noopener" target="_blank">Revisionstjänster 2026</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/bodens-kommun.html">Bodens kommun</a> · <a href="/upphandlingar/boden.html">Boden</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813117-2026/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/ronneby-kommun.html">Ronneby kommun</a> · <a href="/upphandlingar/ronneby.html">Ronneby</a> · Värde 2 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/750051-2026/html" rel="nofollow noopener" target="_blank">Revisionstjänster Kalmar kommun och dess förbund</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Publicerad 29 okt. 2026 · <a href="/myndighet/kalmar-kommun.html">Kalmar Kommun</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873520-2026/html" rel="nofollow noopener" target="_blank">Upphandling av revisorstjänster för Göteborgsregionens kommunalförbund (GR) och för förbundets hel- och delägda bolag för räkenskapsåren 2027-2030, konsulttjänster inom revisionsområdet</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 5 okt. 2026 · Göteborgsregionens Kommunalförbund · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 4 307 044 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/729557-2026/html" rel="nofollow noopener" target="_blank">Sakkunniga till kommunens revisorer och till lekmannarevisorerna i bolagen</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 23 sep. 2026 · <a href="/myndighet/monsteras-kommun.html">Mönsterås kommun</a> · <a href="/upphandlingar/monsteras.html">Mönsterås</a> · Värde 3 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/704375-2026/html" rel="nofollow noopener" target="_blank">Tjänster inom Energisystem och analys</a></div><div class="w">Vann: IVL Svenska Miljöinstitutet AB, RISE RESEARCH INSTITUTES OF SWEDEN AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, Projektinriktad Forskning och Utveckling i Göteborg Aktiebolag, CIT Renergy AB</div><div class="m">Beslut 20 mars 2026 · <a href="/myndighet/statens-energimyndighet.html">STATENS ENERGIMYNDIGHET</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/radgivning-och-stod-inom-omradet-arbetsplats-och-real-estate-881178-2026.html">Rådgivning och stöd inom området arbetsplats och Real Estate/Facility management</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 26 nov. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="/upphandling/fordjupad-granskning-inom-revision-834712-2026.html">Fördjupad granskning inom revision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, Institutet för strategisk utveckling 1889 AB, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a></div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-2026-861479-2026.html">Revisionstjänster 2026</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/bodens-kommun.html">Bodens kommun</a> · <a href="/upphandlingar/boden.html">Boden</a></div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-813117-2026.html">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/ronneby-kommun.html">Ronneby kommun</a> · <a href="/upphandlingar/ronneby.html">Ronneby</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-kalmar-kommun-och-dess-forbund-750051-2026.html">Revisionstjänster Kalmar kommun och dess förbund</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Publicerad 29 okt. 2026 · <a href="/myndighet/kalmar-kommun.html">Kalmar Kommun</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-revisorstjanster-for-goteborgsregionens-kommu-873520-2026.html">Upphandling av revisorstjänster för Göteborgsregionens kommunalförbund (GR) och för förbundets hel- och delägda bolag för räkenskapsåren 2027-2030, konsulttjänster inom revisionsområdet</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 5 okt. 2026 · <a href="/myndighet/goteborgsregionens-kommunalforbund.html">Göteborgsregionens Kommunalförbund</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 4 307 044 kr</div></li>
+<li><div class="t"><a href="/upphandling/sakkunniga-till-kommunens-revisorer-och-till-lekmannarevisor-729557-2026.html">Sakkunniga till kommunens revisorer och till lekmannarevisorerna i bolagen</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 23 sep. 2026 · <a href="/myndighet/monsteras-kommun.html">Mönsterås kommun</a> · <a href="/upphandlingar/monsteras.html">Mönsterås</a> · Värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/specifik-upphandling-ux-konsulter-till-regionens-ai-assisten-526686-2026.html">Specifik Upphandling UX-konsulter till regionens AI-assistenter, KS</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 7 juli 2026 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 680 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-gallande-revisionstjanster-om-sakkunnigt-bitrade-ti-209044-2026.html">Ramavtal gällande Revisionstjänster om sakkunnigt biträde till kommunrevisionen</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 29 maj 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/forhandlat-forfarande-avseende-kvalificerade-konsulttjanster-604011-2026.html">Förhandlat förfarande avseende kvalificerade konsulttjänster inom affärsutveckling ur ett ägarperspektiv</a></div><div class="w">Vann: <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 28 maj 2026 · <a href="/myndighet/s-t-erik-markutveckling-ab.html">S:t Erik Markutveckling AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/ti-2025-1202-revisionstjanster-sodertalje-kommun-148943-2026.html">TI 2025-1202 Revisionstjänster Södertälje kommun</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 22 maj 2026 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 13 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-203762-2026.html">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 8 maj 2026 · <a href="/myndighet/vargarda-kommun.html">Vårgårda kommun</a> · <a href="/upphandlingar/vargarda.html">Vårgårda</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-teknisk-gransknings-och-radgivningstjanst-444759-2026.html">Ramavtal Teknisk gransknings- och rådgivningstjänst</a></div><div class="w">Vann: <a href="/leverantor/kepla-ab.html">Kepla AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, Skinnarängskvarn &amp; Kraft AB, Walleniusrederierna Aktiebolag</div><div class="m">Beslut 23 mars 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/tjanster-inom-energisystem-och-analys-704375-2026.html">Tjänster inom Energisystem och analys</a></div><div class="w">Vann: <a href="/leverantor/ivl-svenska-miljoinstitutet-ab.html">IVL Svenska Miljöinstitutet AB</a>, <a href="/leverantor/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, Projektinriktad Forskning och Utveckling i Göteborg Aktiebolag, CIT Renergy AB</div><div class="m">Beslut 20 mars 2026 · <a href="/myndighet/statens-energimyndighet.html">STATENS ENERGIMYNDIGHET</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lonetjanster-361216-2026.html">Lönetjänster</a></div><div class="w">Vann: <a href="/leverantor/aspia-ab.html">Aspia AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 9 mars 2026 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-steg-2-92044-2026.html">Revisionstjänster - Steg 2</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Publicerad 9 feb. 2026 · <a href="/myndighet/kraftringen-energi-ab.html">Kraftringen Energi AB</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="/upphandling/rakenskapsrevision-192701-2026.html">Räkenskapsrevision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 23 jan. 2026 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="/upphandling/finansiell-revision-96997-2026.html">Finansiell revision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 20 jan. 2026 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/verksamhetsrevision-fordjupad-granskning-72218-2026.html">Verksamhetsrevision fördjupad granskning</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/conectura-ab.html">Conectura AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, Qualitarium AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a></div><div class="m">Beslut 5 dec. 2025 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a> · <a href="/upphandlingar/gavle.html">Gävle</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819709-2025/html" rel="nofollow noopener" target="_blank">Konsulttjänster för förtroendevalda revisorer</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 24 nov. 2025 · <a href="/myndighet/haparanda-kommun.html">Haparanda kommun</a> · Haparanda · Värde 2 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820429-2025/html" rel="nofollow noopener" target="_blank">Specifik upphandling två strategiska resurser inom informationssäkerhet</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 13 nov. 2025 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/795742-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster kommunala bolag</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 21 okt. 2025 · <a href="/myndighet/kristianstads-kommun.html">Kristianstads kommun</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/768783-2025/html" rel="nofollow noopener" target="_blank">Utredning - Stärkt konkurrenskraft inom Borlänge Energi och Falu Energi &amp; Vatten</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 17 okt. 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/823119-2025/html" rel="nofollow noopener" target="_blank">Upphandling internrevision och IT-revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 13 okt. 2025 · <a href="/myndighet/finansinspektionen.html">FINANSINSPEKTIONEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/740696-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster 2025</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 28 sep. 2025 · <a href="/myndighet/ystad-kommun.html">Ystad Kommun</a> · <a href="/upphandlingar/ystad.html">Ystad</a> · Värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/framework-agreement-commercial-and-market-analysis-240801-2026.html">Framework Agreement – Commercial and market analysis</a></div><div class="w">Vann: COWI A/S, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ivl-svenska-miljoinstitutet-ab.html">IVL Svenska Miljöinstitutet AB</a>, Implement Consulting Group, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/ramboll-management-consulting-ab.html">Ramboll Management Consulting AB</a></div><div class="m">Beslut 15 sep. 2025 · <a href="/myndighet/nordion-energi-ab.html">Nordion Energi AB</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/628750-2025/html" rel="nofollow noopener" target="_blank">Specifik upphandling avseende Uppdrag kravställning av nytt IT-stöd för uppföljning och analys</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 2 sep. 2025 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 18 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/verksamhetskonsulter-390287-2026.html">Verksamhetskonsulter</a></div><div class="w">Vann: <a href="/leverantor/acceptus-ab.html">Acceptus AB</a>, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, do-be consulting AB, <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Lumell Associates AB, <a href="/leverantor/prove-ab.html">Prové AB</a>, <a href="/leverantor/tietoevry-ab.html">Tietoevry AB</a>, Vergenta AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 19 juni 2025 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Värde 18 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/429890-2025/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom ekonomi</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/aspia-ab.html">Aspia AB</a></div><div class="m">Beslut 11 juni 2025 · <a href="/myndighet/vaxjo-kommun.html">Växjö kommun</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/757755-2025/html" rel="nofollow noopener" target="_blank">Strategiska, ekonomiska och finansiella tjänster för statligt bolagsägande</a></div><div class="w">Vann: Eidra Consulting AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, McKinsey, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, Accenture AB, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 2 juni 2025 · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/577419-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster KS 2024/49</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 23 maj 2025 · <a href="/myndighet/almhults-kommun.html">Älmhults kommun</a> · <a href="/upphandlingar/almhult.html">Älmhult</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/285269-2025/html" rel="nofollow noopener" target="_blank">Intern-och IT-revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 16 apr. 2025 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/582102-2025/html" rel="nofollow noopener" target="_blank">Upphandling räkenskapsrevision Landstingshuset i Stockholm AB</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 16 apr. 2025 · Region Stockholm - Regionrevisorerna · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/447902-2025/html" rel="nofollow noopener" target="_blank">Räkenskapsrevision 2025</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 14 apr. 2025 · <a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/594067-2025/html" rel="nofollow noopener" target="_blank">Managementtjänster - Verksamhets- och organisationsutveckling</a></div><div class="w">Vann: Capgemini Sverige AB, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/knowit-aktiebolag-publ.html">Knowit Aktiebolag (publ)</a>, Netlight Consulting AB, <a href="/leverantor/sopra-steria-sweden-ab.html">SOPRA STERIA SWEDEN AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/gullers-grupp-ab.html">Gullers Grupp AB</a></div><div class="m">Beslut 12 mars 2025 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 500 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/677249-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 5 mars 2025 · <a href="/myndighet/orebro-kommun.html">Örebro kommun</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/256398-2025/html" rel="nofollow noopener" target="_blank">Relocation- och immigrationtjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 21 feb. 2025 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · <a href="/upphandlingar/boras.html">Borås</a> · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/120004-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster kommunala bolag</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 10 feb. 2025 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/100959-2025/html" rel="nofollow noopener" target="_blank">Finansiella revisionstjänster avseende externfinansierade forskningsprojekt</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 4 dec. 2024 · <a href="/myndighet/chalmers-tekniska-hogskola-aktiebolag.html">Chalmers Tekniska Högskola Aktiebolag</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 7 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/223819-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 3 dec. 2024 · <a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> · <a href="/upphandlingar/kungsbacka.html">Kungsbacka</a> · Värde 12 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/2648-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 20 nov. 2024 · <a href="/myndighet/tranas-kommun.html">Tranås kommun</a> · <a href="/upphandlingar/tranas.html">Tranås</a> · Värde 2 700 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/735352-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 20 nov. 2024 · <a href="/myndighet/kramfors-kommun.html">Kramfors kommun</a> · <a href="/upphandlingar/kramfors.html">Kramfors</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/746896-2024/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom Skatt och Redovisning</a></div><div class="w">Vann: <a href="/leverantor/deloitte-ab.html">Deloitte AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a></div><div class="m">Beslut 15 nov. 2024 · <a href="/myndighet/chalmers-tekniska-hogskola-aktiebolag.html">Chalmers Tekniska Högskola Aktiebolag</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/793627-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster - Sakkunnigt stöd för revision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 13 nov. 2024 · Strömstads kommun · <a href="/upphandlingar/stromstad.html">Strömstad</a> · Värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/721693-2024/html" rel="nofollow noopener" target="_blank">Sakkunnigt biträde och Revisionstjäntser</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 8 nov. 2024 · Karlshamn Kommun · <a href="/upphandlingar/karlshamn.html">Karlshamn</a> · Värde 2 300 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/707838-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster Vännäs kommun</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 5 nov. 2024 · Vännäs Kommun · Vännäs</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/1183-2025/html" rel="nofollow noopener" target="_blank">Upphandling av revisionstjänster av stadens nämnder</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 24 okt. 2024 · Revisionskontoret · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/252-2025/html" rel="nofollow noopener" target="_blank">Upphandling av revisionstjänster av stadens nämnder</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 24 okt. 2024 · Revisionskontoret · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/653084-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster - Lagstadgad revision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 3 okt. 2024 · <a href="/myndighet/chalmers-tekniska-hogskola-aktiebolag.html">Chalmers Tekniska Högskola Aktiebolag</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/723637-2024/html" rel="nofollow noopener" target="_blank">UPPHANDLING AV RAMAVTAL FÖR KONSULTTJÄNSTER AVSEENDE VERKSAMHETSREVISION 2024-2027</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Qualitarium AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a></div><div class="m">Beslut 25 sep. 2024 · Stadsrevisionen i Göteborg · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/9668-2025/html" rel="nofollow noopener" target="_blank">Upphandling av revisionstjänster - sakkunnigt biträde</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 19 sep. 2024 · <a href="/myndighet/bastads-kommun.html">Båstads Kommun</a> · <a href="/upphandlingar/bastad.html">Båstad</a> · Värde 3 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/618479-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 16 sep. 2024 · <a href="/myndighet/ale-kommun.html">Ale kommun</a> · <a href="/upphandlingar/alafors.html">Alafors</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/609273-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster för Knivsta kommun och kommunala bolag</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 5 sep. 2024 · <a href="/myndighet/knivsta-kommun.html">Knivsta kommun</a> · <a href="/upphandlingar/knivsta.html">Knivsta</a> · Värde 4 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/174598-2025/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom internrevision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Advisense AB</div><div class="m">Beslut 30 aug. 2024 · <a href="/myndighet/chalmers-tekniska-hogskola-aktiebolag.html">Chalmers Tekniska Högskola Aktiebolag</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/560735-2024/html" rel="nofollow noopener" target="_blank">Upphandling av granskningstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 21 aug. 2024 · Vinnova · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/527362-2024/html" rel="nofollow noopener" target="_blank">Ramavtal - Rådgivning och stöd inom området arbetsplats och facility management</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 14 aug. 2024 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/581307-2024/html" rel="nofollow noopener" target="_blank">Konsulttjänster för AI och strategi</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/bearingpoint-sweden-kommanditbolag.html">BearingPoint Sweden Kommanditbolag</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, McKinsey, Accenture AB</div><div class="m">Beslut 3 juli 2024 · <a href="/myndighet/karolinska-universitetssjukhuset.html">Karolinska Universitetssjukhuset</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/615134-2024/html" rel="nofollow noopener" target="_blank">Upphandling av revisionstjänster av stadens bolag</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 19 juni 2024 · Revisionskontoret · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/489293-2024/html" rel="nofollow noopener" target="_blank">Upphandling av Skatterådgivningstjänster till AP7</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 17 juni 2024 · <a href="/myndighet/sjunde-ap-fonden.html">Sjunde AP-Fonden</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/381903-2024/html" rel="nofollow noopener" target="_blank">Affärskonsulttjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, ARC Arise Consulting Group AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, <a href="/leverantor/deloitte-ab.html">Deloitte AB</a></div><div class="m">Beslut 14 juni 2024 · <a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/481667-2024/html" rel="nofollow noopener" target="_blank">Revisorsinspektionens prov för revisorsexamen åren 2025-2028</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 30 maj 2024 · REVISORSINSPEKTIONEN · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 11 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/323237-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster för Sakkunnigt biträde och Lagstadgad revision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 23 apr. 2024 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/558087-2024/html" rel="nofollow noopener" target="_blank">Managementkonsulter</a></div><div class="w">Vann: <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, Ledningsbolaget i Skandinavien AB, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 8 apr. 2024 · <a href="/myndighet/region-vastmanland.html">Region Västmanland</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/356594-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 26 mars 2024 · <a href="/myndighet/ekero-kommun.html">Ekerö kommun</a> · <a href="/upphandlingar/ekero.html">Ekerö</a> · Värde 3 920 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/234265-2024/html" rel="nofollow noopener" target="_blank">Upphandling av revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 21 mars 2024 · Kommuninvest ekonomisk förening · <a href="/upphandlingar/orebro.html">Örebro</a> · Värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/227411-2024/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom strategi och management samt ekonomiska och finansiella tjänster, SLL1654</a></div><div class="w">Vann: A Society AB, Accenture AB, Vergenta Advisory AB, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, Aneheim Consulting AB, ARC Arise Consulting Group AB, Cordial AB, <a href="/leverantor/deloitte-ab.html">Deloitte AB</a>, <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/bearingpoint-sweden-kommanditbolag.html">BearingPoint Sweden Kommanditbolag</a>, <a href="/leverantor/ramboll-management-consulting-ab.html">Ramboll Management Consulting AB</a>, NHG Sweden AB, Propia AB, Lumell Associates AB, <a href="/leverantor/knowit-aktiebolag-publ.html">Knowit Aktiebolag (publ)</a>, Professional Management Arne &amp; Barbro Svensson, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Xeeda AB, PA Consulting Group Aktiebolag, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, Differ Strategy Consulting AB, <a href="/leverantor/cgi-sverige-ab.html">CGI Sverige AB</a>, Capgemini Sverige AB, <a href="/leverantor/sopra-steria-sweden-ab.html">SOPRA STERIA SWEDEN AB</a>, Sonder AB, The Boston Consulting Group Nordic AB, Valcon AB</div><div class="m">Beslut 18 mars 2024 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 340 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/227594-2024/html" rel="nofollow noopener" target="_blank">Utredning/Faktainsamling kränkande särbehandling</a></div><div class="w">Vann: Human&amp;heart HR AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/starck-partner-ab.html">Starck &amp; Partner AB</a></div><div class="m">Beslut 15 mars 2024 · <a href="/myndighet/region-vasternorrland.html">Region Västernorrland</a> · <a href="/upphandlingar/harnosand.html">Härnösand</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/500730-2024/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom revision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 15 mars 2024 · <a href="/myndighet/riksrevisionen.html">RIKSREVISIONEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/178916-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster åt de kommunala bolagen HIBAB, HMAB och Hässlehem</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 8 feb. 2024 · <a href="/myndighet/hassleholms-kommun.html">Hässleholms kommun</a> · <a href="/upphandlingar/hassleholm.html">Hässleholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/398144-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster till SKR</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 29 jan. 2024 · <a href="/myndighet/sveriges-kommuner-och-regioner.html">Sveriges Kommuner och Regioner</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-171322-2026.html">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 19 jan. 2024 · STIFTELSEN HÖGSKOLAN I JÖNKÖPING · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/116630-2025/html" rel="nofollow noopener" target="_blank">Auktoriserad räkenskapsrevision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 18 jan. 2024 · Borås kommun · <a href="/upphandlingar/boras.html">Borås</a> · Värde 1 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/48667-2024/html" rel="nofollow noopener" target="_blank">Sakkunnigt stöd till revisorskollegiet för finansiell- och verksamhetsrevision till Västra Götalandsregionens styrelser, nämnder, bolag och stiftelser</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a></div><div class="m">Beslut 2 jan. 2024 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 9 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/54625-2024/html" rel="nofollow noopener" target="_blank">Relocation och Arbetstillståndansökningar av utländsk vårdpersonal</a></div><div class="w">Vann: Human Entrance AB, Key Relocation Sweden AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 2 jan. 2024 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/242994-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 19 dec. 2023 · Tjörns kommun · Skärhamn · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/42735-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 8 dec. 2023 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · <a href="/upphandlingar/boras.html">Borås</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/79786-2024/html" rel="nofollow noopener" target="_blank">Revisonstjänster</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 8 dec. 2023 · <a href="/myndighet/valdemarsviks-kommun.html">Valdemarsviks kommun</a> · <a href="/upphandlingar/valdemarsvik.html">Valdemarsvik</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/323355-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster Upplands Väsby kommun</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 7 dec. 2023 · <a href="/myndighet/upplands-vasby-kommun.html">Upplands Väsby kommun</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/26693-2024/html" rel="nofollow noopener" target="_blank">Resurskonsultavtal för digital strategi, analys och transformation.</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 24 nov. 2023 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/511419-2024/html" rel="nofollow noopener" target="_blank">IT och Informationssäkerhets konsulter</a></div><div class="w">Vann: <a href="/leverantor/combitech-aktiebolag.html">Combitech Aktiebolag</a>, <a href="/leverantor/deloitte-ab.html">Deloitte AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, Fortify Security Sverige AB, Knowit Cybersecurity &amp; Law AB, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, mnemonic AB, <a href="/leverantor/omegapoint-stockholm-ab.html">Omegapoint Stockholm AB</a>, Rote Consulting AB, Seadot Cybersecurity AB, <a href="/leverantor/secure-state-cyber-ab.html">Secure State Cyber AB</a>, Transcendent Group Sverige AB, XLENT Cyber Security AB, Netlight Consulting AB</div><div class="m">Beslut 17 nov. 2023 · <a href="/myndighet/sveriges-radio-aktiebolag.html">Sveriges Radio Aktiebolag</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 50 000 000 kr</div></li>
 </ul>
+<p>Visar de 80 senaste av 82.</p>
 <h2>Köpare</h2>
-<ul class="cols"><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (1 kontrakt)</li><li><a href="/myndighet/region-uppsala.html">Region Uppsala</a> (1 kontrakt)</li><li><a href="/myndighet/bodens-kommun.html">Bodens kommun</a> (1 kontrakt)</li><li><a href="/myndighet/ronneby-kommun.html">Ronneby kommun</a> (1 kontrakt)</li><li><a href="/myndighet/kalmar-kommun.html">Kalmar Kommun</a> (1 kontrakt)</li><li>göteborgsregionens kommunalförbund (1 kontrakt)</li><li><a href="/myndighet/monsteras-kommun.html">Mönsterås kommun</a> (1 kontrakt)</li><li><a href="/myndighet/statens-energimyndighet.html">STATENS ENERGIMYNDIGHET</a> (1 kontrakt)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> (4 kontrakt)</li><li><a href="/myndighet/chalmers-tekniska-hogskola-aktiebolag.html">Chalmers Tekniska Högskola Aktiebolag</a> (4 kontrakt)</li><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (3 kontrakt)</li><li>Revisionskontoret (3 kontrakt)</li><li><a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> (2 kontrakt)</li><li><a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> (2 kontrakt)</li><li><a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> (2 kontrakt)</li><li>Strömstads kommun (2 kontrakt)</li><li><a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> (2 kontrakt)</li><li><a href="/myndighet/region-uppsala.html">Region Uppsala</a> (1 kontrakt)</li><li><a href="/myndighet/bodens-kommun.html">Bodens kommun</a> (1 kontrakt)</li><li><a href="/myndighet/ronneby-kommun.html">Ronneby kommun</a> (1 kontrakt)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -330,21 +176,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

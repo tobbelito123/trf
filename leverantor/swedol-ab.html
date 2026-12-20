@@ -4,259 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Swedol AB: vunna offentliga upphandlingar | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar som Swedol AB har vunnit enligt TED, med köpare, beslutsdatum och värde." />
+  <meta name="description" content="Offentliga upphandlingar som Swedol AB har vunnit enligt TED, med köpare, värde och när avtalen går ut." />
   <link rel="canonical" href="https://www.vembudar.se/leverantor/swedol-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar som Swedol AB har vunnit">
-  <meta property="og:description" content="Offentliga upphandlingar som Swedol AB har vunnit enligt TED, med köpare, beslutsdatum och värde.">
+  <meta property="og:description" content="Offentliga upphandlingar som Swedol AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.">
   <meta property="og:url" content="https://www.vembudar.se/leverantor/swedol-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Swedol AB har vunnit", "description": "Offentliga upphandlingar som Swedol AB har vunnit enligt TED, med köpare, beslutsdatum och värde.", "url": "https://www.vembudar.se/leverantor/swedol-ab.html", "dateModified": "2026-12-04", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Swedol AB har vunnit", "description": "Offentliga upphandlingar som Swedol AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.", "url": "https://www.vembudar.se/leverantor/swedol-ab.html", "dateModified": "2026-12-04", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann?", "item": "https://www.vembudar.se/vem-vann/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar som Swedol AB har vunnit", "item": "https://www.vembudar.se/leverantor/swedol-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +34,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,20 +48,47 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/vem-vann/">Vem vann?</a> › Upphandlingar som Swedol AB har vunnit</p>
     <h1>Upphandlingar som Swedol AB har vunnit</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-04">4 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>6</b><span>vunna upphandlingar senaste 90 dagarna</span></div></div>
+<div class="stats"><div class="stat"><b>14</b><span>vunna upphandlingar senaste året</span></div><div class="stat"><b>33</b><span>totalt sedan hösten 2023</span></div><div class="stat"><b>0</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där Swedol AB står som vinnare i tilldelningsmeddelanden publicerade i TED. Värdet gäller hela upphandlingen. Har flera leverantörer fått kontrakt, till exempel i ett ramavtal, delas värdet mellan dem.</p>
 <h2>Vunna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/770101-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/770814-2026/html" rel="nofollow noopener" target="_blank">Arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/804518-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder och skor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/malmo-universitet.html">Malmö universitet</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/845216-2026/html" rel="nofollow noopener" target="_blank">Arbetskläder</a></div><div class="w">Vann: HejMar AB, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Värde 22 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/661388-2026/html" rel="nofollow noopener" target="_blank">Yrkes- och klinikkläder samt arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a>, Almedahls Alingsås AB</div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/statens-jordbruksverk.html">STATENS JORDBRUKSVERK</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/663172-2026/html" rel="nofollow noopener" target="_blank">Skyddskläder och -skor för ambulanspersonal</a></div><div class="w">Vann: <a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 24 juni 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-770101-2026.html">Arbetskläder</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsskor-770814-2026.html">Arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Publicerad 5 nov. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-och-skor-804518-2026.html">Arbetskläder och skor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 2 nov. 2026 · <a href="/myndighet/malmo-universitet.html">Malmö universitet</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-845216-2026.html">Arbetskläder</a></div><div class="w">Vann: <a href="/leverantor/hejmar-ab.html">HejMar AB</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Värde 22 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arbetsskor-333579-2026.html">Arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 21 aug. 2026 · <a href="/myndighet/eslovs-kommun.html">Eslövs kommun</a> · <a href="/upphandlingar/eslov.html">Eslöv</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsskor-181588-2026.html">Arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/yrkes-och-klinikklader-samt-arbetsskor-661388-2026.html">Yrkes- och klinikkläder samt arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a>, <a href="/leverantor/almedahls-alingsas-ab.html">Almedahls Alingsås AB</a></div><div class="m">Beslut 11 aug. 2026 · <a href="/myndighet/statens-jordbruksverk.html">STATENS JORDBRUKSVERK</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="/upphandling/skyddsklader-och-skor-for-ambulanspersonal-663172-2026.html">Skyddskläder och -skor för ambulanspersonal</a></div><div class="w">Vann: <a href="/leverantor/taiga-aktiebolag.html">Taiga Aktiebolag</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 24 juni 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-ytterklader-varselklader-ytterskor-161197-2026.html">Arbetskläder ytterkläder, varselkläder, ytterskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 18 maj 2026 · <a href="/myndighet/ornskoldsviks-kommun.html">Örnsköldsviks kommun</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a></div></li>
+<li><div class="t"><a href="/upphandling/skydds-och-varselklader-15595-2026.html">Skydds och varselkläder</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a>, <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 8 maj 2026 · <a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> · <a href="/upphandlingar/kungsbacka.html">Kungsbacka</a></div></li>
+<li><div class="t"><a href="/upphandling/svetsutrustning-svetsmaterial-och-personlig-skyddsutrustning-101611-2026.html">Svetsutrustning, svetsmaterial och personlig skyddsutrustning</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 20 mars 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="/upphandling/jarnhandelsvaror-51507-2026.html">Järnhandelsvaror</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a>, <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 17 mars 2026 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/verktyg-industrifornodenheter-och-utrustning-8708-2026.html">- Verktyg, industriförnödenheter och utrustning</a></div><div class="w">Vann: <a href="/leverantor/bygg-och-industrigross-norden-ab.html">Bygg- och Industrigross Norden AB</a>, YP Yrkesbutiker AB, <a href="/leverantor/swedol-ab.html">Swedol AB</a>, SGA AB, <a href="/leverantor/beijer-byggmaterial-aktiebolag.html">Beijer Byggmaterial Aktiebolag</a>, ME PRODUKTER AB, <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 28 nov. 2025 · <a href="/myndighet/sinfra-svensk-inkopscentral-for-infrastruktur-ekonomisk-forening.html">Sinfra, Svensk Inköpscentral för Infrastruktur Ekonomisk förening</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 7 000 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/572571-2025/html" rel="nofollow noopener" target="_blank">Arbets-,frilufts- och vårdkläder till SLU</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 12 aug. 2025 · <a href="/myndighet/sveriges-lantbruksuniversitet.html">SVERIGES LANTBRUKSUNIVERSITET</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/564915-2025/html" rel="nofollow noopener" target="_blank">Ramavtal arbetskläder-NY</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 23 juni 2025 · Regional avfallsanläggning i Mellersta Bohuslän Aktiebolag (RAMBO AB) · <a href="/upphandlingar/lysekil.html">Lysekil</a> · Värde 5 719 640 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/390824-2025/html" rel="nofollow noopener" target="_blank">Upphandling av ramavtal för arbetskläder med profiltryck</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 15 maj 2025 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · <a href="/upphandlingar/gavle.html">Gävle</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/596141-2025/html" rel="nofollow noopener" target="_blank">Skosnören soldatmateriel</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 25 apr. 2025 · <a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/650142-2025/html" rel="nofollow noopener" target="_blank">Arbetskläder</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 7 mars 2025 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/263958-2025/html" rel="nofollow noopener" target="_blank">Arbetskläder och arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 14 feb. 2025 · <a href="/myndighet/kristianstads-kommun.html">Kristianstads kommun</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Värde 13 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/243573-2025/html" rel="nofollow noopener" target="_blank">Personlig skyddsutrustning Lantmäteriet</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 24 jan. 2025 · <a href="/myndighet/lantmateriet.html">Lantmäteriet</a> · <a href="/upphandlingar/gavle.html">Gävle</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/649751-2024/html" rel="nofollow noopener" target="_blank">Arbetskläder - Grova, varsel, städ samt arbetshandskar</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 11 okt. 2024 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/708262-2024/html" rel="nofollow noopener" target="_blank">Yrkeskläder och yrkesskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 11 okt. 2024 · Malmö kommun · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 60 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-och-jarnhandelsvaror-621073-2026.html">Arbetskläder och järnhandelsvaror</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 2 sep. 2024 · <a href="/myndighet/trelleborgs-kommun.html">Trelleborgs kommun</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/617836-2024/html" rel="nofollow noopener" target="_blank">Järnhandel</a></div><div class="w">Vann: <a href="/leverantor/derome-bygg-industri-ab.html">Derome Bygg &amp; Industri AB</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a>, <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 16 aug. 2024 · <a href="/myndighet/goteborgs-stads-inkops-och-upphandlingsforvaltning.html">Göteborgs Stads inköps- och upphandlingsförvaltning</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 225 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/533077-2024/html" rel="nofollow noopener" target="_blank">Arbetskläder och skor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a>, <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 15 aug. 2024 · <a href="/myndighet/forsvarets-radioanstalt.html">Försvarets radioanstalt</a> · <a href="/upphandlingar/bromma.html">Bromma</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/491465-2024/html" rel="nofollow noopener" target="_blank">Personlig skyddsutrustning 2024</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 25 juni 2024 · <a href="/myndighet/arbetsmiljoverket.html">Arbetsmiljöverket</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/492881-2024/html" rel="nofollow noopener" target="_blank">Personlig skyddsutrustning 2024</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 25 juni 2024 · <a href="/myndighet/arbetsmiljoverket.html">Arbetsmiljöverket</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/493837-2024/html" rel="nofollow noopener" target="_blank">Personlig skyddsutrustning 2024</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 25 juni 2024 · <a href="/myndighet/arbetsmiljoverket.html">Arbetsmiljöverket</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/478972-2024/html" rel="nofollow noopener" target="_blank">Arbetsskor</a></div><div class="w">Vann: YP Yrkesbutiker AB, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 19 juni 2024 · Borås kommun · <a href="/upphandlingar/boras.html">Borås</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/464396-2024/html" rel="nofollow noopener" target="_blank">RAMAVTAL Arbetskläder, profilkläder och arbetsskor</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 31 maj 2024 · <a href="/myndighet/kopparstaden-ab.html">Kopparstaden AB</a> · <a href="/upphandlingar/falun.html">Falun</a> · Värde 1 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/249918-2024/html" rel="nofollow noopener" target="_blank">Järnhandelsvaror och handelsstål</a></div><div class="w">Vann: <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a>, <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 28 feb. 2024 · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a> · Värde 7 470 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/347978-2024/html" rel="nofollow noopener" target="_blank">Arbetsskor, handskar, varsel och tillbehör</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a></div><div class="m">Beslut 16 feb. 2024 · <a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/546461-2024/html" rel="nofollow noopener" target="_blank">Järnhandelsvaror</a></div><div class="w">Vann: <a href="/leverantor/swedol-ab.html">Swedol AB</a>, <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a></div><div class="m">Beslut 9 maj 2022 · <a href="/myndighet/region-gotland.html">Region Gotland</a> · <a href="/upphandlingar/visby.html">Visby</a> · Värde 2 525 865 kr</div></li>
 </ul>
 <h2>Köpare</h2>
-<ul class="cols"><li><a href="/myndighet/va-syd.html">VA SYD</a> (2 kontrakt)</li><li><a href="/myndighet/malmo-universitet.html">Malmö universitet</a> (1 kontrakt)</li><li><a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> (1 kontrakt)</li><li><a href="/myndighet/statens-jordbruksverk.html">Statens Jordbruksverk</a> (1 kontrakt)</li><li><a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> (1 kontrakt)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/myndighet/arbetsmiljoverket.html">Arbetsmiljöverket</a> (3 kontrakt)</li><li><a href="/myndighet/va-syd.html">VA SYD</a> (2 kontrakt)</li><li><a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> (2 kontrakt)</li><li><a href="/myndighet/malmo-universitet.html">Malmö universitet</a> (1 kontrakt)</li><li><a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> (1 kontrakt)</li><li><a href="/myndighet/eslovs-kommun.html">Eslövs kommun</a> (1 kontrakt)</li><li><a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> (1 kontrakt)</li><li><a href="/myndighet/statens-jordbruksverk.html">STATENS JORDBRUKSVERK</a> (1 kontrakt)</li><li><a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> (1 kontrakt)</li><li><a href="/myndighet/ornskoldsviks-kommun.html">Örnsköldsviks kommun</a> (1 kontrakt)</li><li><a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> (1 kontrakt)</li><li><a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> (1 kontrakt)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -328,21 +115,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

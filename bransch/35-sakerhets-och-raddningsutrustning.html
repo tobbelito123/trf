@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Upphandlingar säkerhets- och räddningsutrustning (CPV 35): 14 öppna | vembudar.se</title>
-  <meta name="description" content="Aktuella offentliga upphandlingar inom säkerhets- och räddningsutrustning (CPV 35) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen." />
+  <meta name="description" content="Aktuella offentliga upphandlingar inom säkerhets- och räddningsutrustning (CPV 35) i hela Sverige, avtal som snart går ut och vilka som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/bransch/35-sakerhets-och-raddningsutrustning.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar inom säkerhets- och räddningsutrustning">
-  <meta property="og:description" content="Aktuella offentliga upphandlingar inom säkerhets- och räddningsutrustning (CPV 35) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.">
+  <meta property="og:description" content="Aktuella offentliga upphandlingar inom säkerhets- och räddningsutrustning (CPV 35) i hela Sverige, avtal som snart går ut och vilka som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/bransch/35-sakerhets-och-raddningsutrustning.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom säkerhets- och räddningsutrustning", "description": "Aktuella offentliga upphandlingar inom säkerhets- och räddningsutrustning (CPV 35) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.", "url": "https://www.vembudar.se/bransch/35-sakerhets-och-raddningsutrustning.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar inom säkerhets- och räddningsutrustning" href="/rss/bransch/35-sakerhets-och-raddningsutrustning.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom säkerhets- och räddningsutrustning", "description": "Aktuella offentliga upphandlingar inom säkerhets- och räddningsutrustning (CPV 35) i hela Sverige, avtal som snart går ut och vilka som vunnit.", "url": "https://www.vembudar.se/bransch/35-sakerhets-och-raddningsutrustning.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar inom säkerhets- och räddningsutrustning", "item": "https://www.vembudar.se/bransch/35-sakerhets-och-raddningsutrustning.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,53 +49,107 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Upphandlingar inom säkerhets- och räddningsutrustning</p>
     <h1>Upphandlingar inom säkerhets- och räddningsutrustning</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>14</b><span>öppna för anbud</span></div><div class="stat"><b>35</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>20</b><span>tilldelningar</span></div></div>
+<div class="stats"><div class="stat"><b>14</b><span>öppna för anbud</span></div><div class="stat"><b>35</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>73</b><span>tilldelningar senaste året</span></div><div class="stat"><b>23</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där huvudsaklig CPV-kod börjar på 35, alltså säkerhets- och räddningsutrustning. En upphandling kan ha flera CPV-koder, så sök gärna även på fritext på <a href="/">startsidan</a> och läs mer om hur koderna fungerar i <a href="/cpv-koder.html">guiden om CPV-koder</a>.</p>
-<h2>Öppna upphandlingar: säkerhets- och räddningsutrustning</h2>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820211-2026/html" rel="nofollow noopener" target="_blank">Motorsprutor klass 2 (2)</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/raddningstjansten-ostra-gotaland.html">Räddningstjänsten Östra Götaland</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 3 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866282-2026/html" rel="nofollow noopener" target="_blank">Ramavtal säkerhetsinstallationer administrativa enheter</a></div><div class="m">Sista svarsdag 2 jan. 2027 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 1 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841598-2026/html" rel="nofollow noopener" target="_blank">Produktförsörjning kamerabevakning</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840125-2026/html" rel="nofollow noopener" target="_blank">Trygghetsskapande teknik för särskilt boende</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/pajala-kommun.html">Pajala kommun</a> · <a href="/upphandlingar/pajala.html">Pajala</a> · Uppskattat värde 17 727 444 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835336-2026/html" rel="nofollow noopener" target="_blank">Mobil översvämningsbarriär</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/orebro-kommun.html">Örebro kommun</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Uppskattat värde 3 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843263-2026/html" rel="nofollow noopener" target="_blank">CAMO-JOINT</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 4 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843596-2026/html" rel="nofollow noopener" target="_blank">CAMO-JOINT</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 4 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876682-2026/html" rel="nofollow noopener" target="_blank">Produktförsörjning kamerabevakning</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861220-2026/html" rel="nofollow noopener" target="_blank">Weapon Slings</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 500 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861404-2026/html" rel="nofollow noopener" target="_blank">Weapon Slings</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 500 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843883-2026/html" rel="nofollow noopener" target="_blank">Personlig skydds- och säkerhetsutrustning till Kriminalvården</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/862206-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Säkmat FSU</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 175 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879801-2026/html" rel="nofollow noopener" target="_blank">Upphandling central lösning för trygghetslarm och trygghetsskapande teknik</a></div><div class="m">Sista svarsdag 29 jan. 2027 · Äldreförvaltningen · Farsta · Uppskattat värde 400 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/702779-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem - Målspel</a></div><div class="m">Sista svarsdag 29 nov. 2030 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 500 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/motorsprutor-klass-2-2-820211-2026.html">Motorsprutor klass 2 (2)</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/raddningstjansten-ostra-gotaland.html">Räddningstjänsten Östra Götaland</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 3 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-sakerhetsinstallationer-administrativa-enheter-866282-2026.html">Ramavtal säkerhetsinstallationer administrativa enheter</a></div><div class="m">Sista svarsdag 2 jan. 2027 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 1 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/produktforsorjning-kamerabevakning-841598-2026.html">Produktförsörjning kamerabevakning</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/trygghetsskapande-teknik-for-sarskilt-boende-840125-2026.html">Trygghetsskapande teknik för särskilt boende</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/pajala-kommun.html">Pajala kommun</a> · <a href="/upphandlingar/pajala.html">Pajala</a> · Uppskattat värde 17 727 444 kr</div></li>
+<li><div class="t"><a href="/upphandling/mobil-oversvamningsbarriar-835336-2026.html">Mobil översvämningsbarriär</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/orebro-kommun.html">Örebro kommun</a> · <a href="/upphandlingar/orebro.html">Örebro</a> · Uppskattat värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/camo-joint-843263-2026.html">CAMO-JOINT</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 4 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/camo-joint-843596-2026.html">CAMO-JOINT</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 4 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/produktforsorjning-kamerabevakning-876682-2026.html">Produktförsörjning kamerabevakning</a></div><div class="m">Sista svarsdag 17 jan. 2027 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/weapon-slings-861220-2026.html">Weapon Slings</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 500 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/weapon-slings-861404-2026.html">Weapon Slings</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 500 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/personlig-skydds-och-sakerhetsutrustning-till-kriminalvarden-843883-2026.html">Personlig skydds- och säkerhetsutrustning till Kriminalvården</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-sakmat-fsu-862206-2026.html">Ramavtal Säkmat FSU</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 175 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-central-losning-for-trygghetslarm-och-trygghetss-879801-2026.html">Upphandling central lösning för trygghetslarm och trygghetsskapande teknik</a></div><div class="m">Sista svarsdag 29 jan. 2027 · Äldreförvaltningen · Farsta · Uppskattat värde 400 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-malspel-702779-2026.html">Dynamiskt inköpssystem - Målspel</a></div><div class="m">Sista svarsdag 29 nov. 2030 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 500 000 000 kr</div></li>
 </ul>
-<h2>Senaste tilldelningarna</h2>
+<section class="watch" data-kind="bransch" data-key="35" data-label="Säkerhets- och räddningsutrustning">
+  <h2>Bevaka upphandlingar inom säkerhets- och räddningsutrustning</h2>
+  <p>Få ett mejl när nya upphandlingar inom säkerhets- och räddningsutrustning publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/bransch/35-sakerhets-och-raddningsutrustning.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/687856-2023/html" rel="nofollow noopener" target="_blank">Product support for Anti Jam system</a></div><div class="w">Har avtalet: RAYTHEON SYSTEMS LIMITED</div><div class="m">Går ut 1 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/personlarm-31423-2026.html">Personlarm</a></div><div class="w">Har avtalet: Addsecure AB</div><div class="m">Går ut 12 jan. 2027 · <a href="/myndighet/ale-kommun.html">Ale kommun</a> · <a href="/upphandlingar/alafors.html">Alafors</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/772162-2024/html" rel="nofollow noopener" target="_blank">Hydraulisk räddningsutrustning</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 23 jan. 2027 · kan förlängas · Myndigheten för Samhällsskydd och Beredskap (Msb) · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/766432-2023/html" rel="nofollow noopener" target="_blank">Ramavtal Larmsändare</a></div><div class="w">Har avtalet: Addsecure AB, CSL Dualcom AB</div><div class="m">Går ut 31 jan. 2027 · <a href="/myndighet/kristianstads-kommun.html">Kristianstads kommun</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/364742-2024/html" rel="nofollow noopener" target="_blank">Framework Agreement for C2 Shelter Systems</a></div><div class="w">Har avtalet: Marshall Land Systems Ltd.</div><div class="m">Går ut 28 mars 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/548734-2025/html" rel="nofollow noopener" target="_blank">Fallskydd</a></div><div class="w">Har avtalet: <a href="/leverantor/dafo-brand-aktiebolag.html">Dafo Brand Aktiebolag</a>, Klätterservice i Norden AB</div><div class="m">Går ut 1 apr. 2027 · <a href="/myndighet/stockholm-vatten-ab.html">Stockholm Vatten AB</a> · <a href="/upphandlingar/bromma.html">Bromma</a></div></li>
+<li><div class="t"><a href="/upphandling/biometristationer-209647-2026.html">Biometristationer</a></div><div class="w">Har avtalet: Speed Identity Aktiebolag</div><div class="m">Går ut 4 apr. 2027 · kan förlängas · <a href="/myndighet/migrationsverket.html">Migrationsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 319 776 146 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/205347-2024/html" rel="nofollow noopener" target="_blank">Trygghetstelefoner inom ordinärt boende</a></div><div class="w">Har avtalet: <a href="/leverantor/tunstall-ab.html">Tunstall AB</a></div><div class="m">Går ut 23 apr. 2027 · kan förlängas · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 11 158 177 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/280128-2025/html" rel="nofollow noopener" target="_blank">Interna larm till Säbo och LSS boenden 2024 - Nybro kommun</a></div><div class="w">Har avtalet: Sensio Care AB</div><div class="m">Går ut 1 maj 2027 · kan förlängas · <a href="/myndighet/nybro-kommun.html">Nybro kommun</a> · <a href="/upphandlingar/nybro.html">Nybro</a> · Värde 3 542 952 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/339136-2025/html" rel="nofollow noopener" target="_blank">Personal AIS Transponder (PAIST)</a></div><div class="w">Har avtalet: ODELCO Aktiebolag</div><div class="m">Går ut 22 maj 2027 · kan förlängas · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/380617-2025/html" rel="nofollow noopener" target="_blank">Night Vision Goggles (NVG)</a></div><div class="w">Har avtalet: Elbit Systems Sweden AB</div><div class="m">Går ut 8 juni 2027 · kan förlängas · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/410060-2025/html" rel="nofollow noopener" target="_blank">Brandskydd- och räddningsutrustning</a></div><div class="w">Har avtalet: BRANDAB Skydd &amp; Säkerhet AB</div><div class="m">Går ut 13 juni 2027 · <a href="/myndighet/affarsverken-karlskrona-aktiebolag.html">Affärsverken Karlskrona Aktiebolag</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/237699-2025/html" rel="nofollow noopener" target="_blank">Personlarm</a></div><div class="w">Har avtalet: Securdia</div><div class="m">Går ut 31 aug. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/638620-2025/html" rel="nofollow noopener" target="_blank">Ramavtal flexibla passiva skydd</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 24 sep. 2027 · kan förlängas · Myndigheten för Samhällsskydd och Beredskap (Msb) · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/missim-mk3-rr2ml-498784-2026.html">MISSIM MK3 RR2ML</a></div><div class="w">Har avtalet: RUAG AG</div><div class="m">Går ut 30 sep. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 9 667 881 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/23901-2024/html" rel="nofollow noopener" target="_blank">Stödsystem för ID06</a></div><div class="w">Har avtalet: Infotech Access AB</div><div class="m">Går ut 31 okt. 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/732877-2024/html" rel="nofollow noopener" target="_blank">Color Marking Training System</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 okt. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/331673-2025/html" rel="nofollow noopener" target="_blank">Larm- och passersystem samt Låssmedstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/certego-ab.html">Certego AB</a></div><div class="m">Går ut 1 nov. 2027 · kan förlängas · <a href="/myndighet/sigtuna-kommun.html">Sigtuna kommun</a> · <a href="/upphandlingar/marsta.html">Märsta</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/634811-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Larmställ och brandhjälmar</a></div><div class="w">Har avtalet: Brinab AB</div><div class="m">Går ut 7 nov. 2027 · kan förlängas · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/reinforcement-jackets-for-police-officers-385507-2026.html">Reinforcement jackets for police officers</a></div><div class="w">Har avtalet: UNIFEQ Europe</div><div class="m">Går ut 17 nov. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+</ul>
+<p>Och 3 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/884560-2026/html" rel="nofollow noopener" target="_blank">Brandsläckare och service</a></div><div class="w">Vann: Norrlands Brandservice &amp; Brandredskap AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879898-2026/html" rel="nofollow noopener" target="_blank">VMH Underhållsavtal StrisimPC/VBS</a></div><div class="w">Vann: BAE Systems OneArc Czechia k.s.</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 57 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820117-2026/html" rel="nofollow noopener" target="_blank">Prototype M230LF Dual Feed</a></div><div class="w">Vann: Northrop Grumman International Trading Inc.</div><div class="m">Publicerad 25 nov. 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 936 243 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811199-2026/html" rel="nofollow noopener" target="_blank">Motorsprutor klass 2</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 nov. 2026 · <a href="/myndighet/raddningstjansten-ostra-gotaland.html">Räddningstjänsten Östra Götaland</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/824443-2026/html" rel="nofollow noopener" target="_blank">Utökad anskaffning AUV MCM Bärbar</a></div><div class="w">Vann: Teledyne Gavia</div><div class="m">Beslut 19 nov. 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 13 671 924 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866470-2026/html" rel="nofollow noopener" target="_blank">Röntgensystem för säkerhetskontroll EDS CB C1,</a></div><div class="w">Vann: Sensec Aktiebolag</div><div class="m">Beslut 19 nov. 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834283-2026/html" rel="nofollow noopener" target="_blank">UAS, Inspektions-ROV, tillbehör och support</a></div><div class="w">Vann: AMKVO AB</div><div class="m">Beslut 10 nov. 2026 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841609-2026/html" rel="nofollow noopener" target="_blank">Ballistic helmets - High cut</a></div><div class="w">Vann: SAFE4U Security Of Sweden AB</div><div class="m">Beslut 30 okt. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/789700-2026/html" rel="nofollow noopener" target="_blank">RPK Supportavtal teknisk säkerhet</a></div><div class="w">Vann: Securitas Technology Sverige AB</div><div class="m">Beslut 22 okt. 2026 · <a href="/myndighet/region-vasternorrland.html">Region Västernorrland</a> · <a href="/upphandlingar/harnosand.html">Härnösand</a> · Värde 7 600 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/792102-2026/html" rel="nofollow noopener" target="_blank">Mobila trygghetslarm i ordinärt boende</a></div><div class="w">Vann: Posifon AB</div><div class="m">Beslut 22 okt. 2026 · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 15 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/779087-2026/html" rel="nofollow noopener" target="_blank">Trygghetslarm/larmkedja för särskilt boende</a></div><div class="w">Vann: Tjeders Industri AB</div><div class="m">Beslut 20 okt. 2026 · Vindelns Kommun · vindeln · Värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/711382-2026/html" rel="nofollow noopener" target="_blank">Polisutrustning – Baton and Baton Holder, Protective Suits</a></div><div class="w">Vann: Lilltech AS, Defendo AS</div><div class="m">Publicerad 15 okt. 2026 · Politiets fellestjenester · Jaren · Värde 7 500 000 NOK</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/700938-2026/html" rel="nofollow noopener" target="_blank">Upphandling av rökskydd med kringliggande tjänster</a></div><div class="w">Vann: Interspiro Aktiebolag</div><div class="m">Publicerad 12 okt. 2026 · Räddningstjänsten Sydost · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880579-2026/html" rel="nofollow noopener" target="_blank">Säkerhetstjänster</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, CFS Larm AB, Dalarnas Säkerhets System Aktiebolag, FST Säkerhet AB, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Göthes Säkerhet Aktiebolag, Henningsons Elektriska AB, <a href="/leverantor/tstgruppen-ab.html">TSTgruppen AB</a>, FC Larmautomatik AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/728610-2026/html" rel="nofollow noopener" target="_blank">Andningsapparater för räddningstjänsten</a></div><div class="w">Vann: Interspiro Aktiebolag</div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/skelleftea-kommun.html">Skellefteå kommun</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/733733-2026/html" rel="nofollow noopener" target="_blank">In och utalarmering</a></div><div class="w">Vann: AddSecure Smart Rescue Nordic AB</div><div class="m">Beslut 8 okt. 2026 · Räddningstjänstförbundet Storgöteborg · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 3 400 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/671318-2026/html" rel="nofollow noopener" target="_blank">Utrustning till säkerhetskontroller</a></div><div class="w">Vann: <a href="/leverantor/nsc-nordic-service-collaboration-sweden-ab.html">NSC Nordic Service Collaboration Sweden AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/domstolsverket.html">Domstolsverket</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/707715-2026/html" rel="nofollow noopener" target="_blank">Spikmattor med tillbehör</a></div><div class="w">Vann: Svensk Konstruktionstjänst AB</div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/703508-2026/html" rel="nofollow noopener" target="_blank">Brandskydd 2025</a></div><div class="w">Vann: BST Brandskyddsteamet AB, Göteborgs Brandservice Aktiebolag, Presto AB</div><div class="m">Beslut 28 apr. 2026 · <a href="/myndighet/halmstads-kommun.html">HALMSTADS KOMMUN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/691267-2026/html" rel="nofollow noopener" target="_blank">Framework Agreement Rocket Wrench</a></div><div class="w">Vann: Chemring Technology Solutions</div><div class="m">Beslut 13 mars 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/brandslackare-och-service-884560-2026.html">Brandsläckare och service</a></div><div class="w">Vann: Norrlands Brandservice &amp; Brandredskap AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a></div></li>
+<li><div class="t"><a href="/upphandling/vmh-underhallsavtal-strisimpc-vbs-879898-2026.html">VMH Underhållsavtal StrisimPC/VBS</a></div><div class="w">Vann: BAE Systems OneArc Czechia k.s.</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 57 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/prototype-m230lf-dual-feed-820117-2026.html">Prototype M230LF Dual Feed</a></div><div class="w">Vann: Northrop Grumman International Trading Inc.</div><div class="m">Publicerad 25 nov. 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 936 243 kr</div></li>
+<li><div class="t"><a href="/upphandling/motorsprutor-klass-2-811199-2026.html">Motorsprutor klass 2</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 nov. 2026 · <a href="/myndighet/raddningstjansten-ostra-gotaland.html">Räddningstjänsten Östra Götaland</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/utokad-anskaffning-auv-mcm-barbar-824443-2026.html">Utökad anskaffning AUV MCM Bärbar</a></div><div class="w">Vann: Teledyne Gavia</div><div class="m">Beslut 19 nov. 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 13 671 924 kr</div></li>
+<li><div class="t"><a href="/upphandling/rontgensystem-for-sakerhetskontroll-eds-cb-c1-866470-2026.html">Röntgensystem för säkerhetskontroll EDS CB C1,</a></div><div class="w">Vann: Sensec Aktiebolag</div><div class="m">Beslut 19 nov. 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="/upphandling/uas-inspektions-rov-tillbehor-och-support-834283-2026.html">UAS, Inspektions-ROV, tillbehör och support</a></div><div class="w">Vann: AMKVO AB</div><div class="m">Beslut 10 nov. 2026 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/ballistic-helmets-high-cut-841609-2026.html">Ballistic helmets - High cut</a></div><div class="w">Vann: SAFE4U Security Of Sweden AB</div><div class="m">Beslut 30 okt. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/rpk-supportavtal-teknisk-sakerhet-789700-2026.html">RPK Supportavtal teknisk säkerhet</a></div><div class="w">Vann: <a href="/leverantor/securitas-technology-sverige-ab.html">Securitas Technology Sverige AB</a></div><div class="m">Beslut 22 okt. 2026 · <a href="/myndighet/region-vasternorrland.html">Region Västernorrland</a> · <a href="/upphandlingar/harnosand.html">Härnösand</a> · Värde 7 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mobila-trygghetslarm-i-ordinart-boende-792102-2026.html">Mobila trygghetslarm i ordinärt boende</a></div><div class="w">Vann: Posifon AB</div><div class="m">Beslut 22 okt. 2026 · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/trygghetslarm-larmkedja-for-sarskilt-boende-779087-2026.html">Trygghetslarm/larmkedja för särskilt boende</a></div><div class="w">Vann: Tjeders Industri AB</div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/vindelns-kommun.html">Vindelns Kommun</a> · vindeln · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/polisutrustning-baton-and-baton-holder-protective-suits-711382-2026.html">Polisutrustning – Baton and Baton Holder, Protective Suits</a></div><div class="w">Vann: Lilltech AS, Defendo AS</div><div class="m">Publicerad 15 okt. 2026 · <a href="/myndighet/politiets-fellestjenester.html">Politiets fellestjenester</a> · Jaren · Värde 7 500 000 NOK</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-rokskydd-med-kringliggande-tjanster-700938-2026.html">Upphandling av rökskydd med kringliggande tjänster</a></div><div class="w">Vann: <a href="/leverantor/interspiro-aktiebolag.html">Interspiro Aktiebolag</a></div><div class="m">Publicerad 12 okt. 2026 · Räddningstjänsten Sydost · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="/upphandling/sakerhetstjanster-880579-2026.html">Säkerhetstjänster</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, CFS Larm AB, Dalarnas Säkerhets System Aktiebolag, FST Säkerhet AB, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Göthes Säkerhet Aktiebolag, Henningsons Elektriska AB, <a href="/leverantor/tstgruppen-ab.html">TSTgruppen AB</a>, FC Larmautomatik AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/andningsapparater-for-raddningstjansten-728610-2026.html">Andningsapparater för räddningstjänsten</a></div><div class="w">Vann: <a href="/leverantor/interspiro-aktiebolag.html">Interspiro Aktiebolag</a></div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/skelleftea-kommun.html">Skellefteå kommun</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/in-och-utalarmering-733733-2026.html">In och utalarmering</a></div><div class="w">Vann: <a href="/leverantor/addsecure-smart-rescue-nordic-ab.html">AddSecure Smart Rescue Nordic AB</a></div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/raddningstjanstforbundet-storgoteborg.html">Räddningstjänstförbundet Storgöteborg</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 3 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utrustning-till-sakerhetskontroller-671318-2026.html">Utrustning till säkerhetskontroller</a></div><div class="w">Vann: <a href="/leverantor/nsc-nordic-service-collaboration-sweden-ab.html">NSC Nordic Service Collaboration Sweden AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/domstolsverket.html">Domstolsverket</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="/upphandling/raddningsutrustning-for-vattenanlaggningar-396969-2026.html">Räddningsutrustning för vattenanläggningar</a></div><div class="w">Vann: Fristad Plast AB</div><div class="m">Publicerad 17 sep. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/spikmattor-med-tillbehor-707715-2026.html">Spikmattor med tillbehör</a></div><div class="w">Vann: <a href="/leverantor/svensk-konstruktionstjanst-ab.html">Svensk Konstruktionstjänst AB</a></div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/kompletterande-bestallning-irv-sikte-22lr-624358-2026.html">Kompletterande beställning - IRV-Sikte 22LR</a></div><div class="w">Vann: DRS Network &amp; Imaging Systems, LLC</div><div class="m">Publicerad 10 sep. 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 184 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/queue-measuring-system-39811-2026.html">Queue Measuring System</a></div><div class="w">Vann: Xovis AG</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="/upphandling/missim-mk3-rr2ml-498784-2026.html">MISSIM MK3 RR2ML</a></div><div class="w">Vann: RUAG AG</div><div class="m">Publicerad 20 juli 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 9 667 881 kr</div></li>
+<li><div class="t"><a href="/upphandling/lou-oppet-forfarande-485620-2026.html">Lou Öppet förfarande</a></div><div class="w">Vann: KTM-Krim.Teknisk Materiel Aktiebolag, <a href="/leverantor/nsc-nordic-service-collaboration-sweden-ab.html">NSC Nordic Service Collaboration Sweden AB</a>, Loomis eStore AB</div><div class="m">Publicerad 14 juli 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/csar-radio-system-436610-2026.html">CSAR radio system</a></div><div class="w">Vann: Surcom International B.V.</div><div class="m">Publicerad 25 juni 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 13 107 317 kr</div></li>
+<li><div class="t"><a href="/upphandling/teknisk-bevakning-318550-2026.html">Teknisk bevakning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 juni 2026 · <a href="/myndighet/stockholms-lans-sjukvardsomrade.html">Stockholms läns sjukvårdsområde</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/handbagagerontgen-norrkoping-airport-166289-2026.html">Handbagageröntgen Norrköping Airport</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 12 juni 2026 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/vidmakthall-bandvagn-206-208-och-bandvagnskarra-1922-274208-2026.html">Vidmakthåll Bandvagn 206, 208 och Bandvagnskärra 1922</a></div><div class="w">Vann: Milmac Sweden Aktiebolag, Linding i Söderhamn AB</div><div class="m">Beslut 10 juni 2026 · <a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/metodforsok-regummering-av-bandplattor-392230-2026.html">Metodförsök regummering av bandplattor</a></div><div class="w">Vann: UW-Elast AB</div><div class="m">Beslut 3 juni 2026 · <a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a> · Värde 724 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/rekryteringssystem-117570-2026.html">Rekryteringssystem</a></div><div class="w">Vann: <a href="/leverantor/gradevarbi-ab.html">GradeVarbi AB</a></div><div class="m">Beslut 3 juni 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/varmekameror-276801-2026.html">Värmekameror</a></div><div class="w">Vann: <a href="/leverantor/dafo-brand-aktiebolag.html">Dafo Brand Aktiebolag</a></div><div class="m">Beslut 2 juni 2026 · <a href="/myndighet/raddningstjanstforbundet-storgoteborg.html">Räddningstjänstförbundet Storgöteborg</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/trygghetslarm-och-digitala-las-vabo-2026-195739-2026.html">Trygghetslarm och digitala lås VÅBO 2026</a></div><div class="w">Vann: <a href="/leverantor/tunstall-ab.html">Tunstall AB</a></div><div class="m">Beslut 2 juni 2026 · <a href="/myndighet/lidingo-stad.html">Lidingö stad</a> · <a href="/upphandlingar/lidingo.html">Lidingö</a> · Värde 2 265 867 kr</div></li>
+<li><div class="t"><a href="/upphandling/cbrn-utrustning-2025-851687-2025.html">CBRN-utrustning 2025</a></div><div class="w">Vann: Observis Oy, <a href="/leverantor/gammadata-instrument-ab.html">Gammadata Instrument AB</a>, Promoteq AB, <a href="/leverantor/drager-sverige-ab.html">Dräger Sverige AB</a>, <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a>, SES Protection AB, <a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a>, Equipnor AB, GOETZLOFF Gesellschaft mbH, <a href="/leverantor/dafo-brand-aktiebolag.html">Dafo Brand Aktiebolag</a>, MW Field Service AB, Serb SAS</div><div class="m">Beslut 1 juni 2026 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 12 445 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bevakningsutrustning-cctv-64582-2026.html">Bevakningsutrustning - CCTV</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 28 maj 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/tripod-och-bipod-system-261201-2026.html">Tripod- och bipod-system</a></div><div class="w">Vann: <a href="/leverantor/dafo-brand-aktiebolag.html">Dafo Brand Aktiebolag</a></div><div class="m">Beslut 26 maj 2026 · <a href="/myndighet/myndigheten-for-civilt-forsvar.html">Myndigheten för Civilt Försvar</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/anskaffning-trangfartyg-grundfartyg-351028-2026.html">Anskaffning Trängfartyg grundfartyg</a></div><div class="w">Vann: Freireshipyard</div><div class="m">Publicerad 22 maj 2026 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 219 130 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/larm-och-kommunikationssystem-plattform-347969-2026.html">Larm- och kommunikationssystem/plattform</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 21 maj 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/sakerhetsteknik-129068-2026.html">Säkerhetsteknik</a></div><div class="w">Vann: <a href="/leverantor/axlas-solidlas-ab.html">Axlås Solidlås AB</a></div><div class="m">Beslut 18 maj 2026 · <a href="/myndighet/lidingo-stad.html">Lidingö stad</a> · <a href="/upphandlingar/lidingo.html">Lidingö</a></div></li>
+<li><div class="t"><a href="/upphandling/bevakning-motala-kommun-147169-2026.html">Bevakning Motala kommun</a></div><div class="w">Vann: Smart Bevakning Sverige AB</div><div class="m">Beslut 13 maj 2026 · <a href="/myndighet/inkopssamverkan-motala.html">Inköpssamverkan Motala</a> · <a href="/upphandlingar/motala.html">Motala</a> · Värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/passagesystem-485739-2026.html">Passagesystem</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin EL AB</a></div><div class="m">Beslut 12 maj 2026 · <a href="/myndighet/oresundskraft-ab.html">Öresundskraft AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/brandskyddsprodukter-och-hjartstartare-228429-2026.html">Brandskyddsprodukter och hjärtstartare</a></div><div class="w">Vann: Securitas</div><div class="m">Beslut 11 maj 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
 </ul>
-<h2>Leverantörer som vunnit flest</h2>
-<ul class="cols"><li>Interspiro Aktiebolag (2)</li><li>Norrlands Brandservice &amp; Brandredskap AB (1)</li><li>BAE Systems OneArc Czechia k.s. (1)</li><li>Northrop Grumman International Trading Inc. (1)</li><li>Teledyne Gavia (1)</li><li>Sensec Aktiebolag (1)</li><li>AMKVO AB (1)</li><li>SAFE4U Security Of Sweden AB (1)</li><li>Securitas Technology Sverige AB (1)</li><li>Posifon AB (1)</li><li>Tjeders Industri AB (1)</li><li>Lilltech AS (1)</li></ul>
+<p>Visar de 40 senaste av 73.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/securitas-technology-sverige-ab.html">Securitas Technology Sverige AB</a> (3 kontrakt)</li><li><a href="/leverantor/interspiro-aktiebolag.html">Interspiro Aktiebolag</a> (3 kontrakt)</li><li><a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a> (3 kontrakt)</li><li><a href="/leverantor/nsc-nordic-service-collaboration-sweden-ab.html">NSC Nordic Service Collaboration Sweden AB</a> (3 kontrakt)</li><li><a href="/leverantor/dafo-brand-aktiebolag.html">Dafo Brand Aktiebolag</a> (3 kontrakt)</li><li><a href="/leverantor/interspiro-ab.html">Interspiro AB</a> (3 kontrakt)</li><li>Rheinmetall Waffe Munition GmbH (2 kontrakt)</li><li><a href="/leverantor/finlarm-ab.html">Finlarm AB</a> (2 kontrakt)</li><li>Norrlands Brandservice &amp; Brandredskap AB (1 kontrakt)</li><li>BAE Systems OneArc Czechia k.s. (1 kontrakt)</li><li>Northrop Grumman International Trading Inc. (1 kontrakt)</li><li>Teledyne Gavia (1 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/fmv.html">FMV</a> (19 annonser)</li><li><a href="/myndighet/umea-kommun.html">Umeå kommun</a> (5 annonser)</li><li><a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> (5 annonser)</li><li><a href="/myndighet/lunds-kommun.html">Lunds kommun</a> (4 annonser)</li><li><a href="/myndighet/raddningstjansten-ostra-gotaland.html">Räddningstjänsten Östra Götaland</a> (4 annonser)</li><li><a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> (3 annonser)</li><li><a href="/myndighet/kriminalvarden.html">Kriminalvården</a> (3 annonser)</li><li><a href="/myndighet/vasteras-stad.html">Västerås stad</a> (3 annonser)</li><li><a href="/myndighet/forsvarsmakten.html">Försvarsmakten</a> (3 annonser)</li><li><a href="/myndighet/raddningstjansten-skane-nv.html">Räddningstjänsten Skåne NV</a> (2 annonser)</li></ul>
 <h2>Orter med flest annonser</h2>
 <ul class="cols"><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (10 annonser)</li><li><a href="/upphandlingar/norrkoping.html">Norrköping</a> (7 annonser)</li><li><a href="/upphandlingar/lund.html">Lund</a> (4 annonser)</li><li><a href="/upphandlingar/umea.html">Umeå</a> (2 annonser)</li><li><a href="/upphandlingar/linkoping.html">Linköping</a> (1 annonser)</li><li><a href="/upphandlingar/visby.html">Visby</a> (1 annonser)</li><li><a href="/upphandlingar/helsingborg.html">Helsingborg</a> (1 annonser)</li><li><a href="/upphandlingar/ostersund.html">Östersund</a> (1 annonser)</li><li><a href="/upphandlingar/borlange.html">Borlänge</a> (1 annonser)</li><li><a href="/upphandlingar/karlstad.html">Karlstad</a> (1 annonser)</li><li><a href="/upphandlingar/uppsala.html">Uppsala</a> (1 annonser)</li><li><a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -361,21 +176,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

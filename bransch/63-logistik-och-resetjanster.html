@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar logistik och resetjänster (CPV 63): 8 öppna | vembudar.se</title>
-  <meta name="description" content="Aktuella offentliga upphandlingar inom logistik och resetjänster (CPV 63) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen." />
+  <title>Upphandlingar logistik och resetjänster (CPV 63): 12 öppna | vembudar.se</title>
+  <meta name="description" content="Aktuella offentliga upphandlingar inom logistik och resetjänster (CPV 63) i hela Sverige, avtal som snart går ut och vilka som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/bransch/63-logistik-och-resetjanster.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar inom logistik och resetjänster">
-  <meta property="og:description" content="Aktuella offentliga upphandlingar inom logistik och resetjänster (CPV 63) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.">
+  <meta property="og:description" content="Aktuella offentliga upphandlingar inom logistik och resetjänster (CPV 63) i hela Sverige, avtal som snart går ut och vilka som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/bransch/63-logistik-och-resetjanster.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom logistik och resetjänster", "description": "Aktuella offentliga upphandlingar inom logistik och resetjänster (CPV 63) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.", "url": "https://www.vembudar.se/bransch/63-logistik-och-resetjanster.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar inom logistik och resetjänster" href="/rss/bransch/63-logistik-och-resetjanster.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom logistik och resetjänster", "description": "Aktuella offentliga upphandlingar inom logistik och resetjänster (CPV 63) i hela Sverige, avtal som snart går ut och vilka som vunnit.", "url": "https://www.vembudar.se/bransch/63-logistik-och-resetjanster.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar inom logistik och resetjänster", "item": "https://www.vembudar.se/bransch/63-logistik-och-resetjanster.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,44 +49,105 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Upphandlingar inom logistik och resetjänster</p>
     <h1>Upphandlingar inom logistik och resetjänster</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>8</b><span>öppna för anbud</span></div><div class="stat"><b>48</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>17</b><span>tilldelningar</span></div></div>
+<div class="stats"><div class="stat"><b>12</b><span>öppna för anbud</span></div><div class="stat"><b>48</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>54</b><span>tilldelningar senaste året</span></div><div class="stat"><b>24</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där huvudsaklig CPV-kod börjar på 63, alltså logistik och resetjänster. En upphandling kan ha flera CPV-koder, så sök gärna även på fritext på <a href="/">startsidan</a> och läs mer om hur koderna fungerar i <a href="/cpv-koder.html">guiden om CPV-koder</a>.</p>
-<h2>Öppna upphandlingar: logistik och resetjänster</h2>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/803208-2026/html" rel="nofollow noopener" target="_blank">Resebyråtjänster</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/soderhamns-kommun.html">Söderhamns kommun</a> · <a href="/upphandlingar/soderhamn.html">Söderhamn</a> · Uppskattat värde 16 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813019-2026/html" rel="nofollow noopener" target="_blank">Containertransport av grovavfall till Väddika</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/osthammars-kommun.html">Östhammars kommun</a> · <a href="/upphandlingar/osthammar.html">Östhammar</a> · Uppskattat värde 9 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828549-2026/html" rel="nofollow noopener" target="_blank">Resebyråtjänster</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/hassleholms-kommun.html">Hässleholms kommun</a> · <a href="/upphandlingar/hassleholm.html">Hässleholm</a> · Uppskattat värde 12 400 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856775-2026/html" rel="nofollow noopener" target="_blank">Flygledningtjänst</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/pajala-kommun.html">Pajala kommun</a> · <a href="/upphandlingar/pajala.html">Pajala</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/850200-2026/html" rel="nofollow noopener" target="_blank">Beställningscentral skolskjuts</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/kavlinge-kommun.html">Kävlinge kommun</a> · <a href="/upphandlingar/kavlinge.html">Kävlinge</a> · Uppskattat värde 7 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863150-2026/html" rel="nofollow noopener" target="_blank">Riksfärdtjänst</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880363-2026/html" rel="nofollow noopener" target="_blank">Flygledningtjänst</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/pajala-kommun.html">Pajala kommun</a> · <a href="/upphandlingar/pajala.html">Pajala</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/851578-2026/html" rel="nofollow noopener" target="_blank">Bokningstjänst för konferensanläggningar</a></div><div class="m">Sista svarsdag 3 feb. 2027 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Uppskattat värde 75 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-803208-2026.html">Resebyråtjänster</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/soderhamns-kommun.html">Söderhamns kommun</a> · <a href="/upphandlingar/soderhamn.html">Söderhamn</a> · Uppskattat värde 16 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/containertransport-av-grovavfall-till-vaddika-813019-2026.html">Containertransport av grovavfall till Väddika</a></div><div class="m">Sista svarsdag 4 jan. 2027 · <a href="/myndighet/osthammars-kommun.html">Östhammars kommun</a> · <a href="/upphandlingar/osthammar.html">Östhammar</a> · Uppskattat värde 9 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-828549-2026.html">Resebyråtjänster</a></div><div class="m">Sista svarsdag 7 jan. 2027 · <a href="/myndighet/hassleholms-kommun.html">Hässleholms kommun</a> · <a href="/upphandlingar/hassleholm.html">Hässleholm</a> · Uppskattat värde 12 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/flygledningtjanst-856775-2026.html">Flygledningtjänst</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/pajala-kommun.html">Pajala kommun</a> · <a href="/upphandlingar/pajala.html">Pajala</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bestallningscentral-skolskjuts-850200-2026.html">Beställningscentral skolskjuts</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/kavlinge-kommun.html">Kävlinge kommun</a> · <a href="/upphandlingar/kavlinge.html">Kävlinge</a> · Uppskattat värde 7 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/riksfardtjanst-863150-2026.html">Riksfärdtjänst</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/flygledningtjanst-880363-2026.html">Flygledningtjänst</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/pajala-kommun.html">Pajala kommun</a> · <a href="/upphandlingar/pajala.html">Pajala</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bokningstjanst-for-konferensanlaggningar-851578-2026.html">Bokningstjänst för konferensanläggningar</a></div><div class="m">Sista svarsdag 3 feb. 2027 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Uppskattat värde 75 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bussresor-dynamiskt-inkopssystem-261466-2026.html">Bussresor - Dynamiskt inköpssystem</a></div><div class="m">Sista svarsdag 30 maj 2030 · Götene kommun · Götene · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bussresor-dynamiskt-inkopssystem-210055-2026.html">Bussresor - Dynamiskt inköpssystem</a></div><div class="m">Sista svarsdag 31 dec. 2030 · <a href="/myndighet/skara-kommun.html">Skara kommun</a> · Skara · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bussresor-dynamiskt-inkopssystem-607884-2026.html">Bussresor - Dynamiskt inköpssystem</a></div><div class="m">Sista svarsdag 1 jan. 2031 · GÖTENE KOMMUN · Götene · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bussresor-dynamiskt-inkopssystem-608104-2026.html">Bussresor - Dynamiskt inköpssystem</a></div><div class="m">Sista svarsdag 1 jan. 2031 · <a href="/myndighet/skara-kommun.html">Skara Kommun</a> · Skara · Uppskattat värde 10 000 000 kr</div></li>
 </ul>
-<h2>Senaste tilldelningarna</h2>
+<section class="watch" data-kind="bransch" data-key="63" data-label="Logistik och resetjänster">
+  <h2>Bevaka upphandlingar inom logistik och resetjänster</h2>
+  <p>Få ett mejl när nya upphandlingar inom logistik och resetjänster publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/bransch/63-logistik-och-resetjanster.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/dis-steg-2-anbudsinbjudan-avseende-flygledarkompetens-till-l-301661-2026.html">DIS steg 2 - Anbudsinbjudan avseende flygledarkompetens till LFVs forskningsverksamhet (FoI)</a></div><div class="w">Har avtalet: Dexius consulting AB, Digital Tower Consulting AB, Heyden ATM Consulting AB, ATM Resilience AB, J Söderbergs Gräv AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/luftfartsverket.html">Luftfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/454762-2025/html" rel="nofollow noopener" target="_blank">Miljöindex och administrera miljöincitament</a></div><div class="w">Har avtalet: <a href="/leverantor/ivl-svenska-miljoinstitutet-ab.html">IVL Svenska Miljöinstitutet AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/455993-2025/html" rel="nofollow noopener" target="_blank">Direktupphandling röjning av järnvägsfordon Malmö</a></div><div class="w">Har avtalet: Nordiska Tåg Aktiebolag</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 4 750 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/727264-2024/html" rel="nofollow noopener" target="_blank">TI 2024-1244 Bemanningstjänster Södertälje Hamn</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 14 jan. 2027 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a></div></li>
+<li><div class="t"><a href="/upphandling/materialforsorjningspunkter-for-avhjalpande-underhall-275096-2026.html">Materialförsörjningspunkter för avhjälpande underhåll</a></div><div class="w">Har avtalet: Jetpak Group AB, Sundsvalls Expressbyrå Aktiebolag, Wiklunds Åkeri Aktiebolag</div><div class="m">Går ut 29 jan. 2027 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 7 604 100 kr</div></li>
+<li><div class="t"><a href="/upphandling/parkeringsbevakning-461368-2026.html">Parkeringsbevakning</a></div><div class="w">Har avtalet: <a href="/leverantor/smart-parkering-sverige-ab.html">Smart Parkering Sverige AB</a></div><div class="m">Går ut 1 feb. 2027 · kan förlängas · <a href="/myndighet/aktiebolaget-trelleborgshem.html">Aktiebolaget Trelleborgshem</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/233687-2024/html" rel="nofollow noopener" target="_blank">Flyttjänster</a></div><div class="w">Har avtalet: Tysks Express AB</div><div class="m">Går ut 31 mars 2027 · kan förlängas · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/271652-2025/html" rel="nofollow noopener" target="_blank">TI 2024-1344 Bemanningstjänster Södertälje Hamn</a></div><div class="w">Har avtalet: Eterni Sweden AB</div><div class="m">Går ut 31 mars 2027 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 21 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-ramavtal-for-flyttjanster-77505-2026.html">Upphandling av ramavtal för flyttjänster</a></div><div class="w">Har avtalet: Browé transport AB, <a href="/leverantor/freys-express-i-malmo-ab.html">Freys Express i Malmö AB</a>, Flytt 4 You Malmö AB</div><div class="m">Går ut 11 apr. 2027 · kan förlängas · <a href="/myndighet/skurups-kommun.html">Skurups kommun</a> · <a href="/upphandlingar/skurup.html">Skurup</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/305709-2025/html" rel="nofollow noopener" target="_blank">Flyttjänster</a></div><div class="w">Har avtalet: EXFOM</div><div class="m">Går ut 14 apr. 2027 · kan förlängas · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/317263-2025/html" rel="nofollow noopener" target="_blank">Parkeringsövervakning 2025</a></div><div class="w">Har avtalet: Gdr Security Group AB, <a href="/leverantor/securitas-sverige-aktiebolag.html">Securitas Sverige Aktiebolag</a></div><div class="m">Går ut 30 apr. 2027 · <a href="/myndighet/ostra-goinge-kommun.html">Östra Göinge kommun</a> · <a href="/upphandlingar/broby.html">Broby</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/568322-2025/html" rel="nofollow noopener" target="_blank">Framework Agreement - Administrative and logistics services in the Western Balkan region</a></div><div class="w">Har avtalet: CETEOR</div><div class="m">Går ut 12 maj 2027 · kan förlängas · <a href="/myndighet/naturvardsverket.html">NATURVÅRDSVERKET</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/353412-2024/html" rel="nofollow noopener" target="_blank">TI 2024-1064 Bemanning av trosspassning till Södertälje Hamn</a></div><div class="w">Har avtalet: Södertälje Sjö och Mark AB</div><div class="m">Går ut 30 maj 2027 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/666859-2024/html" rel="nofollow noopener" target="_blank">TI 2024-1103 Resebyråtjänster</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 maj 2027 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825580-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Bortforsling av båtar</a></div><div class="w">Har avtalet: Två Sjöman</div><div class="m">Går ut 31 juli 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/427978-2024/html" rel="nofollow noopener" target="_blank">Portal, lager och distribution av inkontinenshjälpmedel</a></div><div class="w">Har avtalet: <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a></div><div class="m">Går ut 29 sep. 2027 · kan förlängas · <a href="/myndighet/region-halland.html">Region Halland</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 54 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/parkeringsovervakning-108590-2026.html">Parkeringsövervakning</a></div><div class="w">Har avtalet: <a href="/leverantor/securitas-sverige-aktiebolag.html">Securitas Sverige Aktiebolag</a></div><div class="m">Går ut 30 sep. 2027 · <a href="/myndighet/nassjo-kommun.html">Nässjö Kommun</a> · <a href="/upphandlingar/nassjo.html">Nässjö</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/42081-2024/html" rel="nofollow noopener" target="_blank">Upphandling av tredjepartslogistik (3PL)</a></div><div class="w">Har avtalet: <a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a></div><div class="m">Går ut 30 sep. 2027 · kan förlängas · <a href="/myndighet/varuforsorjningen.html">Varuförsörjningen</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 263 559 391 kr</div></li>
+<li><div class="t"><a href="/upphandling/betallosning-for-parkering-493902-2026.html">Betallösning för parkering</a></div><div class="w">Har avtalet: Parkster, Mobill Scandinavia AB, Electronic Parking AB, <a href="/leverantor/easypark-ab.html">EasyPark AB</a></div><div class="m">Går ut 16 okt. 2027 · <a href="/myndighet/fastighets-och-gatukontoret-fgk.html">Fastighets- och gatukontoret (FGK)</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/781846-2025/html" rel="nofollow noopener" target="_blank">Flytt och Magasineringstjänster</a></div><div class="w">Har avtalet: Östersund Flytt och Transport AB</div><div class="m">Går ut 2 nov. 2027 · kan förlängas · <a href="/myndighet/region-gavleborg.html">Region Gävleborg</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 8 500 000 kr</div></li>
+</ul>
+<p>Och 4 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879225-2026/html" rel="nofollow noopener" target="_blank">Öppenvårdsapotek för distribution av jodtabletter</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/lansstyrelsen-kalmar-lan.html">Länsstyrelsen Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875956-2026/html" rel="nofollow noopener" target="_blank">Parkeringssamordning och övervakning Falun</a></div><div class="w">Vann: Falu P AB</div><div class="m">Beslut 3 dec. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/877001-2026/html" rel="nofollow noopener" target="_blank">Parkeringssamordning och övervakning Falun</a></div><div class="w">Vann: Falu P AB</div><div class="m">Beslut 3 dec. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841477-2026/html" rel="nofollow noopener" target="_blank">Isbrytar och bogseringstjänst.</a></div><div class="w">Vann: Höga Kusten-Båtarna Bogser AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/ornskoldsviks-hamn-och-logistik-ab.html">Örnsköldsviks Hamn och Logistik AB</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a> · Värde 37 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/878570-2026/html" rel="nofollow noopener" target="_blank">Flyttjänster och magasinering</a></div><div class="w">Vann: Hedströms Lastmaskiner AB</div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818889-2026/html" rel="nofollow noopener" target="_blank">Parkeringsövervakning</a></div><div class="w">Vann: Commuter Security Group AB</div><div class="m">Beslut 9 nov. 2026 · <a href="/myndighet/upplands-bro-kommun.html">Upplands-Bro kommun</a> · <a href="/upphandlingar/kungsangen.html">Kungsängen</a> · Värde 15 120 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/805054-2026/html" rel="nofollow noopener" target="_blank">Stuveri- och logistiktjänster</a></div><div class="w">Vann: Svea Hamn AB</div><div class="m">Beslut 5 nov. 2026 · Hargs Hamn Aktiebolag · Hargshamn · Värde 209 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/805488-2026/html" rel="nofollow noopener" target="_blank">Resebyråtjänster</a></div><div class="w">Vann: Reseproducenten Skellefteå AB</div><div class="m">Beslut 5 nov. 2026 · <a href="/myndighet/skelleftea-kommun.html">Skellefteå kommun</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844799-2026/html" rel="nofollow noopener" target="_blank">Reseledartjänster – Travel risk management services</a></div><div class="w">Vann: INTERNATIONAL SOS EUROPE GOVERNMENTSERVICES SRL</div><div class="m">Beslut 26 okt. 2026 · European Food Safety Authority · Parma</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/755073-2026/html" rel="nofollow noopener" target="_blank">Riksfärdtjänst</a></div><div class="w">Vann: Riksfärdtjänsten Sverige AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/715075-2026/html" rel="nofollow noopener" target="_blank">Containertransport av grovavfall till Väddika</a></div><div class="w">Vann: B O Johansson Entreprenad &amp; Transport Aktiebolag</div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/osthammars-kommun.html">Östhammars kommun</a> · <a href="/upphandlingar/osthammar.html">Östhammar</a> · Värde 9 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/721394-2026/html" rel="nofollow noopener" target="_blank">Resebyråtjänster</a></div><div class="w">Vann: DIB Services AB</div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/lunds-universitet.html">Lunds universitet</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854214-2026/html" rel="nofollow noopener" target="_blank">Flytt och magasineringstjänster</a></div><div class="w">Vann: Umeå Stadsbud AB, Norrland Express AB</div><div class="m">Beslut 24 aug. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/802513-2026/html" rel="nofollow noopener" target="_blank">Flyttjänster</a></div><div class="w">Vann: Movator AB, Freys Express i Uppsala AB</div><div class="m">Beslut 20 aug. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/794605-2026/html" rel="nofollow noopener" target="_blank">Upphandling mellanlager/hubbverksamhet</a></div><div class="w">Vann: Linde Gas</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Värde 1 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844342-2026/html" rel="nofollow noopener" target="_blank">Upphandling mellanlager/hubbverksamhet</a></div><div class="w">Vann: Linde Gas</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Värde 1 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/764934-2026/html" rel="nofollow noopener" target="_blank">Lager- och logistiktjänst 2027</a></div><div class="w">Vann: Manpower Aktiebolag</div><div class="m">Beslut 18 juni 2026 · <a href="/myndighet/vasttrafik-ab.html">Västtrafik AB</a> · <a href="/upphandlingar/skovde.html">Skövde</a></div></li>
+<li><div class="t"><a href="/upphandling/oppenvardsapotek-for-distribution-av-jodtabletter-879225-2026.html">Öppenvårdsapotek för distribution av jodtabletter</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/lansstyrelsen-kalmar-lan.html">Länsstyrelsen Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="/upphandling/parkeringssamordning-och-overvakning-falun-875956-2026.html">Parkeringssamordning och övervakning Falun</a></div><div class="w">Vann: Falu P AB</div><div class="m">Beslut 3 dec. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/parkeringssamordning-och-overvakning-falun-877001-2026.html">Parkeringssamordning och övervakning Falun</a></div><div class="w">Vann: Falu P AB</div><div class="m">Beslut 3 dec. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/isbrytar-och-bogseringstjanst-841477-2026.html">Isbrytar och bogseringstjänst.</a></div><div class="w">Vann: Höga Kusten-Båtarna Bogser AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/ornskoldsviks-hamn-och-logistik-ab.html">Örnsköldsviks Hamn och Logistik AB</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a> · Värde 37 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/flyttjanster-och-magasinering-878570-2026.html">Flyttjänster och magasinering</a></div><div class="w">Vann: Hedströms Lastmaskiner AB</div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="/upphandling/parkeringsovervakning-818889-2026.html">Parkeringsövervakning</a></div><div class="w">Vann: Commuter Security Group AB</div><div class="m">Beslut 9 nov. 2026 · <a href="/myndighet/upplands-bro-kommun.html">Upplands-Bro kommun</a> · <a href="/upphandlingar/kungsangen.html">Kungsängen</a> · Värde 15 120 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/stuveri-och-logistiktjanster-805054-2026.html">Stuveri- och logistiktjänster</a></div><div class="w">Vann: Svea Hamn AB</div><div class="m">Beslut 5 nov. 2026 · Hargs Hamn Aktiebolag · Hargshamn · Värde 209 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-805488-2026.html">Resebyråtjänster</a></div><div class="w">Vann: Reseproducenten Skellefteå AB</div><div class="m">Beslut 5 nov. 2026 · <a href="/myndighet/skelleftea-kommun.html">Skellefteå kommun</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a></div></li>
+<li><div class="t"><a href="/upphandling/reseledartjanster-travel-risk-management-services-844799-2026.html">Reseledartjänster – Travel risk management services</a></div><div class="w">Vann: INTERNATIONAL SOS EUROPE GOVERNMENTSERVICES SRL</div><div class="m">Beslut 26 okt. 2026 · European Food Safety Authority · Parma</div></li>
+<li><div class="t"><a href="/upphandling/riksfardtjanst-755073-2026.html">Riksfärdtjänst</a></div><div class="w">Vann: <a href="/leverantor/riksfardtjansten-sverige-ab.html">Riksfärdtjänsten Sverige AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/containertransport-av-grovavfall-till-vaddika-715075-2026.html">Containertransport av grovavfall till Väddika</a></div><div class="w">Vann: B O Johansson Entreprenad &amp; Transport Aktiebolag</div><div class="m">Beslut 1 okt. 2026 · <a href="/myndighet/osthammars-kommun.html">Östhammars kommun</a> · <a href="/upphandlingar/osthammar.html">Östhammar</a> · Värde 9 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-721394-2026.html">Resebyråtjänster</a></div><div class="w">Vann: DIB Services AB</div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/lunds-universitet.html">Lunds universitet</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="/upphandling/isbrytartjanst-387781-2026.html">Isbrytartjänst</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 17 sep. 2026 · <a href="/myndighet/ornskoldsviks-hamn-och-logistik-ab.html">Örnsköldsviks Hamn och Logistik AB</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a></div></li>
+<li><div class="t"><a href="/upphandling/flytt-och-magasineringstjanster-854214-2026.html">Flytt och magasineringstjänster</a></div><div class="w">Vann: Umeå Stadsbud AB, Norrland Express AB</div><div class="m">Beslut 24 aug. 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/flyttjanster-802513-2026.html">Flyttjänster</a></div><div class="w">Vann: Movator AB, Freys Express i Uppsala AB</div><div class="m">Beslut 20 aug. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-mellanlager-hubbverksamhet-794605-2026.html">Upphandling mellanlager/hubbverksamhet</a></div><div class="w">Vann: Linde Gas</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Värde 1 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-mellanlager-hubbverksamhet-844342-2026.html">Upphandling mellanlager/hubbverksamhet</a></div><div class="w">Vann: Linde Gas</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/oresundskraft-kraft-amp-varme-aktiebolag.html">Öresundskraft Kraft &amp;amp; Värme Aktiebolag</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Värde 1 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-257700-2026.html">Resebyråtjänster</a></div><div class="w">Vann: DIB Services AB</div><div class="m">Beslut 14 aug. 2026 · <a href="/myndighet/hogskolan-i-boras.html">Högskolan i Borås</a> · <a href="/upphandlingar/boras.html">Borås</a></div></li>
+<li><div class="t"><a href="/upphandling/flytt-och-magasineringstjanster-for-varberg-409290-2026.html">Flytt och magasineringstjänster för Varberg</a></div><div class="w">Vann: <a href="/leverantor/freys-express-i-goteborg-ab.html">Freys Express i Göteborg AB</a></div><div class="m">Beslut 13 juli 2026 · <a href="/myndighet/kronofogdemyndigheten.html">KRONOFOGDEMYNDIGHETEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/parkeringsovervakning-inom-svalovs-kommun-346153-2026.html">Parkeringsövervakning inom Svalövs kommun</a></div><div class="w">Vann: Aimo Park Sweden AB</div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/svalovs-kommunservice-ab.html">Svalövs Kommunservice AB</a> · <a href="/upphandlingar/svalov.html">Svalöv</a> · Värde 480 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lager-och-logistiktjanst-2027-764934-2026.html">Lager- och logistiktjänst 2027</a></div><div class="w">Vann: <a href="/leverantor/manpower-aktiebolag.html">Manpower Aktiebolag</a></div><div class="m">Beslut 18 juni 2026 · <a href="/myndighet/vasttrafik-ab.html">Västtrafik AB</a> · <a href="/upphandlingar/skovde.html">Skövde</a></div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanst-266769-2026.html">Resebyråtjänst</a></div><div class="w">Vann: Egencia Sweden AB</div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/myndigheten-for-civilt-forsvar.html">Myndigheten för Civilt Försvar</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/flytt-och-magasineringstjanster-for-ostersund-sundsvall-umea-297016-2026.html">Flytt- och magasineringstjänster för Östersund, Sundsvall, Umeå, Malmö och Varberg</a></div><div class="w">Vann: Kalles Bud &amp; Transport i Norr Aktiebolag, Östersund Flytt och Transport AB, <a href="/leverantor/freys-express-i-malmo-ab.html">Freys Express i Malmö AB</a></div><div class="m">Beslut 3 juni 2026 · <a href="/myndighet/kronofogdemyndigheten.html">KRONOFOGDEMYNDIGHETEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-236868-2026.html">Resebyråtjänster</a></div><div class="w">Vann: Sydresor Aktiebolag</div><div class="m">Beslut 1 juni 2026 · <a href="/myndighet/trelleborgs-kommun.html">Trelleborgs kommun</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-tjanst-for-mobilparkering-196592-2026.html">Ramavtal tjänst för mobilparkering</a></div><div class="w">Vann: Mobill Scandinavia Aktiebolag, Parkster AB, <a href="/leverantor/easypark-ab.html">EasyPark AB</a>, Electronic Parking AB</div><div class="m">Beslut 28 maj 2026 · Uppsala parkering och mobilitet AB · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/flyttjanster-med-stadning-231782-2026.html">Flyttjänster med städning</a></div><div class="w">Vann: <a href="/leverantor/flytt-amp-stad-sverige-ab.html">Flytt &amp;amp; Städ Sverige AB</a>, <a href="/leverantor/freys-express-i-malmo-ab.html">Freys Express i Malmö AB</a></div><div class="m">Beslut 22 maj 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="/upphandling/flyttjanster-225559-2026.html">Flyttjänster</a></div><div class="w">Vann: Freys Express i Stockholm AB</div><div class="m">Beslut 18 maj 2026 · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/skeppare-till-u-f-asterix-199599-2026.html">Skeppare till U/F Asterix</a></div><div class="w">Vann: Thommy M Boat &amp;amp; Fishing AB</div><div class="m">Beslut 8 maj 2026 · <a href="/myndighet/sveriges-lantbruksuniversitet.html">SVERIGES LANTBRUKSUNIVERSITET</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/parkeringstjanster-126314-2026.html">Parkeringstjänster</a></div><div class="w">Vann: <a href="/leverantor/smart-parkering-sverige-ab.html">Smart Parkering Sverige AB</a></div><div class="m">Beslut 24 apr. 2026 · <a href="/myndighet/stiftelsen-nordiska-museet.html">Stiftelsen Nordiska museet</a> · <a href="/upphandlingar/sockholm.html">Sockholm</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-85219-2026.html">Resebyråtjänster</a></div><div class="w">Vann: Vetlanda Resebyrå Aktiebolag</div><div class="m">Publicerad 14 apr. 2026 · <a href="/myndighet/vetlanda-kommun.html">Vetlanda kommun</a> · <a href="/upphandlingar/vetlanda.html">Vetlanda</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bohagstransporter-169529-2026.html">Bohagstransporter</a></div><div class="w">Vann: Freys Express I Karlstad AB</div><div class="m">Beslut 9 apr. 2026 · <a href="/myndighet/domstolsverket.html">Domstolsverket</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="/upphandling/betallosning-for-parkering-493902-2026.html">Betallösning för parkering</a></div><div class="w">Vann: Parkster, Mobill Scandinavia AB, Electronic Parking AB, <a href="/leverantor/easypark-ab.html">EasyPark AB</a></div><div class="m">Beslut 2 apr. 2026 · <a href="/myndighet/fastighets-och-gatukontoret-fgk.html">Fastighets- och gatukontoret (FGK)</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-stk-2025-1434-457905-2026.html">Resebyråtjänster (STK-2025-1434)</a></div><div class="w">Vann: Way Sweden AB</div><div class="m">Beslut 30 mars 2026 · <a href="/myndighet/stadskontoret.html">Stadskontoret</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/dis-steg-2-anbudsinbjudan-avseende-flygledarkompetens-till-l-301661-2026.html">DIS steg 2 - Anbudsinbjudan avseende flygledarkompetens till LFVs forskningsverksamhet (FoI)</a></div><div class="w">Vann: Dexius consulting AB, Digital Tower Consulting AB, Heyden ATM Consulting AB, ATM Resilience AB, J Söderbergs Gräv AB</div><div class="m">Beslut 27 mars 2026 · <a href="/myndighet/luftfartsverket.html">Luftfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/uppstallningsplatser-for-utmatta-och-kvarstadsbelagda-fordon-86538-2026.html">Uppställningsplatser för utmätta och kvarstadsbelagda fordon m.m. i Eskilstuna och Sundsvall</a></div><div class="w">Vann: Eklunda Invest AB</div><div class="m">Beslut 17 mars 2026 · <a href="/myndighet/kronofogdemyndigheten.html">KRONOFOGDEMYNDIGHETEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/materialforsorjningspunkter-for-avhjalpande-underhall-275096-2026.html">Materialförsörjningspunkter för avhjälpande underhåll</a></div><div class="w">Vann: Jetpak Group AB, Sundsvalls Expressbyrå Aktiebolag, Wiklunds Åkeri Aktiebolag</div><div class="m">Beslut 13 mars 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 7 604 100 kr</div></li>
+<li><div class="t"><a href="/upphandling/lakemedelsforsorjning-for-verksamheter-utanfor-sjukhusen-i-r-170905-2026.html">Läkemedelsförsörjning för verksamheter utanför sjukhusen i Region Kalmar län 2026</a></div><div class="w">Vann: <a href="/leverantor/medovia-ab.html">Medovia AB</a></div><div class="m">Publicerad 12 mars 2026 · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-visumtjanter-34989-2026.html">Ramavtal Visumtjänster</a></div><div class="w">Vann: Alla Visum i Sverige AB</div><div class="m">Beslut 6 mars 2026 · <a href="/myndighet/sida.html">Sida</a> · <a href="/upphandlingar/sundbyberg.html">Sundbyberg</a></div></li>
+<li><div class="t"><a href="/upphandling/riksfardtjanst-856037-2025.html">Riksfärdtjänst</a></div><div class="w">Vann: <a href="/leverantor/riksfardtjansten-sverige-ab.html">Riksfärdtjänsten Sverige AB</a></div><div class="m">Beslut 10 feb. 2026 · <a href="/myndighet/alvkarleby-kommun.html">Älvkarleby kommun</a> · <a href="/upphandlingar/skutskar.html">Skutskär</a></div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-68226-2026.html">Resebyråtjänster</a></div><div class="w">Vann: Travel Team Sweden AB</div><div class="m">Publicerad 30 jan. 2026 · <a href="/myndighet/kristinehamns-kommun.html">Kristinehamns kommun</a> · <a href="/upphandlingar/kristinehamn.html">Kristinehamn</a></div></li>
 </ul>
-<h2>Leverantörer som vunnit flest</h2>
-<ul class="cols"><li>Falu P AB (2)</li><li>Linde Gas (2)</li><li>Höga Kusten-Båtarna Bogser AB (1)</li><li>Hedströms Lastmaskiner AB (1)</li><li>Commuter Security Group AB (1)</li><li>Svea Hamn AB (1)</li><li>Reseproducenten Skellefteå AB (1)</li><li>INTERNATIONAL SOS EUROPE GOVERNMENTSERVICES SRL (1)</li><li>Riksfärdtjänsten Sverige AB (1)</li><li>B O Johansson Entreprenad &amp; Transport Aktiebolag (1)</li><li>DIB Services AB (1)</li><li>Umeå Stadsbud AB (1)</li></ul>
+<p>Visar de 40 senaste av 54.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/freys-express-i-malmo-ab.html">Freys Express i Malmö AB</a> (3 kontrakt)</li><li>Falu P AB (2 kontrakt)</li><li><a href="/leverantor/riksfardtjansten-sverige-ab.html">Riksfärdtjänsten Sverige AB</a> (2 kontrakt)</li><li>DIB Services AB (2 kontrakt)</li><li>Linde Gas (2 kontrakt)</li><li><a href="/leverantor/manpower-aktiebolag.html">Manpower Aktiebolag</a> (2 kontrakt)</li><li><a href="/leverantor/easypark-ab.html">EasyPark AB</a> (2 kontrakt)</li><li>Electronic Parking AB (2 kontrakt)</li><li><a href="/leverantor/smart-parkering-sverige-ab.html">Smart Parkering Sverige AB</a> (2 kontrakt)</li><li>Höga Kusten-Båtarna Bogser AB (1 kontrakt)</li><li>Hedströms Lastmaskiner AB (1 kontrakt)</li><li>Commuter Security Group AB (1 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> (5 annonser)</li><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (5 annonser)</li><li><a href="/myndighet/ornskoldsviks-hamn-och-logistik-ab.html">Örnsköldsviks Hamn och Logistik AB</a> (4 annonser)</li><li><a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> (4 annonser)</li><li><a href="/myndighet/lansstyrelsen-kalmar-lan.html">Länsstyrelsen Kalmar Län</a> (3 annonser)</li><li><a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> (3 annonser)</li><li><a href="/myndighet/kronofogdemyndigheten.html">KRONOFOGDEMYNDIGHETEN</a> (3 annonser)</li><li><a href="/myndighet/skelleftea-kommun.html">Skellefteå kommun</a> (2 annonser)</li><li><a href="/myndighet/lulea-kommun.html">Luleå kommun</a> (2 annonser)</li><li><a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> (2 annonser)</li></ul>
 <h2>Orter med flest annonser</h2>
 <ul class="cols"><li><a href="/upphandlingar/norrkoping.html">Norrköping</a> (6 annonser)</li><li><a href="/upphandlingar/malmo.html">Malmö</a> (5 annonser)</li><li><a href="/upphandlingar/borlange.html">Borlänge</a> (4 annonser)</li><li><a href="/upphandlingar/lulea.html">Luleå</a> (2 annonser)</li><li><a href="/upphandlingar/tumba.html">Tumba</a> (2 annonser)</li><li><a href="/upphandlingar/kristianstad.html">Kristianstad</a> (2 annonser)</li><li><a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a> (2 annonser)</li><li><a href="/upphandlingar/norrtalje.html">Norrtälje</a> (2 annonser)</li><li><a href="/upphandlingar/ludvika.html">Ludvika</a> (2 annonser)</li><li><a href="/upphandlingar/kalmar.html">Kalmar</a> (2 annonser)</li><li><a href="/upphandlingar/nykoping.html">Nyköping</a> (2 annonser)</li><li><a href="/upphandlingar/pajala.html">Pajala</a> (2 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -352,21 +174,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

@@ -4,259 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Öhrlings PricewaterhouseCoopers AB: vunna offentliga upphandlingar | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit enligt TED, med köpare, beslutsdatum och värde." />
+  <meta name="description" content="Offentliga upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit enligt TED, med köpare, värde och när avtalen går ut." />
   <link rel="canonical" href="https://www.vembudar.se/leverantor/ohrlings-pricewaterhousecoopers-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit">
-  <meta property="og:description" content="Offentliga upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit enligt TED, med köpare, beslutsdatum och värde.">
+  <meta property="og:description" content="Offentliga upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.">
   <meta property="og:url" content="https://www.vembudar.se/leverantor/ohrlings-pricewaterhousecoopers-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit", "description": "Offentliga upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit enligt TED, med köpare, beslutsdatum och värde.", "url": "https://www.vembudar.se/leverantor/ohrlings-pricewaterhousecoopers-ab.html", "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit", "description": "Offentliga upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.", "url": "https://www.vembudar.se/leverantor/ohrlings-pricewaterhousecoopers-ab.html", "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann?", "item": "https://www.vembudar.se/vem-vann/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit", "item": "https://www.vembudar.se/leverantor/ohrlings-pricewaterhousecoopers-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +34,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,20 +48,99 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/vem-vann/">Vem vann?</a> › Upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit</p>
     <h1>Upphandlingar som Öhrlings PricewaterhouseCoopers AB har vunnit</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-11">11 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>6</b><span>vunna upphandlingar senaste 90 dagarna</span></div></div>
+<div class="stats"><div class="stat"><b>20</b><span>vunna upphandlingar senaste året</span></div><div class="stat"><b>74</b><span>totalt sedan hösten 2023</span></div><div class="stat"><b>8</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där Öhrlings PricewaterhouseCoopers AB står som vinnare i tilldelningsmeddelanden publicerade i TED. Värdet gäller hela upphandlingen. Har flera leverantörer fått kontrakt, till exempel i ett ramavtal, delas värdet mellan dem.</p>
+<h2>Avtal som går ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/37443-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/svalovs-kommun.html">Svalövs kommun</a> · <a href="/upphandlingar/svalov.html">Svalöv</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/58976-2025/html" rel="nofollow noopener" target="_blank">Upphandling av räkenskapsrevision Akutsjukhusnämnden</a></div><div class="w">Har avtalet: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Går ut 31 mars 2027 · Region Stockholm - Regionrevisorerna · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 580 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/627042-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Går ut 24 apr. 2027 · kan förlängas · <a href="/myndighet/sjobo-kommun.html">Sjöbo kommun</a> · <a href="/upphandlingar/sjobo.html">Sjöbo</a> · Värde 5 246 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/198364-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Går ut 29 apr. 2027 · kan förlängas · <a href="/myndighet/kavlinge-kommun.html">Kävlinge kommun</a> · <a href="/upphandlingar/kavlinge.html">Kävlinge</a> · Värde 13 480 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/724444-2024/html" rel="nofollow noopener" target="_blank">UPPHANDLING AV KONTRAKT AVSEENDE KOMMUNAL RÄKENSKAPSREVISION 2025 OCH FRAMÅT</a></div><div class="w">Har avtalet: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Går ut 30 apr. 2027 · kan förlängas · Stadsrevisionen i Göteborg · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/757755-2025/html" rel="nofollow noopener" target="_blank">Strategiska, ekonomiska och finansiella tjänster för statligt bolagsägande</a></div><div class="w">Har avtalet: Eidra Consulting AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, McKinsey, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, Accenture AB, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Går ut 2 juni 2027 · kan förlängas · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/verksamhetskonsulter-390287-2026.html">Verksamhetskonsulter</a></div><div class="w">Har avtalet: <a href="/leverantor/acceptus-ab.html">Acceptus AB</a>, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, do-be consulting AB, <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Lumell Associates AB, <a href="/leverantor/prove-ab.html">Prové AB</a>, <a href="/leverantor/tietoevry-ab.html">Tietoevry AB</a>, Vergenta AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Går ut 1 sep. 2027 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Värde 18 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/717669-2025/html" rel="nofollow noopener" target="_blank">Granskning, styrning och verksamhetsutveckling Lunds kommun</a></div><div class="w">Har avtalet: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Går ut 28 sep. 2027 · kan förlängas · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+</ul>
 <h2>Vunna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834712-2026/html" rel="nofollow noopener" target="_blank">Fördjupad granskning inom revision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, Institutet för strategisk utveckling 1889 AB, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, Helseplan Consulting Group AB, Sirona AB</div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861479-2026/html" rel="nofollow noopener" target="_blank">Revisionstjänster 2026</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/bodens-kommun.html">Bodens kommun</a> · <a href="/upphandlingar/boden.html">Boden</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/817610-2026/html" rel="nofollow noopener" target="_blank">Räkenskapsrevision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/729340-2026/html" rel="nofollow noopener" target="_blank">Auktoriserade revisorer till Malmö stads helägda bolag</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 25 sep. 2026 · Stadsrevisionen (SR) · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/646944-2026/html" rel="nofollow noopener" target="_blank">Sakkunniga till revisorerna i Arvidsjaurs kommun</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 7 sep. 2026 · Arvidsjaurs kommun · Arvidsjaur · Värde 801 450 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/720164-2026/html" rel="nofollow noopener" target="_blank">Strategisk samarbetspartner inom kvalificerade ekonomitjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/solna-stad.html">Solna stad</a> · <a href="/upphandlingar/solna.html">Solna</a></div></li>
+<li><div class="t"><a href="/upphandling/fordjupad-granskning-inom-revision-834712-2026.html">Fördjupad granskning inom revision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, Institutet för strategisk utveckling 1889 AB, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a></div><div class="m">Beslut 13 nov. 2026 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-2026-861479-2026.html">Revisionstjänster 2026</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/bodens-kommun.html">Bodens kommun</a> · <a href="/upphandlingar/boden.html">Boden</a></div></li>
+<li><div class="t"><a href="/upphandling/rakenskapsrevision-817610-2026.html">Räkenskapsrevision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="/upphandling/auktoriserade-revisorer-till-malmo-stads-helagda-bolag-729340-2026.html">Auktoriserade revisorer till Malmö stads helägda bolag</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 25 sep. 2026 · Stadsrevisionen (SR) · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/sakkunniga-till-revisorerna-i-arvidsjaurs-kommun-646944-2026.html">Sakkunniga till revisorerna i Arvidsjaurs kommun</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/arvidsjaurs-kommun.html">Arvidsjaurs kommun</a> · <a href="/upphandlingar/arvidsjaur.html">Arvidsjaur</a> · Värde 801 450 kr</div></li>
+<li><div class="t"><a href="/upphandling/strategisk-samarbetspartner-inom-kvalificerade-ekonomitjanst-720164-2026.html">Strategisk samarbetspartner inom kvalificerade ekonomitjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/solna-stad.html">Solna stad</a> · <a href="/upphandlingar/solna.html">Solna</a></div></li>
+<li><div class="t"><a href="/upphandling/sakkunnigt-bitrade-till-revisionen-245218-2026.html">Sakkunnigt biträde till revisionen</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/halmstads-kommun.html">HALMSTADS KOMMUN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-avseende-kvalificerade-konsulttjanster-inom-transak-175342-2026.html">Ramavtal avseende kvalificerade konsulttjänster inom transaktion och fastighetsutveckling</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/svefa-aktiebolag.html">Svefa Aktiebolag</a>, Ebab Fastighetsutveckling AB</div><div class="m">Beslut 29 maj 2026 · <a href="/myndighet/s-t-erik-markutveckling-ab.html">S:t Erik Markutveckling AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/forhandlat-forfarande-avseende-kvalificerade-konsulttjanster-604011-2026.html">Förhandlat förfarande avseende kvalificerade konsulttjänster inom affärsutveckling ur ett ägarperspektiv</a></div><div class="w">Vann: <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 28 maj 2026 · <a href="/myndighet/s-t-erik-markutveckling-ab.html">S:t Erik Markutveckling AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/rakenskapsrevision-162642-2026.html">Räkenskapsrevision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 16 apr. 2026 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/verksamhetsrevision-33607-2026.html">Verksamhetsrevision</a></div><div class="w">Vann: Azets Revision &amp;amp; Rådgivning, <a href="/leverantor/conectura-ab.html">Conectura AB</a>, Endredi Konsult, <a href="/leverantor/ernst-amp-young-aktiebolag.html">Ernst &amp;amp; Young Aktiebolag</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, Qualitarium AB, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 6 mars 2026 · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-119153-2026.html">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 5 feb. 2026 · <a href="/myndighet/sandvikens-kommun.html">Sandvikens kommun</a> · <a href="/upphandlingar/sandviken.html">Sandviken</a> · Värde 11 746 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/2025-revisionstjanster-region-norrbotten-177797-2026.html">2025 Revisionstjänster Region Norrbotten</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 29 jan. 2026 · <a href="/myndighet/region-norrbotten.html">Region Norrbotten</a> · <a href="/upphandlingar/lulea.html">Luleå</a> · Värde 3 926 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/finansiell-revision-96997-2026.html">Finansiell revision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 20 jan. 2026 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/strategisk-partner-management-och-ekonomitjanster-81016-2026.html">Strategisk partner - Management- och ekonomitjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 19 jan. 2026 · <a href="/myndighet/ekero-kommun.html">Ekerö kommun</a> · <a href="/upphandlingar/ekero.html">Ekerö</a></div></li>
+<li><div class="t"><a href="/upphandling/verksamhetsrevision-fordjupad-granskning-72218-2026.html">Verksamhetsrevision fördjupad granskning</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/conectura-ab.html">Conectura AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, Qualitarium AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a></div><div class="m">Beslut 5 dec. 2025 · <a href="/myndighet/gavle-kommun.html">Gävle kommun</a> · <a href="/upphandlingar/gavle.html">Gävle</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-konsulttjanster-for-bedomning-av-forslag-om-r-24712-2026.html">Upphandling av konsulttjänster för bedömning av förslag om regelförenkling och försöksverksamhet i kommunal verksamhet</a></div><div class="w">Vann: <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, House of Stratvise AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 3 dec. 2025 · Statskontoret · Stockolm</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-konsulttjanster-599640-2026.html">Ramavtal konsulttjänster</a></div><div class="w">Vann: <a href="/leverantor/2mnordic-it-consulting-ab.html">2MNordic IT Consulting AB</a>, <a href="/leverantor/afry-digital-solutions-ab.html">AFRY Digital Solutions AB</a>, AGIO System och Kompetens i Skandinavien AB, Aqilea AB, <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a>, Brejn Consulting AB, CAG Group AB, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, <a href="/leverantor/cgi-sverige-ab.html">CGI Sverige AB</a>, <a href="/leverantor/combitech-ab.html">Combitech AB</a>, Consid Linköping AB, Cordial AB, <a href="/leverantor/deloitte-ab.html">Deloitte AB</a>, DEWIRE CONSULTANTS AB, dizparc Umeå AB, <a href="/leverantor/emagine-consulting-ab.html">emagine Consulting AB</a>, Excedo Networks AB, Frontit Sundsvall AB, GDM Konsult AB, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, <a href="/leverantor/hiq-international-ab.html">HiQ International AB</a>, Humanit Stockholm AB, Incubit AB, IP-Solutions AB, <a href="/leverantor/knowit-aktiebolag-publ.html">Knowit Aktiebolag (publ)</a>, Kraftsam Rekrytering &amp;amp; Bemanning AB, Kvadrat Holding AB, Masarin Consulting Group AB, Milsvida AB, Netcompany A/S, Nethouse Sverige AB, Netler Consulting AB, NetNordic Sweden AB, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/omegapoint-stockholm-ab.html">Omegapoint Stockholm AB</a>, Onevinn AB, <a href="/leverantor/precio-fishbone-ab.html">Precio Fishbone AB</a>, Pro&amp;amp;Pro AB, <a href="/leverantor/pro4u-ab.html">Pro4u AB</a>, Professionals Nord Stockholm AB, På i Sverige AB, Qestit AB, Softhouse Nordic AB, <a href="/leverantor/sogeti-sverige-ab.html">Sogeti Sverige AB</a>, Sigma Technology IT Infra AB, <a href="/leverantor/softronic-ab.html">Softronic AB</a>, Rote Consulting AB, <a href="/leverantor/redpill-linpro-ab.html">Redpill Linpro AB</a>, Randstad Sweden Group AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, Sylog Sverige AB, Syscraft AB, Tech, The Stellar Collective AB, Time People Group, Valcon AB, <a href="/leverantor/viati-konsult-aktiebolag.html">Viati Konsult Aktiebolag</a>, Xamera AB, XLENT Aktiebolag, XLENT Sundsvall AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 25 nov. 2025 · <a href="/myndighet/myndigheten-for-digital-forvaltning-digg.html">Myndigheten för digital förvaltning - Digg</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a></div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-30031-2026.html">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 19 nov. 2025 · <a href="/myndighet/hallsbergs-kommun.html">Hallsbergs kommun</a> · <a href="/upphandlingar/hallsberg.html">Hallsberg</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842512-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster Boxholm, Mjölby, Motala</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 7 nov. 2025 · <a href="/myndighet/inkopssamverkan-motala.html">Inköpssamverkan Motala</a> · <a href="/upphandlingar/motala.html">Motala</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/701828-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 22 okt. 2025 · <a href="/myndighet/mullsjo-kommun.html">Mullsjö kommun</a> · Mullsjö</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/694555-2025/html" rel="nofollow noopener" target="_blank">Verksamhetsrevision 2025</a></div><div class="w">Vann: <a href="/leverantor/azets-revision-radgivning-ab.html">Azets Revision &amp; Rådgivning AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 1 okt. 2025 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/717669-2025/html" rel="nofollow noopener" target="_blank">Granskning, styrning och verksamhetsutveckling Lunds kommun</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 16 sep. 2025 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/455304-2025/html" rel="nofollow noopener" target="_blank">Upphandling av Finansiella tjänster 2025</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 26 juni 2025 · <a href="/myndighet/exportkreditnamnden.html">EXPORTKREDITNÄMNDEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 6 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/verksamhetskonsulter-390287-2026.html">Verksamhetskonsulter</a></div><div class="w">Vann: <a href="/leverantor/acceptus-ab.html">Acceptus AB</a>, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, do-be consulting AB, <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Lumell Associates AB, <a href="/leverantor/prove-ab.html">Prové AB</a>, <a href="/leverantor/tietoevry-ab.html">Tietoevry AB</a>, Vergenta AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 19 juni 2025 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Värde 18 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/757755-2025/html" rel="nofollow noopener" target="_blank">Strategiska, ekonomiska och finansiella tjänster för statligt bolagsägande</a></div><div class="w">Vann: Eidra Consulting AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, McKinsey, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, Accenture AB, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 2 juni 2025 · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/417258-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 23 maj 2025 · <a href="/myndighet/kristianstads-kommun.html">Kristianstads kommun</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/646309-2025/html" rel="nofollow noopener" target="_blank">Ledarstöd vid Luleå tekniska universitet 2024</a></div><div class="w">Vann: Gothenburg Management Institute Handelsbolag, Ipf - Institutet För Personal- och Företagsutvec, Ericson &amp; Hjelte AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 22 maj 2025 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/261611-2025/html" rel="nofollow noopener" target="_blank">Utredning av nämnd och förvaltningsorganisation</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 9 apr. 2025 · <a href="/myndighet/huddinge-kommun.html">Huddinge kommun</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Värde 150 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/281755-2025/html" rel="nofollow noopener" target="_blank">Upphandling av revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 27 mars 2025 · <a href="/myndighet/norrtalje-kommun.html">Norrtälje kommun</a> · <a href="/upphandlingar/norrtalje.html">Norrtälje</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/282482-2025/html" rel="nofollow noopener" target="_blank">Upphandling av revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 27 mars 2025 · <a href="/myndighet/norrtalje-kommun.html">Norrtälje kommun</a> · <a href="/upphandlingar/norrtalje.html">Norrtälje</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/245676-2025/html" rel="nofollow noopener" target="_blank">Upphandling av ramavtal avseende ekonomisk rådgivning m.m.</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 21 mars 2025 · <a href="/myndighet/strangnas-kommun.html">Strängnäs kommun</a> · <a href="/upphandlingar/strangnas.html">Strängnäs</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/307873-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster VKAB</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 13 mars 2025 · <a href="/myndighet/vaxjo-kommun.html">Växjö kommun</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/207049-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 26 feb. 2025 · <a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a> · Värde 17 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/215926-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster för kommunens bolag</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 7 feb. 2025 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/627042-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster 2025</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 30 jan. 2025 · <a href="/myndighet/sjobo-kommun.html">Sjöbo kommun</a> · <a href="/upphandlingar/sjobo.html">Sjöbo</a> · Värde 5 246 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/58976-2025/html" rel="nofollow noopener" target="_blank">Upphandling av räkenskapsrevision Akutsjukhusnämnden</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 18 dec. 2024 · Region Stockholm - Regionrevisorerna · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 580 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/17304-2025/html" rel="nofollow noopener" target="_blank">Upphandling av sakkunniga biträden till den förtroendevalda revisionen</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 12 dec. 2024 · <a href="/myndighet/alvesta-kommun.html">Alvesta kommun</a> · <a href="/upphandlingar/alvesta.html">Alvesta</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/788282-2024/html" rel="nofollow noopener" target="_blank">Konsulttjänster Ekonomi</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 10 dec. 2024 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/15268-2025/html" rel="nofollow noopener" target="_blank">Ramavtal avseende konsulter för analys och utveckling av den värdebaserade prissättningen samt utvärdering av läkemedel och medicintekniska produkter</a></div><div class="w">Vann: <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, Lumell Associates AB, NHG Sweden, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 6 dec. 2024 · Tandvårds- och läkemedelsförmånsverket · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/781192-2024/html" rel="nofollow noopener" target="_blank">Revisorsintyg för externfinansierade forskningsprojekt</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 6 dec. 2024 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · <a href="/upphandlingar/boras.html">Borås</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/37443-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 15 nov. 2024 · <a href="/myndighet/svalovs-kommun.html">Svalövs kommun</a> · <a href="/upphandlingar/svalov.html">Svalöv</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/778699-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster - externt finansierade projekt</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 13 nov. 2024 · <a href="/myndighet/stockholms-universitet.html">Stockholms universitet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/638828-2024/html" rel="nofollow noopener" target="_blank">Revisorsbiträdestjänster 2025-2027</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 7 okt. 2024 · Kalix kommun · Kalix · Värde 2 300 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/723637-2024/html" rel="nofollow noopener" target="_blank">UPPHANDLING AV RAMAVTAL FÖR KONSULTTJÄNSTER AVSEENDE VERKSAMHETSREVISION 2024-2027</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Qualitarium AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a></div><div class="m">Beslut 25 sep. 2024 · Stadsrevisionen i Göteborg · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/724444-2024/html" rel="nofollow noopener" target="_blank">UPPHANDLING AV KONTRAKT AVSEENDE KOMMUNAL RÄKENSKAPSREVISION 2025 OCH FRAMÅT</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 25 sep. 2024 · Stadsrevisionen i Göteborg · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/559988-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster för samtliga dotterbolag Uppsala kommun</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 16 sep. 2024 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 13 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/562189-2024/html" rel="nofollow noopener" target="_blank">Finansiella tjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 6 sep. 2024 · <a href="/myndighet/svenska-kraftnat.html">Svenska Kraftnät</a> · <a href="/upphandlingar/sundbyberg.html">Sundbyberg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/174598-2025/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom internrevision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Advisense AB</div><div class="m">Beslut 30 aug. 2024 · <a href="/myndighet/chalmers-tekniska-hogskola-aktiebolag.html">Chalmers Tekniska Högskola Aktiebolag</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/545077-2024/html" rel="nofollow noopener" target="_blank">Internrevision</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 26 aug. 2024 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · <a href="/upphandlingar/boras.html">Borås</a> · Värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/519073-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster Ödeshög</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 2 aug. 2024 · <a href="/myndighet/inkopssamverkan-motala.html">Inköpssamverkan Motala</a> · <a href="/upphandlingar/motala.html">Motala</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/29803-2025/html" rel="nofollow noopener" target="_blank">Revisionstjänster Hjo, Tibro och Karlsborg</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 28 juni 2024 · <a href="/myndighet/tibro-kommun.html">Tibro kommun</a> · Tibro · Värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/381903-2024/html" rel="nofollow noopener" target="_blank">Affärskonsulttjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, ARC Arise Consulting Group AB, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, <a href="/leverantor/deloitte-ab.html">Deloitte AB</a></div><div class="m">Beslut 14 juni 2024 · <a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/387689-2024/html" rel="nofollow noopener" target="_blank">Konsulttjänster säkerhet, SLL1667, 2024</a></div><div class="w">Vann: <a href="/leverantor/combitech-aktiebolag.html">Combitech Aktiebolag</a>, To Trust Consulting AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, Nordic LEVEL Advisory AB, 4C Strategies AB</div><div class="m">Beslut 14 juni 2024 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/474073-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 14 juni 2024 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · <a href="/upphandlingar/tumba.html">Tumba</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/729682-2024/html" rel="nofollow noopener" target="_blank">Managementtjänster - Utveckling chef och medarbetare (UCK)</a></div><div class="w">Vann: <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, IPF - Institutet för Personal- och Företagsutveckling Aktiebolag, HumaNova Utbildning Aktiebolag, Indea AB, <a href="/leverantor/kc-group-leadership-development-ab.html">KC Group Leadership Development AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 28 maj 2024 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 125 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/358188-2024/html" rel="nofollow noopener" target="_blank">Managementkonsulter</a></div><div class="w">Vann: <a href="/leverantor/projektledarteam1-ab.html">Projektledarteam1 AB</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, VINK IO AB, Mindset AB, <a href="/leverantor/fvb-sverige-ab.html">FVB Sverige AB</a>, <a href="/leverantor/agima-management-ab.html">Agima Management AB</a>, På i Sverige AB, Bilfinger Engineering &amp; Maintenance Nordics AB, Xmentor Management AB, Sigholm Group AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, Pronea Management AB, Frontit AB, <a href="/leverantor/prove-ab.html">Prové AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, Effect Management Development AB, <a href="/leverantor/hifab-ab.html">Hifab AB</a>, Management Partners Malmö AB, Mindmatch AB, Valcon AB, Esam AB, Pro&amp;Pro AB, Gaia Leadership AB, Lavori AB, <a href="/leverantor/combitech-aktiebolag.html">Combitech Aktiebolag</a>, <a href="/leverantor/wisegate-consulting-ab.html">WiseGate Consulting AB</a>, McKinsey, NEKTAB Nordisk ElkraftTeknik AB, Level 21 Management AB, <a href="/leverantor/kc-group-leadership-development-ab.html">KC Group Leadership Development AB</a>, <a href="/leverantor/ework-group-ab.html">Ework Group AB</a>, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a>, SWCG Swedish Consulting Group AB, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/sopra-steria-sweden-ab.html">SOPRA STERIA SWEDEN AB</a>, Ekzel AB, <a href="/leverantor/origo-group-sverige-ab.html">Origo Group Sverige AB</a>, <a href="/leverantor/knowit-aktiebolag-publ.html">Knowit Aktiebolag (publ)</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, EFESO Consulting AB, <a href="/leverantor/cgi-sverige-ab.html">CGI Sverige AB</a>, <a href="/leverantor/bearingpoint-sweden-kommanditbolag.html">BearingPoint Sweden Kommanditbolag</a>, Ensolution AB, do-be consulting AB, <a href="/leverantor/consid-ab.html">Consid AB</a>, Montell &amp; Partners Nordic AB, CANEA Partner Group Aktiebolag, Semcon Sweden AB</div><div class="m">Beslut 13 maj 2024 · <a href="/myndighet/sinfra-svensk-inkopscentral-for-infrastruktur-ekonomisk-forening.html">Sinfra, Svensk Inköpscentral för Infrastruktur Ekonomisk förening</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 300 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/533661-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 22 apr. 2024 · Specialfastigheter Sverige Aktiebolag · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 8 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/558087-2024/html" rel="nofollow noopener" target="_blank">Managementkonsulter</a></div><div class="w">Vann: <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, Ledningsbolaget i Skandinavien AB, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 8 apr. 2024 · <a href="/myndighet/region-vastmanland.html">Region Västmanland</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 14 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/216536-2024/html" rel="nofollow noopener" target="_blank">Sakkunnig revisor</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 22 mars 2024 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/198364-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 18 mars 2024 · <a href="/myndighet/kavlinge-kommun.html">Kävlinge kommun</a> · <a href="/upphandlingar/kavlinge.html">Kävlinge</a> · Värde 13 480 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/227411-2024/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom strategi och management samt ekonomiska och finansiella tjänster, SLL1654</a></div><div class="w">Vann: A Society AB, Accenture AB, Vergenta Advisory AB, <a href="/leverantor/centigo-ab.html">Centigo AB</a>, Aneheim Consulting AB, ARC Arise Consulting Group AB, Cordial AB, <a href="/leverantor/deloitte-ab.html">Deloitte AB</a>, <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/bearingpoint-sweden-kommanditbolag.html">BearingPoint Sweden Kommanditbolag</a>, <a href="/leverantor/ramboll-management-consulting-ab.html">Ramboll Management Consulting AB</a>, NHG Sweden AB, Propia AB, Lumell Associates AB, <a href="/leverantor/knowit-aktiebolag-publ.html">Knowit Aktiebolag (publ)</a>, Professional Management Arne &amp; Barbro Svensson, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, Xeeda AB, PA Consulting Group Aktiebolag, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, Differ Strategy Consulting AB, <a href="/leverantor/cgi-sverige-ab.html">CGI Sverige AB</a>, Capgemini Sverige AB, <a href="/leverantor/sopra-steria-sweden-ab.html">SOPRA STERIA SWEDEN AB</a>, Sonder AB, The Boston Consulting Group Nordic AB, Valcon AB</div><div class="m">Beslut 18 mars 2024 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 340 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/500730-2024/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom revision</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 15 mars 2024 · <a href="/myndighet/riksrevisionen.html">RIKSREVISIONEN</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/221145-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 11 mars 2024 · <a href="/myndighet/varmdo-kommun.html">Värmdö kommun</a> · <a href="/upphandlingar/gustavsberg.html">Gustavsberg</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/161605-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 9 feb. 2024 · Ockelbo kommun · Ockelbo</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/95852-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster 2023-2</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 2 feb. 2024 · <a href="/myndighet/simrishamns-kommun.html">Simrishamns kommun</a> · <a href="/upphandlingar/simrishamn.html">Simrishamn</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/276488-2024/html" rel="nofollow noopener" target="_blank">Managementtjänster - Utredning, ledning och verksamhetsstyrning (ULV)</a></div><div class="w">Vann: Capgemini Sverige AB, <a href="/leverantor/ekan-aktiebolag.html">Ekan Aktiebolag</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, PA Consulting Group Aktiebolag, <a href="/leverantor/ramboll-management-consulting-ab.html">Ramboll Management Consulting AB</a>, Valcon AB, Vergenta Advisory AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 22 jan. 2024 · <a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 750 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/48667-2024/html" rel="nofollow noopener" target="_blank">Sakkunnigt stöd till revisorskollegiet för finansiell- och verksamhetsrevision till Västra Götalandsregionens styrelser, nämnder, bolag och stiftelser</a></div><div class="w">Vann: <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/kpmg-ab.html">KPMG AB</a></div><div class="m">Beslut 2 jan. 2024 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 9 200 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/108912-2024/html" rel="nofollow noopener" target="_blank">Räkenskapsrevision Helsingborgs stad</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 15 dec. 2023 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/245531-2024/html" rel="nofollow noopener" target="_blank">Upphandling av sakkunniga revisorer till Åmåls kommun</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 15 dec. 2023 · Åmåls kommun · Åmål · Värde 726 600 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/77524-2025/html" rel="nofollow noopener" target="_blank">Konsulttjänster organisationsutveckling</a></div><div class="w">Vann: Trivector LogiQ AB, R+ Clinical Reinforcement AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ramboll-management-consulting-ab.html">Ramboll Management Consulting AB</a>, <a href="/leverantor/governo-ab.html">Governo AB</a>, <a href="/leverantor/knowit-aktiebolag-publ.html">Knowit Aktiebolag (publ)</a>, Lumell Associates AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, <a href="/leverantor/deloitte-ab.html">Deloitte AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Beslut 27 nov. 2023 · <a href="/myndighet/region-uppsala.html">Region Uppsala</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/10981-2024/html" rel="nofollow noopener" target="_blank">Revisionstjänster</a></div><div class="w">Vann: <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a></div><div class="m">Beslut 2 nov. 2023 · Svenljunga kommun · Svenljunga</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/444767-2024/html" rel="nofollow noopener" target="_blank">Verksamhetsrevision Malmö stad</a></div><div class="w">Vann: <a href="/leverantor/kpmg-ab.html">KPMG AB</a>, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/ernst-young-aktiebolag.html">Ernst &amp; Young Aktiebolag</a></div><div class="m">Beslut 22 sep. 2023 · Malmö kommun · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 3 350 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/514429-2024/html" rel="nofollow noopener" target="_blank">Verksamhetsutveckling</a></div><div class="w">Vann: Start Point Advisory AB, <a href="/leverantor/ohrlings-pricewaterhousecoopers-ab.html">Öhrlings PricewaterhouseCoopers AB</a>, <a href="/leverantor/helseplan-consulting-group-ab.html">Helseplan Consulting Group AB</a></div><div class="m">Beslut 23 maj 2022 · <a href="/myndighet/region-gotland.html">Region Gotland</a> · <a href="/upphandlingar/visby.html">Visby</a> · Värde 6 000 000 kr</div></li>
 </ul>
 <h2>Köpare</h2>
-<ul class="cols"><li><a href="/myndighet/region-uppsala.html">Region Uppsala</a> (1 kontrakt)</li><li><a href="/myndighet/bodens-kommun.html">Bodens kommun</a> (1 kontrakt)</li><li><a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> (1 kontrakt)</li><li>stadsrevisionen (sr) (1 kontrakt)</li><li>arvidsjaurs kommun (1 kontrakt)</li><li><a href="/myndighet/solna-stad.html">Solna stad</a> (1 kontrakt)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> (3 kontrakt)</li><li><a href="/myndighet/region-uppsala.html">Region Uppsala</a> (2 kontrakt)</li><li><a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> (2 kontrakt)</li><li><a href="/myndighet/s-t-erik-markutveckling-ab.html">S:t Erik Markutveckling AB</a> (2 kontrakt)</li><li><a href="/myndighet/region-varmland.html">Region Värmland</a> (2 kontrakt)</li><li><a href="/myndighet/inkopssamverkan-motala.html">Inköpssamverkan Motala</a> (2 kontrakt)</li><li><a href="/myndighet/norrtalje-kommun.html">Norrtälje kommun</a> (2 kontrakt)</li><li><a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> (2 kontrakt)</li><li><a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> (2 kontrakt)</li><li>Stadsrevisionen i Göteborg (2 kontrakt)</li><li><a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> (2 kontrakt)</li><li><a href="/myndighet/bodens-kommun.html">Bodens kommun</a> (1 kontrakt)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -328,21 +167,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

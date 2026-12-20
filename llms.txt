@@ -56,5 +56,7 @@ E-post: info@vembudar.se
 ## Upphandlingsdata per ort, bransch och köpare
 
 - [Vem vann upphandlingen?](https://www.vembudar.se/vem-vann/): Senaste tilldelningarna i Sverige från TED, med vinnande leverantör, köpare och värde. Uppdateras dagligen.
+- [Avtal som löper ut](https://www.vembudar.se/avtal-som-loper-ut/): Offentliga avtal i Sverige som går ut det närmaste året, med köpare och nuvarande leverantör, utifrån avtalstiden i TED:s tilldelningsmeddelanden.
+- Varje upphandling har en egen sida under https://www.vembudar.se/upphandling/ med köpare, sista svarsdag, vinnare och värde. RSS per ort, bransch och köpare finns under https://www.vembudar.se/rss/ (t.ex. /rss/alla.xml).
 - [Upphandlingar per ort och bransch](https://www.vembudar.se/upphandlingar/): Öppna upphandlingar sorterade per ort och CPV-bransch.
 - [Upphandlande organisationer A–Ö](https://www.vembudar.se/myndighet/): Kommuner, regioner och myndigheter med deras öppna upphandlingar och vilka som vunnit.

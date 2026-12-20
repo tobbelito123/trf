@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Upphandlingar i Borås: 17 öppna just nu | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar i Borås från TED: 17 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen." />
+  <meta name="description" content="Offentliga upphandlingar i Borås från TED: 17 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/boras.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Offentliga upphandlingar i Borås">
-  <meta property="og:description" content="Offentliga upphandlingar i Borås från TED: 17 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.">
+  <meta property="og:description" content="Offentliga upphandlingar i Borås från TED: 17 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/boras.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Borås", "description": "Offentliga upphandlingar i Borås från TED: 17 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.", "url": "https://www.vembudar.se/upphandlingar/boras.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Offentliga upphandlingar i Borås" href="/rss/ort/boras.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Borås", "description": "Offentliga upphandlingar i Borås från TED: 17 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.", "url": "https://www.vembudar.se/upphandlingar/boras.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Offentliga upphandlingar i Borås", "item": "https://www.vembudar.se/upphandlingar/boras.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,53 +49,102 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Offentliga upphandlingar i Borås</p>
     <h1>Offentliga upphandlingar i Borås</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>17</b><span>öppna för anbud</span></div><div class="stat"><b>48</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>17</b><span>tilldelningar</span></div></div>
-<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Borås har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka företag som vunnit de senaste upphandlingarna, vilket ger en bra bild av vilka du konkurrerar med.</p>
-<h2>Öppna upphandlingar i Borås</h2>
+<div class="stats"><div class="stat"><b>17</b><span>öppna för anbud</span></div><div class="stat"><b>48</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>70</b><span>tilldelningar senaste året</span></div><div class="stat"><b>13</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Borås har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka avtal som går ut det närmaste året och vilka företag som vunnit, vilket ger en bra bild av vem du konkurrerar med.</p>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/810036-2026/html" rel="nofollow noopener" target="_blank">Steering robot for ADAS testing</a></div><div class="m">Sista svarsdag 20 dec. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 3 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/806114-2026/html" rel="nofollow noopener" target="_blank">Staket och Stängsel</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 2 700 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813445-2026/html" rel="nofollow noopener" target="_blank">Produktionsbyrå för grafisk och digital kommunikation</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/766266-2026/html" rel="nofollow noopener" target="_blank">Livsmedel Grossist 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 364 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/801848-2026/html" rel="nofollow noopener" target="_blank">Livsmedel Grossist 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 364 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/858407-2026/html" rel="nofollow noopener" target="_blank">Dual source CT X-ray system</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 9 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828857-2026/html" rel="nofollow noopener" target="_blank">DV-QKD systems</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 345 000 EUR</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/851000-2026/html" rel="nofollow noopener" target="_blank">Framework agreement for Laboratory services</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859233-2026/html" rel="nofollow noopener" target="_blank">Besiktning och reparationer av skorstenar 2027</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843071-2026/html" rel="nofollow noopener" target="_blank">Insamling av avfall Öst och Norr</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 4 300 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868625-2026/html" rel="nofollow noopener" target="_blank">DV-QKD systems</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 345 000 EUR</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/833021-2026/html" rel="nofollow noopener" target="_blank">Systemstöd event och utbildning</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866803-2026/html" rel="nofollow noopener" target="_blank">Borås Djurpark - Utvecklingsprojekt</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 230 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866389-2026/html" rel="nofollow noopener" target="_blank">Verksamhetssystem tillsyn</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 2 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/853440-2026/html" rel="nofollow noopener" target="_blank">Executive Interimstjänster och Executive Rekryteringstjänster</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880528-2026/html" rel="nofollow noopener" target="_blank">Byggtjänster</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 200 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866983-2026/html" rel="nofollow noopener" target="_blank">Livsmedel Grossist 2027</a></div><div class="m">Sista svarsdag 17 feb. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 364 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/steering-robot-for-adas-testing-810036-2026.html">Steering robot for ADAS testing</a></div><div class="m">Sista svarsdag 20 dec. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/staket-och-stangsel-806114-2026.html">Staket och Stängsel</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 2 700 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/produktionsbyra-for-grafisk-och-digital-kommunikation-813445-2026.html">Produktionsbyrå för grafisk och digital kommunikation</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-grossist-2027-766266-2026.html">Livsmedel Grossist 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 364 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-grossist-2027-801848-2026.html">Livsmedel Grossist 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 364 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dual-source-ct-x-ray-system-858407-2026.html">Dual source CT X-ray system</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dv-qkd-systems-828857-2026.html">DV-QKD systems</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 345 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/framework-agreement-for-laboratory-services-851000-2026.html">Framework agreement for Laboratory services</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/besiktning-och-reparationer-av-skorstenar-2027-859233-2026.html">Besiktning och reparationer av skorstenar 2027</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/insamling-av-avfall-ost-och-norr-843071-2026.html">Insamling av avfall Öst och Norr</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 4 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dv-qkd-systems-868625-2026.html">DV-QKD systems</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 345 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/systemstod-event-och-utbildning-833021-2026.html">Systemstöd event och utbildning</a></div><div class="m">Sista svarsdag 21 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/boras-djurpark-utvecklingsprojekt-866803-2026.html">Borås Djurpark - Utvecklingsprojekt</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 230 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/verksamhetssystem-tillsyn-866389-2026.html">Verksamhetssystem tillsyn</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/executive-interimstjanster-och-executive-rekryteringstjanste-853440-2026.html">Executive Interimstjänster och Executive Rekryteringstjänster</a></div><div class="m">Sista svarsdag 26 jan. 2027 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/byggtjanster-880528-2026.html">Byggtjänster</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 200 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-grossist-2027-866983-2026.html">Livsmedel Grossist 2027</a></div><div class="m">Sista svarsdag 17 feb. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Uppskattat värde 364 000 000 kr</div></li>
 </ul>
-<h2>Vem vann upphandlingar i Borås?</h2>
+<section class="watch" data-kind="ort" data-key="borås" data-label="Borås">
+  <h2>Bevaka upphandlingar i Borås</h2>
+  <p>Få ett mejl när nya upphandlingar i Borås publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/ort/boras.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/782958-2024/html" rel="nofollow noopener" target="_blank">Ramavtal lägenhetsstädning</a></div><div class="w">Har avtalet: <a href="/leverantor/iss-facility-services-ab.html">ISS Facility Services AB</a>, E.M.Lokalvård &amp; Service AB</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/183670-2025/html" rel="nofollow noopener" target="_blank">Ramavtal sprutlackering luckor</a></div><div class="w">Har avtalet: Högbergs Lackering AB</div><div class="m">Går ut 25 mars 2027 · kan förlängas · <a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sakerhetssystem-2026-261727-2026.html">Säkerhetssystem 2026</a></div><div class="w">Har avtalet: <a href="/leverantor/passera-ab.html">Passéra AB</a></div><div class="m">Går ut 31 mars 2027 · kan förlängas · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> · Värde 24 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/384714-2025/html" rel="nofollow noopener" target="_blank">RAMAVTAL - Måleriarbeten</a></div><div class="w">Har avtalet: 7H Gruppen AB, <a href="/leverantor/sanda-sverige-ab.html">Sandå Sverige AB</a>, Kinna Måleri AB, Magnus Johansson &amp; Son Måleri i Borås AB</div><div class="m">Går ut 31 mars 2027 · kan förlängas · <a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/333122-2025/html" rel="nofollow noopener" target="_blank">Lokalvård 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/coor-service-management-aktiebolag.html">COOR Service Management Aktiebolag</a></div><div class="m">Går ut 31 maj 2027 · kan förlängas · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> · Värde 24 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-rivning-av-processutrustning-med-eventuella-til-224716-2026.html">Ramavtal för Rivning av processutrustning med eventuella tillhörande byggnader.</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 maj 2027 · kan förlängas · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a></div></li>
+<li><div class="t"><a href="/upphandling/elektrikertjanster-2026-120676-2026.html">Elektrikertjänster 2026</a></div><div class="w">Har avtalet: Dalenbergs El &amp; Maskinteknik Aktiebolag, <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a></div><div class="m">Går ut 31 maj 2027 · kan förlängas · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> · Värde 9 020 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/32176-2025/html" rel="nofollow noopener" target="_blank">Tummarpskolan om och tillbyggnad F-6</a></div><div class="w">Har avtalet: RO-Gruppen Södra Älvsborg AB</div><div class="m">Går ut 1 juni 2027 · Borås kommun · Värde 196 600 700 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/385843-2025/html" rel="nofollow noopener" target="_blank">Retail goods</a></div><div class="w">Har avtalet: Brigbys AB, Nature planet ApS, Estrella AB</div><div class="m">Går ut 1 juni 2027 · kan förlängas · Borås kommun · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/124491-2025/html" rel="nofollow noopener" target="_blank">Bäckängsgymnasiet campus</a></div><div class="w">Har avtalet: Serneke Sverige AB</div><div class="m">Går ut 1 sep. 2027 · Borås kommun · Värde 140 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/skyltar-45651-2026.html">Skyltar</a></div><div class="w">Har avtalet: Nonbye AB</div><div class="m">Går ut 1 sep. 2027 · kan förlängas · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/704121-2025/html" rel="nofollow noopener" target="_blank">Arboristtjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/acre-ab.html">Acre AB</a>, Trädkontoret AB, Arbtopia, Ulricehamns trädfällning AB</div><div class="m">Går ut 30 sep. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/815195-2025/html" rel="nofollow noopener" target="_blank">Cykelmätare</a></div><div class="w">Har avtalet: XENSE Vision AB</div><div class="m">Går ut 30 nov. 2027 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883586-2026/html" rel="nofollow noopener" target="_blank">Ramavtal - Sotning och rensning ventilationskanaler</a></div><div class="w">Vann: Ventera i Göteborg AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861596-2026/html" rel="nofollow noopener" target="_blank">Senior konsult inom säkerhet, informationssäkerhet och kris-och beredskap</a></div><div class="w">Vann: Verksamhetsfokus Sverige AB</div><div class="m">Publicerad 11 dec. 2026 · <a href="/myndighet/natkraft-boras-ab.html">Nätkraft Borås AB</a> · Värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/852919-2026/html" rel="nofollow noopener" target="_blank">Dual source CT X-ray system</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 8 dec. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840173-2026/html" rel="nofollow noopener" target="_blank">Bygg och trävaror</a></div><div class="w">Vann: Derome Bygg &amp; Industri AB, XL-Bygg Norrby Trä</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835581-2026/html" rel="nofollow noopener" target="_blank">Besiktning och reparation av skorstenar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 2 dec. 2026 · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/795562-2026/html" rel="nofollow noopener" target="_blank">TV-utbud för allmänna utrymmen</a></div><div class="w">Vann: Allente AB</div><div class="m">Publicerad 16 nov. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 32 416 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/790648-2026/html" rel="nofollow noopener" target="_blank">Webbarkiveringstjänst</a></div><div class="w">Vann: Eplicta AB</div><div class="m">Publicerad 13 nov. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 2 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/785612-2026/html" rel="nofollow noopener" target="_blank">Arbetsmarknadshandläggningssystem</a></div><div class="w">Vann: Appbolaget Sverige AB</div><div class="m">Publicerad 11 nov. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 1 700 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/780282-2026/html" rel="nofollow noopener" target="_blank">Markskötsel och anläggningsarbeten</a></div><div class="w">Vann: LPE Sverige AB</div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/711742-2026/html" rel="nofollow noopener" target="_blank">Konferens- och möteslokaler</a></div><div class="w">Vann: <a href="/leverantor/scandic-hotels-ab.html">Scandic Hotels AB</a>, Estrad Alingsås AB, Hotell Prominence AB, Evion Borås Möten AB, Astern Mat och Möten, Görväst AB, Två Skyttlar, Grand Hotel i Alingsås AB, Hofsnäs Herrgård, Blixtra AB, Annelundsvillan AB</div><div class="m">Publicerad 15 okt. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/713622-2026/html" rel="nofollow noopener" target="_blank">Färg, tapeter och tillbehör</a></div><div class="w">Vann: Happy Homes Borås AB, Beijer Byggmaterial AB, Flügger Sweden AB</div><div class="m">Publicerad 15 okt. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/737825-2026/html" rel="nofollow noopener" target="_blank">Maskless aligner (MLA) / Laser Writer</a></div><div class="w">Vann: Kloe</div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Värde 250 000 EUR</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/665104-2026/html" rel="nofollow noopener" target="_blank">Biljettsystem</a></div><div class="w">Vann: Visit Group International AB</div><div class="m">Publicerad 28 sep. 2026 · Borås Djurpark &amp; Camping AB · Värde 7 270 400 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/758651-2026/html" rel="nofollow noopener" target="_blank">Revisorer till certifiering</a></div><div class="w">Vann: Verksamhetssystem L-Å Larsson AB, Aurboda AB, Ekzel AB, Kvalitet och Ekonomi QE AB, Lars-Olof Berg, Weber Consulting AB, Sustevia AB, Fagus Development AB, Sustema AB, LEGACY AB, Keliso AB, Peritec Företagsutveckling, CoolWave AB, Björfjäll Legal AB, GETC Consult AB, QLMT-1975 AB, Verifire Consulting, EM Safety &amp; Environment AB</div><div class="m">Beslut 24 sep. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820731-2026/html" rel="nofollow noopener" target="_blank">Kemikalier för laboratorieverksamhet</a></div><div class="w">Vann: Nordic Biosite AB, Bionordika Sweden AB, Bio-Rad Laboratories Aktiebolag, Solveco AB, Proteintech Europe, Life Technologies Europe B.V. Nederlaenderna Filial Sverige, Chemtronica AB, A H diagnostics Aktiebolag, Takara Bio Europe SAS, Fisher Scientific GTF Aktiebolag, <a href="/leverantor/vwr-international-ab.html">VWR International AB</a>, MedChemtronica AB, Teknolab Sorbent AB</div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/656573-2026/html" rel="nofollow noopener" target="_blank">scCO2 Instrument</a></div><div class="w">Vann: SFE PROCESS</div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Värde 190 000 EUR</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/779431-2026/html" rel="nofollow noopener" target="_blank">Möbler och inredning - nya samt återbrukade</a></div><div class="w">Vann: <a href="/leverantor/kinnarps-ab.html">Kinnarps AB</a>, Input interiör AB, Senab AB, AB Yllw, Recycling Partner RP AB</div><div class="m">Beslut 2 okt. 2025 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-sotning-och-rensning-ventilationskanaler-883586-2026.html">Ramavtal - Sotning och rensning ventilationskanaler</a></div><div class="w">Vann: Ventera i Göteborg AB</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a></div></li>
+<li><div class="t"><a href="/upphandling/senior-konsult-inom-sakerhet-informationssakerhet-och-kris-o-861596-2026.html">Senior konsult inom säkerhet, informationssäkerhet och kris-och beredskap</a></div><div class="w">Vann: Verksamhetsfokus Sverige AB</div><div class="m">Publicerad 11 dec. 2026 · <a href="/myndighet/natkraft-boras-ab.html">Nätkraft Borås AB</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dual-source-ct-x-ray-system-852919-2026.html">Dual source CT X-ray system</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 8 dec. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="/upphandling/bygg-och-travaror-840173-2026.html">Bygg och trävaror</a></div><div class="w">Vann: <a href="/leverantor/derome-bygg-industri-ab.html">Derome Bygg &amp; Industri AB</a>, XL-Bygg Norrby Trä</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/besiktning-och-reparation-av-skorstenar-835581-2026.html">Besiktning och reparation av skorstenar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 2 dec. 2026 · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a></div></li>
+<li><div class="t"><a href="/upphandling/tv-utbud-for-allmanna-utrymmen-795562-2026.html">TV-utbud för allmänna utrymmen</a></div><div class="w">Vann: Allente AB</div><div class="m">Publicerad 16 nov. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 32 416 kr</div></li>
+<li><div class="t"><a href="/upphandling/webbarkiveringstjanst-790648-2026.html">Webbarkiveringstjänst</a></div><div class="w">Vann: Eplicta AB</div><div class="m">Publicerad 13 nov. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arbetsmarknadshandlaggningssystem-785612-2026.html">Arbetsmarknadshandläggningssystem</a></div><div class="w">Vann: Appbolaget Sverige AB</div><div class="m">Publicerad 11 nov. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 1 700 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/markskotsel-och-anlaggningsarbeten-780282-2026.html">Markskötsel och anläggningsarbeten</a></div><div class="w">Vann: <a href="/leverantor/lpe-sverige-ab.html">LPE Sverige AB</a></div><div class="m">Beslut 20 okt. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="/upphandling/konferens-och-moteslokaler-711742-2026.html">Konferens- och möteslokaler</a></div><div class="w">Vann: <a href="/leverantor/scandic-hotels-ab.html">Scandic Hotels AB</a>, Estrad Alingsås AB, Hotell Prominence AB, Evion Borås Möten AB, Astern Mat och Möten, Görväst AB, Två Skyttlar, Grand Hotel i Alingsås AB, Hofsnäs Herrgård, Blixtra AB, Annelundsvillan AB</div><div class="m">Publicerad 15 okt. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/farg-tapeter-och-tillbehor-713622-2026.html">Färg, tapeter och tillbehör</a></div><div class="w">Vann: Happy Homes Borås AB, <a href="/leverantor/beijer-byggmaterial-ab.html">Beijer Byggmaterial AB</a>, Flügger Sweden AB</div><div class="m">Publicerad 15 okt. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/maskless-aligner-mla-laser-writer-737825-2026.html">Maskless aligner (MLA) / Laser Writer</a></div><div class="w">Vann: Kloe</div><div class="m">Beslut 8 okt. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Värde 250 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/biljettsystem-665104-2026.html">Biljettsystem</a></div><div class="w">Vann: Visit Group International AB</div><div class="m">Publicerad 28 sep. 2026 · Borås Djurpark &amp; Camping AB · Värde 7 270 400 kr</div></li>
+<li><div class="t"><a href="/upphandling/revisorer-till-certifiering-758651-2026.html">Revisorer till certifiering</a></div><div class="w">Vann: Verksamhetssystem L-Å Larsson AB, Aurboda AB, Ekzel AB, Kvalitet och Ekonomi QE AB, Lars-Olof Berg, Weber Consulting AB, Sustevia AB, Fagus Development AB, Sustema AB, LEGACY AB, Keliso AB, Peritec Företagsutveckling, CoolWave AB, Björfjäll Legal AB, GETC Consult AB, QLMT-1975 AB, Verifire Consulting, EM Safety &amp; Environment AB</div><div class="m">Beslut 24 sep. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="/upphandling/kemikalier-for-laboratorieverksamhet-820731-2026.html">Kemikalier för laboratorieverksamhet</a></div><div class="w">Vann: Nordic Biosite AB, <a href="/leverantor/bionordika-sweden-ab.html">Bionordika Sweden AB</a>, <a href="/leverantor/bio-rad-laboratories-aktiebolag.html">Bio-Rad Laboratories Aktiebolag</a>, <a href="/leverantor/solveco-ab.html">Solveco AB</a>, Proteintech Europe, Life Technologies Europe B.V. Nederlaenderna Filial Sverige, <a href="/leverantor/chemtronica-ab.html">Chemtronica AB</a>, <a href="/leverantor/a-h-diagnostics-aktiebolag.html">A H diagnostics Aktiebolag</a>, Takara Bio Europe SAS, <a href="/leverantor/fisher-scientific-gtf-aktiebolag.html">Fisher Scientific GTF Aktiebolag</a>, <a href="/leverantor/vwr-international-ab.html">VWR International AB</a>, <a href="/leverantor/medchemtronica-ab.html">MedChemtronica AB</a>, <a href="/leverantor/teknolab-sorbent-ab.html">Teknolab Sorbent AB</a></div><div class="m">Beslut 18 sep. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="/upphandling/scco2-instrument-656573-2026.html">scCO2 Instrument</a></div><div class="w">Vann: SFE PROCESS</div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · Värde 190 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/budget-och-prognos-212172-2026.html">Budget och prognos</a></div><div class="w">Vann: Insera AB</div><div class="m">Publicerad 16 sep. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/motordrivna-portar-service-och-underhall-350237-2026.html">Motordrivna portar - service och underhåll</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 sep. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="/upphandling/elektronikkomponenter-344029-2026.html">Elektronikkomponenter</a></div><div class="w">Vann: Farnell Components AB, RS Components AB, Conrad Elektronik Norden AB</div><div class="m">Beslut 28 aug. 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-rivning-av-processutrustning-med-eventuella-til-224716-2026.html">Ramavtal för Rivning av processutrustning med eventuella tillhörande byggnader.</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 25 aug. 2026 · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-bygg-varsel-116542-2026.html">Arbetskläder Bygg/varsel</a></div><div class="w">Vann: YP Yrkesbutiker AB</div><div class="m">Publicerad 24 aug. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-byggservice-2026-862926-2025.html">Ramavtal - Byggservice 2026</a></div><div class="w">Vann: RA Bygg AB, <a href="/leverantor/gevab-byggservice-ab.html">Gevab Byggservice AB</a>, Byggcenter i Borås Byggnads AB, SHALA BYGG AB, SA konstruktion och bygg Aktiebolag</div><div class="m">Publicerad 17 aug. 2026 · <a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a></div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-257700-2026.html">Resebyråtjänster</a></div><div class="w">Vann: DIB Services AB</div><div class="m">Beslut 14 aug. 2026 · <a href="/myndighet/hogskolan-i-boras.html">Högskolan i Borås</a></div></li>
+<li><div class="t"><a href="/upphandling/arbetsklader-bygg-varsel-skog-och-el-557497-2026.html">Arbetskläder Bygg/varsel, skog och el</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 12 aug. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/stadtjanster-554717-2026.html">Städtjänster</a></div><div class="w">Vann: <a href="/leverantor/coor-service-management-aktiebolag.html">COOR Service Management Aktiebolag</a>, <a href="/leverantor/fix-cleaning-service-ab.html">Fix Cleaning Service AB</a></div><div class="m">Publicerad 11 aug. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/tvattservice-118720-2026.html">Tvättservice</a></div><div class="w">Vann: <a href="/leverantor/samhall-ab.html">Samhall AB</a></div><div class="m">Publicerad 10 aug. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/betongmarkstens-och-naturstensprodukter-342810-2026.html">Betongmarkstens- och Naturstensprodukter</a></div><div class="w">Vann: <a href="/leverantor/benders-sverige-ab.html">Benders Sverige AB</a></div><div class="m">Publicerad 10 aug. 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 22 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/planeringssystem-for-ordinart-boende-med-option-for-vabo-248776-2026.html">Planeringssystem för ordinärt boende med option för VÅBO</a></div><div class="w">Vann: <a href="/leverantor/intraphone-solution-ab.html">IntraPhone Solution AB</a></div><div class="m">Publicerad 2 juli 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kalenderfunktion-planering-for-kommunal-halso-och-sjukvard-h-231636-2026.html">Kalenderfunktion, planering för kommunal hälso och sjukvård (HSV)</a></div><div class="w">Vann: <a href="/leverantor/intraphone-solution-ab.html">IntraPhone Solution AB</a></div><div class="m">Publicerad 2 juli 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/concept-and-schematic-design-248642-2026.html">Concept and schematic design</a></div><div class="w">Vann: Jora Vision Europe BV</div><div class="m">Publicerad 25 juni 2026 · Borås Djurpark &amp; Camping AB</div></li>
+<li><div class="t"><a href="/upphandling/elektrikertjanster-2026-120676-2026.html">Elektrikertjänster 2026</a></div><div class="w">Vann: Dalenbergs El &amp; Maskinteknik Aktiebolag, <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a></div><div class="m">Beslut 25 juni 2026 · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> · Värde 9 020 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/humanoid-robot-326006-2026.html">Humanoid robot</a></div><div class="w">Vann: ROBOLUTION AB</div><div class="m">Beslut 23 juni 2026 · <a href="/myndighet/hogskolan-i-boras.html">Högskolan i Borås</a> · Värde 1 447 306 kr</div></li>
+<li><div class="t"><a href="/upphandling/drivmedel-bulk-314675-2026.html">Drivmedel bulk</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 19 juni 2026 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a></div></li>
+<li><div class="t"><a href="/upphandling/konsultuppdrag-expertstod-fororenade-omraden-171933-2026.html">Konsultuppdrag: Expertstöd förorenade områden</a></div><div class="w">Vann: <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a></div><div class="m">Publicerad 18 juni 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-djupborrad-jordning-423595-2026.html">Frivillig förhandsinsyn Djupborrad Jordning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 18 juni 2026 · <a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/matutrustning-174748-2026.html">Mätutrustning</a></div><div class="w">Vann: TRIMTEC AB, Norsecraft Geo Position AB, Leica Geosystems Aktiebolag</div><div class="m">Publicerad 5 juni 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a></div></li>
+<li><div class="t"><a href="/upphandling/system-for-mina-sidor-210025-2026.html">System för Mina sidor</a></div><div class="w">Vann: <a href="/leverantor/bozzanova-ab.html">Bozzanova AB</a></div><div class="m">Publicerad 4 juni 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utbildningstolkar-206888-2026.html">Utbildningstolkar</a></div><div class="w">Vann: <a href="/leverantor/tecken-tolk-sverige-ab.html">Tecken &amp; Tolk Sverige AB</a></div><div class="m">Beslut 2 juni 2026 · <a href="/myndighet/hogskolan-i-boras.html">Högskolan i Borås</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/scanning-electron-microscope-sem-265326-2026.html">Scanning Electron Microscope (SEM)</a></div><div class="w">Vann: <a href="/leverantor/gammadata-instrument-ab.html">Gammadata Instrument AB</a></div><div class="m">Beslut 28 maj 2026 · <a href="/myndighet/hogskolan-i-boras.html">Högskolan i Borås</a> · Värde 1 447 306 kr</div></li>
+<li><div class="t"><a href="/upphandling/skoldatorer-med-tillhorande-tjanster-70054-2026.html">Skoldatorer med tillhörande tjänster</a></div><div class="w">Vann: <a href="/leverantor/foxway-education-ab.html">Foxway Education AB</a></div><div class="m">Publicerad 13 maj 2026 · <a href="/myndighet/boras-stad.html">Borås Stad</a> · Värde 150 000 000 kr</div></li>
 </ul>
-<h2>Flest annonser i Borås</h2>
-<ul class="cols"><li><a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> (29 annonser)</li><li><a href="/myndighet/boras-stad.html">Borås Stad</a> (21 annonser)</li><li><a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> (4 annonser)</li><li><a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a> (3 annonser)</li><li><a href="/myndighet/natkraft-boras-ab.html">Nätkraft Borås AB</a> (3 annonser)</li><li>högskolan i borås (2 annonser)</li><li>styrelsen för ackreditering och teknisk kontroll (1 annonser)</li><li>borås kommuns parkeringsaktiebolag (1 annonser)</li><li>borås djurpark &amp; camping ab (1 annonser)</li></ul>
+<p>Visar de 40 senaste av 70.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/intraphone-solution-ab.html">IntraPhone Solution AB</a> (2 kontrakt)</li><li>Ventera i Göteborg AB (1 kontrakt)</li><li>Verksamhetsfokus Sverige AB (1 kontrakt)</li><li><a href="/leverantor/derome-bygg-industri-ab.html">Derome Bygg &amp; Industri AB</a> (1 kontrakt)</li><li>XL-Bygg Norrby Trä (1 kontrakt)</li><li>Allente AB (1 kontrakt)</li><li>Eplicta AB (1 kontrakt)</li><li>Appbolaget Sverige AB (1 kontrakt)</li><li><a href="/leverantor/lpe-sverige-ab.html">LPE Sverige AB</a> (1 kontrakt)</li><li><a href="/leverantor/scandic-hotels-ab.html">Scandic Hotels AB</a> (1 kontrakt)</li><li>Estrad Alingsås AB (1 kontrakt)</li><li>Hotell Prominence AB (1 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> (44 annonser)</li><li><a href="/myndighet/boras-stad.html">Borås Stad</a> (44 annonser)</li><li><a href="/myndighet/boras-energi-och-miljo-ab.html">Borås Energi och Miljö AB</a> (10 annonser)</li><li><a href="/myndighet/hogskolan-i-boras.html">Högskolan i Borås</a> (7 annonser)</li><li><a href="/myndighet/aktiebolaget-bostader-i-boras.html">Aktiebolaget Bostäder i Borås</a> (5 annonser)</li><li><a href="/myndighet/natkraft-boras-ab.html">Nätkraft Borås AB</a> (3 annonser)</li><li>Borås Djurpark &amp; Camping AB (2 annonser)</li><li>Styrelsen för Ackreditering och Teknisk Kontroll (1 annonser)</li><li>Borås kommuns parkeringsaktiebolag (1 annonser)</li><li>Södra Älvsborgs Räddningstjänstförbund (1 annonser)</li></ul>
 <h2>Vanligaste branscherna</h2>
-<ul class="cols"><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (8 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (6 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (5 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (4 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (4 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (3 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (3 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (3 annonser)</li><li><a href="/bransch/15-livsmedel-och-drycker.html">Livsmedel och drycker</a> (3 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (2 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (15 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (13 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (12 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (10 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (7 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (7 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (6 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (5 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (4 annonser)</li><li><a href="/bransch/24-kemikalier.html">Kemikalier</a> (4 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -361,21 +171,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

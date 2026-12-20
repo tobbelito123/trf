@@ -32,7 +32,10 @@ BODY = {
         # Typ av annons och tilldelning (vem vann). Organisationsnummer för leverantörer hämtas
         # med flit inte: för enskilda firmor är det ett personnummer.
         "notice-type", "winner-name", "winner-decision-date", "organisation-city-tenderer",
-        "tender-value", "tender-value-cur"
+        "tender-value", "tender-value-cur",
+        # Kopplar ihop annons och tilldelning, och avtalstid för "Avtal som löper ut".
+        "procedure-identifier", "contract-duration-end-date-lot", "contract-duration-start-date-lot",
+        "renewal-maximum-lot", "framework-agreement-lot", "contract-conclusion-date"
 ],
     "limit": 250,
     "page": 1,
@@ -42,8 +45,10 @@ BODY = {
 }
 HEADERS = {"Accept": "application/json", "Content-Type": "application/json"}
 
-def fetch_page(page: int):
+def fetch_page(page: int, query: str = None):
     body = dict(BODY); body["page"] = page
+    if query:
+        body["query"] = query
     # Hela Sverige är ~27 sidor; TED svarar 429 om de hämtas för tätt. Vänta och försök igen.
     for attempt in range(6):
         r = requests.post(URL, headers=HEADERS, json=body, timeout=60)
@@ -93,6 +98,18 @@ def write(path, notices):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     print(f"OK: saved {len(notices)} notices to {path}")
+
+
+def fetch_all(query=None):
+    out, page = [], 1
+    while True:
+        data = fetch_page(page, query)
+        notices = data.get("notices") or []
+        out.extend(slim(n) for n in notices)
+        if len(notices) < BODY["limit"]:
+            return out
+        page += 1
+        time.sleep(2)
 
 
 def main():

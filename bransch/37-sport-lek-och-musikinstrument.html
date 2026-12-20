@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Upphandlingar sport, lek och musikinstrument (CPV 37): 3 öppna | vembudar.se</title>
-  <meta name="description" content="Aktuella offentliga upphandlingar inom sport, lek och musikinstrument (CPV 37) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen." />
+  <meta name="description" content="Aktuella offentliga upphandlingar inom sport, lek och musikinstrument (CPV 37) i hela Sverige, avtal som snart går ut och vilka som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/bransch/37-sport-lek-och-musikinstrument.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar inom sport, lek och musikinstrument">
-  <meta property="og:description" content="Aktuella offentliga upphandlingar inom sport, lek och musikinstrument (CPV 37) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.">
+  <meta property="og:description" content="Aktuella offentliga upphandlingar inom sport, lek och musikinstrument (CPV 37) i hela Sverige, avtal som snart går ut och vilka som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/bransch/37-sport-lek-och-musikinstrument.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom sport, lek och musikinstrument", "description": "Aktuella offentliga upphandlingar inom sport, lek och musikinstrument (CPV 37) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.", "url": "https://www.vembudar.se/bransch/37-sport-lek-och-musikinstrument.html", "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar inom sport, lek och musikinstrument" href="/rss/bransch/37-sport-lek-och-musikinstrument.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom sport, lek och musikinstrument", "description": "Aktuella offentliga upphandlingar inom sport, lek och musikinstrument (CPV 37) i hela Sverige, avtal som snart går ut och vilka som vunnit.", "url": "https://www.vembudar.se/bransch/37-sport-lek-och-musikinstrument.html", "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar inom sport, lek och musikinstrument", "item": "https://www.vembudar.se/bransch/37-sport-lek-och-musikinstrument.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,25 +49,81 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Upphandlingar inom sport, lek och musikinstrument</p>
     <h1>Upphandlingar inom sport, lek och musikinstrument</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-15">15 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>3</b><span>öppna för anbud</span></div><div class="stat"><b>11</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>3</b><span>tilldelningar</span></div></div>
+<div class="stats"><div class="stat"><b>3</b><span>öppna för anbud</span></div><div class="stat"><b>11</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>26</b><span>tilldelningar senaste året</span></div><div class="stat"><b>22</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där huvudsaklig CPV-kod börjar på 37, alltså sport, lek och musikinstrument. En upphandling kan ha flera CPV-koder, så sök gärna även på fritext på <a href="/">startsidan</a> och läs mer om hur koderna fungerar i <a href="/cpv-koder.html">guiden om CPV-koder</a>.</p>
-<h2>Öppna upphandlingar: sport, lek och musikinstrument</h2>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/793110-2026/html" rel="nofollow noopener" target="_blank">Lek- och Skapandematerial</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 15 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/821195-2026/html" rel="nofollow noopener" target="_blank">Ismaskin</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/sandvikens-kommun.html">Sandvikens kommun</a> · <a href="/upphandlingar/sandviken.html">Sandviken</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/829351-2026/html" rel="nofollow noopener" target="_blank">Sim-och badartiklar</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 4 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lek-och-skapandematerial-793110-2026.html">Lek- och Skapandematerial</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ismaskin-821195-2026.html">Ismaskin</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/sandvikens-kommun.html">Sandvikens kommun</a> · <a href="/upphandlingar/sandviken.html">Sandviken</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sim-och-badartiklar-829351-2026.html">Sim-och badartiklar</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Uppskattat värde 4 800 000 kr</div></li>
 </ul>
-<h2>Senaste tilldelningarna</h2>
+<section class="watch" data-kind="bransch" data-key="37" data-label="Sport, lek och musikinstrument">
+  <h2>Bevaka upphandlingar inom sport, lek och musikinstrument</h2>
+  <p>Få ett mejl när nya upphandlingar inom sport, lek och musikinstrument publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/bransch/37-sport-lek-och-musikinstrument.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/296515-2025/html" rel="nofollow noopener" target="_blank">Minnesgåvor</a></div><div class="w">Har avtalet: Storsjöhyttan Aktiebolag, Klockmaster Starlanders Ur, GoLoyal AB, Hamngatan 12 i Östersund AB, Cykelsödersport i Östersund Aktiebolag, Persåsen Upplevelser AB, M Larssons Guld AB, GAUPA HANTVERK EKONOMISK FÖRENING, JTI Ventures AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/upphandlingskontoret.html">Upphandlingskontoret</a> · <a href="/upphandlingar/ostersund.html">Östersund</a> · Värde 13 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/712595-2024/html" rel="nofollow noopener" target="_blank">Slöjdmaterial - Trä- &amp; Metallslöjd 2024</a></div><div class="w">Har avtalet: Holm Trävaror AB, Slöjd-Detaljer i Skara Aktiebolag, Holgers Stugmaterial AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/trollhattans-kommun.html">Trollhättans kommun</a> · <a href="/upphandlingar/trollhattan.html">Trollhättan</a> · Värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/734331-2025/html" rel="nofollow noopener" target="_blank">Sport- och Idrottsmaterial 2024</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/falkenbergs-kommun.html">Falkenbergs kommun</a> · <a href="/upphandlingar/falkenberg.html">Falkenberg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/76651-2024/html" rel="nofollow noopener" target="_blank">Isbanemaskiner</a></div><div class="w">Har avtalet: Engo Nordic AB</div><div class="m">Går ut 9 jan. 2027 · <a href="/myndighet/sundsvalls-kommun.html">Sundsvalls kommun</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a> · Värde 2 930 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/gymnastik-och-idrottsredskap-256001-2026.html">Gymnastik och idrottsredskap</a></div><div class="w">Har avtalet: Nordic Sport Sales AB</div><div class="m">Går ut 25 jan. 2027 · kan förlängas · <a href="/myndighet/trelleborgs-kommun.html">Trelleborgs kommun</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/383375-2024/html" rel="nofollow noopener" target="_blank">Framework agreement Anti-exposure suits</a></div><div class="w">Har avtalet: Equipnor AB</div><div class="m">Går ut 4 mars 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/309001-2025/html" rel="nofollow noopener" target="_blank">Utrustning till arbets- och fysioterapimottagningar (Gym och träningsutrustning)</a></div><div class="w">Har avtalet: <a href="/leverantor/medema-physio-ab.html">Medema Physio AB</a>, <a href="/leverantor/fysioline-sweden-ab.html">Fysioline Sweden AB</a>, <a href="/leverantor/catell-ab.html">Catell AB</a></div><div class="m">Går ut 6 apr. 2027 · kan förlängas · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/323915-2025/html" rel="nofollow noopener" target="_blank">Utrustning till arbets- och fysioterapimottagningar (Gym och träningsutrustning)</a></div><div class="w">Har avtalet: Otimator AB, <a href="/leverantor/medema-physio-ab.html">Medema Physio AB</a>, Sport &amp; Fritidsgrossisten i Sverige AB</div><div class="m">Går ut 6 apr. 2027 · kan förlängas · <a href="/myndighet/region-varmland.html">Region Värmland</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/343663-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Lekplats- och spontanidrottsutrustning</a></div><div class="w">Har avtalet: <a href="/leverantor/lekolar-ab.html">Lekolar AB</a>, <a href="/leverantor/unisport-sverige-ab.html">Unisport Sverige AB</a>, CADO AB, Lappset Sweden AB, <a href="/leverantor/saltex-ab.html">Saltex AB</a>, Nordic Parks Sverige AB, Svenska Naturlekplatser AB, Omnigym Sweden AB, Söve AB, <a href="/leverantor/tressport-och-lek-ab.html">Tressport och Lek AB</a>, HAGS Aneby AB, KOMPAN Sverige AB, Elverdals Lekplatser AB</div><div class="m">Går ut 30 apr. 2027 · kan förlängas · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/212193-2025/html" rel="nofollow noopener" target="_blank">Lek- och hobbymaterial</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 maj 2027 · kan förlängas · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/310124-2025/html" rel="nofollow noopener" target="_blank">Underhåll (förebyggande och avhjälpande) för fysioterapi-arbetsterapi- och friskvårdsutrustning</a></div><div class="w">Har avtalet: <a href="/leverantor/medema-physio-ab.html">Medema Physio AB</a></div><div class="m">Går ut 31 maj 2027 · kan förlängas · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Värde 2 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/381165-2025/html" rel="nofollow noopener" target="_blank">Material för hälsa och rörelse</a></div><div class="w">Har avtalet: Sport &amp; Fritidsgrossisten i Sverige AB</div><div class="m">Går ut 31 maj 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/385843-2025/html" rel="nofollow noopener" target="_blank">Retail goods</a></div><div class="w">Har avtalet: Brigbys AB, Nature planet ApS, Estrella AB</div><div class="m">Går ut 1 juni 2027 · kan förlängas · Borås kommun · <a href="/upphandlingar/boras.html">Borås</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/347475-2024/html" rel="nofollow noopener" target="_blank">Ismaskiner till Hägernäs och Tibblevallen</a></div><div class="w">Har avtalet: <a href="/leverantor/winn-marketing-aktiebolag.html">Winn Marketing Aktiebolag</a></div><div class="m">Går ut 11 juni 2027 · <a href="/myndighet/taby-kommun.html">Täby kommun</a> · <a href="/upphandlingar/taby.html">Täby</a> · Värde 3 135 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/299665-2025/html" rel="nofollow noopener" target="_blank">Reservdelar och materiel för befintlig dykutrustning till Kustbevakningen 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/interspiro-ab.html">Interspiro AB</a></div><div class="m">Går ut 30 juni 2027 · kan förlängas · <a href="/myndighet/kustbevakningen.html">Kustbevakningen</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a> · Värde 1 691 564 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/574610-2025/html" rel="nofollow noopener" target="_blank">Kognitiva hjälpmedel till anpassad grundskola</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 15 sep. 2027 · kan förlängas · <a href="/myndighet/goteborgs-stad-grundskoleforvaltningen.html">Göteborgs Stad Grundskoleförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/678704-2025/html" rel="nofollow noopener" target="_blank">Material för hälsa och rörelse - delområde Friluftsliv &amp; Vintersport samt Bad &amp; Sim</a></div><div class="w">Har avtalet: M. Malmsten AB</div><div class="m">Går ut 14 okt. 2027 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/748900-2025/html" rel="nofollow noopener" target="_blank">Upphandling av Gymutrustning 2025</a></div><div class="w">Har avtalet: Concept Träningsredskap AB</div><div class="m">Går ut 29 okt. 2027 · kan förlängas · <a href="/myndighet/karolinska-universitetssjukhuset.html">Karolinska Universitetssjukhuset</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/736139-2025/html" rel="nofollow noopener" target="_blank">Sport och idrottsmaterial 2025</a></div><div class="w">Har avtalet: Widi Sport AB</div><div class="m">Går ut 31 okt. 2027 · <a href="/myndighet/falkenbergs-kommun.html">Falkenbergs kommun</a> · <a href="/upphandlingar/falkenberg.html">Falkenberg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/744317-2025/html" rel="nofollow noopener" target="_blank">Lek- och hobbymaterial</a></div><div class="w">Har avtalet: <a href="/leverantor/lekolar-ab.html">Lekolar AB</a></div><div class="m">Går ut 31 okt. 2027 · kan förlängas · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 24 000 000 kr</div></li>
+</ul>
+<p>Och 2 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868297-2026/html" rel="nofollow noopener" target="_blank">Gymutrustning</a></div><div class="w">Vann: MF Motion Fitness AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/statens-institutionsstyrelse.html">Statens institutionsstyrelse</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/741832-2026/html" rel="nofollow noopener" target="_blank">Ljusriggar till Finnvedsvallen</a></div><div class="w">Vann: Stadium Grow Lighting B.V.</div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/varnamo-kommun.html">Värnamo kommun</a> · <a href="/upphandlingar/varnamo.html">Värnamo</a> · Värde 5 300 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/674048-2026/html" rel="nofollow noopener" target="_blank">Träslöjdsmaterial</a></div><div class="w">Vann: Holgers Stugmaterial Aktiebolag</div><div class="m">Beslut 7 maj 2026 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/gymutrustning-868297-2026.html">Gymutrustning</a></div><div class="w">Vann: MF Motion Fitness AB</div><div class="m">Beslut 17 nov. 2026 · <a href="/myndighet/statens-institutionsstyrelse.html">Statens institutionsstyrelse</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ljusriggar-till-finnvedsvallen-741832-2026.html">Ljusriggar till Finnvedsvallen</a></div><div class="w">Vann: Stadium Grow Lighting B.V.</div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/varnamo-kommun.html">Värnamo kommun</a> · <a href="/upphandlingar/varnamo.html">Värnamo</a> · Värde 5 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-gymutrustning-351707-2026.html">Upphandling Gymutrustning</a></div><div class="w">Vann: MF Motion Fitness AB</div><div class="m">Beslut 24 juni 2026 · <a href="/myndighet/migrationsverket.html">Migrationsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/tva-ismaskiner-till-studenternas-ip-299308-2026.html">Två ismaskiner till Studenternas IP</a></div><div class="w">Vann: Zamboni Europe AB</div><div class="m">Beslut 23 juni 2026 · <a href="/myndighet/uppsala-kommun-arenor-och-fastigheter-ab.html">Uppsala kommun Arenor och Fastigheter AB</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/gymutrustning-ovrigt-sortiment-och-tillhorande-tjanster-268583-2026.html">Gymutrustning, övrigt sortiment och tillhörande tjänster</a></div><div class="w">Vann: Concept Träningsredskap AB, Qicraft Sweden AB, Eleiko Group AB</div><div class="m">Beslut 2 juni 2026 · <a href="/myndighet/raddningstjanstforbundet-storgoteborg.html">Räddningstjänstförbundet Storgöteborg</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/bowlingmaskiner-borlange-kommun-272518-2026.html">Bowlingmaskiner - Borlänge kommun</a></div><div class="w">Vann: WB Bowling AB</div><div class="m">Beslut 29 maj 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a> · Värde 3 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/traningsutrustning-till-kriminalvarden-263995-2026.html">Träningsutrustning till Kriminalvården</a></div><div class="w">Vann: Motion &amp; Fitness</div><div class="m">Beslut 29 maj 2026 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a> · Värde 23 219 956 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-pyssel-spel-samt-fritid-och-idrottsredskap-ti-156736-2026.html">Upphandling av pyssel, spel samt fritid- och idrottsredskap till Statens institutionsstyrelse</a></div><div class="w">Vann: <a href="/leverantor/aba-skol-aktiebolag.html">ABA Skol Aktiebolag</a>, <a href="/leverantor/lyreco-sverige-ab.html">Lyreco Sverige AB</a></div><div class="m">Beslut 25 maj 2026 · <a href="/myndighet/statens-institutionsstyrelse.html">Statens institutionsstyrelse</a> · <a href="/upphandlingar/solna.html">Solna</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-idrottsmaterial-232317-2026.html">Upphandling av idrottsmaterial</a></div><div class="w">Vann: Sport &amp; Fritidsgrossisten, Kontroll, Gymnastik, Montage i Hultsfred AB, <a href="/leverantor/tressport-och-lek-ab.html">Tressport och Lek AB</a></div><div class="m">Beslut 19 maj 2026 · <a href="/myndighet/utbildningsforvaltningen.html">Utbildningsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/idrottsmaterial-92730-2026.html">Idrottsmaterial</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 maj 2026 · <a href="/myndighet/hammaro-kommun.html">Hammarö kommun</a> · <a href="/upphandlingar/skoghall.html">Skoghall</a></div></li>
+<li><div class="t"><a href="/upphandling/idrottsmateriel-179918-2026.html">Idrottsmateriel</a></div><div class="w">Vann: Widi Sport AB</div><div class="m">Beslut 13 maj 2026 · <a href="/myndighet/vaxjo-kommun.html">Växjö kommun</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Värde 13 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lekmaterial-99583-2026.html">Lekmaterial</a></div><div class="w">Vann: <a href="/leverantor/lekolar-ab.html">Lekolar AB</a>, <a href="/leverantor/aba-skol-aktiebolag.html">ABA Skol Aktiebolag</a></div><div class="m">Beslut 12 maj 2026 · <a href="/myndighet/stadskontoret.html">Stadskontoret</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/traslojdsmaterial-674048-2026.html">Träslöjdsmaterial</a></div><div class="w">Vann: <a href="/leverantor/holgers-stugmaterial-aktiebolag.html">Holgers Stugmaterial Aktiebolag</a></div><div class="m">Beslut 7 maj 2026 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/lekmaterial-2025-385575-2026.html">Lekmaterial 2025</a></div><div class="w">Vann: <a href="/leverantor/aba-skol-aktiebolag.html">ABA Skol Aktiebolag</a>, Creativ Company A/S, <a href="/leverantor/lekolar-ab.html">Lekolar AB</a>, <a href="/leverantor/lyreco-sverige-ab.html">Lyreco Sverige AB</a>, Småkryp AB</div><div class="m">Beslut 15 apr. 2026 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 161 531 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/traslojdsmaterial-96514-2026.html">Träslöjdsmaterial</a></div><div class="w">Vann: Slöjd-Detaljer i Skara Aktiebolag</div><div class="m">Beslut 24 mars 2026 · <a href="/myndighet/umea-kommun.html">Umeå kommun</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/musikinstrument-och-tillbehor-samt-tillhorande-service-och-r-82948-2026.html">Musikinstrument och tillbehör samt tillhörande service och reparation</a></div><div class="w">Vann: Uppsala Musikverkstad Aktiebolag</div><div class="m">Beslut 23 mars 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/torrdrakt-till-sjofartsverkets-lotsar-och-batman-45408-2026.html">Torrdräkt till Sjöfartsverkets lotsar och båtmän</a></div><div class="w">Vann: Equipnor AB</div><div class="m">Beslut 26 feb. 2026 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/utrustning-till-utomhus-gym-337971-2026.html">Utrustning till utomhus gym</a></div><div class="w">Vann: Elverdals Lekplatser AB</div><div class="m">Beslut 13 feb. 2026 · <a href="/myndighet/kriminalvarden.html">Kriminalvården</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/musikinstrument-och-tillbehor-11727-2026.html">Musikinstrument och tillbehör</a></div><div class="w">Vann: Musikbörsen i Jönköping AB</div><div class="m">Beslut 9 feb. 2026 · <a href="/myndighet/jonkopings-kommun.html">Jönköpings kommun</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="/upphandling/ismaskin-207402-2026.html">Ismaskin</a></div><div class="w">Vann: TechnoAlpin Nordic AB</div><div class="m">Beslut 6 feb. 2026 · <a href="/myndighet/uppsala-kommun-arenor-och-fastigheter-ab.html">Uppsala kommun Arenor och Fastigheter AB</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 3 047 797 kr</div></li>
+<li><div class="t"><a href="/upphandling/skapa-material-174086-2026.html">Skapa-material</a></div><div class="w">Vann: <a href="/leverantor/lyreco-sverige-ab.html">Lyreco Sverige AB</a></div><div class="m">Beslut 3 feb. 2026 · <a href="/myndighet/tanums-kommun.html">Tanums kommun</a> · <a href="/upphandlingar/tanumshede.html">Tanumshede</a></div></li>
+<li><div class="t"><a href="/upphandling/utrustning-och-sakerhetsoversyn-av-sportanlaggningar-87271-2026.html">Utrustning och säkerhetsöversyn av sportanläggningar</a></div><div class="w">Vann: <a href="/leverantor/unisport-sverige-ab.html">Unisport Sverige AB</a>, Kontroll, Gymnastik, Montage i Hultsfred AB</div><div class="m">Beslut 23 jan. 2026 · <a href="/myndighet/kalmar-kommun.html">Kalmar kommun</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="/upphandling/gymnastik-och-idrottsredskap-256001-2026.html">Gymnastik och idrottsredskap</a></div><div class="w">Vann: Nordic Sport Sales AB</div><div class="m">Beslut 19 jan. 2026 · <a href="/myndighet/trelleborgs-kommun.html">Trelleborgs kommun</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/gymnastik-och-idrottsmateriel-70272-2026.html">Gymnastik- och idrottsmateriel</a></div><div class="w">Vann: <a href="/leverantor/tressport-och-lek-ab.html">Tressport och Lek AB</a>, <a href="/leverantor/unisport-sverige-ab.html">Unisport Sverige AB</a></div><div class="m">Beslut 9 jan. 2026 · <a href="/myndighet/inkopssamverkan-motala.html">Inköpssamverkan Motala</a> · <a href="/upphandlingar/motala.html">Motala</a></div></li>
+<li><div class="t"><a href="/upphandling/kognitiva-hjalpmedel-till-anpassad-grundskola-54056-2026.html">Kognitiva hjälpmedel till anpassad grundskola</a></div><div class="w">Vann: <a href="/leverantor/kom-i-kapp-ab.html">Kom i Kapp AB</a>, <a href="/leverantor/aba-skol-aktiebolag.html">ABA Skol Aktiebolag</a>, <a href="/leverantor/funktionsverket-ab.html">Funktionsverket AB</a>, <a href="/leverantor/individual-computer-applications-goteborg-ab.html">Individual Computer Applications Göteborg AB</a>, ZiboCare A/S, <a href="/leverantor/abilia-ab.html">Abilia AB</a>, <a href="/leverantor/novista-of-sweden-ab.html">Novista of Sweden AB</a>, <a href="/leverantor/lekolar-ab.html">Lekolar AB</a>, TFH EUROPA AB</div><div class="m">Beslut 20 nov. 2025 · <a href="/myndighet/goteborgs-stad-grundskoleforvaltningen.html">Göteborgs Stad Grundskoleförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/pistmaskin-2025-42638-2026.html">Pistmaskin 2025</a></div><div class="w">Vann: <a href="/leverantor/winn-marketing-ab.html">Winn Marketing AB</a></div><div class="m">Beslut 20 aug. 2025 · <a href="/myndighet/ostersunds-kommun.html">Östersunds kommun</a> · <a href="/upphandlingar/ostersund.html">Östersund</a> · Värde 5 000 000 kr</div></li>
 </ul>
-<h2>Leverantörer som vunnit flest</h2>
-<ul class="cols"><li>MF Motion Fitness AB (1)</li><li>Stadium Grow Lighting B.V. (1)</li><li>Holgers Stugmaterial Aktiebolag (1)</li></ul>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/aba-skol-aktiebolag.html">ABA Skol Aktiebolag</a> (4 kontrakt)</li><li><a href="/leverantor/lyreco-sverige-ab.html">Lyreco Sverige AB</a> (3 kontrakt)</li><li><a href="/leverantor/lekolar-ab.html">Lekolar AB</a> (3 kontrakt)</li><li>MF Motion Fitness AB (2 kontrakt)</li><li>Kontroll, Gymnastik, Montage i Hultsfred AB (2 kontrakt)</li><li><a href="/leverantor/tressport-och-lek-ab.html">Tressport och Lek AB</a> (2 kontrakt)</li><li><a href="/leverantor/unisport-sverige-ab.html">Unisport Sverige AB</a> (2 kontrakt)</li><li>Stadium Grow Lighting B.V. (1 kontrakt)</li><li>Zamboni Europe AB (1 kontrakt)</li><li>Concept Träningsredskap AB (1 kontrakt)</li><li>Qicraft Sweden AB (1 kontrakt)</li><li>Eleiko Group AB (1 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/statens-institutionsstyrelse.html">Statens institutionsstyrelse</a> (3 annonser)</li><li><a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> (2 annonser)</li><li><a href="/myndighet/fmv.html">FMV</a> (2 annonser)</li><li><a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> (2 annonser)</li><li><a href="/myndighet/uppsala-kommun-arenor-och-fastigheter-ab.html">Uppsala kommun Arenor och Fastigheter AB</a> (2 annonser)</li><li><a href="/myndighet/kriminalvarden.html">Kriminalvården</a> (2 annonser)</li><li><a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> (1 annonser)</li><li><a href="/myndighet/region-gotland.html">Region Gotland</a> (1 annonser)</li><li><a href="/myndighet/liseberg-ab.html">Liseberg AB</a> (1 annonser)</li><li><a href="/myndighet/lulea-kommun.html">Luleå kommun</a> (1 annonser)</li></ul>
 <h2>Orter med flest annonser</h2>
 <ul class="cols"><li><a href="/upphandlingar/kungsbacka.html">Kungsbacka</a> (2 annonser)</li><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (2 annonser)</li><li><a href="/upphandlingar/solna.html">Solna</a> (1 annonser)</li><li><a href="/upphandlingar/sodertalje.html">Södertälje</a> (1 annonser)</li><li><a href="/upphandlingar/visby.html">Visby</a> (1 annonser)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (1 annonser)</li><li><a href="/upphandlingar/lulea.html">Luleå</a> (1 annonser)</li><li><a href="/upphandlingar/sandviken.html">Sandviken</a> (1 annonser)</li><li><a href="/upphandlingar/ludvika.html">Ludvika</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -333,21 +150,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

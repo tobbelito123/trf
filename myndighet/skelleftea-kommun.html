@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Skellefteå kommun: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Skellefteå kommun med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Skellefteå kommun, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/skelleftea-kommun.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Skellefteå kommun">
-  <meta property="og:description" content="Aktuella upphandlingar från Skellefteå kommun med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Skellefteå kommun, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/skelleftea-kommun.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Skellefteå kommun", "description": "Aktuella upphandlingar från Skellefteå kommun med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/skelleftea-kommun.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Skellefteå kommun" href="/rss/myndighet/skelleftea-kommun.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Skellefteå kommun", "description": "Aktuella upphandlingar från Skellefteå kommun, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/skelleftea-kommun.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Skellefteå kommun", "item": "https://www.vembudar.se/myndighet/skelleftea-kommun.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,28 +49,81 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Skellefteå kommun</p>
     <h1>Upphandlingar från Skellefteå kommun</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>2</b><span>öppna för anbud</span></div><div class="stat"><b>8</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>7</b><span>tilldelningar</span></div></div>
-<p>Skellefteå kommun i <a href="/upphandlingar/skelleftea.html">Skellefteå</a> har publicerat 15 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>6</b><span>öppna för anbud</span></div><div class="stat"><b>8</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>42</b><span>tilldelningar senaste året</span></div><div class="stat"><b>5</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Skellefteå kommun i <a href="/upphandlingar/skelleftea.html">Skellefteå</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/853138-2026/html" rel="nofollow noopener" target="_blank">Verksamhetsresor med taxibilar, specialfordon och bussar i olika storlekar</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 34 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847488-2026/html" rel="nofollow noopener" target="_blank">Hjullastare TK 157</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/verksamhetsresor-med-taxibilar-specialfordon-och-bussar-i-ol-853138-2026.html">Verksamhetsresor med taxibilar, specialfordon och bussar i olika storlekar</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 34 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hjullastare-tk-157-847488-2026.html">Hjullastare TK 157</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-sjukskoterskor-854929-2025.html">Dynamiskt inköpssystem Sjuksköterskor</a></div><div class="m">Sista svarsdag 31 jan. 2036 · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-sjukskoterskor-854929-2025.html">Dynamiskt inköpssystem Sjuksköterskor</a></div><div class="m">Sista svarsdag 31 jan. 2036 · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-avseende-verksamhetsutveckling-643105-2026.html">Dynamiskt Inköpssystem avseende Verksamhetsutveckling</a></div><div class="m">Sista svarsdag 30 sep. 2036 · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-avseende-projektledning-644920-2026.html">Dynamiskt Inköpssystem avseende Projektledning</a></div><div class="m">Sista svarsdag 30 sep. 2036 · <a href="/upphandlingar/skelleftea.html">Skellefteå</a> · Uppskattat värde 1 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Skellefteå kommun?</h2>
+<section class="watch" data-kind="myndighet" data-key="skellefteå kommun" data-label="Skellefteå kommun">
+  <h2>Bevaka upphandlingar från Skellefteå kommun</h2>
+  <p>Få ett mejl när nya upphandlingar från Skellefteå kommun publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/skelleftea-kommun.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/119390-2025/html" rel="nofollow noopener" target="_blank">Alkolås till fordon</a></div><div class="w">Har avtalet: L.T.S. Telekommunikation Aktiebolag</div><div class="m">Går ut 1 feb. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/743077-2024/html" rel="nofollow noopener" target="_blank">Maskindiskmedel Storhushåll</a></div><div class="w">Har avtalet: <a href="/leverantor/rekal-svenska-aktiebolag.html">Rekal Svenska Aktiebolag</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/128322-2025/html" rel="nofollow noopener" target="_blank">Plogkäppar och sättning av plogkäppar</a></div><div class="w">Har avtalet: JÖNSSONS ENKLA BOLAG, Bilfrakt Bothnia Aktiebolag</div><div class="m">Går ut 1 mars 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/281880-2024/html" rel="nofollow noopener" target="_blank">Sunnanåskolan om-, tillbyggnad,</a></div><div class="w">Har avtalet: <a href="/leverantor/rekab-entreprenad-ab.html">Rekab Entreprenad AB</a></div><div class="m">Går ut 18 aug. 2027 · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/332473-2025/html" rel="nofollow noopener" target="_blank">Drift och underhåll av sidospår</a></div><div class="w">Har avtalet: Sjölunds Spår o Mark AB</div><div class="m">Går ut 16 okt. 2027 · kan förlängas</div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882197-2026/html" rel="nofollow noopener" target="_blank">Vattenrening badhus Varor och tjänster</a></div><div class="w">Vann: <a href="/leverantor/enviroprocess-sweden-ab.html">EnviroProcess Sweden AB</a></div><div class="m">Beslut 3 dec. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818022-2026/html" rel="nofollow noopener" target="_blank">Verksamhetsresor med taxibilar, specialfordon och bussar i olika storlekar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 25 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/805488-2026/html" rel="nofollow noopener" target="_blank">Resebyråtjänster</a></div><div class="w">Vann: Reseproducenten Skellefteå AB</div><div class="m">Beslut 5 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/810077-2026/html" rel="nofollow noopener" target="_blank">Blöjor till förskoleverksamheten</a></div><div class="w">Vann: Onemed</div><div class="m">Beslut 5 nov. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/788771-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter inom bygg- och anläggningsbesiktning</a></div><div class="w">Vann: El-Brandskyddskontroll i Boden AB, FORCIT Consulting AB, LINK Arkitektur AB, <a href="/leverantor/mana-projektbyra-i-umea-ab.html">MANA Projektbyrå i Umeå AB</a>, <a href="/leverantor/nitro-consult-aktiebolag.html">Nitro Consult Aktiebolag</a>, Projektledargruppen i Umeå AB, SF Brandskyddskontroll AB, Spett kompetens AB, <a href="/leverantor/wels-sverige-ab.html">WELS Sverige AB</a>, WSP, <a href="/leverantor/af-infrastructure-ab.html">ÅF Infrastructure AB</a>, <a href="/leverantor/metron-miljokonsult-ab.html">Metron Miljökonsult AB</a>, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a></div><div class="m">Beslut 22 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/728610-2026/html" rel="nofollow noopener" target="_blank">Andningsapparater för räddningstjänsten</a></div><div class="w">Vann: Interspiro Aktiebolag</div><div class="m">Beslut 8 okt. 2026 · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/790501-2026/html" rel="nofollow noopener" target="_blank">Norrvalla fotbollshall</a></div><div class="w">Vann: Rekab Entreprenad AB</div><div class="m">Beslut 24 sep. 2026 · Värde 150 830 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vattenrening-badhus-varor-och-tjanster-882197-2026.html">Vattenrening badhus Varor och tjänster</a></div><div class="w">Vann: <a href="/leverantor/enviroprocess-sweden-ab.html">EnviroProcess Sweden AB</a></div><div class="m">Beslut 3 dec. 2026</div></li>
+<li><div class="t"><a href="/upphandling/verksamhetsresor-med-taxibilar-specialfordon-och-bussar-i-ol-818022-2026.html">Verksamhetsresor med taxibilar, specialfordon och bussar i olika storlekar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 25 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/resebyratjanster-805488-2026.html">Resebyråtjänster</a></div><div class="w">Vann: Reseproducenten Skellefteå AB</div><div class="m">Beslut 5 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/blojor-till-forskoleverksamheten-810077-2026.html">Blöjor till förskoleverksamheten</a></div><div class="w">Vann: Onemed</div><div class="m">Beslut 5 nov. 2026</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-inom-bygg-och-anlaggningsbesiktning-788771-2026.html">Tekniska konsulter inom bygg- och anläggningsbesiktning</a></div><div class="w">Vann: El-Brandskyddskontroll i Boden AB, <a href="/leverantor/forcit-consulting-ab.html">FORCIT Consulting AB</a>, <a href="/leverantor/link-arkitektur-ab.html">LINK Arkitektur AB</a>, <a href="/leverantor/mana-projektbyra-i-umea-ab.html">MANA Projektbyrå i Umeå AB</a>, <a href="/leverantor/nitro-consult-aktiebolag.html">Nitro Consult Aktiebolag</a>, Projektledargruppen i Umeå AB, SF Brandskyddskontroll AB, Spett kompetens AB, <a href="/leverantor/wels-sverige-ab.html">WELS Sverige AB</a>, WSP, <a href="/leverantor/af-infrastructure-ab.html">ÅF Infrastructure AB</a>, <a href="/leverantor/metron-miljokonsult-ab.html">Metron Miljökonsult AB</a>, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a></div><div class="m">Beslut 22 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/andningsapparater-for-raddningstjansten-728610-2026.html">Andningsapparater för räddningstjänsten</a></div><div class="w">Vann: <a href="/leverantor/interspiro-aktiebolag.html">Interspiro Aktiebolag</a></div><div class="m">Beslut 8 okt. 2026 · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/norrvalla-fotbollshall-790501-2026.html">Norrvalla fotbollshall</a></div><div class="w">Vann: <a href="/leverantor/rekab-entreprenad-ab.html">Rekab Entreprenad AB</a></div><div class="m">Beslut 24 sep. 2026 · Värde 150 830 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/drift-av-it-miljoer-inom-vatten-och-avloppsverksamhet-238447-2026.html">Drift av IT-miljöer inom vatten- och avloppsverksamhet</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 20 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-inom-exploatering-amp-planutredning-mark-320175-2026.html">Tekniska konsulter inom exploatering &amp;amp; planutredning, mark &amp;amp; infrastruktur samt byggnad</a></div><div class="w">Vann: <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, Aktiebolaget Vesterlins &amp;amp; Co, <a href="/leverantor/al-studio-ab.html">AL Studio AB</a>, Atrax Energi och Miljö AB, <a href="/leverantor/bouvier-sverige-ab.html">Bouvier Sverige AB</a>, <a href="/leverantor/c-f-moller-sverige-ab.html">C.F. Møller Sverige AB</a>, <a href="/leverantor/ecogain-ab.html">Ecogain AB</a>, Feron Consulting AB, <a href="/leverantor/forcit-consulting-ab.html">FORCIT Consulting AB</a>, <a href="/leverantor/geoveta-ab.html">Geoveta AB</a>, <a href="/leverantor/kristian-lindgren-arkitektkontor-ab.html">Kristian Lindgren Arkitektkontor AB</a>, LEX - LIENE EXPLOATERING AB, <a href="/leverantor/licab-ab.html">LICAB AB</a>, <a href="/leverantor/link-arkitektur-ab.html">LINK Arkitektur AB</a>, Lyra Nord Plan AB, <a href="/leverantor/nitro-consult-aktiebolag.html">Nitro Consult Aktiebolag</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, Nord Akustik AB, Nordmark &amp;amp; Nordmark arkitekter AB, Radar arkitektur &amp;amp; planering AB, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, <a href="/leverantor/rundquist-arkitekter-ab.html">Rundquist arkitekter AB</a>, Stina Påg, Structor Projektledning Norr AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/svefa-ab.html">Svefa AB</a>, <a href="/leverantor/systra-ab.html">Systra AB</a>, <a href="/leverantor/tengbomgruppen-aktiebolag.html">Tengbomgruppen Aktiebolag</a>, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, White arkitekter, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, Ateljé trakt AB, <a href="/leverantor/bengt-dahlgren-stockholm-ab.html">Bengt Dahlgren Stockholm AB</a>, Bilfinger Sweden, Emma Stenberg Skellefteå Markkonsult AB, KFS Anläggningskonstruktörer Aktiebolag, Kraftgruppen Sverige AB, Arkitektbyrån Jänna AB, Bergfors Projektbyrå AB, <a href="/leverantor/gravity-group-ab.html">Gravity Group AB</a>, Leosol Energi AB, Sawe Energibyrån AB, Spett kompetens AB, Stark Arkitekter AB, <a href="/leverantor/wels-sverige-ab.html">WELS Sverige AB</a>, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a></div><div class="m">Beslut 20 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/finansiell-fordonsleasing-2026-346154-2026.html">Finansiell fordonsleasing 2026</a></div><div class="w">Vann: <a href="/leverantor/nordea-finans-sverige-ab.html">Nordea Finans Sverige AB</a></div><div class="m">Beslut 23 juni 2026 · Värde 126 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/entreprenadmaskintjanster-med-forare-2026-286712-2026.html">Entreprenadmaskintjänster med förare 2026</a></div><div class="w">Vann: <a href="/leverantor/bdx-foretagen-ab.html">BDX Företagen AB</a>, Bilfrakt Bothnia Aktiebolag, Västerbottens Norra Gräv &amp;amp; Schakt ekonomiska förening, Mellanbygdens Transport AB</div><div class="m">Beslut 18 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/stadtjanster-299657-2026.html">Städtjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/mattransporter-for-forskolor-och-grundskolor-i-skelleftea-ko-265038-2026.html">Mattransporter för Förskolor och Grundskolor i Skellefteå kommun</a></div><div class="w">Vann: <a href="/leverantor/skelleftea-taxi-ab.html">Skellefteå Taxi AB</a></div><div class="m">Beslut 4 juni 2026 · Värde 4 891 400 kr</div></li>
+<li><div class="t"><a href="/upphandling/kontorsmaterial-227535-2026.html">Kontorsmaterial</a></div><div class="w">Vann: <a href="/leverantor/alloffice-nordic-ab.html">AllOffice Nordic AB</a></div><div class="m">Beslut 4 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/mattransporter-for-vard-och-omsorgsboenden-i-skelleftea-komm-193905-2026.html">Mattransporter för vård och omsorgsboenden i Skellefteå kommun</a></div><div class="w">Vann: Bussgods i Norr AB</div><div class="m">Beslut 20 maj 2026 · Värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/en-1-pist-sparmaskin-tk-25752-185556-2026.html">En (1) Pist/spårmaskin TK 25752</a></div><div class="w">Vann: <a href="/leverantor/winn-marketing-aktiebolag.html">Winn Marketing Aktiebolag</a></div><div class="m">Beslut 20 maj 2026 · Värde 3 289 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/inkop-av-hamnmaskiner-216983-2026.html">Inköp av hamnmaskiner</a></div><div class="w">Vann: <a href="/leverantor/kalmar-solutions-ab.html">Kalmar Solutions AB</a></div><div class="m">Beslut 20 maj 2026 · Värde 36 849 038 kr</div></li>
+<li><div class="t"><a href="/upphandling/vagstal-och-tillbehor-193709-2026.html">Vägstål och tillbehör</a></div><div class="w">Vann: Olofsfors AB</div><div class="m">Beslut 5 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/profilprodukter-185033-2026.html">Profilprodukter</a></div><div class="w">Vann: <a href="/leverantor/voky-ab.html">Voky AB</a>, Kontorab AB, MER i Textil &amp;amp; Reklam Östersund Aktiebolag</div><div class="m">Beslut 5 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/svetssimuleringsutrustning-167552-2026.html">Svetssimuleringsutrustning</a></div><div class="w">Vann: Svenska Elektrod AB</div><div class="m">Beslut 5 maj 2026 · Värde 2 482 100 kr</div></li>
+<li><div class="t"><a href="/upphandling/hjullastare-till-hamnen-196111-2026.html">Hjullastare till hamnen</a></div><div class="w">Vann: <a href="/leverantor/swecon-anlaggningsmaskiner-ab.html">Swecon Anläggningsmaskiner AB</a></div><div class="m">Beslut 5 maj 2026 · Värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vagstal-med-hardmetallskar-194713-2026.html">Vägstål med hårdmetallskär</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 28 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/processkemikalier-polymerer-for-rening-av-avloppsvatten-102791-2026.html">Processkemikalier, polymerer, för rening av avloppsvatten.</a></div><div class="w">Vann: <a href="/leverantor/solenis-sweden-ab.html">Solenis Sweden AB</a>, <a href="/leverantor/snf-nordic-ab.html">SNF Nordic AB</a></div><div class="m">Beslut 16 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/kontorsmaterial-59802-2026.html">Kontorsmaterial</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 31 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/entreprenadmaskintjanster-med-forare-201552-2026.html">Entreprenadmaskintjänster med förare</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 24 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/en-1-sopbil-tk-007-fyrfack-81641-2026.html">En (1) sopbil TK 007 (fyrfack)</a></div><div class="w">Vann: <a href="/leverantor/norrlands-bil-tunga-fordon-ab.html">Norrlands Bil Tunga Fordon AB</a></div><div class="m">Beslut 19 mars 2026 · Värde 5 060 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/en-1-sopbil-tk-005-tvafack-79952-2026.html">En (1) sopbil TK 005 (tvåfack)</a></div><div class="w">Vann: <a href="/leverantor/norrlands-bil-tunga-fordon-ab.html">Norrlands Bil Tunga Fordon AB</a></div><div class="m">Beslut 19 mars 2026 · Värde 4 070 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/strategisk-energipartner-2026-41836-2026.html">Strategisk energipartner 2026</a></div><div class="w">Vann: Skellefteå Kraft AB</div><div class="m">Beslut 5 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/redaktionella-och-taktiska-kommunikationstjanster-193475-2026.html">Redaktionella och taktiska kommunikationstjänster</a></div><div class="w">Vann: Henson kommunikation AB</div><div class="m">Beslut 5 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/processkemikalier-for-vatten-och-avloppsreningsverk-samt-bad-19178-2026.html">Processkemikalier för Vatten- och avloppsreningsverk samt badhus/utebad</a></div><div class="w">Vann: <a href="/leverantor/wibax-chemicals-ab.html">Wibax Chemicals AB</a>, <a href="/leverantor/kemira-oyj.html">Kemira Oyj</a>, <a href="/leverantor/brenntag-nordic-aktiebolag.html">Brenntag Nordic Aktiebolag</a></div><div class="m">Beslut 5 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/revisionstjanster-sakkunnigt-bitrade-312405-2026.html">Revisionstjänster - sakkunnigt biträde</a></div><div class="w">Vann: <a href="/leverantor/ernst-amp-young-aktiebolag.html">Ernst &amp;amp; Young Aktiebolag</a></div><div class="m">Beslut 13 feb. 2026 · Värde 8 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kol-till-luktreduktionsanlaggning-till-tuvan-biogasanlaggnin-137910-2026.html">Kol till luktreduktionsanläggning till Tuvan Biogasanläggning</a></div><div class="w">Vann: Permakem AS</div><div class="m">Beslut 6 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/fyra-4-arbetsfordon-pickup-tk-882-tk-883-tk-884-tk-885-132885-2026.html">Fyra (4) arbetsfordon pickup TK 882, TK 883, TK 884, TK 885</a></div><div class="w">Vann: Logart Bil i Skellefteå AB</div><div class="m">Beslut 3 feb. 2026 · Värde 2 321 816 kr</div></li>
+<li><div class="t"><a href="/upphandling/banktjanster-kontantkort-foretagskort-betallosning-korttermi-80295-2026.html">Banktjänster, Kontantkort, Företagskort, Betallösning, Kortterminaler och kortinlösentjänster</a></div><div class="w">Vann: <a href="/leverantor/swedbank-ab.html">Swedbank AB</a>, <a href="/leverantor/swedbank-pay-ab.html">Swedbank Pay AB</a></div><div class="m">Beslut 22 jan. 2026 · Värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/system-for-koncernredovisning-konsolidering-145579-2026.html">System för koncernredovisning/konsolidering</a></div><div class="w">Vann: Aaro Systems AB</div><div class="m">Beslut 19 dec. 2025 · Värde 8 871 070 kr</div></li>
+<li><div class="t"><a href="/upphandling/en-1-sopbil-tk-001-10431-2026.html">En (1) sopbil TK 001</a></div><div class="w">Vann: <a href="/leverantor/norrlands-bil-tunga-fordon-ab.html">Norrlands Bil Tunga Fordon AB</a></div><div class="m">Beslut 18 dec. 2025 · Värde 4 825 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/slaghackning-av-enskilda-vagar-138338-2026.html">Slaghackning av enskilda vägar</a></div><div class="w">Vann: <a href="/leverantor/bdx-foretagen-ab.html">BDX Företagen AB</a></div><div class="m">Beslut 4 dec. 2025</div></li>
+<li><div class="t"><a href="/upphandling/annons-i-lokaltidning-samhallsinformation-och-marknadsforing-8803-2026.html">Annons i Lokaltidning - samhällsinformation och marknadsföring</a></div><div class="w">Vann: NTM Media AB, Skellefteå Media AB</div><div class="m">Beslut 4 dec. 2025</div></li>
+<li><div class="t"><a href="/upphandling/skyltar-utstallningsmaterial-och-trycksaker-860078-2025.html">Skyltar, utställningsmaterial och trycksaker</a></div><div class="w">Vann: <a href="/leverantor/stibo-complete-a-s.html">Stibo Complete A/S</a>, NRA Repro Aktiebolag</div><div class="m">Beslut 4 nov. 2025</div></li>
+<li><div class="t"><a href="/upphandling/design-of-an-ice-breaking-asd-harbour-tug-with-ice-class-95568-2026.html">Design of an ice breaking ASD harbour tug with ice class</a></div><div class="w">Vann: Robert Allan Ltd.</div><div class="m">Beslut 17 okt. 2025 · Värde 5 000 000 kr</div></li>
 </ul>
+<p>Visar de 40 senaste av 42.</p>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li><a href="/leverantor/enviroprocess-sweden-ab.html">EnviroProcess Sweden AB</a> (1)</li><li>Reseproducenten Skellefteå AB (1)</li><li>Onemed (1)</li><li>El-Brandskyddskontroll i Boden AB (1)</li><li>Forcit Consulting AB (1)</li><li>LINK Arkitektur AB (1)</li><li><a href="/leverantor/mana-projektbyra-i-umea-ab.html">MANA Projektbyrå i Umeå AB</a> (1)</li><li><a href="/leverantor/nitro-consult-aktiebolag.html">Nitro Consult Aktiebolag</a> (1)</li><li>Projektledargruppen i Umeå AB (1)</li><li>SF Brandskyddskontroll AB (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/60-transporttjanster.html">Transporttjänster</a> (4 annonser)</li><li><a href="/bransch/63-logistik-och-resetjanster.html">Logistik och resetjänster</a> (2 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (2 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (2 annonser)</li><li><a href="/bransch/43-gruv-och-anlaggningsmaskiner.html">Gruv- och anläggningsmaskiner</a> (2 annonser)</li><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (1 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (1 annonser)</li><li><a href="/bransch/35-sakerhets-och-raddningsutrustning.html">Säkerhets- och räddningsutrustning</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/norrlands-bil-tunga-fordon-ab.html">Norrlands Bil Tunga Fordon AB</a> (3 kontrakt)</li><li><a href="/leverantor/forcit-consulting-ab.html">Forcit Consulting AB</a> (2 kontrakt)</li><li><a href="/leverantor/link-arkitektur-ab.html">LINK Arkitektur AB</a> (2 kontrakt)</li><li><a href="/leverantor/nitro-consult-aktiebolag.html">Nitro Consult Aktiebolag</a> (2 kontrakt)</li><li>Spett kompetens AB (2 kontrakt)</li><li><a href="/leverantor/wels-sverige-ab.html">WELS Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/bdx-foretagen-ab.html">BDX Företagen AB</a> (2 kontrakt)</li><li><a href="/leverantor/enviroprocess-sweden-ab.html">Enviroprocess Sweden AB</a> (1 kontrakt)</li><li>Reseproducenten Skellefteå AB (1 kontrakt)</li><li>Onemed (1 kontrakt)</li><li>El-Brandskyddskontroll i Boden AB (1 kontrakt)</li><li><a href="/leverantor/mana-projektbyra-i-umea-ab.html">MANA Projektbyrå i Umeå AB</a> (1 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (9 annonser)</li><li><a href="/bransch/60-transporttjanster.html">Transporttjänster</a> (5 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (5 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (4 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (3 annonser)</li><li><a href="/bransch/24-kemikalier.html">Kemikalier</a> (3 annonser)</li><li><a href="/bransch/63-logistik-och-resetjanster.html">Logistik och resetjänster</a> (2 annonser)</li><li><a href="/bransch/43-gruv-och-anlaggningsmaskiner.html">Gruv- och anläggningsmaskiner</a> (2 annonser)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (2 annonser)</li><li><a href="/bransch/30-kontorsmaskiner-och-datorer.html">Kontorsmaskiner och datorer</a> (2 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -336,21 +150,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

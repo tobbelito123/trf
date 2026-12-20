@@ -4,259 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Bravida Sverige AB: vunna offentliga upphandlingar | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar som Bravida Sverige AB har vunnit enligt TED, med köpare, beslutsdatum och värde." />
+  <meta name="description" content="Offentliga upphandlingar som Bravida Sverige AB har vunnit enligt TED, med köpare, värde och när avtalen går ut." />
   <link rel="canonical" href="https://www.vembudar.se/leverantor/bravida-sverige-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar som Bravida Sverige AB har vunnit">
-  <meta property="og:description" content="Offentliga upphandlingar som Bravida Sverige AB har vunnit enligt TED, med köpare, beslutsdatum och värde.">
+  <meta property="og:description" content="Offentliga upphandlingar som Bravida Sverige AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.">
   <meta property="og:url" content="https://www.vembudar.se/leverantor/bravida-sverige-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Bravida Sverige AB har vunnit", "description": "Offentliga upphandlingar som Bravida Sverige AB har vunnit enligt TED, med köpare, beslutsdatum och värde.", "url": "https://www.vembudar.se/leverantor/bravida-sverige-ab.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Bravida Sverige AB har vunnit", "description": "Offentliga upphandlingar som Bravida Sverige AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.", "url": "https://www.vembudar.se/leverantor/bravida-sverige-ab.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann?", "item": "https://www.vembudar.se/vem-vann/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar som Bravida Sverige AB har vunnit", "item": "https://www.vembudar.se/leverantor/bravida-sverige-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +34,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,25 +48,104 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/vem-vann/">Vem vann?</a> › Upphandlingar som Bravida Sverige AB har vunnit</p>
     <h1>Upphandlingar som Bravida Sverige AB har vunnit</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>11</b><span>vunna upphandlingar senaste 90 dagarna</span></div></div>
+<div class="stats"><div class="stat"><b>35</b><span>vunna upphandlingar senaste året</span></div><div class="stat"><b>110</b><span>totalt sedan hösten 2023</span></div><div class="stat"><b>6</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där Bravida Sverige AB står som vinnare i tilldelningsmeddelanden publicerade i TED. Värdet gäller hela upphandlingen. Har flera leverantörer fått kontrakt, till exempel i ett ramavtal, delas värdet mellan dem.</p>
+<h2>Avtal som går ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/e22-brand-och-utrymningslarm-halltorp-kalmar-566456-2026.html">E22 Brand-och utrymningslarm, Halltorp Kalmar</a></div><div class="w">Har avtalet: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Går ut 7 jan. 2027 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 23 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/165732-2025/html" rel="nofollow noopener" target="_blank">Kopia av Skötsel samt eldriftledning Högspänningsanläggningar</a></div><div class="w">Har avtalet: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Går ut 28 feb. 2027 · <a href="/myndighet/skolfastigheter-i-stockholm-aktiebolag-sisab.html">Skolfastigheter i Stockholm Aktiebolag (SISAB)</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/775665-2024/html" rel="nofollow noopener" target="_blank">Elarbeten</a></div><div class="w">Har avtalet: MJ Fjärrvärme &amp; vvs AB, Grebo El Aktiebolag, Ternstedt Invent, PLW Elteknik AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, El-Partner Linköping AB</div><div class="m">Går ut 28 feb. 2027 · kan förlängas · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/520557-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Styr- och övervakningssystem, avhjälpande och planerat underhåll</a></div><div class="w">Har avtalet: <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, KTC Control AB, <a href="/leverantor/nordomatic-aktiebolag.html">Nordomatic Aktiebolag</a>, Svensk Styrteknik AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Går ut 25 apr. 2027 · <a href="/myndighet/aktiebolaget-stockholmshem.html">Aktiebolaget Stockholmshem</a> · Skärholmen</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/219689-2025/html" rel="nofollow noopener" target="_blank">Ventilationsarbeten</a></div><div class="w">Har avtalet: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, FHG i Sverige AB</div><div class="m">Går ut 16 juni 2027 · kan förlängas · Aktiebolaget Stora Tunabyggen · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/397473-2024/html" rel="nofollow noopener" target="_blank">Felavhjälpning, underhåll samt installation av klimatkyla i teknikhus nationellt</a></div><div class="w">Har avtalet: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Går ut 31 aug. 2027 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+</ul>
 <h2>Vunna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859748-2026/html" rel="nofollow noopener" target="_blank">Tillsyn kyl- och värmepumpanläggningar</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/837412-2026/html" rel="nofollow noopener" target="_blank">Ramavtal VS-arbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Rör &amp;amp; Energioptimering i Norrköping AB, Sandbäckens Rör i Norrköping AB, Assemblin VS AB</div><div class="m">Beslut 27 okt. 2026 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880579-2026/html" rel="nofollow noopener" target="_blank">Säkerhetstjänster</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, CFS Larm AB, Dalarnas Säkerhets System Aktiebolag, FST Säkerhet AB, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Göthes Säkerhet Aktiebolag, Henningsons Elektriska AB, <a href="/leverantor/tstgruppen-ab.html">TSTgruppen AB</a>, FC Larmautomatik AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/752158-2026/html" rel="nofollow noopener" target="_blank">Fastighetsautomation inom styr och regler</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Granitor Electro AB, InmatiQ Automation Nord AB</div><div class="m">Beslut 28 sep. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/839895-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - VS Visby Airport</a></div><div class="w">Vann: Sandbäckens Rör i Visby, Värme &amp;amp; Sanitet i Visby AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> · Värde 2 011 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840253-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst VS Visby Airport</a></div><div class="w">Vann: Sandbäckens Rör i Visby, Värme &amp;amp; Sanitet i Visby AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> · Värde 2 011 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840732-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - VS Kiruna Airport</a></div><div class="w">Vann: LM Vatten &amp;amp; Värme AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> · Värde 1 365 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841358-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - VS Kiruna Airport</a></div><div class="w">Vann: LM Vatten &amp;amp; Värme AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> · Värde 1 365 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/676985-2026/html" rel="nofollow noopener" target="_blank">Styr- och reglerarbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Wani Energi Aktiebolag, AUTECH AB</div><div class="m">Beslut 30 juni 2026 · <a href="/myndighet/orebrobostader-aktiebolag.html">Örebrobostäder Aktiebolag</a> · <a href="/upphandlingar/orebro.html">Örebro</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/712072-2026/html" rel="nofollow noopener" target="_blank">Service- och hantverkstjänster</a></div><div class="w">Vann: <a href="/leverantor/bab-bygg-ab.html">BAB bygg AB</a>, Contigo Solutions AB, HD Bygg AB i Vaggeryd, Hic Construction Inter AB, I. Larssons Byggservice Aktiebolag, <a href="/leverantor/peab-byggservice-ab.html">Peab Byggservice AB</a>, St Byggnation &amp;amp; Plattsättning AB, Ågårds Bygg AB, Österskogs Bygg AB, Elajo el &amp;amp; energiteknik AB, Elbyrån i Vaggeryd Ab, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Sandbäckens El i Skillingaryd AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Clavis AB, GS-RÖR AB, Värme &amp;amp; sanitet i huskvarna, Bodafors Plåt Aktiebolag, Climacare AB, FS Service AB, Höglandets Plåt &amp;amp; Ventilation AB, Inneklimat Jönköping AB, Askeliden i Sverige AB, Björhags Måleri AB, Höglandets Måleri &amp;amp; Golv AB, Rollerboys mitt AB, Sandå Sverige AB, Golvteam i Huskvarna AB, Huskvarna Plattsättning AB, Rönnbackens Golv &amp;amp; Kakel AB, Värnamo Golv AB, Hägnens Plåtslageri AB, Bors Taktjänst AB, Ljungby Byggplåt AB, Akustik &amp;amp; Montage i Jönköping AB, S-Akustik Aktiebolag, Silent Spaces AB, Swe Akustik AB, OCAB Öst, Skadeteknik Sverige AB, Markismagasinet i Jönköping AB, Solskyddsteknik i Väst AB</div><div class="m">Beslut 26 juni 2026 · <a href="/myndighet/vaggeryds-kommun.html">Vaggeryds kommun</a> · <a href="/upphandlingar/skillingaryd.html">Skillingaryd</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/658510-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Elentreprenader</a></div><div class="w">Vann: Örnsbergs El, Tele &amp; Data Aktiebolag, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 29 apr. 2026 · <a href="/myndighet/solna-stad.html">Solna stad</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 65 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tillsyn-kyl-och-varmepumpanlaggningar-859748-2026.html">Tillsyn kyl- och värmepumpanläggningar</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-vs-arbeten-837412-2026.html">Ramavtal VS-arbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Rör &amp;amp; Energioptimering i Norrköping AB, Sandbäckens Rör i Norrköping AB, <a href="/leverantor/assemblin-vs-ab.html">Assemblin VS AB</a></div><div class="m">Beslut 27 okt. 2026 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/sakerhetstjanster-880579-2026.html">Säkerhetstjänster</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, CFS Larm AB, Dalarnas Säkerhets System Aktiebolag, FST Säkerhet AB, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Göthes Säkerhet Aktiebolag, Henningsons Elektriska AB, <a href="/leverantor/tstgruppen-ab.html">TSTgruppen AB</a>, FC Larmautomatik AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/fastighetsautomation-inom-styr-och-regler-752158-2026.html">Fastighetsautomation inom styr och regler</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/granitor-electro-ab.html">Granitor Electro AB</a>, InmatiQ Automation Nord AB</div><div class="m">Beslut 28 sep. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-ventilationsarbeten-466092-2026.html">Ramavtal Ventilationsarbeten</a></div><div class="w">Vann: <a href="/leverantor/assemblin-ventilation-ab.html">Assemblin Ventilation AB</a>, HaMi AB, Ternstedt Invent AB, FastighetsTeknik AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, RHEL Gruppen, PEMA Partner AB</div><div class="m">Beslut 28 aug. 2026 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-byggtjanst-vs-visby-airport-839895-2026.html">Ramavtal Byggtjänst - VS Visby Airport</a></div><div class="w">Vann: Sandbäckens Rör i Visby, Värme &amp;amp; Sanitet i Visby AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> · Värde 2 011 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-byggtjanst-vs-visby-airport-840253-2026.html">Ramavtal Byggtjänst VS Visby Airport</a></div><div class="w">Vann: Sandbäckens Rör i Visby, Värme &amp;amp; Sanitet i Visby AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> · Värde 2 011 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-byggtjanst-vs-kiruna-airport-840732-2026.html">Ramavtal Byggtjänst - VS Kiruna Airport</a></div><div class="w">Vann: LM Vatten &amp;amp; Värme AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> · Värde 1 365 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-byggtjanst-vs-kiruna-airport-841358-2026.html">Ramavtal Byggtjänst - VS Kiruna Airport</a></div><div class="w">Vann: LM Vatten &amp;amp; Värme AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 6 juli 2026 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a> · Värde 1 365 kr</div></li>
+<li><div class="t"><a href="/upphandling/styr-och-reglerarbeten-676985-2026.html">Styr- och reglerarbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Wani Energi Aktiebolag, AUTECH AB</div><div class="m">Beslut 30 juni 2026 · <a href="/myndighet/orebrobostader-aktiebolag.html">Örebrobostäder Aktiebolag</a> · <a href="/upphandlingar/orebro.html">Örebro</a></div></li>
+<li><div class="t"><a href="/upphandling/service-och-hantverkstjanster-712072-2026.html">Service- och hantverkstjänster</a></div><div class="w">Vann: <a href="/leverantor/bab-bygg-ab.html">BAB bygg AB</a>, Contigo Solutions AB, HD Bygg AB i Vaggeryd, Hic Construction Inter AB, I. Larssons Byggservice Aktiebolag, <a href="/leverantor/peab-byggservice-ab.html">Peab Byggservice AB</a>, St Byggnation &amp;amp; Plattsättning AB, Ågårds Bygg AB, Österskogs Bygg AB, Elajo el &amp;amp; energiteknik AB, Elbyrån i Vaggeryd Ab, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Sandbäckens El i Skillingaryd AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Clavis AB, GS-RÖR AB, Värme &amp;amp; sanitet i huskvarna, Bodafors Plåt Aktiebolag, Climacare AB, FS Service AB, Höglandets Plåt &amp;amp; Ventilation AB, Inneklimat Jönköping AB, Askeliden i Sverige AB, Björhags Måleri AB, Höglandets Måleri &amp;amp; Golv AB, Rollerboys mitt AB, <a href="/leverantor/sanda-sverige-ab.html">Sandå Sverige AB</a>, Golvteam i Huskvarna AB, Huskvarna Plattsättning AB, Rönnbackens Golv &amp;amp; Kakel AB, Värnamo Golv AB, Hägnens Plåtslageri AB, Bors Taktjänst AB, Ljungby Byggplåt AB, Akustik &amp;amp; Montage i Jönköping AB, S-Akustik Aktiebolag, Silent Spaces AB, Swe Akustik AB, OCAB Öst, Skadeteknik Sverige AB, Markismagasinet i Jönköping AB, Solskyddsteknik i Väst AB</div><div class="m">Beslut 26 juni 2026 · <a href="/myndighet/vaggeryds-kommun.html">Vaggeryds kommun</a> · <a href="/upphandlingar/skillingaryd.html">Skillingaryd</a></div></li>
+<li><div class="t"><a href="/upphandling/vs-arbeten-269959-2026.html">VS arbeten</a></div><div class="w">Vann: AB Infjärdens värme, Dalarnas Rörinstallation AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 12 juni 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/ventilationsarbeten-308898-2026.html">Ventilationsarbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 11 juni 2026 · <a href="/myndighet/kirunabostader-aktiebolag.html">Kirunabostäder Aktiebolag</a> · <a href="/upphandlingar/kiruna.html">Kiruna</a></div></li>
+<li><div class="t"><a href="/upphandling/e22-brand-och-utrymningslarm-halltorp-kalmar-566456-2026.html">E22 Brand-och utrymningslarm, Halltorp Kalmar</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 9 juni 2026 · <a href="/myndighet/specialfastigheter-sverige-ab.html">Specialfastigheter Sverige AB</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 23 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tele-bredband-och-passersystem-265359-2026.html">Tele, bredband och passersystem</a></div><div class="w">Vann: Wani El Aktiebolag, Transtema Datelab AB, Telos Telemontage AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, JEV Eltjänst AB, Stigebäcks Elektriska AB, Svagströmsbyrån i Örebro AB</div><div class="m">Beslut 2 juni 2026 · <a href="/myndighet/orebrobostader-aktiebolag.html">Örebrobostäder Aktiebolag</a> · <a href="/upphandlingar/orebro.html">Örebro</a></div></li>
+<li><div class="t"><a href="/upphandling/entreprenad-for-luftbehandling-nya-rosenlundsbadet-251189-2026.html">Entreprenad för Luftbehandling Nya Rosenlundsbadet</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 26 maj 2026 · <a href="/myndighet/jonkopings-kommun.html">Jönköpings kommun</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 60 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/el-och-telearbeten-152731-2026.html">El- och telearbeten</a></div><div class="w">Vann: ElFabriken Sverige AB, Reglera i Västerås AB, PMC El i Västerås AB, ACDC Elektro AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 15 maj 2026 · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a></div></li>
+<li><div class="t"><a href="/upphandling/lassystem-och-lassmedstjanster-232897-2026.html">Låssystem och låssmedstjänster</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 15 maj 2026 · <a href="/myndighet/varnamo-kommun.html">Värnamo kommun</a> · <a href="/upphandlingar/varnamo.html">Värnamo</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-arlig-besiktning-service-reparationer-och-nyinstall-149446-2026.html">Ramavtal årlig besiktning, service, reparationer och nyinstallation av kylanläggningar</a></div><div class="w">Vann: Edekyl &amp; Värme AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/assemblin-ventilation-ab.html">Assemblin Ventilation AB</a></div><div class="m">Beslut 12 maj 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-elentreprenader-658510-2026.html">Ramavtal Elentreprenader</a></div><div class="w">Vann: Örnsbergs El, Tele &amp; Data Aktiebolag, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 29 apr. 2026 · <a href="/myndighet/solna-stad.html">Solna stad</a> · <a href="/upphandlingar/solna.html">Solna</a> · Värde 65 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lassmedstjanster-och-lassmedsprodukter-124458-2026.html">Låssmedstjänster och låssmedsprodukter</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/great-security-sverige-ab.html">Great Security Sverige AB</a></div><div class="m">Beslut 7 apr. 2026 · <a href="/myndighet/halmstads-kommun.html">HALMSTADS KOMMUN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-service-och-underhall-av-fastighetsovervakningssyst-52504-2026.html">Ramavtal Service och underhåll av fastighetsövervakningssystem samt SUR-avtal</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/inmatiq-mitt-ab.html">InmatiQ Mitt AB</a></div><div class="m">Beslut 20 mars 2026 · <a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/1-storkoksutrustning-3403-2026.html">1 Storköksutrustning.</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 18 mars 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a> · Värde 13 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-svets-av-fjarrvarmeror-172626-2026.html">Ramavtal Svets av fjärrvärmerör</a></div><div class="w">Vann: <a href="/leverantor/assemblin-vs-ab.html">Assemblin VS AB</a>, Sandbäckens rör i Ronneby AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Publicerad 12 mars 2026 · <a href="/myndighet/affarsverken-karlskrona-aktiebolag.html">Affärsverken Karlskrona Aktiebolag</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
+<li><div class="t"><a href="/upphandling/fastighetsunderhall-elarbeten-2-skara-och-bolag-855375-2025.html">Fastighetsunderhåll Elarbeten 2 - Skara och bolag</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Elektrobyrån Hjo Aktiebolag, Vanox AB</div><div class="m">Beslut 16 feb. 2026 · <a href="/myndighet/skara-kommun.html">Skara kommun</a> · Skara</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-ror-2025-149253-2026.html">Ramavtal Rör 2025</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Nordgren &amp; Partners VVS AB, <a href="/leverantor/assemblin-vs-ab.html">Assemblin VS AB</a></div><div class="m">Beslut 28 jan. 2026 · <a href="/myndighet/aktiebolaget-upplands-brohus.html">Aktiebolaget Upplands-Brohus</a> · <a href="/upphandlingar/kungsangen.html">Kungsängen</a></div></li>
+<li><div class="t"><a href="/upphandling/storkoksutrustning-2025-273946-2026.html">Storköksutrustning 2025</a></div><div class="w">Vann: STT - STORKÖKSTILLVERKARNA AB, WIDAB AB, <a href="/leverantor/culligan-storkok-ab.html">Culligan Storkök AB</a>, Storköksidé AB, Storköksgruppen Syd Svenska AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/metos-storkok-ab.html">Metos Storkök AB</a>, Stevo´s Storkök Aktiebolag, <a href="/leverantor/kopal-storkok-ab.html">Kopal Storkök AB</a>, Storköksinnovationer i Alingsås AB, Storköksgruppen Öst Svenska AB, Svedomat AB, Triator Storkök, Vekab Storköksteknik AB, Kainu Isberg kök AB, BLM Kyl &amp; Storkök Aktiebolag</div><div class="m">Beslut 22 jan. 2026 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/service-och-reparationer-av-centralkyla-93832-2026.html">Service och reparationer av centralkyla</a></div><div class="w">Vann: <a href="/leverantor/assemblin-ventilation-ab.html">Assemblin Ventilation AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Edekyl &amp;amp; värme AB</div><div class="m">Beslut 16 jan. 2026 · <a href="/myndighet/lidingo-stad.html">Lidingö stad</a> · <a href="/upphandlingar/lidingo.html">Lidingö</a></div></li>
+<li><div class="t"><a href="/upphandling/mekaniska-underhallstjanster-soderhamn-nara-ab-ljusdal-vatte-68395-2026.html">Mekaniska underhållstjänster - Söderhamn Nära AB, Ljusdal Vatten AB</a></div><div class="w">Vann: <a href="/leverantor/xylem-water-solutions-sweden-ab.html">Xylem Water Solutions Sweden AB</a>, Hälsinge Rostfria AB, H. Borins Maskinservice AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 9 jan. 2026 · <a href="/myndighet/soderhamns-kommun.html">Söderhamns kommun</a> · <a href="/upphandlingar/soderhamn.html">Söderhamn</a></div></li>
+<li><div class="t"><a href="/upphandling/arsavtal-styr-279568-2026.html">Årsavtal styr</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Systeminstallation i Skaraborg AB, Lorentzons Styr AB, <a href="/leverantor/schneider-electric-sverige-ab.html">Schneider Electric Sverige AB</a>, <a href="/leverantor/inmatiq-mitt-ab.html">INMATIQ Mitt AB</a></div><div class="m">Beslut 18 dec. 2025 · <a href="/myndighet/skovde-kommun.html">Skövde kommun</a> · <a href="/upphandlingar/skovde.html">Skövde</a></div></li>
+<li><div class="t"><a href="/upphandling/elektrikertjanster-industrielektriker-ramavtal-22179-2026.html">Elektrikertjänster, industrielektriker, Ramavtal.</a></div><div class="w">Vann: J. Gullikssons El Aktiebolag, PMC El AB, Roslagens Styrinstallation Aktiebolag, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 16 dec. 2025 · <a href="/myndighet/norrtalje-vatten-amp-avfall-ab.html">Norrtälje Vatten &amp;amp; Avfall AB</a> · <a href="/upphandlingar/norrtalje.html">Norrtälje</a></div></li>
+<li><div class="t"><a href="/upphandling/programmering-av-styrsystem-ifix-850974-2025.html">Programmering av styrsystem IFIX</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 5 dec. 2025 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/791177-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Entreprenadtjänster - Ventilationsarbeten och OVK</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Sandbäckens Installation i Skellefteå AB, Storfors Plåtslageri Aktiebolag, Teknisk Fastighetsservice</div><div class="m">Beslut 14 nov. 2025 · <a href="/myndighet/skelleftebostader-ab.html">Skelleftebostäder AB</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/794429-2025/html" rel="nofollow noopener" target="_blank">Ventilationsarbeten - Söderhamn, Faxeholmen</a></div><div class="w">Vann: Ventilationstjänst i Söderhamn AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 14 nov. 2025 · <a href="/myndighet/soderhamns-kommun.html">Söderhamns kommun</a> · <a href="/upphandlingar/soderhamn.html">Söderhamn</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811414-2025/html" rel="nofollow noopener" target="_blank">Årsentreprenörer Boden - VVS-arbeten</a></div><div class="w">Vann: <a href="/leverantor/bengt-johanssons-ror-ab.html">Bengt Johanssons Rör AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Umia Nord AB</div><div class="m">Beslut 31 okt. 2025 · <a href="/myndighet/fortifikationsverket.html">Fortifikationsverket</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 200 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/804906-2025/html" rel="nofollow noopener" target="_blank">Hantverkstjänster - El</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Elajo el &amp;amp; energiteknik AB, Elteknik i Nässjö AB</div><div class="m">Beslut 28 okt. 2025 · <a href="/myndighet/varnamo-kommun.html">Värnamo kommun</a> · <a href="/upphandlingar/varnamo.html">Värnamo</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/751881-2025/html" rel="nofollow noopener" target="_blank">VS-arbeten</a></div><div class="w">Vann: MJ Fjärrvärme &amp; vvs AB, Sandbäckens Rör i Linköping AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Ternstedt Invent, Rör &amp; Sanitetsmontage i Norrköping AB</div><div class="m">Beslut 22 okt. 2025 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 60 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/657491-2025/html" rel="nofollow noopener" target="_blank">Storköksutrustning och vitvaror - Installation och service 2025</a></div><div class="w">Vann: <a href="/leverantor/culligan-storkok-ab.html">Culligan Storkök AB</a>, MaccMeec Sweden AB, <a href="/leverantor/metos-storkok-ab.html">Metos Storkök AB</a>, Stevo´s Storkök Aktiebolag, <a href="/leverantor/kopal-storkok-ab.html">Kopal Storkök AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, BLM Kyl &amp; Storkök Aktiebolag, <a href="/leverantor/bravida-prenad-ab.html">Bravida Prenad AB</a>, SAPS Service Management AB</div><div class="m">Beslut 15 sep. 2025 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/624770-2025/html" rel="nofollow noopener" target="_blank">Årsentreprenörer Lycksele - Installationsarbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Umia Skellefteå AB, <a href="/leverantor/bengt-johanssons-ror-ab.html">Bengt Johanssons Rör AB</a></div><div class="m">Beslut 13 aug. 2025 · <a href="/myndighet/fortifikationsverket.html">Fortifikationsverket</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 300 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/596870-2025/html" rel="nofollow noopener" target="_blank">Ramavtal - Årsentreprenörer Kalixfors - Elarbeten</a></div><div class="w">Vann: Fiber och Elkraft i Norr AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 12 aug. 2025 · <a href="/myndighet/fortifikationsverket.html">Fortifikationsverket</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/621149-2025/html" rel="nofollow noopener" target="_blank">Ramavtal - Årsentreprenörer Kalixfors - VVS-arbeten</a></div><div class="w">Vann: <a href="/leverantor/bengt-johanssons-ror-ab.html">Bengt Johanssons Rör AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, LM Vatten &amp; Värme AB</div><div class="m">Beslut 12 aug. 2025 · <a href="/myndighet/fortifikationsverket.html">Fortifikationsverket</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 300 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/service-och-underhall-av-sakerhetsplattform-214350-2026.html">Service och underhåll av säkerhetsplattform</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 11 aug. 2025 · <a href="/myndighet/skelleftea-kraft-ab.html">Skellefteå Kraft AB</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/400300-2025/html" rel="nofollow noopener" target="_blank">Fastighetstvättstugor, reparationer och servicearbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Publicerad 20 juni 2025 · <a href="/myndighet/ab-karlskronahem.html">AB Karlskronahem</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/422112-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - VS Åre Östersund Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 16 juni 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/422153-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - VS Umeå Airport</a></div><div class="w">Vann: Bengt Johanssons Rör Aktiebolag, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Radiator VVS AB</div><div class="m">Beslut 13 juni 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/425208-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - VS Sprinkler Malmö Airport</a></div><div class="w">Vann: AB Stjernfeldts VVS, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, GK Rör AB</div><div class="m">Beslut 13 juni 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/477037-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänster - El tele data Visby Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, ESTAB, El &amp; Systemteknik AB</div><div class="m">Beslut 12 juni 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/477465-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänster - El tele data Umeå Airport</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Install EL I Umeå AB</div><div class="m">Beslut 12 juni 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/477740-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänster - El tele data Arlanda och Bromma Airport</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Eitech Electro AB, Emil Lundgren Stockholm AB, J. Gullikssons El Aktiebolag</div><div class="m">Beslut 12 juni 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/478315-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänster - El tele data Åre Östersund Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Install EL i Östersund AB, J.E. Nordins El Aktiebolag</div><div class="m">Beslut 12 juni 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/405437-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - Ventilation Visby Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 20 maj 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/405643-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - Ventilation Arlanda och Bromma Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Gunnar Karlsen Sverige AB, HH:s Ventilation AB</div><div class="m">Beslut 20 maj 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/407423-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - Ventilation Malmö Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Climat 80 Aktiebolag</div><div class="m">Beslut 20 maj 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/409071-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - Ventilation Umeå Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 20 maj 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/410994-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - Ventilation Kiruna Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 20 maj 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/412041-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Byggtjänst - Ventilation Åre Östersund Airport</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Ovab Optimal Ventilation AB</div><div class="m">Beslut 20 maj 2025 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/439483-2025/html" rel="nofollow noopener" target="_blank">Installation, service och reparation av storköksutrustning</a></div><div class="w">Vann: <a href="/leverantor/culligan-storkok-ab.html">Culligan Storkök AB</a>, <a href="/leverantor/kopal-storkok-ab.html">Kopal Storkök AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 16 maj 2025 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/521453-2025/html" rel="nofollow noopener" target="_blank">Kortläsare</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 13 maj 2025 · <a href="/myndighet/mittuniversitetet.html">Mittuniversitetet</a> · <a href="/upphandlingar/sundsvall.html">Sundsvall</a> · Värde 1 553 829 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/346941-2025/html" rel="nofollow noopener" target="_blank">Säkerhetstekniska system, SC-Stationer</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 24 apr. 2025 · <a href="/myndighet/svenska-kraftnat.html">Svenska Kraftnät</a> · <a href="/upphandlingar/sundbyberg.html">Sundbyberg</a> · Värde 16 820 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/641260-2025/html" rel="nofollow noopener" target="_blank">El Installation Lågspänning</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 17 apr. 2025 · <a href="/myndighet/syvab-ab.html">Syvab AB</a> · Grödinge · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/284428-2025/html" rel="nofollow noopener" target="_blank">OVK-besiktningar Vöfab</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 16 apr. 2025 · <a href="/myndighet/vofab-vaxjo-fastighetsforvaltning-aktiebolag.html">VÖFAB, Växjö Fastighetsförvaltning Aktiebolag</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/520557-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Styr- och övervakningssystem, avhjälpande och planerat underhåll</a></div><div class="w">Vann: <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, KTC Control AB, <a href="/leverantor/nordomatic-aktiebolag.html">Nordomatic Aktiebolag</a>, Svensk Styrteknik AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 11 apr. 2025 · <a href="/myndighet/aktiebolaget-stockholmshem.html">Aktiebolaget Stockholmshem</a> · Skärholmen</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/265286-2025/html" rel="nofollow noopener" target="_blank">Hantverkartjänster Skövde</a></div><div class="w">Vann: Karaten Bygg Väst AB, <a href="/leverantor/rune-adielsson-byggnads-aktiebolag.html">Rune Adielsson Byggnads Aktiebolag</a>, Göfast Gruppen AB, Skeppsviken Bygg i Skövde AB, Sälles Rör AB, <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, Elektrobyrån Hjo Aktiebolag, Brion Mariestad AB, Joakim Karlssons Golv AB, Ottossons Golv AB, MB-Tak i Skövde AB, LG Contracting AB, Västgötarör AB, Skaraborgs Rörservice AB, Brion Rör AB, IDCC AB, Ventgruppen Skaraborg AB, Brion Teknik Fyrbodal AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/sanda-sverige-ab.html">Sandå Sverige AB</a>, l. magnussons måleri, Färg &amp; Form Måleri AB, Falköpings Måleri AB, Prima Entreprenad i Sverige AB, Götene Glasmästeri AB, <a href="/leverantor/ryds-glas-ab.html">Ryds Glas AB</a></div><div class="m">Beslut 11 mars 2025 · <a href="/myndighet/skovde-kommun.html">Skövde kommun</a> · <a href="/upphandlingar/skovde.html">Skövde</a> · Värde 353 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/219689-2025/html" rel="nofollow noopener" target="_blank">Ventilationsarbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, FHG i Sverige AB</div><div class="m">Beslut 21 feb. 2025 · Aktiebolaget Stora Tunabyggen · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/165732-2025/html" rel="nofollow noopener" target="_blank">Kopia av Skötsel samt eldriftledning Högspänningsanläggningar</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 18 feb. 2025 · <a href="/myndighet/skolfastigheter-i-stockholm-aktiebolag-sisab.html">Skolfastigheter i Stockholm Aktiebolag (SISAB)</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/641772-2025/html" rel="nofollow noopener" target="_blank">Styr och regler tjänster</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 3 jan. 2025 · <a href="/myndighet/syvab-ab.html">Syvab AB</a> · Grödinge · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/30115-2025/html" rel="nofollow noopener" target="_blank">Elektrikertjänster</a></div><div class="w">Vann: Reglera i Västerås AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Simanbo Elteknik AB, Västerfärnebo Elektriska Ab</div><div class="m">Beslut 5 dec. 2024 · Sala-Heby Energi AB · <a href="/upphandlingar/sala.html">Sala</a> · Värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/15513-2025/html" rel="nofollow noopener" target="_blank">Drift och underhåll drivmedelsanläggning ARN och BMA</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 29 nov. 2024 · <a href="/myndighet/swedavia-ab.html">Swedavia AB</a> · <a href="/upphandlingar/stockholm-arlanda.html">Stockholm Arlanda</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/775665-2024/html" rel="nofollow noopener" target="_blank">Elarbeten</a></div><div class="w">Vann: MJ Fjärrvärme &amp; vvs AB, Grebo El Aktiebolag, Ternstedt Invent, PLW Elteknik AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, El-Partner Linköping AB</div><div class="m">Beslut 8 nov. 2024 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/12462-2025/html" rel="nofollow noopener" target="_blank">Ramavtal storkök, vitvaror och närliggande tjänster</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, <a href="/leverantor/culligan-storkok-ab.html">Culligan Storkök AB</a></div><div class="m">Beslut 29 okt. 2024 · Upphandling Södertörn · <a href="/upphandlingar/haninge.html">Haninge</a> · Värde 39 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/serviceavtal-for-reparationer-av-storkoksmaskiner-627622-2026.html">Serviceavtal för reparationer av storköksmaskiner</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 10 okt. 2024 · <a href="/myndighet/trelleborgs-kommun.html">Trelleborgs kommun</a> · <a href="/upphandlingar/trelleborg.html">Trelleborg</a> · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/665508-2024/html" rel="nofollow noopener" target="_blank">Upphandling av Ramavtal Elinstallations- och brandlarmsarbeten</a></div><div class="w">Vann: BL EL &amp; DESIGN AB, J. Gullikssons El Aktiebolag, Finlarm Aktiebolag, Erikssunds El AB, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 3 okt. 2024 · <a href="/myndighet/stockholm-vatten-ab.html">Stockholm Vatten AB</a> · <a href="/upphandlingar/bromma.html">Bromma</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/679843-2024/html" rel="nofollow noopener" target="_blank">Upphandling av Ramavtal för Mark-, Betong-, ROT-, Vent-, och VS-arbeten</a></div><div class="w">Vann: Gnesta Bergbyggare AB, W - Tech Entreprenad AB, <a href="/leverantor/svevia-ab-publ.html">Svevia AB (publ)</a>, LIHAB, Lindbergh &amp; Hagelin Byggnads Aktiebolag, Dipart Entreprenad AB, <a href="/leverantor/marbit-aktiebolag.html">Marbit Aktiebolag</a>, <a href="/leverantor/metrolit-service-aktiebolag.html">Metrolit Service Aktiebolag</a>, Ekensbergs Byggnads AB, Nytorps Rör Aktiebolag, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Miva Montage AB</div><div class="m">Beslut 26 sep. 2024 · <a href="/myndighet/stockholm-vatten-ab.html">Stockholm Vatten AB</a> · <a href="/upphandlingar/bromma.html">Bromma</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/636694-2024/html" rel="nofollow noopener" target="_blank">Elektrikertjänster</a></div><div class="w">Vann: <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Elektrobyrån Hjo Aktiebolag, Qvarnkullens El AB, Erikssunds El AB</div><div class="m">Beslut 13 sep. 2024 · <a href="/myndighet/rise-research-institutes-of-sweden-ab.html">RISE RESEARCH INSTITUTES OF SWEDEN AB</a> · <a href="/upphandlingar/boras.html">Borås</a> · Värde 32 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/64395-2025/html" rel="nofollow noopener" target="_blank">Servicearbeten och mindre entreprenader - EL</a></div><div class="w">Vann: Vanox AB, Åby ELCENT AB, Actemium Electro AB, Alf Ericson Elektriska Göteborg AB, <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, AW Elteam Aktiebolag, <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, Elajo El &amp; Energiteknik AB, Elcenter JK i Göteborg Aktiebolag, Elcompagniet Göteborg AB, Elektro-Centralen Entreprenad Hisings Backa AB, El-Finess Elinstallationer AB, <a href="/leverantor/granitor-electro-aktiebolag.html">Granitor Electro Aktiebolag</a>, Göfast Gruppen AB, Göteborgs Elservice AB, Kungsbacka Rör AB, HMP Installationer AB, Nihlén Elmontage AB, NM Elteknik AB, Nyberg &amp; Karlsons Elektriska AB, RC El &amp; Styrinstallationer Zeus AB</div><div class="m">Beslut 22 aug. 2024 · <a href="/myndighet/goteborgs-stads-inkops-och-upphandlingsforvaltning.html">Göteborgs Stads inköps- och upphandlingsförvaltning</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 540 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/674771-2024/html" rel="nofollow noopener" target="_blank">Ventilationsarbeten 2024</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a>, VENTILATIONSFIRMA IM AB</div><div class="m">Beslut 30 juli 2024 · Stiftelsen Bodenbo · <a href="/upphandlingar/boden.html">Boden</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/527120-2024/html" rel="nofollow noopener" target="_blank">Service och reparation av storköksutrustning</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 17 juni 2024 · Karlshamn Kommun · <a href="/upphandlingar/karlshamn.html">Karlshamn</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/348748-2024/html" rel="nofollow noopener" target="_blank">Installation av iLOQ</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 28 maj 2024 · Aktiebolaget Ystadbostäder · <a href="/upphandlingar/ystad.html">Ystad</a> · Värde 2 843 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/380361-2024/html" rel="nofollow noopener" target="_blank">Ramavtal för hantverkstjänster- Elarbeten</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 27 maj 2024 · <a href="/myndighet/vaxholms-kommun.html">Vaxholms kommun</a> · <a href="/upphandlingar/vaxholm.html">Vaxholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/396202-2024/html" rel="nofollow noopener" target="_blank">Felavhjälpning, underhåll samt installation av klimatkyla i teknikhus nationellt</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 27 maj 2024 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
 </ul>
+<p>Visar de 80 senaste av 110.</p>
 <h2>Köpare</h2>
-<ul class="cols"><li><a href="/myndighet/swedavia-ab.html">Swedavia AB</a> (4 kontrakt)</li><li><a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> (2 kontrakt)</li><li><a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> (1 kontrakt)</li><li><a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> (1 kontrakt)</li><li><a href="/myndighet/orebrobostader-aktiebolag.html">Örebrobostäder Aktiebolag</a> (1 kontrakt)</li><li><a href="/myndighet/vaggeryds-kommun.html">Vaggeryds kommun</a> (1 kontrakt)</li><li><a href="/myndighet/solna-stad.html">Solna stad</a> (1 kontrakt)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/myndighet/swedavia-ab.html">Swedavia AB</a> (18 kontrakt)</li><li><a href="/myndighet/norrkopings-kommun.html">Norrköpings kommun</a> (5 kontrakt)</li><li><a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> (4 kontrakt)</li><li><a href="/myndighet/fortifikationsverket.html">Fortifikationsverket</a> (4 kontrakt)</li><li><a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> (3 kontrakt)</li><li><a href="/myndighet/halmstads-kommun.html">HALMSTADS KOMMUN</a> (3 kontrakt)</li><li><a href="/myndighet/lulea-kommun.html">Luleå kommun</a> (3 kontrakt)</li><li><a href="/myndighet/orebrobostader-aktiebolag.html">ÖrebroBostäder Aktiebolag</a> (2 kontrakt)</li><li><a href="/myndighet/kirunabostader-aktiebolag.html">Kirunabostäder Aktiebolag</a> (2 kontrakt)</li><li><a href="/myndighet/vasteras-stad.html">Västerås stad</a> (2 kontrakt)</li><li><a href="/myndighet/varnamo-kommun.html">Värnamo kommun</a> (2 kontrakt)</li><li><a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> (2 kontrakt)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -333,21 +172,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

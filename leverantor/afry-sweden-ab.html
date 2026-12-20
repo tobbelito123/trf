@@ -4,259 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>AFRY Sweden AB: vunna offentliga upphandlingar | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar som AFRY Sweden AB har vunnit enligt TED, med köpare, beslutsdatum och värde." />
+  <meta name="description" content="Offentliga upphandlingar som AFRY Sweden AB har vunnit enligt TED, med köpare, värde och när avtalen går ut." />
   <link rel="canonical" href="https://www.vembudar.se/leverantor/afry-sweden-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar som AFRY Sweden AB har vunnit">
-  <meta property="og:description" content="Offentliga upphandlingar som AFRY Sweden AB har vunnit enligt TED, med köpare, beslutsdatum och värde.">
+  <meta property="og:description" content="Offentliga upphandlingar som AFRY Sweden AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.">
   <meta property="og:url" content="https://www.vembudar.se/leverantor/afry-sweden-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som AFRY Sweden AB har vunnit", "description": "Offentliga upphandlingar som AFRY Sweden AB har vunnit enligt TED, med köpare, beslutsdatum och värde.", "url": "https://www.vembudar.se/leverantor/afry-sweden-ab.html", "dateModified": "2026-11-26", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som AFRY Sweden AB har vunnit", "description": "Offentliga upphandlingar som AFRY Sweden AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.", "url": "https://www.vembudar.se/leverantor/afry-sweden-ab.html", "dateModified": "2026-11-26", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann?", "item": "https://www.vembudar.se/vem-vann/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar som AFRY Sweden AB har vunnit", "item": "https://www.vembudar.se/leverantor/afry-sweden-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +34,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,21 +48,62 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/vem-vann/">Vem vann?</a> › Upphandlingar som AFRY Sweden AB har vunnit</p>
     <h1>Upphandlingar som AFRY Sweden AB har vunnit</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-11-26">26 november 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>7</b><span>vunna upphandlingar senaste 90 dagarna</span></div></div>
+<div class="stats"><div class="stat"><b>18</b><span>vunna upphandlingar senaste året</span></div><div class="stat"><b>37</b><span>totalt sedan hösten 2023</span></div><div class="stat"><b>8</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där AFRY Sweden AB står som vinnare i tilldelningsmeddelanden publicerade i TED. Värdet gäller hela upphandlingen. Har flera leverantörer fått kontrakt, till exempel i ett ramavtal, delas värdet mellan dem.</p>
+<h2>Avtal som går ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830362-2025/html" rel="nofollow noopener" target="_blank">Resurskonsult Specialist Styr- och Övervakning Öst, Förbifart Stockholm samt inom Region Öst</a></div><div class="w">Har avtalet: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 6 084 300 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/258921-2025/html" rel="nofollow noopener" target="_blank">Specialist Styr- och Övervakning Öst, Förbifart Stockholm samt inom Region Öst</a></div><div class="w">Har avtalet: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 7 111 400 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/691014-2025/html" rel="nofollow noopener" target="_blank">Tekniska konsulter för automation och instrument</a></div><div class="w">Har avtalet: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Går ut 10 feb. 2027 · kan förlängas · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/251774-2025/html" rel="nofollow noopener" target="_blank">Tekniska konsulttjänster till Lidköping Energi AB</a></div><div class="w">Har avtalet: <a href="/leverantor/projkon-sverige-ab.html">Projkon Sverige AB</a>, Termoekonomi, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a>, Calambio Engineering Aktiebolag, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, Actemium Engineering AB, COWI, Logiksystem AB</div><div class="m">Går ut 3 mars 2027 · kan förlängas · <a href="/myndighet/lidkoping-energi-ab.html">Lidköping Energi AB</a> · <a href="/upphandlingar/lidkoping.html">Lidköping</a> · Värde 28 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/788800-2025/html" rel="nofollow noopener" target="_blank">Tekniska konsulter</a></div><div class="w">Har avtalet: <a href="/leverantor/dekra-consulting-ab.html">DEKRA Consulting AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ensucon-ab.html">EnSuCon AB</a>, <a href="/leverantor/sakerhetspartner-norden-aktiebolag.html">Säkerhetspartner Norden Aktiebolag</a>, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, Goodpoint AB, <a href="/leverantor/cowi-ab.html">COWI AB</a>, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, 2050 Consulting AB, Danmat Konsulter Aktiebolag, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a>, Energiprojekt E&amp;S Aktiebolag</div><div class="m">Går ut 30 apr. 2027 · kan förlängas · <a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/754598-2025/html" rel="nofollow noopener" target="_blank">Projekteringskonsulter för fjärrvärme</a></div><div class="w">Har avtalet: Fjärrvärmeprojekt Sverige AB, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Går ut 14 sep. 2027 · kan förlängas · <a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/628073-2025/html" rel="nofollow noopener" target="_blank">Konsulter för tekniska installationer</a></div><div class="w">Har avtalet: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, Mericon Engineering AB, Proelektro Engineering Sweden AB, Tech2 Energy Sweden AB, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a></div><div class="m">Går ut 14 sep. 2027 · kan förlängas · <a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/741900-2025/html" rel="nofollow noopener" target="_blank">Konsulter Elnät</a></div><div class="w">Har avtalet: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/creative-consulting-fx-ab.html">Creative Consulting FX AB</a>, ElectroPower Scandinavia AB, NEKTAB Nordisk ElkraftTeknik AB, PowerWay AB, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, Tech2 Energy Sweden AB, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a></div><div class="m">Går ut 31 okt. 2027 · kan förlängas · <a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+</ul>
 <h2>Vunna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/771650-2026/html" rel="nofollow noopener" target="_blank">Automationskonsulter</a></div><div class="w">Vann: Init Industry, Demab AB, <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a></div><div class="m">Publicerad 6 nov. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/732558-2026/html" rel="nofollow noopener" target="_blank">Kylanläggning Styr- och övervakningssystem</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY SWEDEN AB</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/jonkoping-energi-ab.html">Jönköping Energi AB</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/821754-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter</a></div><div class="w">Vann: Actemium Engineering AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, WiseGate Consulting AB, <a href="/leverantor/cowi-ab.html">COWI AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, Worley Sverige AB, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 28 sep. 2026 · <a href="/myndighet/nordion-energi-ab.html">Nordion Energi AB</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 770 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/746551-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulttjänster elnät</a></div><div class="w">Vann: NEKTAB Nordisk ElkraftTeknik AB, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, Kraftkällan konsult AB</div><div class="m">Beslut 17 sep. 2026 · Växjö Energi Elnät AB · <a href="/upphandlingar/vaxjo.html">Växjö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/780690-2026/html" rel="nofollow noopener" target="_blank">Tekniska Konsulttjänster – Beställarstöd för ombyggnation av reningsverk</a></div><div class="w">Vann: <a href="/leverantor/luco-ab.html">LUCO AB</a>, vaJPro AB, 362Consulting AB, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a>, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/intec-project-solutions-ab.html">INTEC Project Solutions AB</a>, Pronovius Konsult AB, <a href="/leverantor/ca-consultadministration-ab.html">CA consultadministration AB</a>, <a href="/leverantor/intec-goteborg-ab.html">Intec Göteborg AB</a>, Fortgruppen AB, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a></div><div class="m">Beslut 28 aug. 2026 · <a href="/myndighet/alingsas-kommun.html">ALINGSÅS KOMMUN</a> · <a href="/upphandlingar/alingsas.html">Alingsås</a> · Värde 58 185 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813596-2026/html" rel="nofollow noopener" target="_blank">Tekniska Konsulttjänster – Beställarstöd för ombyggnation av reningsverk</a></div><div class="w">Vann: <a href="/leverantor/luco-ab.html">LUCO AB</a>, vaJPro AB, 362Consulting AB, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a>, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/intec-project-solutions-ab.html">INTEC Project Solutions AB</a>, Pronovius Konsult AB, <a href="/leverantor/ca-consultadministration-ab.html">CA consultadministration AB</a>, <a href="/leverantor/intec-goteborg-ab.html">Intec Göteborg AB</a>, Fortgruppen AB, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a></div><div class="m">Beslut 28 aug. 2026 · <a href="/myndighet/alingsas-kommun.html">ALINGSÅS KOMMUN</a> · <a href="/upphandlingar/alingsas.html">Alingsås</a> · Värde 58 185 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/769145-2026/html" rel="nofollow noopener" target="_blank">Kommunikationstjänster</a></div><div class="w">Vann: Make Thrive AB, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, VIVA Media AB, Kanmalmo AB, Oppo Studio AB</div><div class="m">Beslut 8 maj 2026 · <a href="/myndighet/lunds-universitet.html">Lunds universitet</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="/upphandling/automationskonsulter-771650-2026.html">Automationskonsulter</a></div><div class="w">Vann: Init Industry, Demab AB, <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a></div><div class="m">Publicerad 6 nov. 2026 · <a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="/upphandling/kylanlaggning-styr-och-overvakningssystem-732558-2026.html">Kylanläggning Styr- och övervakningssystem</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY SWEDEN AB</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/jonkoping-energi-ab.html">Jönköping Energi AB</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-821754-2026.html">Tekniska konsulter</a></div><div class="w">Vann: Actemium Engineering AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, <a href="/leverantor/wisegate-consulting-ab.html">WiseGate Consulting AB</a>, <a href="/leverantor/cowi-ab.html">COWI AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, Worley Sverige AB, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 28 sep. 2026 · <a href="/myndighet/nordion-energi-ab.html">Nordion Energi AB</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 770 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulttjanster-elnat-746551-2026.html">Tekniska konsulttjänster elnät</a></div><div class="w">Vann: NEKTAB Nordisk ElkraftTeknik AB, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, Kraftkällan konsult AB</div><div class="m">Beslut 17 sep. 2026 · Växjö Energi Elnät AB · <a href="/upphandlingar/vaxjo.html">Växjö</a></div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulttjanster-bestallarstod-for-ombyggnation-av-r-780690-2026.html">Tekniska Konsulttjänster – Beställarstöd för ombyggnation av reningsverk</a></div><div class="w">Vann: <a href="/leverantor/luco-ab.html">LUCO AB</a>, <a href="/leverantor/vajpro-ab.html">vaJPro AB</a>, 362Consulting AB, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a>, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/intec-project-solutions-ab.html">INTEC Project Solutions AB</a>, Pronovius Konsult AB, <a href="/leverantor/ca-consultadministration-ab.html">CA consultadministration AB</a>, <a href="/leverantor/intec-goteborg-ab.html">Intec Göteborg AB</a>, Fortgruppen AB, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a></div><div class="m">Beslut 28 aug. 2026 · <a href="/myndighet/alingsas-kommun.html">ALINGSÅS KOMMUN</a> · <a href="/upphandlingar/alingsas.html">Alingsås</a> · Värde 58 185 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulttjanster-bestallarstod-for-ombyggnation-av-r-813596-2026.html">Tekniska Konsulttjänster – Beställarstöd för ombyggnation av reningsverk</a></div><div class="w">Vann: <a href="/leverantor/luco-ab.html">LUCO AB</a>, <a href="/leverantor/vajpro-ab.html">vaJPro AB</a>, 362Consulting AB, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a>, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/intec-project-solutions-ab.html">INTEC Project Solutions AB</a>, Pronovius Konsult AB, <a href="/leverantor/ca-consultadministration-ab.html">CA consultadministration AB</a>, <a href="/leverantor/intec-goteborg-ab.html">Intec Göteborg AB</a>, Fortgruppen AB, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a></div><div class="m">Beslut 28 aug. 2026 · <a href="/myndighet/alingsas-kommun.html">ALINGSÅS KOMMUN</a> · <a href="/upphandlingar/alingsas.html">Alingsås</a> · Värde 58 185 kr</div></li>
+<li><div class="t"><a href="/upphandling/anbudsinbjudan-dis-projektledare-uppdatering-av-ot-miljo-til-577660-2026.html">Anbudsinbjudan DIS Projektledare - uppdatering av OT-miljö till vattenbehandlingsanläggning</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a></div><div class="m">Publicerad 20 aug. 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 1 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulttjanster-brand-294841-2026.html">Tekniska konsulttjänster Brand</a></div><div class="w">Vann: <a href="/leverantor/sakerhetspartner-norden-aktiebolag.html">Säkerhetspartner Norden Aktiebolag</a>, <a href="/leverantor/briab-brand-riskingenjorerna-ab.html">Briab - Brand &amp; Riskingenjörerna AB</a>, <a href="/leverantor/intec-goteborg-ab.html">INTEC Göteborg AB</a>, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 7 aug. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-kontrakt-systemuppgradering-styrsystem-125454-2026.html">Upphandling kontrakt systemuppgradering styrsystem</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a></div><div class="m">Publicerad 22 juli 2026 · <a href="/myndighet/kappalaforbundet.html">Käppalaförbundet</a> · <a href="/upphandlingar/lidingo.html">Lidingö</a> · Värde 2 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-brand-och-pbl-71679-2026.html">Tekniska konsulter: Brand och PBL</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a>, <a href="/leverantor/sakerhetspartner-norden-aktiebolag.html">Säkerhetspartner Norden Aktiebolag</a>, <a href="/leverantor/intec-goteborg-ab.html">Intec Göteborg AB</a>, <a href="/leverantor/optimalt-brandskydd-ab.html">Optimalt Brandskydd AB</a></div><div class="m">Publicerad 15 juni 2026 · <a href="/myndighet/kristinehamns-kommun.html">Kristinehamns kommun</a> · <a href="/upphandlingar/kristinehamn.html">Kristinehamn</a></div></li>
+<li><div class="t"><a href="/upphandling/elrevisionsbesiktning-98084-2026.html">Elrevisionsbesiktning</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a></div><div class="m">Publicerad 2 juni 2026 · <a href="/myndighet/region-jonkopings-lan.html">Region Jönköpings län</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-automationssystem-licenser-och-hardvara-150953-2026.html">Ramavtal automationssystem: licenser och hårdvara</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">Afry Sweden AB</a>, Actemium Engineering AB, GP Engineering AB, Deterministic Control AB</div><div class="m">Publicerad 11 maj 2026 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/kommunikationstjanster-769145-2026.html">Kommunikationstjänster</a></div><div class="w">Vann: Make Thrive AB, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/viva-media-ab.html">VIVA Media AB</a>, Kanmalmo AB, Oppo Studio AB</div><div class="m">Beslut 8 maj 2026 · <a href="/myndighet/lunds-universitet.html">Lunds universitet</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="/upphandling/konsulttjanster-natutvecklare-273131-2026.html">Konsulttjänster nätutvecklare</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 13 feb. 2026 · <a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="/upphandling/projekt-inom-el-styr-och-regler-280075-2026.html">Projekt inom El, styr och regler</a></div><div class="w">Vann: <a href="/leverantor/abb-ab.html">ABB AB</a>, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, Sigma Industry Solutions AB, <a href="/leverantor/granitor-systems-ab.html">Granitor Systems AB</a></div><div class="m">Beslut 13 jan. 2026 · <a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/ti-2024-1100-projektledare-fjarrvarme-31892-2026.html">TI 2024-1100 Projektledare Fjärrvärme</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 8 dec. 2025 · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 2 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/it-konsulter-comos-1884-2026.html">IT-Konsulter Comos</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, PlantVision AB</div><div class="m">Beslut 5 dec. 2025 · <a href="/myndighet/gryaab-ab.html">Gryaab AB</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830362-2025/html" rel="nofollow noopener" target="_blank">Resurskonsult Specialist Styr- och Övervakning Öst, Förbifart Stockholm samt inom Region Öst</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 nov. 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 6 084 300 kr</div></li>
+<li><div class="t"><a href="/upphandling/technical-consultants-carbon-capture-at-the-slite-cement-pla-264285-2026.html">Technical Consultants - Carbon Capture at the Slite Cement Plant</a></div><div class="w">Vann: COWI, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a></div><div class="m">Beslut 24 okt. 2025 · Heidelberg Materials Cement Sverige AB · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/741900-2025/html" rel="nofollow noopener" target="_blank">Konsulter Elnät</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/creative-consulting-fx-ab.html">Creative Consulting FX AB</a>, ElectroPower Scandinavia AB, NEKTAB Nordisk ElkraftTeknik AB, PowerWay AB, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, Tech2 Energy Sweden AB, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a></div><div class="m">Beslut 21 okt. 2025 · <a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/754598-2025/html" rel="nofollow noopener" target="_blank">Projekteringskonsulter för fjärrvärme</a></div><div class="w">Vann: Fjärrvärmeprojekt Sverige AB, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 1 sep. 2025 · <a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/628073-2025/html" rel="nofollow noopener" target="_blank">Konsulter för tekniska installationer</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, Mericon Engineering AB, Proelektro Engineering Sweden AB, Tech2 Energy Sweden AB, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a></div><div class="m">Beslut 27 aug. 2025 · <a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/437369-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/437980-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/438039-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/438263-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/438395-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/438849-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/439051-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/439345-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/439545-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/440680-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Industriprojektering</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 18 juni 2025 · <a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/560653-2025/html" rel="nofollow noopener" target="_blank">Uppgraderingar till styrsystem</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 13 juni 2025 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Värde 18 032 500 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/788800-2025/html" rel="nofollow noopener" target="_blank">Tekniska konsulter</a></div><div class="w">Vann: <a href="/leverantor/dekra-consulting-ab.html">DEKRA Consulting AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ensucon-ab.html">EnSuCon AB</a>, <a href="/leverantor/sakerhetspartner-norden-aktiebolag.html">Säkerhetspartner Norden Aktiebolag</a>, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, Goodpoint AB, <a href="/leverantor/cowi-ab.html">COWI AB</a>, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, 2050 Consulting AB, Danmat Konsulter Aktiebolag, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a>, Energiprojekt E&amp;S Aktiebolag</div><div class="m">Beslut 5 juni 2025 · <a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/258921-2025/html" rel="nofollow noopener" target="_blank">Specialist Styr- och Övervakning Öst, Förbifart Stockholm samt inom Region Öst</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a></div><div class="m">Beslut 1 apr. 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 7 111 400 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/691014-2025/html" rel="nofollow noopener" target="_blank">Tekniska konsulter för automation och instrument</a></div><div class="w">Vann: <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 28 feb. 2025 · <a href="/myndighet/va-syd.html">VA SYD</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/251774-2025/html" rel="nofollow noopener" target="_blank">Tekniska konsulttjänster till Lidköping Energi AB</a></div><div class="w">Vann: <a href="/leverantor/projkon-sverige-ab.html">Projkon Sverige AB</a>, Termoekonomi, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a>, Calambio Engineering Aktiebolag, <a href="/leverantor/afry-sweden-ab.html">AFRY Sweden AB</a>, Actemium Engineering AB, COWI, Logiksystem AB</div><div class="m">Beslut 21 feb. 2025 · <a href="/myndighet/lidkoping-energi-ab.html">Lidköping Energi AB</a> · <a href="/upphandlingar/lidkoping.html">Lidköping</a> · Värde 28 000 000 kr</div></li>
 </ul>
 <h2>Köpare</h2>
-<ul class="cols"><li><a href="/myndighet/alingsas-kommun.html">ALINGSÅS KOMMUN</a> (2 kontrakt)</li><li><a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> (1 kontrakt)</li><li><a href="/myndighet/jonkoping-energi-ab.html">Jönköping Energi AB</a> (1 kontrakt)</li><li><a href="/myndighet/nordion-energi-ab.html">Nordion Energi AB</a> (1 kontrakt)</li><li>växjö energi elnät ab (1 kontrakt)</li><li><a href="/myndighet/lunds-universitet.html">Lunds universitet</a> (1 kontrakt)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/myndighet/ab-borlange-energi.html">AB Borlänge Energi</a> (10 kontrakt)</li><li><a href="/myndighet/eskilstuna-strangnas-energi-och-miljo-aktiebolag.html">Eskilstuna Strängnäs Energi och Miljö Aktiebolag</a> (4 kontrakt)</li><li><a href="/myndighet/va-syd.html">VA SYD</a> (3 kontrakt)</li><li><a href="/myndighet/alingsas-kommun.html">ALINGSÅS KOMMUN</a> (2 kontrakt)</li><li><a href="/myndighet/sydskanes-avfallsaktiebolag-sysav.html">Sydskånes avfallsaktiebolag, SYSAV</a> (2 kontrakt)</li><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (2 kontrakt)</li><li><a href="/myndighet/nordvastra-skanes-vatten-och-avlopp-ab.html">Nordvästra Skånes Vatten och Avlopp AB</a> (1 kontrakt)</li><li><a href="/myndighet/jonkoping-energi-ab.html">Jönköping Energi AB</a> (1 kontrakt)</li><li><a href="/myndighet/nordion-energi-ab.html">Nordion Energi AB</a> (1 kontrakt)</li><li>Växjö Energi Elnät AB (1 kontrakt)</li><li><a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> (1 kontrakt)</li><li><a href="/myndighet/kappalaforbundet.html">Käppalaförbundet</a> (1 kontrakt)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -329,21 +130,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

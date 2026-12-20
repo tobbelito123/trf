@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar utbildning (CPV 80): 15 öppna | vembudar.se</title>
-  <meta name="description" content="Aktuella offentliga upphandlingar inom utbildning (CPV 80) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen." />
+  <title>Upphandlingar utbildning (CPV 80): 22 öppna | vembudar.se</title>
+  <meta name="description" content="Aktuella offentliga upphandlingar inom utbildning (CPV 80) i hela Sverige, avtal som snart går ut och vilka som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/bransch/80-utbildning.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar inom utbildning">
-  <meta property="og:description" content="Aktuella offentliga upphandlingar inom utbildning (CPV 80) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.">
+  <meta property="og:description" content="Aktuella offentliga upphandlingar inom utbildning (CPV 80) i hela Sverige, avtal som snart går ut och vilka som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/bransch/80-utbildning.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom utbildning", "description": "Aktuella offentliga upphandlingar inom utbildning (CPV 80) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.", "url": "https://www.vembudar.se/bransch/80-utbildning.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar inom utbildning" href="/rss/bransch/80-utbildning.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom utbildning", "description": "Aktuella offentliga upphandlingar inom utbildning (CPV 80) i hela Sverige, avtal som snart går ut och vilka som vunnit.", "url": "https://www.vembudar.se/bransch/80-utbildning.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar inom utbildning", "item": "https://www.vembudar.se/bransch/80-utbildning.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,54 +49,115 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Upphandlingar inom utbildning</p>
     <h1>Upphandlingar inom utbildning</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>15</b><span>öppna för anbud</span></div><div class="stat"><b>48</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>20</b><span>tilldelningar</span></div></div>
+<div class="stats"><div class="stat"><b>22</b><span>öppna för anbud</span></div><div class="stat"><b>48</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>97</b><span>tilldelningar senaste året</span></div><div class="stat"><b>56</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där huvudsaklig CPV-kod börjar på 80, alltså utbildning. En upphandling kan ha flera CPV-koder, så sök gärna även på fritext på <a href="/">startsidan</a> och läs mer om hur koderna fungerar i <a href="/cpv-koder.html">guiden om CPV-koder</a>.</p>
-<h2>Öppna upphandlingar: utbildning</h2>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808921-2026/html" rel="nofollow noopener" target="_blank">Transportutbildning för Fordons- och transportprogrammet 2027</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/falkenbergs-kommun.html">Falkenbergs Kommun</a> · <a href="/upphandlingar/falkenberg.html">Falkenberg</a> · Uppskattat värde 28 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/806176-2026/html" rel="nofollow noopener" target="_blank">Ledningsgruppsutveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 25 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872320-2026/html" rel="nofollow noopener" target="_blank">Ledningsgruppsutveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 25 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818038-2026/html" rel="nofollow noopener" target="_blank">HLR</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/region-halland.html">Region Halland</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Uppskattat värde 4 800 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828401-2026/html" rel="nofollow noopener" target="_blank">Yrkesförare Lastbil 2027</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 295 139 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828609-2026/html" rel="nofollow noopener" target="_blank">Yrkesförare Buss 2027</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 225 116 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880354-2026/html" rel="nofollow noopener" target="_blank">Chefs- och medarbetarstöd samt grupputveckling</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/sandvikens-kommun.html">Sandvikens kommun</a> · <a href="/upphandlingar/sandviken.html">Sandviken</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863433-2026/html" rel="nofollow noopener" target="_blank">Produktion av e-utbildningar</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863233-2026/html" rel="nofollow noopener" target="_blank">Gymnasial vuxenutbildning på distans</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Uppskattat värde 24 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/877579-2026/html" rel="nofollow noopener" target="_blank">Distansstudier vuxenutbildning</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/stenungsunds-kommun.html">Stenungsunds kommun</a> · <a href="/upphandlingar/stenungsund.html">Stenungsund</a> · Uppskattat värde 21 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879759-2026/html" rel="nofollow noopener" target="_blank">Kommunal vuxenutbildning - Yrkespaket inom fordon och transport lastbilsmekaniker och personbilsmekaniker</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/kalmar-kommun.html">Kalmar Kommun</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Uppskattat värde 9 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859616-2026/html" rel="nofollow noopener" target="_blank">SFI med yrkesspår och gymnasial yrkesutbildning</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Uppskattat värde 271 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868210-2026/html" rel="nofollow noopener" target="_blank">Ramavtal - Vuxenutbildning - Bygg och anläggning, El och energi samt VVS och fastighet samt Fordon och transport</a></div><div class="m">Sista svarsdag 29 jan. 2027 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/664386-2026/html" rel="nofollow noopener" target="_blank">Chef- och ledarskapsutbildningar</a></div><div class="m">Sista svarsdag 31 dec. 2032 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Uppskattat värde 100 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/680867-2026/html" rel="nofollow noopener" target="_blank">DIS - Handledare psykoterapi</a></div><div class="m">Sista svarsdag 31 dec. 2034 · <a href="/myndighet/goteborgs-universitet.html">Göteborgs universitet</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 18 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/transportutbildning-for-fordons-och-transportprogrammet-2027-808921-2026.html">Transportutbildning för Fordons- och transportprogrammet 2027</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/falkenbergs-kommun.html">Falkenbergs Kommun</a> · <a href="/upphandlingar/falkenberg.html">Falkenberg</a> · Uppskattat värde 28 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ledningsgruppsutveckling-2027-806176-2026.html">Ledningsgruppsutveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ledningsgruppsutveckling-2027-872320-2026.html">Ledningsgruppsutveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hlr-818038-2026.html">HLR</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/region-halland.html">Region Halland</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Uppskattat värde 4 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/yrkesforare-lastbil-2027-828401-2026.html">Yrkesförare Lastbil 2027</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 295 139 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/yrkesforare-buss-2027-828609-2026.html">Yrkesförare Buss 2027</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 225 116 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/chefs-och-medarbetarstod-samt-grupputveckling-880354-2026.html">Chefs- och medarbetarstöd samt grupputveckling</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/myndighet/sandvikens-kommun.html">Sandvikens kommun</a> · <a href="/upphandlingar/sandviken.html">Sandviken</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/produktion-av-e-utbildningar-863433-2026.html">Produktion av e-utbildningar</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/gymnasial-vuxenutbildning-pa-distans-863233-2026.html">Gymnasial vuxenutbildning på distans</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Uppskattat värde 24 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/distansstudier-vuxenutbildning-877579-2026.html">Distansstudier vuxenutbildning</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/stenungsunds-kommun.html">Stenungsunds kommun</a> · <a href="/upphandlingar/stenungsund.html">Stenungsund</a> · Uppskattat värde 21 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kommunal-vuxenutbildning-yrkespaket-inom-fordon-och-transpor-879759-2026.html">Kommunal vuxenutbildning - Yrkespaket inom fordon och transport lastbilsmekaniker och personbilsmekaniker</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/kalmar-kommun.html">Kalmar Kommun</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Uppskattat värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sfi-med-yrkesspar-och-gymnasial-yrkesutbildning-859616-2026.html">SFI med yrkesspår och gymnasial yrkesutbildning</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/helsingborgs-stad.html">Helsingborgs stad</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a> · Uppskattat värde 271 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-vuxenutbildning-bygg-och-anlaggning-el-och-energi-s-868210-2026.html">Ramavtal - Vuxenutbildning - Bygg och anläggning, El och energi samt VVS och fastighet samt Fordon och transport</a></div><div class="m">Sista svarsdag 29 jan. 2027 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utbildningshandledning-pa-psykolog-och-psykoterapeutprogramm-861448-2025.html">Utbildningshandledning på psykolog- och psykoterapeutprogrammet och komplettanter</a></div><div class="m">Sista svarsdag 31 maj 2030 · <a href="/myndighet/uppsala-universitet.html">Uppsala universitet</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Uppskattat värde 40 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-utbildningar-tomelilla-esf-projekt-593152-2026.html">DIS utbildningar Tomelilla ESF-projekt</a></div><div class="m">Sista svarsdag 31 aug. 2030 · <a href="/myndighet/tomelilla-kommun.html">Tomelilla kommun</a> · <a href="/upphandlingar/tomelilla.html">Tomelilla</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-utbildningar-tomelilla-esf-projekt-593152-2026.html">DIS utbildningar Tomelilla ESF-projekt</a></div><div class="m">Sista svarsdag 31 aug. 2030 · <a href="/myndighet/tomelilla-kommun.html">Tomelilla kommun</a> · <a href="/upphandlingar/tomelilla.html">Tomelilla</a> · Uppskattat värde 2 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-utbildningar-tomelilla-esf-projekt-593152-2026.html">DIS utbildningar Tomelilla ESF-projekt</a></div><div class="m">Sista svarsdag 31 aug. 2030 · <a href="/myndighet/tomelilla-kommun.html">Tomelilla kommun</a> · <a href="/upphandlingar/tomelilla.html">Tomelilla</a> · Uppskattat värde 4 800 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kulturcheckar-dynamiskt-inkopssystem-25132-2026.html">Kulturcheckar - Dynamiskt Inköpssystem</a></div><div class="m">Sista svarsdag 26 feb. 2031 · <a href="/myndighet/sigtuna-kommun.html">Sigtuna kommun</a> · <a href="/upphandlingar/marsta.html">Märsta</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kulturcheckar-dynamiskt-inkopssystem-25132-2026.html">Kulturcheckar - Dynamiskt Inköpssystem</a></div><div class="m">Sista svarsdag 26 feb. 2031 · <a href="/myndighet/sigtuna-kommun.html">Sigtuna kommun</a> · <a href="/upphandlingar/marsta.html">Märsta</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/chef-och-ledarskapsutbildningar-664386-2026.html">Chef- och ledarskapsutbildningar</a></div><div class="m">Sista svarsdag 31 dec. 2032 · <a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> · <a href="/upphandlingar/kristianstad.html">Kristianstad</a> · Uppskattat värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-handledning-437995-2026.html">DIS Handledning</a></div><div class="m">Sista svarsdag 23 juni 2034 · <a href="/myndighet/tierps-och-heby-kommuns-inkopscentral-thic.html">Tierps och Heby kommuns inköpscentral (THIC)</a> · <a href="/upphandlingar/tierp.html">Tierp</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-handledare-psykoterapi-680867-2026.html">DIS - Handledare psykoterapi</a></div><div class="m">Sista svarsdag 31 dec. 2034 · <a href="/myndighet/goteborgs-universitet.html">Göteborgs universitet</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 18 000 000 kr</div></li>
 </ul>
-<h2>Senaste tilldelningarna</h2>
+<section class="watch" data-kind="bransch" data-key="80" data-label="Utbildning">
+  <h2>Bevaka upphandlingar inom utbildning</h2>
+  <p>Få ett mejl när nya upphandlingar inom utbildning publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/bransch/80-utbildning.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/497065-2024/html" rel="nofollow noopener" target="_blank">Avrop Elektriker</a></div><div class="w">Har avtalet: Movant AB</div><div class="m">Går ut 30 dec. 2026 · kan förlängas · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 5 884 200 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/221407-2025/html" rel="nofollow noopener" target="_blank">Course Provider for EU Environment Academy</a></div><div class="w">Har avtalet: EIPA</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/naturvardsverket.html">NATURVÅRDSVERKET</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/34976-2024/html" rel="nofollow noopener" target="_blank">Konsult tillitsbaserat arbetssätt</a></div><div class="w">Har avtalet: Bringselius Research &amp; Education AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a> · Värde 1 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/445396-2025/html" rel="nofollow noopener" target="_blank">Avropsförfrågan - Stärkt konkurrenskraft och djurvälfärd nr. 1</a></div><div class="w">Har avtalet: <a href="/leverantor/ludvig-co-ab.html">Ludvig &amp; Co AB</a>, Hushållningssällskapet i Hallands Län, Växa Sverige, <a href="/leverantor/gard-djurhalsan-sverige-ab.html">Gård &amp; Djurhälsan Sverige AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lansstyrelsen-i-hallands-lan.html">LÄNSSTYRELSEN I HALLANDS LÄN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/512487-2024/html" rel="nofollow noopener" target="_blank">Yrkes- och distansutbildning inom kommunal vuxenutbildning</a></div><div class="w">Har avtalet: Movant AB, Hermods Aktiebolag</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/526124-2024/html" rel="nofollow noopener" target="_blank">Avrop Yrkesförare inriktning godstransporter</a></div><div class="w">Har avtalet: Kunskapscompaniet Ankaret AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 17 760 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/526948-2024/html" rel="nofollow noopener" target="_blank">Avrop Kock samt Bagare och konditor</a></div><div class="w">Har avtalet: <a href="/leverantor/astar-ab.html">ASTAR AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 5 932 500 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/540900-2024/html" rel="nofollow noopener" target="_blank">Omsorg på obekväm arbetstid 2024</a></div><div class="w">Har avtalet: Allakando AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/560855-2024/html" rel="nofollow noopener" target="_blank">Teoretiska gymnasiala vuxenutbildningskurser på distans</a></div><div class="w">Har avtalet: Jensen Education School AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/eslovs-kommun.html">Eslövs kommun</a> · <a href="/upphandlingar/eslov.html">Eslöv</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/576196-2024/html" rel="nofollow noopener" target="_blank">Säkerhetsutbildning inför arbete i geografiska riskområden</a></div><div class="w">Har avtalet: <a href="/leverantor/vesper-group-ab.html">Vesper Group AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/skatteverket.html">Skatteverket</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 28 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/637095-2024/html" rel="nofollow noopener" target="_blank">Ramavtal avseende kurser inom projektledning</a></div><div class="w">Har avtalet: CANEA Partner Group Aktiebolag, Arkatay Consulting AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 5 244 480 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/674213-2024/html" rel="nofollow noopener" target="_blank">Avrop Bussförare Kombi</a></div><div class="w">Har avtalet: Kunskapscompaniet Ankaret AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 15 484 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/731085-2024/html" rel="nofollow noopener" target="_blank">Avrop Frukostvärd med städinriktning kombi</a></div><div class="w">Har avtalet: <a href="/leverantor/astar-ab.html">ASTAR AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 6 637 680 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/733374-2024/html" rel="nofollow noopener" target="_blank">Avrop Lager och logistik Kombi</a></div><div class="w">Har avtalet: Kunskapscompaniet Ankaret AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/eskilstuna-kommun.html">Eskilstuna kommun</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 11 407 680 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/769192-2025/html" rel="nofollow noopener" target="_blank">Förmedling av poänggivande akademisk uppdragsutbildning inom arbets- och arbetsmiljörätt</a></div><div class="w">Har avtalet: Metodicum AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lunds-universitet.html">Lunds universitet</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="/upphandling/forhandlat-forfarande-utan-fg-annonsering-linkedin-learning-851083-2025.html">Förhandlat förfarande utan fg annonsering LinkedIn learning licencer</a></div><div class="w">Har avtalet: LinkedIn Ireland Unlimited Company</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 721 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/30265-2025/html" rel="nofollow noopener" target="_blank">Vuxenutbildningar</a></div><div class="w">Har avtalet: AU Utbildning AB, Trainor Sverige AB, Nordvik Utbildningar AB, Hovslagarutbildningen Västernorrland, GK Flowers - Trender och Utveckling</div><div class="m">Går ut 1 jan. 2027 · kan förlängas · <a href="/myndighet/ornskoldsviks-kommun.html">Örnsköldsviks kommun</a> · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/716342-2024/html" rel="nofollow noopener" target="_blank">Kurser i Utveckling av grupp och ledare (UGL)</a></div><div class="w">Har avtalet: CORECODE International AB, Harmoni i Livet Syd AB/Procus, <a href="/leverantor/re-zon-ab.html">Re Zon AB</a>, Team Fusion AB</div><div class="m">Går ut 1 jan. 2027 · kan förlängas · <a href="/myndighet/domstolsverket.html">Domstolsverket</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/776294-2023/html" rel="nofollow noopener" target="_blank">Digital kurs i rekrytering för chefer</a></div><div class="w">Har avtalet: Home of Recruitment AB</div><div class="m">Går ut 1 jan. 2027 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/705350-2024/html" rel="nofollow noopener" target="_blank">Ramavtal utbildning i handbrandsläckare</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 6 jan. 2027 · kan förlängas · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+</ul>
+<p>Och 36 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/806900-2026/html" rel="nofollow noopener" target="_blank">Kulturskoleverksamhet i Torsås kommun, 2025-80</a></div><div class="w">Vann: Stage4you AB</div><div class="m">Publicerad 19 nov. 2026 · <a href="/myndighet/kalmar-kommun.html">Kalmar Kommun</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 7 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/839422-2026/html" rel="nofollow noopener" target="_blank">Avrop DIS - aktiviteter inom ERO 2027</a></div><div class="w">Vann: Hushållningssällskapet i Hallands Län, Svensk Kolinlagring AB, MiljöMatematik Malmö AB</div><div class="m">Beslut 19 nov. 2026 · <a href="/myndighet/lansstyrelsen-i-hallands-lan.html">LÄNSSTYRELSEN I HALLANDS LÄN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 687 500 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840813-2026/html" rel="nofollow noopener" target="_blank">Naturbruk - trädgård och lantbruk</a></div><div class="w">Vann: Hvilan Utbildning</div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/819608-2026/html" rel="nofollow noopener" target="_blank">Stöd till chefer och ledningsgrupper</a></div><div class="w">Vann: Helo Hälsa AB, Ericson &amp; Hjelte AB, Gullers Grupp AB, BusInn 360 AB, <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/pitea-kommun.html">Piteå kommun</a> · <a href="/upphandlingar/pitea.html">Piteå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875345-2026/html" rel="nofollow noopener" target="_blank">Anbudsinbjudan DIS - Rådgivning Greppa nr. 7</a></div><div class="w">Vann: Växa Sverige, Hushållningssällskapet i Hallands Län, Stefan Nilsson</div><div class="m">Beslut 4 nov. 2026 · <a href="/myndighet/lansstyrelsen-i-hallands-lan.html">LÄNSSTYRELSEN I HALLANDS LÄN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 2 918 190 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811119-2026/html" rel="nofollow noopener" target="_blank">Dramapedagoger och koordinator till projekt Energiagenterna 2027</a></div><div class="w">Vann: Dramatoriet ek. för.</div><div class="m">Beslut 28 okt. 2026 · <a href="/myndighet/skolfastigheter-i-stockholm-aktiebolag-sisab.html">Skolfastigheter i Stockholm Aktiebolag (SISAB)</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/792994-2026/html" rel="nofollow noopener" target="_blank">Konsulttjänster inom ledarskap</a></div><div class="w">Vann: Alvar Consultancy AB, Aventus AB, Boss Business Partner North AB, <a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a>, Gothenburg Management Institute Handelsbolag, HumaNova Utbildning AB, Kraftplan AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/822462-2026/html" rel="nofollow noopener" target="_blank">Handledning till handläggare inom etablering- och Bosökarstöd</a></div><div class="w">Vann: KompetensByrån - Handledning, Psykoterapi &amp; Verksamhetsstöd i Sverige AB</div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Värde 135 200 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/729168-2026/html" rel="nofollow noopener" target="_blank">Nivåtester för vuxenutbildningen och gymnasiet</a></div><div class="w">Vann: EducateIT Nordic AB</div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/halmstads-kommun.html">HALMSTADS KOMMUN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 1 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/798396-2026/html" rel="nofollow noopener" target="_blank">Digitala lärverktyg</a></div><div class="w">Vann: Skolon AB</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/stadskontoret.html">Stadskontoret</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/803278-2026/html" rel="nofollow noopener" target="_blank">HLR- och förstahjälpen utbildning</a></div><div class="w">Vann: EventAmbulans i Sverige AB, Falck Räddningstjänst AB, <a href="/leverantor/securitas-sverige-ab.html">Securitas Sverige AB</a>, Prevent Safety Solutions AB, Doc Care AB</div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/737312-2026/html" rel="nofollow noopener" target="_blank">Utbildning certifierad Informationsarkitekt</a></div><div class="w">Vann: Df Kompetens Aktiebolag</div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/675216-2026/html" rel="nofollow noopener" target="_blank">Inlästa läromedel</a></div><div class="w">Vann: ILT Inläsningstjänst AB</div><div class="m">Beslut 10 sep. 2026 · <a href="/myndighet/skovde-kommun.html">Skövde kommun</a> · <a href="/upphandlingar/skovde.html">Skövde</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/704911-2026/html" rel="nofollow noopener" target="_blank">Utbildning : praktisk träning för Diplomater</a></div><div class="w">Vann: Stichting Nederlands Instituut voor Internationale Betrekkingen &quot;Clingendael</div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/805221-2026/html" rel="nofollow noopener" target="_blank">Elteknik - Arbetsmarknadsutbildning</a></div><div class="w">Vann: NERCIA Utbildning Aktiebolag, JENSEN education AB</div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 290 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/857342-2026/html" rel="nofollow noopener" target="_blank">Individuellt pedagogiskt stöd vid utbildning 2026</a></div><div class="w">Vann: Iris Hadar AB, Arcus Utbildning &amp; Jobbförmedling AB, AKG Sverige AB</div><div class="m">Beslut 27 aug. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848297-2026/html" rel="nofollow noopener" target="_blank">Service med inriktning Restaurang och storhushåll, bageri och konditori samt lokalvård</a></div><div class="w">Vann: AcadeMedia Eductus AB, Culinary Arts School Sverige AB, ASTAR AB, Kunskapscompaniet Ankaret AB</div><div class="m">Beslut 13 aug. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/794446-2026/html" rel="nofollow noopener" target="_blank">DIS Avrop handledning till handläggare inom relationsvåldsteam och Barnahusteam</a></div><div class="w">Vann: Karin Larsson Psykoterapi &amp; Handledning AB</div><div class="m">Beslut 16 juni 2026 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Värde 198 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863127-2026/html" rel="nofollow noopener" target="_blank">Vikarieförsörjning</a></div><div class="w">Vann: <a href="/leverantor/studentconsulting-sweden-ab-publ.html">StudentConsulting Sweden AB (publ)</a></div><div class="m">Beslut 11 juni 2026 · <a href="/myndighet/bodens-kommun.html">Bodens kommun</a> · <a href="/upphandlingar/boden.html">Boden</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/744269-2026/html" rel="nofollow noopener" target="_blank">Distansutbildningar Komvux</a></div><div class="w">Vann: Talenti Sverige AB</div><div class="m">Beslut 14 jan. 2026 · <a href="/myndighet/tyreso-kommun.html">Tyresö kommun</a> · <a href="/upphandlingar/tyreso.html">Tyresö</a></div></li>
+<li><div class="t"><a href="/upphandling/kulturskoleverksamhet-i-torsas-kommun-2025-80-806900-2026.html">Kulturskoleverksamhet i Torsås kommun, 2025-80</a></div><div class="w">Vann: Stage4you AB</div><div class="m">Publicerad 19 nov. 2026 · <a href="/myndighet/kalmar-kommun.html">Kalmar Kommun</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/avrop-dis-aktiviteter-inom-ero-2027-839422-2026.html">Avrop DIS - aktiviteter inom ERO 2027</a></div><div class="w">Vann: Hushållningssällskapet i Hallands Län, <a href="/leverantor/svensk-kolinlagring-ab.html">Svensk Kolinlagring AB</a>, <a href="/leverantor/miljomatematik-malmo-ab.html">MiljöMatematik Malmö AB</a></div><div class="m">Beslut 19 nov. 2026 · <a href="/myndighet/lansstyrelsen-i-hallands-lan.html">LÄNSSTYRELSEN I HALLANDS LÄN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 687 500 kr</div></li>
+<li><div class="t"><a href="/upphandling/naturbruk-tradgard-och-lantbruk-840813-2026.html">Naturbruk - trädgård och lantbruk</a></div><div class="w">Vann: Hvilan Utbildning</div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/stod-till-chefer-och-ledningsgrupper-819608-2026.html">Stöd till chefer och ledningsgrupper</a></div><div class="w">Vann: Helo Hälsa AB, Ericson &amp; Hjelte AB, <a href="/leverantor/gullers-grupp-ab.html">Gullers Grupp AB</a>, BusInn 360 AB, <a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a></div><div class="m">Beslut 6 nov. 2026 · <a href="/myndighet/pitea-kommun.html">Piteå kommun</a> · <a href="/upphandlingar/pitea.html">Piteå</a></div></li>
+<li><div class="t"><a href="/upphandling/anbudsinbjudan-dis-radgivning-greppa-nr-7-875345-2026.html">Anbudsinbjudan DIS - Rådgivning Greppa nr. 7</a></div><div class="w">Vann: Växa Sverige, Hushållningssällskapet i Hallands Län, Stefan Nilsson</div><div class="m">Beslut 4 nov. 2026 · <a href="/myndighet/lansstyrelsen-i-hallands-lan.html">LÄNSSTYRELSEN I HALLANDS LÄN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 2 918 190 kr</div></li>
+<li><div class="t"><a href="/upphandling/dramapedagoger-och-koordinator-till-projekt-energiagenterna-811119-2026.html">Dramapedagoger och koordinator till projekt Energiagenterna 2027</a></div><div class="w">Vann: Dramatoriet ek. för.</div><div class="m">Beslut 28 okt. 2026 · <a href="/myndighet/skolfastigheter-i-stockholm-aktiebolag-sisab.html">Skolfastigheter i Stockholm Aktiebolag (SISAB)</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/konsulttjanster-inom-ledarskap-792994-2026.html">Konsulttjänster inom ledarskap</a></div><div class="w">Vann: Alvar Consultancy AB, Aventus AB, Boss Business Partner North AB, <a href="/leverantor/falck-sverige-ab.html">Falck Sverige AB</a>, Gothenburg Management Institute Handelsbolag, HumaNova Utbildning AB, Kraftplan AB</div><div class="m">Beslut 23 okt. 2026 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/handledning-till-handlaggare-inom-etablering-och-bosokarstod-822462-2026.html">Handledning till handläggare inom etablering- och Bosökarstöd</a></div><div class="w">Vann: KompetensByrån - Handledning, Psykoterapi &amp; Verksamhetsstöd i Sverige AB</div><div class="m">Beslut 12 okt. 2026 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Värde 135 200 kr</div></li>
+<li><div class="t"><a href="/upphandling/nivatester-for-vuxenutbildningen-och-gymnasiet-729168-2026.html">Nivåtester för vuxenutbildningen och gymnasiet</a></div><div class="w">Vann: <a href="/leverantor/educateit-nordic-ab.html">EducateIT Nordic AB</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/halmstads-kommun.html">HALMSTADS KOMMUN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 1 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/digitala-larverktyg-798396-2026.html">Digitala lärverktyg</a></div><div class="w">Vann: Skolon AB</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/stadskontoret.html">Stadskontoret</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="/upphandling/hlr-och-forstahjalpen-utbildning-803278-2026.html">HLR- och förstahjälpen utbildning</a></div><div class="w">Vann: EventAmbulans i Sverige AB, Falck Räddningstjänst AB, <a href="/leverantor/securitas-sverige-ab.html">Securitas Sverige AB</a>, Prevent Safety Solutions AB, Doc Care AB</div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/inkops-och-upphandlingsforvaltningen.html">Inköps- och upphandlingsförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="/upphandling/utbildning-certifierad-informationsarkitekt-737312-2026.html">Utbildning certifierad Informationsarkitekt</a></div><div class="w">Vann: Df Kompetens Aktiebolag</div><div class="m">Beslut 15 sep. 2026 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/inlasta-laromedel-675216-2026.html">Inlästa läromedel</a></div><div class="w">Vann: ILT Inläsningstjänst AB</div><div class="m">Beslut 10 sep. 2026 · <a href="/myndighet/skovde-kommun.html">Skövde kommun</a> · <a href="/upphandlingar/skovde.html">Skövde</a></div></li>
+<li><div class="t"><a href="/upphandling/utbildning-i-saker-forflyttning-366138-2026.html">Utbildning i säker förflyttning</a></div><div class="w">Vann: HMC Hjälpmedelcenter Sverige AB</div><div class="m">Publicerad 9 sep. 2026 · <a href="/myndighet/karlskrona-kommun.html">Karlskrona kommun</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
+<li><div class="t"><a href="/upphandling/b-korkort-2026-304152-2026.html">B-körkort 2026</a></div><div class="w">Vann: On Via TS AB</div><div class="m">Publicerad 8 sep. 2026 · <a href="/myndighet/karlskrona-kommun.html">Karlskrona kommun</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a> · Värde 61 875 kr</div></li>
+<li><div class="t"><a href="/upphandling/utbildning-praktisk-traning-for-diplomater-704911-2026.html">Utbildning : praktisk träning för Diplomater</a></div><div class="w">Vann: Stichting Nederlands Instituut voor Internationale Betrekkingen &quot;Clingendael</div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/elteknik-arbetsmarknadsutbildning-805221-2026.html">Elteknik - Arbetsmarknadsutbildning</a></div><div class="w">Vann: NERCIA Utbildning Aktiebolag, JENSEN education AB</div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 290 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/individuellt-pedagogiskt-stod-vid-utbildning-2026-857342-2026.html">Individuellt pedagogiskt stöd vid utbildning 2026</a></div><div class="w">Vann: <a href="/leverantor/iris-hadar-ab.html">Iris Hadar AB</a>, Arcus Utbildning &amp; Jobbförmedling AB, AKG Sverige AB</div><div class="m">Beslut 27 aug. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/mi-utbildningar-och-mi-handledning-372866-2026.html">MI-utbildningar och MI-handledning</a></div><div class="w">Vann: NovoVia Consulting AB</div><div class="m">Beslut 17 aug. 2026 · <a href="/myndighet/halmstads-kommun.html">HALMSTADS KOMMUN</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a></div></li>
+<li><div class="t"><a href="/upphandling/service-med-inriktning-restaurang-och-storhushall-bageri-och-848297-2026.html">Service med inriktning Restaurang och storhushåll, bageri och konditori samt lokalvård</a></div><div class="w">Vann: AcadeMedia Eductus AB, Culinary Arts School Sverige AB, <a href="/leverantor/astar-ab.html">ASTAR AB</a>, Kunskapscompaniet Ankaret AB</div><div class="m">Beslut 13 aug. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-fordon-och-korkortsutbildning-for-ullvigymnasiet-289178-2026.html">Ramavtal Fordon- och körkortsutbildning för Ullvigymnasiet</a></div><div class="w">Vann: On Via TS AB</div><div class="m">Publicerad 4 aug. 2026 · <a href="/myndighet/kopings-kommun.html">Köpings kommun</a> · <a href="/upphandlingar/koping.html">Köping</a> · Värde 11 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-chefsutbildningar-512592-2026.html">Ramavtal Chefsutbildningar</a></div><div class="w">Vann: HumaNova Utbildning Aktiebolag</div><div class="m">Publicerad 24 juli 2026 · <a href="/myndighet/totalforsvarets-forskningsinstitut-foi.html">Totalförsvarets Forskningsinstitut, Foi</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/handledningstjanster-for-chefer-och-hr-specialister-275274-2026.html">Handledningstjänster för chefer och HR-specialister</a></div><div class="w">Vann: Accurate Consulting Sweden AB</div><div class="m">Beslut 23 juni 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="/upphandling/handledningstjanster-317169-2026.html">Handledningstjänster</a></div><div class="w">Vann: <a href="/leverantor/acceptus-ab.html">Acceptus AB</a>, Boquist Psykoterapi AB, GINNING, LISE-LOTTE, Gråbrödragatans handlednings och psykoterapimottagning AB, HJORT, ERIK, Klara Tanken Psykologi AB, Leoson Psykoterapi &amp;amp; Utbildning AB, <a href="/leverantor/psykologpartners-w-amp-w-ab.html">Psykologpartners W &amp;amp; W AB</a>, Psykoterapi&amp;amp;Handledning Carolina Dufmats AB, VIDA VISION AB, <a href="/leverantor/bonliva-ab.html">Bonliva AB</a>, KOMPETENTA Psykolog &amp;amp; KBT-Centrum AB, Quam Utbildning AB</div><div class="m">Beslut 22 juni 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="/upphandling/gymnasiala-och-grundlaggande-kurser-for-vuxna-7-9-i-distansf-223022-2026.html">Gymnasiala- och grundläggande kurser för vuxna 7-9 i distansform</a></div><div class="w">Vann: NTI-skolan AB</div><div class="m">Publicerad 17 juni 2026 · <a href="/myndighet/karlskrona-kommun.html">Karlskrona kommun</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
+<li><div class="t"><a href="/upphandling/individuellt-pedagogiskt-stod-vid-utbildning-for-personer-me-155863-2026.html">Individuellt pedagogiskt stöd vid utbildning för personer med funktionsnedsättning - 4 leveransområden</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 juni 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/dis-avrop-handledning-till-handlaggare-inom-relationsvaldste-794446-2026.html">DIS Avrop handledning till handläggare inom relationsvåldsteam och Barnahusteam</a></div><div class="w">Vann: Karin Larsson Psykoterapi &amp; Handledning AB</div><div class="m">Beslut 16 juni 2026 · <a href="/myndighet/nacka-kommun.html">Nacka kommun</a> · <a href="/upphandlingar/nacka.html">Nacka</a> · Värde 198 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vikarieforsorjning-863127-2026.html">Vikarieförsörjning</a></div><div class="w">Vann: <a href="/leverantor/studentconsulting-sweden-ab-publ.html">StudentConsulting Sweden AB (publ)</a></div><div class="m">Beslut 11 juni 2026 · <a href="/myndighet/bodens-kommun.html">Bodens kommun</a> · <a href="/upphandlingar/boden.html">Boden</a></div></li>
+<li><div class="t"><a href="/upphandling/handledare-for-psykologmottagning-samt-psykoterapeutprogram-261279-2026.html">Handledare för Psykologmottagning samt Psykoterapeutprogram</a></div><div class="w">Vann: EW Specialistpsykologi AB, Falck Psykologi &amp;amp; Handledare AB, Gävle Friskvård &amp;amp; Psykologmottagning AB, Helene Ohlsson Psykolog AB, Ingrid Nyström, LINDBÄCK, STINA, LÖNNBERG, HÅKAN, M. Eriksson psykoterapi AB, Maria Lalos specialistpsykolog AB, Monica Wennström - relationell psykoterapi, Psykolog mottagning Eva H Holmlund, <a href="/leverantor/psykologpartners-w-amp-w-ab.html">Psykologpartners W &amp;amp; W AB</a>, Psykoterapeut Helene Östgård-Ybrandt, Rova &amp;amp; Sjögren Psykologi AB, Samspelsutveckling Britta Sundberg AB, Samtal Umeå AB, Varmins KBT terapi AB, Örjan Magnusson Psykologkonsult AB, Ab Söderstöd KBT HR, birgitta elmquist ab, Malmlöf Psykoterapi AB, Utvecklingszonen AB</div><div class="m">Beslut 9 juni 2026 · <a href="/myndighet/umea-universitet.html">Umeå universitet</a> · <a href="/upphandlingar/umea.html">Umeå</a></div></li>
+<li><div class="t"><a href="/upphandling/projektutvarderare-272649-2026.html">Projektutvärderare</a></div><div class="w">Vann: SIIN AB (SVB), VETA Advisor AB</div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/kompetensutveckling-inom-konkurrenskraft-2026-2027-375137-2026.html">Kompetensutveckling inom Konkurrenskraft 2026-2027</a></div><div class="w">Vann: <a href="/leverantor/ludvig-co-ab.html">Ludvig &amp; Co AB</a>, <a href="/leverantor/hir-skane-ab.html">HIR Skåne AB</a>, Dominik Merkert, Progress4Business Sweden AB, <a href="/leverantor/miljomatematik-malmo-ab.html">MiljöMatematik Malmö AB</a>, Växa Sverige</div><div class="m">Beslut 1 juni 2026 · <a href="/myndighet/lansstyrelsen-i-skane-lan.html">LÄNSSTYRELSEN I SKÅNE LÄN</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 1 168 430 kr</div></li>
+<li><div class="t"><a href="/upphandling/kompetensutveckling-inom-ett-rikt-odlingslandskap-2026-2027-378141-2026.html">Kompetensutveckling inom Ett rikt odlingslandskap 2026-2027</a></div><div class="w">Vann: Regionmuseet Kristianstad, Limnomarin, PETTER ALBINSSON, Stiftelsen Hörjelgården, Dominik Merkert, rune stenholm jakobsen, <a href="/leverantor/sydsvensk-naturradgivning-ab.html">Sydsvensk Naturrådgivning AB</a>, SA Kulturarv och Landskap, patrik olsson, Emil Åsegård, Jordkraft, <a href="/leverantor/hir-skane-ab.html">HIR Skåne AB</a>, collette coumans, <a href="/leverantor/miljomatematik-malmo-ab.html">MiljöMatematik Malmö AB</a>, HeFa Landskap &amp; Relationer AB, Max Jamieson EF/Grönfaldsgården, Stefan Nilsson, Drakängen Natur och Trädgård</div><div class="m">Beslut 1 juni 2026 · <a href="/myndighet/lansstyrelsen-i-skane-lan.html">LÄNSSTYRELSEN I SKÅNE LÄN</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 2 397 930 kr</div></li>
+<li><div class="t"><a href="/upphandling/kompetensutveckling-inom-ekologisk-produktion-2026-2027-379731-2026.html">Kompetensutveckling inom Ekologisk produktion 2026-2027</a></div><div class="w">Vann: Dominik Merkert, <a href="/leverantor/hir-skane-ab.html">HIR Skåne AB</a>, Jordkraft, HeFa Landskap &amp; Relationer AB, Växa Sverige</div><div class="m">Beslut 1 juni 2026 · <a href="/myndighet/lansstyrelsen-i-skane-lan.html">LÄNSSTYRELSEN I SKÅNE LÄN</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Värde 1 259 180 kr</div></li>
+<li><div class="t"><a href="/upphandling/gymnasiekurser-181472-2026.html">Gymnasiekurser</a></div><div class="w">Vann: AU Utbildning AB</div><div class="m">Beslut 1 juni 2026 · <a href="/myndighet/region-gotland.html">Region Gotland</a> · <a href="/upphandlingar/visby.html">Visby</a> · Värde 2 371 616 kr</div></li>
+<li><div class="t"><a href="/upphandling/ledarskapsutbildning-st-lakare-196399-2026.html">Ledarskapsutbildning ST läkare</a></div><div class="w">Vann: Move D Management AB, <a href="/leverantor/psykologpartners-w-w-ab.html">Psykologpartners W &amp; W AB</a>, BeTe Konsulttjänster AB, MiL Institute AB, <a href="/leverantor/prove-ab.html">Prové AB</a></div><div class="m">Beslut 29 maj 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/cad-konstruktion-pabyggnad-2026-arbetsmarknadsutbildning-229479-2026.html">CAD konstruktion påbyggnad 2026, Arbetsmarknadsutbildning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 28 maj 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/vuxenutbildning-2026-214409-2026.html">Vuxenutbildning 2026</a></div><div class="w">Vann: Leep AB, Montico Kompetensutveckling AB</div><div class="m">Beslut 28 maj 2026 · <a href="/myndighet/karlshamns-kommun.html">Karlshamns kommun</a> · <a href="/upphandlingar/karlshamn.html">Karlshamn</a></div></li>
+<li><div class="t"><a href="/upphandling/utbildningstjanster-161791-2026.html">Utbildningstjänster</a></div><div class="w">Vann: Annefors Kunskapsutveckling AB, LAVI gruppen AB, Lärarvikarie Sverige AB, Motivera Sverige AB, <a href="/leverantor/presto-ab.html">Presto AB</a>, Qvality Digital Sweden AB, Securitas, Trainor Sverige AB</div><div class="m">Beslut 22 maj 2026 · <a href="/myndighet/sinfra.html">Sinfra</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arbetsmarknadsutbildning-inom-slakt-styck-chark-och-livsmede-216084-2026.html">Arbetsmarknadsutbildning inom slakt, styck, chark och livsmedel</a></div><div class="w">Vann: <a href="/leverantor/astar-ab.html">ASTAR AB</a></div><div class="m">Beslut 15 maj 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 120 250 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/naturbruksutbildning-178210-2026.html">Naturbruksutbildning</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 13 maj 2026 · <a href="/myndighet/region-gotland.html">Region Gotland</a> · <a href="/upphandlingar/visby.html">Visby</a></div></li>
 </ul>
-<h2>Leverantörer som vunnit flest</h2>
-<ul class="cols"><li>Hushållningssällskapet i Hallands Län (2)</li><li>Stage4you AB (1)</li><li>Svensk Kolinlagring AB (1)</li><li>MiljöMatematik Malmö AB (1)</li><li>Hvilan Utbildning (1)</li><li>Helo Hälsa AB (1)</li><li>Ericson &amp; Hjelte AB (1)</li><li>Gullers Grupp AB (1)</li><li>BusInn 360 AB (1)</li><li><a href="/leverantor/feelgood-foretagshalsovard-ab.html">Feelgood Företagshälsovård AB</a> (1)</li><li>Växa Sverige (1)</li><li>Stefan Nilsson (1)</li></ul>
+<p>Visar de 40 senaste av 97.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/psykologpartners-w-amp-w-ab.html">Psykologpartners W &amp;amp; W AB</a> (4 kontrakt)</li><li><a href="/leverantor/miljomatematik-malmo-ab.html">MiljöMatematik Malmö AB</a> (3 kontrakt)</li><li>Växa Sverige (3 kontrakt)</li><li><a href="/leverantor/iris-hadar-ab.html">Iris Hadar AB</a> (3 kontrakt)</li><li><a href="/leverantor/astar-ab.html">ASTAR AB</a> (3 kontrakt)</li><li><a href="/leverantor/hir-skane-ab.html">HIR Skåne AB</a> (3 kontrakt)</li><li>Dominik Merkert (3 kontrakt)</li><li>Öckerö Maritime Center (3 kontrakt)</li><li>Hushållningssällskapet i Hallands Län (2 kontrakt)</li><li>Hvilan Utbildning (2 kontrakt)</li><li>Stefan Nilsson (2 kontrakt)</li><li>Kraftplan AB (2 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> (20 annonser)</li><li><a href="/myndighet/region-skane-koncernstab-inkop-och-ekonomistyrning.html">Region Skåne, Koncernstab inköp och ekonomistyrning</a> (5 annonser)</li><li><a href="/myndighet/karlshamns-kommun.html">Karlshamns kommun</a> (3 annonser)</li><li><a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> (3 annonser)</li><li><a href="/myndighet/kriminalvarden.html">Kriminalvården</a> (3 annonser)</li><li><a href="/myndighet/sundsvalls-kommun.html">Sundsvalls kommun</a> (3 annonser)</li><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (3 annonser)</li><li><a href="/myndighet/region-halland.html">Region Halland</a> (3 annonser)</li><li><a href="/myndighet/karlskrona-kommun.html">Karlskrona kommun</a> (3 annonser)</li><li><a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> (3 annonser)</li></ul>
 <h2>Orter med flest annonser</h2>
 <ul class="cols"><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (13 annonser)</li><li><a href="/upphandlingar/kristianstad.html">Kristianstad</a> (5 annonser)</li><li><a href="/upphandlingar/norrkoping.html">Norrköping</a> (3 annonser)</li><li><a href="/upphandlingar/varberg.html">Varberg</a> (2 annonser)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (2 annonser)</li><li><a href="/upphandlingar/stockholm-globen.html">Stockholm-Globen</a> (2 annonser)</li><li><a href="/upphandlingar/vasteras.html">Västerås</a> (2 annonser)</li><li><a href="/upphandlingar/helsingborg.html">Helsingborg</a> (2 annonser)</li><li><a href="/upphandlingar/karlshamn.html">Karlshamn</a> (1 annonser)</li><li><a href="/upphandlingar/vanersborg.html">Vänersborg</a> (1 annonser)</li><li><a href="/upphandlingar/tumba.html">Tumba</a> (1 annonser)</li><li><a href="/upphandlingar/nassjo.html">Nässjö</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -362,21 +184,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

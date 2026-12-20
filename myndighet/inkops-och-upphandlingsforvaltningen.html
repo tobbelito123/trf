@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Inköps- och upphandlingsförvaltningen: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Inköps- och upphandlingsförvaltningen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Inköps- och upphandlingsförvaltningen, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/inkops-och-upphandlingsforvaltningen.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Inköps- och upphandlingsförvaltningen">
-  <meta property="og:description" content="Aktuella upphandlingar från Inköps- och upphandlingsförvaltningen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Inköps- och upphandlingsförvaltningen, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/inkops-och-upphandlingsforvaltningen.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Inköps- och upphandlingsförvaltningen", "description": "Aktuella upphandlingar från Inköps- och upphandlingsförvaltningen med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/inkops-och-upphandlingsforvaltningen.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Inköps- och upphandlingsförvaltningen" href="/rss/myndighet/inkops-och-upphandlingsforvaltningen.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Inköps- och upphandlingsförvaltningen", "description": "Aktuella upphandlingar från Inköps- och upphandlingsförvaltningen, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/inkops-och-upphandlingsforvaltningen.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Inköps- och upphandlingsförvaltningen", "item": "https://www.vembudar.se/myndighet/inkops-och-upphandlingsforvaltningen.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,42 +49,81 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Inköps- och upphandlingsförvaltningen</p>
     <h1>Upphandlingar från Inköps- och upphandlingsförvaltningen</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>10</b><span>öppna för anbud</span></div><div class="stat"><b>27</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>13</b><span>tilldelningar</span></div></div>
-<p>Inköps- och upphandlingsförvaltningen i <a href="/upphandlingar/goteborg.html">Göteborg</a> har publicerat 40 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>10</b><span>öppna för anbud</span></div><div class="stat"><b>27</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>48</b><span>tilldelningar senaste året</span></div><div class="stat"><b>1</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Inköps- och upphandlingsförvaltningen i <a href="/upphandlingar/goteborg.html">Göteborg</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/834004-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter Yttre VA - Allmän VA</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 160 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/853857-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter Yttre VA - Allmän VA</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 160 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854085-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter Yttre VA - Allmän VA</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 160 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867019-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter Yttre VA - Allmän VA</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 160 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818729-2026/html" rel="nofollow noopener" target="_blank">Klottersanering område Söder</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811642-2026/html" rel="nofollow noopener" target="_blank">Arboristtjänster</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 100 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812883-2026/html" rel="nofollow noopener" target="_blank">Arboristtjänster</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 100 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/822118-2026/html" rel="nofollow noopener" target="_blank">Sjukvårdsmaterial</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 200 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854044-2026/html" rel="nofollow noopener" target="_blank">Löneförmedling</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856485-2026/html" rel="nofollow noopener" target="_blank">Utbetalningar till privatpersoner</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-yttre-va-allman-va-834004-2026.html">Tekniska konsulter Yttre VA - Allmän VA</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 160 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-yttre-va-allman-va-853857-2026.html">Tekniska konsulter Yttre VA - Allmän VA</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 160 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-yttre-va-allman-va-854085-2026.html">Tekniska konsulter Yttre VA - Allmän VA</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 160 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-yttre-va-allman-va-867019-2026.html">Tekniska konsulter Yttre VA - Allmän VA</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 160 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/klottersanering-omrade-soder-818729-2026.html">Klottersanering område Söder</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arboristtjanster-811642-2026.html">Arboristtjänster</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/arboristtjanster-812883-2026.html">Arboristtjänster</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sjukvardsmaterial-822118-2026.html">Sjukvårdsmaterial</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 200 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/loneformedling-854044-2026.html">Löneförmedling</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utbetalningar-till-privatpersoner-856485-2026.html">Utbetalningar till privatpersoner</a></div><div class="m">Sista svarsdag 19 jan. 2027 · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 2 500 000 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Inköps- och upphandlingsförvaltningen?</h2>
+<section class="watch" data-kind="myndighet" data-key="inköps- och upphandlingsförvaltningen" data-label="Inköps- och upphandlingsförvaltningen">
+  <h2>Bevaka upphandlingar från Inköps- och upphandlingsförvaltningen</h2>
+  <p>Få ett mejl när nya upphandlingar från Inköps- och upphandlingsförvaltningen publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/inkops-och-upphandlingsforvaltningen.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/434262-2025/html" rel="nofollow noopener" target="_blank">Hyra av scentekniker till Göteborgs stadsteater AB</a></div><div class="w">Har avtalet: Ljudteknikerna Sverige AB</div><div class="m">Går ut 9 maj 2027</div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841253-2026/html" rel="nofollow noopener" target="_blank">IT-infrastruktur</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/829337-2026/html" rel="nofollow noopener" target="_blank">Inhyrning av personal - Kontorstjänster</a></div><div class="w">Vann: <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (Publ.)</a>, <a href="/leverantor/poolia-ab.html">Poolia AB</a>, Performiq AB, Perido AB, Framtiden i Sverige AB, OIO Väst AB, <a href="/leverantor/randstad-ab.html">Randstad AB</a>, NearYou Göteborg AB</div><div class="m">Beslut 16 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/759321-2026/html" rel="nofollow noopener" target="_blank">Hyra av bygg- och anläggningsmaskiner samt bodar</a></div><div class="w">Vann: <a href="/leverantor/ramirent-ab.html">Ramirent AB</a>, Skanska Rental AB, Derome Maskinuthyrning AB, Wangeskog Hyrcenter AB, Cramo AB, Pure Energy AB, S-Rental AB, Renta AB</div><div class="m">Beslut 5 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/870171-2026/html" rel="nofollow noopener" target="_blank">IT-konsulttjänster</a></div><div class="w">Vann: <a href="/leverantor/ework-group-ab.html">Ework Group AB</a>, <a href="/leverantor/castra-group-ab.html">Castra Group AB</a>, Sigma Technology IT Group AB, SOLIDBEANS AB, Koalitionen Engineering &amp; Business AB, <a href="/leverantor/consid-ab.html">Consid AB</a>, Eccera Professionals AB, TechSeed AB, Knightec Group Software and Cloud AB, Precio Fishbone AB, <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (Publ.)</a>, SkillCore AB, Kvadrat Göteborg AB, <a href="/leverantor/nexer-ab.html">Nexer AB</a>, Knowit AB (Publ), Capgemini Sverige AB, Adwise Consulting West AB, FUJITSU Sweden AB, <a href="/leverantor/cgi-sverige-ab.html">Cgi Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, Nexer Infrastructure AB, <a href="/leverantor/chas-visual-management-ab.html">Chas visual management AB</a>, Hiq Göteborg AB, Security Solution Scandinavia AB, <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a>, incubit AB, Viati Konsult AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, Eningo, Sigma</div><div class="m">Beslut 2 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828932-2026/html" rel="nofollow noopener" target="_blank">Korttidsvistelse för personer med funktionsnedsättning</a></div><div class="w">Vann: Lyckans Backe AB, Ågrenska AB (svb), VÄSTSVENSKA HABILITERINGSGRUPPEN EK. FÖR.</div><div class="m">Beslut 1 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/803278-2026/html" rel="nofollow noopener" target="_blank">HLR- och förstahjälpen utbildning</a></div><div class="w">Vann: EventAmbulans i Sverige AB, Falck Räddningstjänst AB, <a href="/leverantor/securitas-sverige-ab.html">Securitas Sverige AB</a>, Prevent Safety Solutions AB, Doc Care AB</div><div class="m">Beslut 21 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/864835-2026/html" rel="nofollow noopener" target="_blank">Servicearbeten och mindre entreprenader Pumparbeten</a></div><div class="w">Vann: <a href="/leverantor/sulzer-pumps-sweden-ab.html">Sulzer Pumps Sweden AB</a>, Xylem Water Solutions Sweden AB, Kungsbacka Rör AB</div><div class="m">Beslut 27 aug. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/785142-2026/html" rel="nofollow noopener" target="_blank">Medarbetarstöd</a></div><div class="w">Vann: Falck Healthcare AB</div><div class="m">Beslut 24 aug. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/792181-2026/html" rel="nofollow noopener" target="_blank">Material för lagerhållning</a></div><div class="w">Vann: PacsOn Väst AB, Nefab Packaging Sweden AB, Museiservice Norden AB</div><div class="m">Beslut 7 aug. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/722125-2026/html" rel="nofollow noopener" target="_blank">Miljökonsulter - Transporter</a></div><div class="w">Vann: <a href="/leverantor/bouvier-sverige-ab.html">Bouvier Sverige AB</a>, Ecoloop AB, Ivl Svenska Miljöinst AB, <a href="/leverantor/trivector-mobility-ab.html">Trivector Mobility AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, Urbanista Stad AB, Kreera Samhällsbyggnad Sverige AB, Koucky &amp; Partners AB, Goodpoint AB, Ramboll Sweden AB bort, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, Lysio Research AB, ius innovation AB, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a></div><div class="m">Beslut 8 juni 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/718655-2026/html" rel="nofollow noopener" target="_blank">Miljökonsulter - Naturmiljö</a></div><div class="w">Vann: <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, Jakobi Sustainability AB, Ivl Svenska Miljöinst AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, Enviroplanning Västra Götaland AB, Ekologigruppen Ekoplan AB, Marine Monitoring Sverige AB, <a href="/leverantor/calluna-ab.html">Calluna AB</a>, Natur - &amp; Skogstjänst i Sverige AB, <a href="/leverantor/radhuset-arkitekter-ab.html">Rådhuset Arkitekter AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/systra-ab.html">SYSTRA AB</a>, <a href="/leverantor/niras-sweden-ab.html">NIRAS Sweden AB</a>, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, Väg &amp; Miljö i Karlstad AB, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, Naturcentrum AB, <a href="/leverantor/cowi-ab.html">COWI AB</a>, ViAQ Miljö AB</div><div class="m">Beslut 30 mars 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/696193-2026/html" rel="nofollow noopener" target="_blank">Tekniska konsulter - Projektledning Lokaler</a></div><div class="w">Vann: Jernbro Industrial Services AB, Vega In-West AB, Cmc Byggadministration AB, <a href="/leverantor/hifab-ab.html">Hifab AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, Nymiko AB, Maleon AB, Liljewall Arkitekter AB, <a href="/leverantor/ekselens-ab.html">Ekselens AB</a>, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ca-consultadministration-ab.html">Ca Consultadministration AB</a>, Epg Projektledning AB, NOD Projektledning AB, Reko Bygg &amp; Projektledning i Göteborg AB, Thurix-Gruppen AB, Protek Projektstyrning i Göteborg AB, IC Energy AB, Akuro KB, kodeda konsulter AB, C&amp;M Project i Stockholm AB, S5 Solutions AB, Pang Projektutveckling AB, Karlander Konsult AB, <a href="/leverantor/forsen-ab.html">Forsen AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, TOTIUS konsulter AB, Inhouse Tech Göteborg AB, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, Bengt Dahlgren AB, Jan Håkansson Byggplanering AB, Vbk Konsulterande Ingenjörer AB, MAY Project support AB, Hedama Konsult AB, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a>, <a href="/leverantor/pontarius-ab.html">Pontarius AB</a>, <a href="/leverantor/luco-ab.html">Luco AB</a></div><div class="m">Beslut 17 mars 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/799225-2026/html" rel="nofollow noopener" target="_blank">Säkerhetsprövningar inom säkerhetsskyddet</a></div><div class="w">Vann: S R Intelligence AB, 2Secure Sverige AB, Combitech AB</div><div class="m">Beslut 20 nov. 2025</div></li>
+<li><div class="t"><a href="/upphandling/it-infrastruktur-841253-2026.html">IT-infrastruktur</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 23 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/inhyrning-av-personal-kontorstjanster-829337-2026.html">Inhyrning av personal - Kontorstjänster</a></div><div class="w">Vann: <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (Publ.)</a>, <a href="/leverantor/poolia-ab.html">Poolia AB</a>, Performiq AB, Perido AB, Framtiden i Sverige AB, OIO Väst AB, <a href="/leverantor/randstad-ab.html">Randstad AB</a>, NearYou Göteborg AB</div><div class="m">Beslut 16 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/hyra-av-bygg-och-anlaggningsmaskiner-samt-bodar-759321-2026.html">Hyra av bygg- och anläggningsmaskiner samt bodar</a></div><div class="w">Vann: <a href="/leverantor/ramirent-ab.html">Ramirent AB</a>, <a href="/leverantor/skanska-rental-ab.html">Skanska Rental AB</a>, Derome Maskinuthyrning AB, Wangeskog Hyrcenter AB, <a href="/leverantor/cramo-ab.html">Cramo AB</a>, Pure Energy AB, S-Rental AB, <a href="/leverantor/renta-ab.html">Renta AB</a></div><div class="m">Beslut 5 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/it-konsulttjanster-870171-2026.html">IT-konsulttjänster</a></div><div class="w">Vann: <a href="/leverantor/ework-group-ab.html">Ework Group AB</a>, <a href="/leverantor/castra-group-ab.html">Castra Group AB</a>, <a href="/leverantor/sigma-technology-it-group-ab.html">Sigma Technology IT Group AB</a>, SOLIDBEANS AB, Koalitionen Engineering &amp; Business AB, <a href="/leverantor/consid-ab.html">Consid AB</a>, <a href="/leverantor/eccera-professionals-ab.html">Eccera Professionals AB</a>, TechSeed AB, Knightec Group Software and Cloud AB, <a href="/leverantor/precio-fishbone-ab.html">Precio Fishbone AB</a>, <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (Publ.)</a>, SkillCore AB, Kvadrat Göteborg AB, <a href="/leverantor/nexer-ab.html">Nexer AB</a>, Knowit AB (Publ), Capgemini Sverige AB, Adwise Consulting West AB, FUJITSU Sweden AB, <a href="/leverantor/cgi-sverige-ab.html">Cgi Sverige AB</a>, <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a>, Nexer Infrastructure AB, <a href="/leverantor/chas-visual-management-ab.html">Chas visual management AB</a>, Hiq Göteborg AB, Security Solution Scandinavia AB, <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a>, incubit AB, Viati Konsult AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, Eningo, Sigma</div><div class="m">Beslut 2 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/korttidsvistelse-for-personer-med-funktionsnedsattning-828932-2026.html">Korttidsvistelse för personer med funktionsnedsättning</a></div><div class="w">Vann: Lyckans Backe AB, Ågrenska AB (svb), VÄSTSVENSKA HABILITERINGSGRUPPEN EK. FÖR.</div><div class="m">Beslut 1 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/hlr-och-forstahjalpen-utbildning-803278-2026.html">HLR- och förstahjälpen utbildning</a></div><div class="w">Vann: EventAmbulans i Sverige AB, Falck Räddningstjänst AB, <a href="/leverantor/securitas-sverige-ab.html">Securitas Sverige AB</a>, Prevent Safety Solutions AB, Doc Care AB</div><div class="m">Beslut 21 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-pumparbeten-864835-2026.html">Servicearbeten och mindre entreprenader Pumparbeten</a></div><div class="w">Vann: <a href="/leverantor/sulzer-pumps-sweden-ab.html">Sulzer Pumps Sweden AB</a>, <a href="/leverantor/xylem-water-solutions-sweden-ab.html">Xylem Water Solutions Sweden AB</a>, Kungsbacka Rör AB</div><div class="m">Beslut 27 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/medarbetarstod-785142-2026.html">Medarbetarstöd</a></div><div class="w">Vann: Falck Healthcare AB</div><div class="m">Beslut 24 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/formedling-av-tjanstepensioner-for-exekutiva-chefer-316867-2026.html">Förmedling av tjänstepensioner för exekutiva chefer</a></div><div class="w">Vann: Max Matthiessen AB</div><div class="m">Beslut 13 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/material-for-lagerhallning-792181-2026.html">Material för lagerhållning</a></div><div class="w">Vann: PacsOn Väst AB, Nefab Packaging Sweden AB, Museiservice Norden AB</div><div class="m">Beslut 7 aug. 2026</div></li>
+<li><div class="t"><a href="/upphandling/konsumentforpackningar-livsmedel-226549-2026.html">Konsumentförpackningar livsmedel</a></div><div class="w">Vann: Citybutikerna Direkt i Göteborg AB</div><div class="m">Beslut 3 juli 2026</div></li>
+<li><div class="t"><a href="/upphandling/inkop-av-livsmedel-med-kort-hallbarhet-336743-2026.html">Inköp av livsmedel med kort hållbarhet</a></div><div class="w">Vann: MEAL MAKERS SWEDEN AB</div><div class="m">Beslut 18 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/alkoholhaltiga-drycker-ol-vin-cider-och-sprit-333561-2026.html">Alkoholhaltiga drycker- öl, vin, cider och sprit</a></div><div class="w">Vann: Spendrups Bryggeriaktiebolag</div><div class="m">Beslut 15 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-mark-102639-2026.html">Servicearbeten och mindre entreprenader - Mark</a></div><div class="w">Vann: <a href="/leverantor/lilleby-entreprenad-ab.html">Lilleby Entreprenad AB</a>, <a href="/leverantor/lpe-sverige-ab.html">LPE Sverige AB</a>, VEAB Mark &amp; Trädgård Aktiebolag, Mölndals Mark &amp; Grund HB, Dahlströms Entreprenad AB, Billström Riemer Andersson Mark AB (publ), <a href="/leverantor/anlaggningsbolaget-vast-ab.html">Anläggningsbolaget Väst AB</a>, Västkustens Anläggnings AB, Falkdahl Anläggning AB, L.J. Mark &amp; Anläggningar AB, Kristiansson Entreprenad AB, Agnesbergs Grävtjänst i Kungälv Aktiebolag, St Mark &amp; Trädgård AB, <a href="/leverantor/markbygg-anlaggning-vast-ab.html">Markbygg Anläggning Väst AB</a>, Västsvensk Markservice AB</div><div class="m">Beslut 12 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/miljokonsulter-transporter-722125-2026.html">Miljökonsulter - Transporter</a></div><div class="w">Vann: <a href="/leverantor/bouvier-sverige-ab.html">Bouvier Sverige AB</a>, <a href="/leverantor/ecoloop-ab.html">Ecoloop AB</a>, Ivl Svenska Miljöinst AB, <a href="/leverantor/trivector-mobility-ab.html">Trivector Mobility AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, Urbanista Stad AB, Kreera Samhällsbyggnad Sverige AB, Koucky &amp; Partners AB, Goodpoint AB, Ramboll Sweden AB bort, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, <a href="/leverantor/lysio-research-ab.html">Lysio Research AB</a>, ius innovation AB, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a></div><div class="m">Beslut 8 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/livsmedel-grossist-161668-2026.html">Livsmedel- Grossist</a></div><div class="w">Vann: <a href="/leverantor/martin-servera-restauranghandel-ab.html">Martin &amp; Servera Restauranghandel AB</a></div><div class="m">Beslut 5 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/mobler-och-inredning-for-boendes-egna-rum-och-lagenheter-293400-2026.html">Möbler och inredning för boendes egna rum och lägenheter</a></div><div class="w">Vann: IKEA Svenska Försäljnings AB</div><div class="m">Beslut 5 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/service-av-medicintekniska-produkter-som-ingar-i-grundutrust-186204-2026.html">Service av medicintekniska produkter som ingår i grundutrustning</a></div><div class="w">Vann: <a href="/leverantor/roux-healthcare-ab.html">Roux Healthcare AB</a></div><div class="m">Beslut 22 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/tryckeritjanster-88795-2026.html">Tryckeritjänster</a></div><div class="w">Vann: Ale Tryckteam Aktiebolag, <a href="/leverantor/stibo-complete-a-s.html">Stibo Complete A/S</a>, Ljungbergs Tryckeri i Klippan AB, <a href="/leverantor/tryckservice-ab.html">Tryckservice AB</a></div><div class="m">Beslut 12 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-undertak-160976-2026.html">Servicearbeten och mindre entreprenader - Undertak</a></div><div class="w">Vann: Västkustens Akustik &amp; Montage AB, UTAB Göteborg AB</div><div class="m">Beslut 6 maj 2026</div></li>
+<li><div class="t"><a href="/upphandling/hyra-av-fordon-for-anlaggningstransporter-med-forare-206085-2026.html">Hyra av fordon för anläggningstransporter med förare</a></div><div class="w">Vann: Göteborgs Lastbilcentral Ek För, Glc, Schakt i Väst Aktiebolag, HML HAGA-MÖLNDAL LASTBILCENTRAL EK FÖR, <a href="/leverantor/fraktkedjan-ab.html">Fraktkedjan AB</a>, Mantum Entreprenad AB, Claes Pettersson Åkeri Aktiebolag</div><div class="m">Beslut 30 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-datanat-373608-2026.html">Servicearbeten och mindre entreprenader - Datanät</a></div><div class="w">Vann: Axians ICT AB, <a href="/leverantor/eltel-networks-infranet-ab.html">Eltel Networks Infranet AB</a>, <a href="/leverantor/netel-ab.html">NeTel AB</a></div><div class="m">Beslut 29 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/catering-av-sallader-och-mindre-kalla-ratter-reserverad-upph-87761-2026.html">Catering av Sallader och mindre kalla rätter - Reserverad upphandling</a></div><div class="w">Vann: Göteborgs Räddningsmission, Stiftelsen Göteborgs Kyrkliga Stadsmission, Konsortiet VU Ekonomisk fören, Cafe &amp; Cateringgruppen Göteborg Ekonomisk Förening</div><div class="m">Beslut 27 apr. 2026 · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/cateringtjanster-88876-2026.html">Cateringtjänster</a></div><div class="w">Vann: Pita Göteborg AB, <a href="/leverantor/hogskolerestauranger-ab.html">Högskolerestauranger AB</a>, Submans Catering Göteborg AB, <a href="/leverantor/compass-group-ab.html">Compass Group AB</a>, Pour Bon Catering AB, Gourmet Sofie Catering Göteborg AB, Sofina AB, <a href="/leverantor/sodexo-ab.html">Sodexo AB</a>, Stiftelsen Göteborgs Kyrkliga Stadsmission, Slipstenen AB, Malins Skafferi AB, gastrolink AB, Linthella AB</div><div class="m">Beslut 27 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-fonsterrenovering-54219-2026.html">Servicearbeten och mindre entreprenader - Fönsterrenovering</a></div><div class="w">Vann: Kent Wiklund Bygg &amp; Målerientreprenad AB, A.L. Ivarsson Fönster AB, Restorio AB, Express Fönsterteknik i GBG AB</div><div class="m">Beslut 7 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-taktackning-48974-2026.html">Servicearbeten och mindre entreprenader - Taktäckning</a></div><div class="w">Vann: Änggårdens Tak &amp; Bygg AB, K 21 Service AB, AB Byggruppen i Marieholm-Göteborg</div><div class="m">Beslut 31 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/betaltjanster-463483-2026.html">Betaltjänster</a></div><div class="w">Vann: PayEx Sverige AB, Nets Filial Sverige</div><div class="m">Beslut 30 mars 2026 · Värde 37 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/miljokonsulter-naturmiljo-718655-2026.html">Miljökonsulter - Naturmiljö</a></div><div class="w">Vann: <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, Jakobi Sustainability AB, Ivl Svenska Miljöinst AB, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/enviroplanning-vastra-gotaland-ab.html">Enviroplanning Västra Götaland AB</a>, Ekologigruppen Ekoplan AB, Marine Monitoring Sverige AB, <a href="/leverantor/calluna-ab.html">Calluna AB</a>, Natur - &amp; Skogstjänst i Sverige AB, <a href="/leverantor/radhuset-arkitekter-ab.html">Rådhuset Arkitekter AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/systra-ab.html">SYSTRA AB</a>, <a href="/leverantor/niras-sweden-ab.html">NIRAS Sweden AB</a>, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, <a href="/leverantor/vag-miljo-i-karlstad-ab.html">Väg &amp; Miljö i Karlstad AB</a>, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, Naturcentrum AB, <a href="/leverantor/cowi-ab.html">COWI AB</a>, ViAQ Miljö AB</div><div class="m">Beslut 30 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/miljokonsulter-energi-klimat-17586-2026.html">Miljökonsulter, Energi &amp; klimat</a></div><div class="w">Vann: <a href="/leverantor/s5-solutions-ab.html">S5 Solutions AB</a>, <a href="/leverantor/sustera-green-building-ab.html">Sustera Green Building AB</a>, <a href="/leverantor/bjerking-ab.html">Bjerking AB</a>, <a href="/leverantor/energija-konsulterande-ingenjorsbyra-ab.html">Energija konsulterande ingenjörsbyrå AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/bengt-dahlgren-goteborg-ab.html">Bengt Dahlgren Göteborg AB</a>, <a href="/leverantor/cowi-ab.html">COWI AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, Wikström Installationskonsult AB, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a></div><div class="m">Beslut 24 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-projektledning-lokaler-696193-2026.html">Tekniska konsulter - Projektledning Lokaler</a></div><div class="w">Vann: Jernbro Industrial Services AB, <a href="/leverantor/vega-in-west-ab.html">Vega In-West AB</a>, Cmc Byggadministration AB, <a href="/leverantor/hifab-ab.html">Hifab AB</a>, <a href="/leverantor/wsp-sverige-ab.html">Wsp Sverige AB</a>, Nymiko AB, <a href="/leverantor/maleon-ab.html">Maleon AB</a>, Liljewall Arkitekter AB, <a href="/leverantor/ekselens-ab.html">Ekselens AB</a>, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a>, <a href="/leverantor/ca-consultadministration-ab.html">Ca Consultadministration AB</a>, Epg Projektledning AB, NOD Projektledning AB, Reko Bygg &amp; Projektledning i Göteborg AB, Thurix-Gruppen AB, Protek Projektstyrning i Göteborg AB, <a href="/leverantor/ic-energy-ab.html">IC Energy AB</a>, Akuro KB, <a href="/leverantor/kodeda-konsulter-ab.html">kodeda konsulter AB</a>, C&amp;M Project i Stockholm AB, <a href="/leverantor/s5-solutions-ab.html">S5 Solutions AB</a>, Pang Projektutveckling AB, <a href="/leverantor/karlander-konsult-ab.html">Karlander Konsult AB</a>, <a href="/leverantor/forsen-ab.html">Forsen AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, TOTIUS konsulter AB, <a href="/leverantor/inhouse-tech-goteborg-ab.html">Inhouse Tech Göteborg AB</a>, <a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a>, Bengt Dahlgren AB, Jan Håkansson Byggplanering AB, <a href="/leverantor/vbk-konsulterande-ingenjorer-ab.html">Vbk Konsulterande Ingenjörer AB</a>, <a href="/leverantor/may-project-support-ab.html">MAY Project support AB</a>, Hedama Konsult AB, <a href="/leverantor/sitowise-sverige-ab.html">Sitowise Sverige AB</a>, <a href="/leverantor/pontarius-ab.html">Pontarius AB</a>, <a href="/leverantor/luco-ab.html">Luco AB</a></div><div class="m">Beslut 17 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/inhyrning-av-personal-socialtjanst-420026-2026.html">Inhyrning av personal - Socialtjänst</a></div><div class="w">Vann: <a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (Publ.)</a>, <a href="/leverantor/lmo-bemanning-ab.html">LMO bemanning AB</a>, <a href="/leverantor/careondemand-sociala-tjanster-ab.html">CareOnDemand Sociala Tjänster AB</a>, <a href="/leverantor/rentalcare-sverige-ab.html">RentalCare Sverige AB</a>, <a href="/leverantor/socionomkraft-ab.html">Socionomkraft AB</a></div><div class="m">Beslut 13 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-entreprenadbesiktning-anlaggning-mark-629226-2026.html">Tekniska konsulter Entreprenadbesiktning Anläggning / Mark</a></div><div class="w">Vann: <a href="/leverantor/infra-action-gbg-ab.html">Infra Action Gbg AB</a>, <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, <a href="/leverantor/karlander-konsult-ab.html">Karlander Konsult AB</a>, <a href="/leverantor/systra-ab.html">SYSTRA AB</a>, <a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a>, <a href="/leverantor/mexl-ab.html">MEXL. AB</a>, <a href="/leverantor/luco-ab.html">Luco AB</a>, <a href="/leverantor/lektus-sweden-ab.html">Lektus Sweden AB</a>, <a href="/leverantor/pontarius-ab.html">Pontarius AB</a>, Miljökonsult Väst AB</div><div class="m">Beslut 10 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-entreprenadbesiktning-byggnad-464463-2026.html">Tekniska konsulter Entreprenadbesiktning Byggnad</a></div><div class="w">Vann: <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, <a href="/leverantor/karlander-konsult-ab.html">Karlander Konsult AB</a>, <a href="/leverantor/jan-hakansson-byggplanering-aktiebolag.html">Jan Håkansson Byggplanering Aktiebolag</a>, <a href="/leverantor/vega-in-west-ab.html">Vega In-West AB</a>, <a href="/leverantor/ic-energy-ab.html">IC Energy AB</a>, <a href="/leverantor/pontarius-ab.html">Pontarius AB</a>, Byggadministratör Peter Sörensson AB, <a href="/leverantor/mexl-ab.html">MEXL. AB</a>, <a href="/leverantor/hifab-ab.html">Hifab AB</a>, Hedama Konsult AB, <a href="/leverantor/forsen-ab.html">Forsen AB</a>, <a href="/leverantor/s5-solutions-ab.html">S5 Solutions AB</a>, Bengt Dahlgren AB, Miljökonsult Väst AB, Mark &amp; Besiktning i Kungälv AB, <a href="/leverantor/vinnergi-ab.html">Vinnergi AB</a>, <a href="/leverantor/elk-i-goteborg-aktiebolag.html">Elk i Göteborg Aktiebolag</a>, Nova Elkonsult AB, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, GICON Installationsledning AB, Elektrotekniska Byrån i Sverige AB, Maple Energy AB, <a href="/leverantor/tengbomgruppen-ab.html">Tengbomgruppen AB</a>, Henrik Adolfssons Ingenjörsbyrå AB, Primocon Teknikkonsult AB, Vcon Vvs Konsult AB, Kronlöf Bygg &amp; Projektanalys AB</div><div class="m">Beslut 4 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/miljokonsulter-anlaggning-infrastruktur-byggande-forvaltning-241035-2026.html">Miljökonsulter, Anläggning, infrastruktur, byggande &amp; förvaltning</a></div><div class="w">Vann: Relement Miljö Väst AB, <a href="/leverantor/rejlers-sverige-ab.html">Rejlers Sverige AB</a>, Structor Miljö Väst AB, <a href="/leverantor/bjerking-ab.html">Bjerking AB</a>, <a href="/leverantor/lynx-miljokonsult-ab.html">Lynx Miljökonsult AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/bengt-dahlgren-goteborg-ab.html">Bengt Dahlgren Göteborg AB</a>, <a href="/leverantor/pontarius-ab.html">Pontarius AB</a>, <a href="/leverantor/mitta-ab.html">Mitta AB</a>, Liljemark Consulting AB, <a href="/leverantor/enviroplanning-vastra-gotaland-ab.html">EnviroPlanning Västra Götaland AB</a>, <a href="/leverantor/undeko-ab.html">UNDEKO AB</a>, <a href="/leverantor/systra-ab.html">SYSTRA AB</a>, Västsvenska Miljökonsult AB</div><div class="m">Beslut 17 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-styr-regler-389183-2026.html">Servicearbeten och mindre entreprenader - Styr &amp; Regler</a></div><div class="w">Vann: Canmera Comfort AB, <a href="/leverantor/schneider-electric-sverige-ab.html">Schneider Electric Sverige AB</a>, KTC Control AB, Ventab Styr Aktiebolag, Nordomatic AB, <a href="/leverantor/inmatiq-mitt-ab.html">INMATIQ Mitt AB</a>, <a href="/leverantor/assemblin-el-ab.html">Assemblin El AB</a>, INUstyr AB, Ekelund Styr AB, Siemens Aktiebolag, Cr Fastighetsteknik AB, Jitea AB, Systeminstallation i Göteborg AB, VOLT 24 El&amp;Styr AB, SCADA Expert Sweden AB, <a href="/leverantor/ventilationskontroll-aeolus-aktiebolag.html">Ventilationskontroll Aeolus Aktiebolag</a>, El &amp; Ventilationsstyr i Väst AB</div><div class="m">Beslut 11 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-kyla-och-varmepumpsa-231747-2026.html">Servicearbeten och mindre entreprenader - Kyla- och värmepumpsanläggningar &amp; Ammoniak</a></div><div class="w">Vann: Kyl &amp; Industriteknik i Väst AB, Gunnar Karlsen Sverige AB, ER Kylinstallation AB, Canmera Comfort AB, Energiförbättring Väst Aktiebolag, Francks Kylindustri i Göteborg AB</div><div class="m">Beslut 10 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/tekniska-konsulter-fuktsakkunnig-366342-2026.html">Tekniska konsulter - Fuktsakkunnig</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, Pang Projektutveckling AB, <a href="/leverantor/sustera-green-building-ab.html">Sustera Green Building AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, Conservator Fuktreducering Svenska AB</div><div class="m">Beslut 6 feb. 2026</div></li>
+<li><div class="t"><a href="/upphandling/laddningsbart-bankkort-287876-2026.html">Laddningsbart bankkort</a></div><div class="w">Vann: <a href="/leverantor/swedbank-ab.html">Swedbank AB</a></div><div class="m">Beslut 4 feb. 2026 · Värde 11 704 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/servicearbeten-och-mindre-entreprenader-stangsel-220883-2026.html">Servicearbeten och mindre entreprenader - Stängsel</a></div><div class="w">Vann: Länssakerhet AB, Stängselbolaget AB, NTs Mark AB, Dahlströms Entreprenad AB, Mölndals Mark &amp; Grund HB</div><div class="m">Beslut 20 jan. 2026</div></li>
+<li><div class="t"><a href="/upphandling/inkopsanalyssystem-2026-147460-2026.html">Inköpsanalyssystem 2026</a></div><div class="w">Vann: Xpendio AB</div><div class="m">Beslut 19 jan. 2026 · Värde 3 240 000 kr</div></li>
 </ul>
+<p>Visar de 40 senaste av 48.</p>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (4)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (4)</li><li><a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a> (3)</li><li><a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a> (3)</li><li><a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a> (2)</li><li><a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (publ.)</a> (2)</li><li>Ivl Svenska Miljöinst AB (2)</li><li><a href="/leverantor/ramboll-sweden-ab.html">Ramboll Sweden AB</a> (2)</li><li><a href="/leverantor/poolia-ab.html">Poolia AB</a> (1)</li><li>PerformIQ AB (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (13 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (5 annonser)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (5 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (3 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (2 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (2 annonser)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (2 annonser)</li><li><a href="/bransch/98-ovriga-tjanster.html">Övriga tjänster</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (8 kontrakt)</li><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (5 kontrakt)</li><li><a href="/leverantor/norconsult-sverige-ab.html">Norconsult Sverige AB</a> (5 kontrakt)</li><li><a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a> (5 kontrakt)</li><li><a href="/leverantor/pontarius-ab.html">Pontarius AB</a> (4 kontrakt)</li><li><a href="/leverantor/bemannia-ab-publ.html">Bemannia AB (publ.)</a> (3 kontrakt)</li><li>Stiftelsen Göteborgs Kyrkliga Stadsmission (3 kontrakt)</li><li><a href="/leverantor/systra-ab.html">SYSTRA AB</a> (3 kontrakt)</li><li><a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a> (3 kontrakt)</li><li><a href="/leverantor/s5-solutions-ab.html">S5 Solutions AB</a> (3 kontrakt)</li><li><a href="/leverantor/karlander-konsult-ab.html">Karlander Konsult AB</a> (3 kontrakt)</li><li><a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a> (2 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (17 annonser)</li><li><a href="/bransch/50-reparation-och-underhall.html">Reparation och underhåll</a> (9 annonser)</li><li><a href="/bransch/85-vard-och-omsorg.html">Vård och omsorg</a> (7 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (6 annonser)</li><li><a href="/bransch/15-livsmedel-och-drycker.html">Livsmedel och drycker</a> (6 annonser)</li><li><a href="/bransch/18-klader-skor-och-arbetsklader.html">Kläder, skor och arbetskläder</a> (5 annonser)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (5 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (4 annonser)</li><li><a href="/bransch/77-skog-tradgard-och-gronytor.html">Skog, trädgård och grönytor</a> (3 annonser)</li><li><a href="/bransch/98-ovriga-tjanster.html">Övriga tjänster</a> (2 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -350,21 +150,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

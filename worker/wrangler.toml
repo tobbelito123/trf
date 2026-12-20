@@ -1,0 +1,26 @@
+# E-postbevakning för vembudar.se: api.vembudar.se. Se worker/README.md.
+name = "vembudar-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+routes = [{ pattern = "api.vembudar.se", custom_domain = true }]
+
+[vars]
+SITE = "https://www.vembudar.se"
+API = "https://api.vembudar.se"
+FROM = "upphandling@vembudar.se"
+REPLY_TO = "info@vembudar.se"
+
+[[kv_namespaces]]
+binding = "SUBS"
+id = "04c4a420285d4b33ac14295136016b12"
+
+# Utan RESEND_API_KEY skickas mejl via Email Routing, som bara når verifierade adresser (bra för test).
+[[send_email]]
+name = "MAILER"
+
+[triggers]
+crons = ["30 7 * * *"]
+
+[observability]
+enabled = true

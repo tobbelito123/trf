@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Specialfastigheter Sverige AB: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Specialfastigheter Sverige AB med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Specialfastigheter Sverige AB, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/specialfastigheter-sverige-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Specialfastigheter Sverige AB">
-  <meta property="og:description" content="Aktuella upphandlingar från Specialfastigheter Sverige AB med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Specialfastigheter Sverige AB, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/specialfastigheter-sverige-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Specialfastigheter Sverige AB", "description": "Aktuella upphandlingar från Specialfastigheter Sverige AB med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/specialfastigheter-sverige-ab.html", "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Specialfastigheter Sverige AB" href="/rss/myndighet/specialfastigheter-sverige-ab.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Specialfastigheter Sverige AB", "description": "Aktuella upphandlingar från Specialfastigheter Sverige AB, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/specialfastigheter-sverige-ab.html", "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Specialfastigheter Sverige AB", "item": "https://www.vembudar.se/myndighet/specialfastigheter-sverige-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,35 +49,73 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Specialfastigheter Sverige AB</p>
     <h1>Upphandlingar från Specialfastigheter Sverige AB</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-11">11 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>6</b><span>öppna för anbud</span></div><div class="stat"><b>10</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>10</b><span>tilldelningar</span></div></div>
-<p>Specialfastigheter Sverige AB i <a href="/upphandlingar/linkoping.html">Linköping</a> har publicerat 20 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>6</b><span>öppna för anbud</span></div><div class="stat"><b>10</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>32</b><span>tilldelningar senaste året</span></div><div class="stat"><b>6</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Specialfastigheter Sverige AB i <a href="/upphandlingar/linkoping.html">Linköping</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/790034-2026/html" rel="nofollow noopener" target="_blank">Renovering och ombyggnad av kontor, Stockholms län</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 400 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847643-2026/html" rel="nofollow noopener" target="_blank">BIM-viewer och informationsplattform för fastighetsförvaltning</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855836-2026/html" rel="nofollow noopener" target="_blank">BIM-viewer och informationsplattform för fastighetsförvaltning</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813131-2026/html" rel="nofollow noopener" target="_blank">DIS Upphandlingskonsulter och avtalsförvaltare</a></div><div class="m">Sista svarsdag 31 okt. 2036 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 24 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/776310-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem (DIS): Projekterings-, installationslednings- och entreprenadbesiktningsuppdrag Elkraftförsörjning</a></div><div class="m">Sista svarsdag 14 jan. 2037 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/791943-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem (DIS): Projekt- och byggledningsuppdrag, ledande roller</a></div><div class="m">Sista svarsdag 14 jan. 2037 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 200 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/renovering-och-ombyggnad-av-kontor-stockholms-lan-790034-2026.html">Renovering och ombyggnad av kontor, Stockholms län</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 400 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bim-viewer-och-informationsplattform-for-fastighetsforvaltni-847643-2026.html">BIM-viewer och informationsplattform för fastighetsförvaltning</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bim-viewer-och-informationsplattform-for-fastighetsforvaltni-855836-2026.html">BIM-viewer och informationsplattform för fastighetsförvaltning</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-upphandlingskonsulter-och-avtalsforvaltare-813131-2026.html">DIS Upphandlingskonsulter och avtalsförvaltare</a></div><div class="m">Sista svarsdag 31 okt. 2036 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 24 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-projekterings-installationslednin-776310-2026.html">Dynamiskt inköpssystem (DIS): Projekterings-, installationslednings- och entreprenadbesiktningsuppdrag Elkraftförsörjning</a></div><div class="m">Sista svarsdag 14 jan. 2037 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-dis-projekt-och-byggledningsuppdrag-l-791943-2026.html">Dynamiskt inköpssystem (DIS): Projekt- och byggledningsuppdrag, ledande roller</a></div><div class="m">Sista svarsdag 14 jan. 2037 · <a href="/upphandlingar/linkoping.html">Linköping</a> · Uppskattat värde 200 000 000 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Specialfastigheter Sverige AB?</h2>
+<section class="watch" data-kind="myndighet" data-key="specialfastigheter sverige ab" data-label="Specialfastigheter Sverige AB">
+  <h2>Bevaka upphandlingar från Specialfastigheter Sverige AB</h2>
+  <p>Få ett mejl när nya upphandlingar från Specialfastigheter Sverige AB publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/specialfastigheter-sverige-ab.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="/upphandling/e22-brand-och-utrymningslarm-halltorp-kalmar-566456-2026.html">E22 Brand-och utrymningslarm, Halltorp Kalmar</a></div><div class="w">Har avtalet: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Går ut 7 jan. 2027 · Värde 23 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bodetablering-skogome-104679-2026.html">Bodetablering Skogome</a></div><div class="w">Har avtalet: <a href="/leverantor/cramo-ab.html">Cramo AB</a></div><div class="m">Går ut 15 jan. 2027 · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/e27-hiss-halltorp-kalmar-ny-upphandling-424095-2026.html">E27 Hiss, Halltorp Kalmar ny upphandling</a></div><div class="w">Har avtalet: <a href="/leverantor/alt-hiss-ab.html">ALT Hiss AB</a></div><div class="m">Går ut 27 jan. 2027 · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/426533-2025/html" rel="nofollow noopener" target="_blank">E0 Markentreprenad Infra, Halltorp Kalmar</a></div><div class="w">Har avtalet: Wilzéns Mark AB</div><div class="m">Går ut 30 juni 2027 · Värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/646808-2025/html" rel="nofollow noopener" target="_blank">Ramavtal för hyra av moduluppställningar</a></div><div class="w">Har avtalet: <a href="/leverantor/adapteo-ab.html">Adapteo AB</a>, Expandia Moduler AB, Indus Sverige AB</div><div class="m">Går ut 31 aug. 2027 · Värde 75 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/720949-2025/html" rel="nofollow noopener" target="_blank">Managementkonsulter</a></div><div class="w">Har avtalet: McKinsey &amp; Company KB</div><div class="m">Går ut 14 sep. 2027</div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/861523-2026/html" rel="nofollow noopener" target="_blank">Närvärme Halltorp, Kalmar</a></div><div class="w">Vann: Solör Bioenergi Värme AB</div><div class="m">Beslut 6 nov. 2026 · Värde 150 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/783287-2026/html" rel="nofollow noopener" target="_blank">Konsulter KV Kalmar Syd</a></div><div class="w">Vann: Ingenjörsfirman Sverige AB, Invento vvs konsult AB, Kapena Consulting AB, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, EWM Solution AB</div><div class="m">Beslut 23 okt. 2026 · Värde 35 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/776281-2026/html" rel="nofollow noopener" target="_blank">Utförandeentreprenad Skogome E3 Byggnad 034, 035, 041, 042</a></div><div class="w">Vann: NCC Sverige AB (mark-anläggning)</div><div class="m">Beslut 2 okt. 2026 · Värde 292 789 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812379-2026/html" rel="nofollow noopener" target="_blank">KV Kalmar syd</a></div><div class="w">Vann: Multibygg Sydost AB, YLAB Larssons Bygg AB</div><div class="m">Beslut 2 okt. 2026 · Värde 1 900 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/758667-2026/html" rel="nofollow noopener" target="_blank">Projektförsäkring till totalentreprenaden Kriminalvårdsanläggning i Kalmar</a></div><div class="w">Vann: Gjensidige Sverige</div><div class="m">Beslut 18 sep. 2026 · Värde 4 362 775 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/760114-2026/html" rel="nofollow noopener" target="_blank">Projekt- och byggledningsuppdrag - SUA-klassade projekt</a></div><div class="w">Vann: <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/forsen-ab.html">Forsen AB</a></div><div class="m">Beslut 18 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/769462-2026/html" rel="nofollow noopener" target="_blank">Projekt- och byggledningsuppdrag</a></div><div class="w">Vann: <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/forsen-ab.html">Forsen AB</a>, <a href="/leverantor/hifab-ab.html">Hifab AB</a></div><div class="m">Beslut 18 sep. 2026 · Värde 225 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/757673-2026/html" rel="nofollow noopener" target="_blank">Utrednings- och projekteringsuppdrag</a></div><div class="w">Vann: <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, <a href="/leverantor/cowi-ab.html">Cowi AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/bengt-dahlgren-stockholm-ab.html">Bengt Dahlgren Stockholm AB</a>, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a></div><div class="m">Beslut 17 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/759792-2026/html" rel="nofollow noopener" target="_blank">Utrednings- och projekteringsuppdrag - SUA-klassade projekt</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/bengt-dahlgren-stockholm-ab.html">Bengt Dahlgren Stockholm AB</a></div><div class="m">Beslut 17 sep. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/697325-2026/html" rel="nofollow noopener" target="_blank">E23-2 Elkraft KVA Kalmar Syd</a></div><div class="w">Vann: Elajo El &amp; Energiteknik AB</div><div class="m">Beslut 14 sep. 2026 · Värde 45 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/narvarme-halltorp-kalmar-861523-2026.html">Närvärme Halltorp, Kalmar</a></div><div class="w">Vann: Solör Bioenergi Värme AB</div><div class="m">Beslut 6 nov. 2026 · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsulter-kv-kalmar-syd-783287-2026.html">Konsulter KV Kalmar Syd</a></div><div class="w">Vann: Ingenjörsfirman Sverige AB, Invento vvs konsult AB, Kapena Consulting AB, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, EWM Solution AB</div><div class="m">Beslut 23 okt. 2026 · Värde 35 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utforandeentreprenad-skogome-e3-byggnad-034-035-041-042-776281-2026.html">Utförandeentreprenad Skogome E3 Byggnad 034, 035, 041, 042</a></div><div class="w">Vann: NCC Sverige AB (mark-anläggning)</div><div class="m">Beslut 2 okt. 2026 · Värde 292 789 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kv-kalmar-syd-812379-2026.html">KV Kalmar syd</a></div><div class="w">Vann: Multibygg Sydost AB, YLAB Larssons Bygg AB</div><div class="m">Beslut 2 okt. 2026 · Värde 1 900 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/projektforsakring-till-totalentreprenaden-kriminalvardsanlag-758667-2026.html">Projektförsäkring till totalentreprenaden Kriminalvårdsanläggning i Kalmar</a></div><div class="w">Vann: Gjensidige Sverige</div><div class="m">Beslut 18 sep. 2026 · Värde 4 362 775 kr</div></li>
+<li><div class="t"><a href="/upphandling/projekt-och-byggledningsuppdrag-sua-klassade-projekt-760114-2026.html">Projekt- och byggledningsuppdrag - SUA-klassade projekt</a></div><div class="w">Vann: <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/forsen-ab.html">Forsen AB</a></div><div class="m">Beslut 18 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/projekt-och-byggledningsuppdrag-769462-2026.html">Projekt- och byggledningsuppdrag</a></div><div class="w">Vann: <a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a>, <a href="/leverantor/forsen-ab.html">Forsen AB</a>, <a href="/leverantor/hifab-ab.html">Hifab AB</a></div><div class="m">Beslut 18 sep. 2026 · Värde 225 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utrednings-och-projekteringsuppdrag-757673-2026.html">Utrednings- och projekteringsuppdrag</a></div><div class="w">Vann: <a href="/leverantor/afry-infrastructure-ab.html">AFRY Infrastructure AB</a>, <a href="/leverantor/cowi-ab.html">Cowi AB</a>, <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/bengt-dahlgren-stockholm-ab.html">Bengt Dahlgren Stockholm AB</a>, <a href="/leverantor/norconsult-ab.html">Norconsult AB</a></div><div class="m">Beslut 17 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/utrednings-och-projekteringsuppdrag-sua-klassade-projekt-759792-2026.html">Utrednings- och projekteringsuppdrag - SUA-klassade projekt</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">Sweco Sverige AB</a>, <a href="/leverantor/bengt-dahlgren-stockholm-ab.html">Bengt Dahlgren Stockholm AB</a></div><div class="m">Beslut 17 sep. 2026</div></li>
+<li><div class="t"><a href="/upphandling/e23-2-elkraft-kva-kalmar-syd-697325-2026.html">E23-2 Elkraft KVA Kalmar Syd</a></div><div class="w">Vann: Elajo El &amp; Energiteknik AB</div><div class="m">Beslut 14 sep. 2026 · Värde 45 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/e22-brand-och-utrymningslarm-halltorp-kalmar-566456-2026.html">E22 Brand-och utrymningslarm, Halltorp Kalmar</a></div><div class="w">Vann: <a href="/leverantor/bravida-sverige-ab.html">Bravida Sverige AB</a></div><div class="m">Beslut 9 juni 2026 · Värde 23 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/systemadministratorer-aveva-plant-scada-143598-2026.html">Systemadministratörer AVEVA Plant SCADA</a></div><div class="w">Vann: Scada Group AB</div><div class="m">Beslut 8 juni 2026 · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/byggledare-mark-kv-haparanda-273248-2026.html">Byggledare Mark, KV Haparanda</a></div><div class="w">Vann: <a href="/leverantor/forsen-ab.html">Forsen AB</a></div><div class="m">Beslut 29 maj 2026 · Värde 2 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/byggledare-installation-kv-haparanda-273746-2026.html">Byggledare Installation, KV Haparanda</a></div><div class="w">Vann: <a href="/leverantor/forsen-ab.html">Forsen AB</a></div><div class="m">Beslut 26 maj 2026 · Värde 2 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/e27-hiss-halltorp-kalmar-ny-upphandling-424095-2026.html">E27 Hiss, Halltorp Kalmar ny upphandling</a></div><div class="w">Vann: <a href="/leverantor/alt-hiss-ab.html">ALT Hiss AB</a></div><div class="m">Beslut 26 maj 2026 · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/byggledare-hus-kv-haparanda-217518-2026.html">Byggledare Hus, KV Haparanda</a></div><div class="w">Vann: <a href="/leverantor/forsen-ab.html">Forsen AB</a></div><div class="m">Beslut 8 maj 2026 · Värde 2 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsekvensprojekt-ystad-322099-2026.html">Konsekvensprojekt Ystad</a></div><div class="w">Vann: <a href="/leverantor/peab-sverige-ab.html">Peab Sverige AB</a></div><div class="m">Beslut 24 apr. 2026 · Värde 450 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kv-hogsbo-barn-och-ungdomsavdelning-141709-2026.html">KV Högsbo Barn och ungdomsavdelning</a></div><div class="w">Vann: <a href="/leverantor/skanska-direkt-ab.html">Skanska Direkt AB</a></div><div class="m">Beslut 17 apr. 2026 · Värde 100 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-143237-2026.html">Frivillig förhandsinsyn</a></div><div class="w">Vann: <a href="/leverantor/hypergene-ab.html">Hypergene AB</a></div><div class="m">Publicerad 16 mars 2026 · Värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/b0063-12214-kv-haparanda-om-och-nybyggnadsentreprenad-301649-2026.html">B0063 12214 KV Haparanda Om- och nybyggnadsentreprenad</a></div><div class="w">Vann: <a href="/leverantor/peab-sverige-ab.html">Peab Sverige AB</a></div><div class="m">Beslut 16 mars 2026 · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/projektforsakring-till-totalentreprenaden-kriminalvardsanlag-458204-2026.html">Projektförsäkring till totalentreprenaden Kriminalvårdsanläggning i Trelleborg</a></div><div class="w">Vann: Zürich Insurance plc (Irland), Filial Sverige</div><div class="m">Beslut 15 mars 2026 · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-143237-2026.html">Frivillig förhandsinsyn</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 2 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/kapacitetsokning-umea-180163-2026.html">Kapacitetsökning Umeå</a></div><div class="w">Vann: <a href="/leverantor/rekab-entreprenad-ab.html">Rekab Entreprenad AB</a></div><div class="m">Beslut 23 feb. 2026 · Värde 300 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/systemstod-for-hallbarhetsrapportering-243768-2026.html">Systemstöd för hållbarhetsrapportering</a></div><div class="w">Vann: Stratsys AB</div><div class="m">Beslut 23 feb. 2026 · Värde 4 320 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bodetablering-skogome-104679-2026.html">Bodetablering Skogome</a></div><div class="w">Vann: <a href="/leverantor/cramo-ab.html">Cramo AB</a></div><div class="m">Beslut 27 jan. 2026 · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kalkyltjanster-30210-2026.html">Kalkyltjänster</a></div><div class="w">Vann: Bk Beräkningskonsulter AB, <a href="/leverantor/af-infrastructure-ab-2.html">ÅF-Infrastructure AB</a>, Anderssons Byggnadsekonomi AB, Projektorienterarna i Stockholm AB, Ee Kalkyl AB</div><div class="m">Beslut 16 dec. 2025 · Värde 32 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utforandeentreprenad-skogome-e1-byggnad-033-036-043-040-65016-2026.html">Utförandeentreprenad Skogome E1 Byggnad 033, 036, 043, 040</a></div><div class="w">Vann: <a href="/leverantor/peab-sverige-ab.html">Peab Sverige AB</a></div><div class="m">Beslut 12 dec. 2025 · Värde 240 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utforandeentreprenad-skogome-e2-hd18-by037-66323-2026.html">Utförandeentreprenad Skogome E2 HD18 By037</a></div><div class="w">Vann: <a href="/leverantor/peab-sverige-ab.html">Peab Sverige AB</a></div><div class="m">Beslut 12 dec. 2025 · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/logistik-eldrift-och-sakerhetsansvarig-konsult-skogome-67405-2026.html">Logistik-Eldrift-och säkerhetsansvarig konsult Skogome</a></div><div class="w">Vann: TOCA Solutions AB</div><div class="m">Beslut 7 nov. 2025 · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/e0-hd05-infra-skogome-66170-2026.html">E0 HD05 Infra Skogome</a></div><div class="w">Vann: <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a></div><div class="m">Beslut 17 okt. 2025 · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/e1-totalentreprenad-etapp-1-halltorp-kalmar-65817-2026.html">E1 Totalentreprenad Etapp 1, Halltorp Kalmar</a></div><div class="w">Vann: Dynacon Construction Kalmar AB</div><div class="m">Beslut 2 okt. 2025 · Värde 150 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kapacitetsokning-karlskoga-67420-2026.html">Kapacitetsökning Karlskoga</a></div><div class="w">Vann: <a href="/leverantor/bygg-dialog-ab.html">Bygg Dialog AB</a></div><div class="m">Beslut 26 sep. 2025 · Värde 800 000 000 kr</div></li>
 </ul>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (4)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (2)</li><li><a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a> (2)</li><li><a href="/leverantor/forsen-ab.html">Forsen AB</a> (2)</li><li><a href="/leverantor/bengt-dahlgren-stockholm-ab.html">Bengt Dahlgren Stockholm AB</a> (2)</li><li>Solör Bioenergi Värme AB (1)</li><li>Ingenjörsfirman Sverige AB (1)</li><li>Invento vvs konsult AB (1)</li><li>Kapena Consulting AB (1)</li><li>EWM Solution AB (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (8 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (5 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (2 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (1 annonser)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (1 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (1 annonser)</li><li><a href="/bransch/09-bransle-el-och-energi.html">Bränsle, el och energi</a> (1 annonser)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/forsen-ab.html">Forsen AB</a> (5 kontrakt)</li><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (4 kontrakt)</li><li><a href="/leverantor/peab-sverige-ab.html">Peab Sverige AB</a> (4 kontrakt)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/tyrens-sverige-ab.html">Tyréns Sverige AB</a> (2 kontrakt)</li><li><a href="/leverantor/bengt-dahlgren-stockholm-ab.html">Bengt Dahlgren Stockholm AB</a> (2 kontrakt)</li><li>Solör Bioenergi Värme AB (1 kontrakt)</li><li>Ingenjörsfirman Sverige AB (1 kontrakt)</li><li>Invento vvs konsult AB (1 kontrakt)</li><li>Kapena Consulting AB (1 kontrakt)</li><li>EWM Solution AB (1 kontrakt)</li><li>NCC Sverige AB (mark-anläggning) (1 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (15 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (13 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (3 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (3 annonser)</li><li><a href="/bransch/42-industrimaskiner.html">Industrimaskiner</a> (2 annonser)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (2 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (1 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (1 annonser)</li><li><a href="/bransch/09-bransle-el-och-energi.html">Bränsle, el och energi</a> (1 annonser)</li><li><a href="/bransch/44-byggmaterial.html">Byggmaterial</a> (1 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -343,21 +142,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

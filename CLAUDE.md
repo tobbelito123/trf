@@ -14,13 +14,27 @@ documents and portal. Plain static HTML site, no build step, no framework. Full 
 context is in `llms.txt` at the repo root.
 
 **Generated data pages (since 2026-12-20).** `scripts/fetch_ted.py` fetches all of Sweden (last 90
-days) and writes `data/ted.json` (notices you can bid on, used by the start page) and
-`data/awards.json` (contract award notices: who won). `scripts/build_pages.py` then builds static
-pages from both: `/upphandlingar/` (per city), `/bransch/` (per CPV division), `/myndighet/` (per
-buyer), `/leverantor/` (per winning company, company names only, never org numbers: for sole
-traders that's a personnummer) and `/vem-vann/`, plus `sitemap-data.xml` and the block between
-`<!-- BROWSE:START -->` and `<!-- BROWSE:END -->` in `index.html`. `data/pages.json` remembers every
-page ever built so none of them disappears. The GitHub Action runs both daily and commits the result.
+days) into `data/ted.json` (notices you can bid on, used by the start page) and `data/awards.json`
+(contract award notices). `scripts/build_pages.py` merges both into `data/history.json` (one line per
+TED notice, kept forever; backfilled once from October 2023 with `scripts/backfill.py`) and builds:
+`/upphandling/` (one page per procurement, notice and award linked by procedure-identifier, for
+everything published in the last year), `/upphandlingar/` (per city), `/bransch/` (per CPV division),
+`/myndighet/` (per buyer), `/leverantor/` (per winning company: company names only, never org
+numbers, which for sole traders are personnummer), `/vem-vann/`, `/avtal-som-loper-ut/` (contract end
+dates from award notices), RSS feeds under `/rss/`, `sitemap-data.xml`, `data/nya.json` (new notices
+for the e-mail alerts) and the block between `<!-- BROWSE:START -->` and `<!-- BROWSE:END -->` in
+`index.html`. `data/pages.json` remembers every page ever built so none of them disappears. Shared
+CSS for these pages is `assets/data.css`, generated from `kunskap.html`'s style block. The GitHub
+Action runs fetch + build daily and commits the result.
+
+**E-postbevakning** (`worker/`, Cloudflare Worker `vembudar-api` on `api.vembudar.se`). Signup boxes
+on the generated pages and the start page post to `/subscribe`; double opt-in via `/confirm`,
+one-click `/unsubscribe`, and a daily cron (07:30 UTC) mails each active subscription the notices from
+`data/nya.json` it hasn't had yet. Subscriptions live in KV namespace `vembudar-subs`
+(`sub:<id>`, `tok:<token>`, `em:<email>`). List them with `node worker/signups.mjs`. Mail goes through
+Resend if the secret `RESEND_API_KEY` is set, otherwise through Email Routing, which only reaches
+verified addresses. The boxes are hidden until `ON = true` in `assets/watch.js` (test with
+`?bevakning=test`). Deploy: `cd worker && CLOUDFLARE_ACCOUNT_ID=67ef928ed6fc5aca2d946014ee8451b7 npx wrangler@4 deploy`.
 
 ## Language — required
 
@@ -109,7 +123,8 @@ Pages deploy. No PR, no branch.
 Don't modify `index.html`, `faq.html`, `ordlista.html`, `cpv-koder.html`,
 `direktupphandling.html`, `ramavtal.html`, `jamfor-upphandlingstjanster.html`, `kontakt.html`,
 `studieteknik-lou.html`, `prov-offentlig-upphandling.html`, anything under `data/`, `scripts/`,
-`upphandlingar/`, `bransch/`, `myndighet/`, `leverantor/`, `vem-vann/`, `sitemap-data.xml`,
+`upphandling/`, `upphandlingar/`, `bransch/`, `myndighet/`, `leverantor/`, `vem-vann/`,
+`avtal-som-loper-ut/`, `rss/`, `worker/`, `assets/data.css`, `assets/menu.js`, `assets/watch.js`, `sitemap-data.xml`,
 `quiz/`, `cad/`, or `viking/`, or the site's core TED-fetching logic, as part of this pipeline.
 The one exception is the single backward-link edit to `kunskap.html`'s "Läs vidare" list (or
 another pipeline-written guide) described in step 5. This automation adds one new HTML file per

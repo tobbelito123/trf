@@ -9,6 +9,7 @@ const sortEl   = document.getElementById('sortOrder');
 const resetBtn = document.getElementById('resetFilters');
 const emptyEl  = document.getElementById('emptyState');
 const emptyResetBtn = document.getElementById('emptyReset');
+const cityEl   = document.getElementById('cityFilter');
 
 let items = [];
 let view  = [];
@@ -265,7 +266,7 @@ function render(resetLoadedCount = true) { // ********** Lade till flagga ******
       <div class="card-top">
         <div>
           ${cat ? `<span class="cat">${escapeHtml(cat)}</span>` : ''}
-          <h3 class="title">${escapeHtml(title)}${n.has_sv ? '' : '<span class="badge">engelsk titel</span>'}</h3>
+          <h3 class="title">${n.vb ? `<a href="${n.vb}">${escapeHtml(title)}</a>` : escapeHtml(title)}${n.has_sv ? '' : '<span class="badge">engelsk titel</span>'}</h3>
         </div>
         ${dueBadge(n.deadline)}
       </div>
@@ -315,6 +316,7 @@ function resetFilters() {
   if (qEl) qEl.value = '';
   if (onlySvEl) onlySvEl.checked = false;
   if (cpvEl) cpvEl.value = 'ALL';
+  if (cityEl) cityEl.value = 'ALLA';
   if (sortEl) sortEl.value = 'published';
   pills.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.city === 'ALLA')));
   render();
@@ -386,10 +388,25 @@ async function init() {
         amount: amt?.amount || null,
         ccy: amt?.ccy || null,
 
+        vb: n.vb || null,
         deadline: pickDeadline(n),
         cpv2
       };
     });
+
+    // Ortväljare med alla orter i datan (snabbknapparna täcker bara de största).
+    if (cityEl) {
+      const counts = {};
+      for (const it of items) if (it.city) { const c = niceCity(it.city); counts[c] = (counts[c] || 0) + 1; }
+      Object.keys(counts).sort((a, b) => a.localeCompare(b, 'sv')).forEach(c => {
+        const o = document.createElement('option'); o.value = c; o.textContent = `${c} (${counts[c]})`; cityEl.appendChild(o);
+      });
+    }
+    // ?q=städ&ort=Umeå&cpv=45 i adressen (sökrutan i Google använder ?q=).
+    const qs = new URLSearchParams(location.search);
+    if (qs.get('q') && qEl) qEl.value = qs.get('q');
+    if (qs.get('ort')) setCity(niceCity(qs.get('ort')));
+    if (qs.get('cpv') && cpvEl) { cpvEl.value = qs.get('cpv'); activeCpv = cpvEl.value || 'ALL'; }
 
     render();
   } catch (e) {
@@ -411,12 +428,27 @@ if (sortEl) sortEl.addEventListener('change', () => {
 });
 if (resetBtn) resetBtn.addEventListener('click', resetFilters);
 if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetFilters);
-pills.forEach(btn => btn.addEventListener('click', () => {
-  pills.forEach(b => b.setAttribute('aria-pressed', 'false'));
-  btn.setAttribute('aria-pressed', 'true');
-  activeCity = btn.dataset.city || 'ALLA';
-  render();
-}));
+function setCity(c) {
+  activeCity = c || 'ALLA';
+  pills.forEach(b => b.setAttribute('aria-pressed', String((b.dataset.city || '').toLowerCase() === activeCity.toLowerCase())));
+  if (cityEl) cityEl.value = [...cityEl.options].some(o => o.value === activeCity) ? activeCity : 'ALLA';
+}
+pills.forEach(btn => btn.addEventListener('click', () => { setCity(btn.dataset.city); render(); }));
+if (cityEl) cityEl.addEventListener('change', () => { setCity(cityEl.value); render(); });
+
+// "Bevaka den här sökningen" på startsidan: skickar aktuella filter till bevakningen (assets/watch.js).
+const searchWatch = document.getElementById('searchWatch');
+if (searchWatch) searchWatch.querySelector('form').addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (!window.vbWatch) return;
+  const f = {}, parts = [];
+  if (activeCity !== 'ALLA') { f.ort = activeCity.toLowerCase(); parts.push(`i ${niceCity(activeCity)}`); }
+  if (activeCpv !== 'ALL') { f.bransch = activeCpv; parts.push(`CPV ${activeCpv}`); }
+  const q = ((qEl && qEl.value) || '').trim();
+  if (q) { f.q = q.toLowerCase(); parts.push(`"${q}"`); }
+  f.label = parts.length ? parts.join(', ') : 'alla nya upphandlingar';
+  window.vbWatch(f, e.target.email.value.trim(), searchWatch.querySelector('.msg'), e.target.querySelector('button'));
+});
 if (listEl) init();
 
 function updateItemListSchema() {

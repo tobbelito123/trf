@@ -4,259 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Peab Anläggning AB: vunna offentliga upphandlingar | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar som Peab Anläggning AB har vunnit enligt TED, med köpare, beslutsdatum och värde." />
+  <meta name="description" content="Offentliga upphandlingar som Peab Anläggning AB har vunnit enligt TED, med köpare, värde och när avtalen går ut." />
   <link rel="canonical" href="https://www.vembudar.se/leverantor/peab-anlaggning-ab.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar som Peab Anläggning AB har vunnit">
-  <meta property="og:description" content="Offentliga upphandlingar som Peab Anläggning AB har vunnit enligt TED, med köpare, beslutsdatum och värde.">
+  <meta property="og:description" content="Offentliga upphandlingar som Peab Anläggning AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.">
   <meta property="og:url" content="https://www.vembudar.se/leverantor/peab-anlaggning-ab.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Peab Anläggning AB har vunnit", "description": "Offentliga upphandlingar som Peab Anläggning AB har vunnit enligt TED, med köpare, beslutsdatum och värde.", "url": "https://www.vembudar.se/leverantor/peab-anlaggning-ab.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar som Peab Anläggning AB har vunnit", "description": "Offentliga upphandlingar som Peab Anläggning AB har vunnit enligt TED, med köpare, värde och när avtalen går ut.", "url": "https://www.vembudar.se/leverantor/peab-anlaggning-ab.html", "dateModified": "2026-12-01", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Vem vann?", "item": "https://www.vembudar.se/vem-vann/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar som Peab Anläggning AB har vunnit", "item": "https://www.vembudar.se/leverantor/peab-anlaggning-ab.html"}]}</script>
 </head>
 <body>
@@ -275,6 +34,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,26 +48,115 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/vem-vann/">Vem vann?</a> › Upphandlingar som Peab Anläggning AB har vunnit</p>
     <h1>Upphandlingar som Peab Anläggning AB har vunnit</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-01">1 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>12</b><span>vunna upphandlingar senaste 90 dagarna</span></div></div>
+<div class="stats"><div class="stat"><b>52</b><span>vunna upphandlingar senaste året</span></div><div class="stat"><b>121</b><span>totalt sedan hösten 2023</span></div><div class="stat"><b>17</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där Peab Anläggning AB står som vinnare i tilldelningsmeddelanden publicerade i TED. Värdet gäller hela upphandlingen. Har flera leverantörer fått kontrakt, till exempel i ett ramavtal, delas värdet mellan dem.</p>
+<h2>Avtal som går ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/449644-2025/html" rel="nofollow noopener" target="_blank">Vinterväghållning</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 3 796 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/14708-2025/html" rel="nofollow noopener" target="_blank">Söderholmen</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 1 feb. 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 77 950 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/parkanlaggningsarbeten-40529-2026.html">Parkanläggningsarbeten</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/spectra-stockholm-ab.html">Spectra Stockholm AB</a>, <a href="/leverantor/lestra-entreprenad-sverige-ab.html">Lestra Entreprenad Sverige AB</a>, <a href="/leverantor/nasselgrundet-anlaggning-ab.html">Nässelgrundet Anläggning AB</a></div><div class="m">Går ut 26 feb. 2027 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · <a href="/upphandlingar/tumba.html">Tumba</a></div></li>
+<li><div class="t"><a href="/upphandling/kontrakt-avseende-renovering-kaj-etapp-3-skeppsholmen-338361-2026.html">Kontrakt avseende renovering kaj etapp 3 Skeppsholmen</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 31 mars 2027 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 64 041 826 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/150661-2024/html" rel="nofollow noopener" target="_blank">Gräsklippning, förskolor och särskilda bostäder</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 18 apr. 2027 · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 1 434 411 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-markentreprenader-113183-2026.html">Ramavtal - Markentreprenader</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Göteborgs Mark o Trädgård AB, Lerab AB</div><div class="m">Går ut 29 apr. 2027 · kan förlängas · <a href="/myndighet/orust-kommun.html">Orust kommun</a> · <a href="/upphandlingar/henan.html">Henån</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/632033-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Utemiljö FO4, FO5, FO6</a></div><div class="w">Har avtalet: D.N. Trädgård &amp; Markskötsel AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 30 apr. 2027 · <a href="/myndighet/aktiebolaget-stockholmshem.html">Aktiebolaget Stockholmshem</a> · Skärholmen</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/742138-2023/html" rel="nofollow noopener" target="_blank">Ombyggnad av E22 trafikplats Lund Södra och Väg 108 Staffanstorp - Lund</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 28 maj 2027 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="/upphandling/service-och-reparation-av-entreprenadmaskiner-och-handhallna-286092-2026.html">Service och reparation av entreprenadmaskiner och handhållna maskiner Södra enheten</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/maskinparken-sverige-ab.html">Maskinparken Sverige AB</a>, Tegaberget Maskin och Motor AB</div><div class="m">Går ut 8 juni 2027 · <a href="/myndighet/kyrkogardsforvaltningen.html">Kyrkogårdsförvaltningen</a> · <a href="/upphandlingar/stockholm-globen.html">Stockholm-Globen</a></div></li>
+<li><div class="t"><a href="/upphandling/service-och-reparation-av-entreprenadmaskiner-norra-enheten-285062-2026.html">Service och reparation av entreprenadmaskiner Norra enheten</a></div><div class="w">Har avtalet: <a href="/leverantor/maskinparken-sverige-ab.html">Maskinparken Sverige AB</a>, Tegaberget Maskin och Motor AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 8 juni 2027 · <a href="/myndighet/kyrkogardsforvaltningen.html">Kyrkogårdsförvaltningen</a> · <a href="/upphandlingar/stockholm-globen.html">Stockholm-Globen</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/96713-2024/html" rel="nofollow noopener" target="_blank">Lärje uppställningsspår, Göteborg. Totalentreprenad</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 30 juni 2027 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/417508-2024/html" rel="nofollow noopener" target="_blank">Entreprenadupphandling - Mark- och anläggningsarbeten</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a>, Mark &amp; Miljö i Ljungby AB</div><div class="m">Går ut 30 aug. 2027 · <a href="/myndighet/vidingehem-ab.html">Vidingehem AB</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Värde 165 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-ny-vattenreservoar-munkegarde-417411-2026.html">Upphandling Ny vattenreservoar Munkegärde</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 1 sep. 2027 · <a href="/myndighet/kungalvs-kommun.html">Kungälvs kommun</a> · <a href="/upphandlingar/kungalv.html">Kungälv</a> · Värde 130 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/721385-2025/html" rel="nofollow noopener" target="_blank">Ramavtal VA-entreprenader</a></div><div class="w">Har avtalet: <a href="/leverantor/sveab-anlaggning-ab.html">Sveab Anläggning AB</a>, <a href="/leverantor/jarfalla-va-byggentreprenad-aktiebolag.html">Järfälla Va- &amp; Byggentreprenad Aktiebolag</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 15 sep. 2027 · <a href="/myndighet/danderyds-kommun.html">Danderyds Kommun</a> · <a href="/upphandlingar/djursholm.html">Djursholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/260479-2025/html" rel="nofollow noopener" target="_blank">Vinterväghållning och sandupptagning</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 1 okt. 2027 · kan förlängas · <a href="/myndighet/sigtuna-kommun.html">Sigtuna kommun</a> · <a href="/upphandlingar/marsta.html">Märsta</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/265298-2025/html" rel="nofollow noopener" target="_blank">Väg 27 förbi Bor</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Går ut 12 okt. 2027 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 238 331 972 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/197635-2024/html" rel="nofollow noopener" target="_blank">Markarbete Va-avdelningen Skövde kommun</a></div><div class="w">Har avtalet: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a>, Anläggningsgruppen AB</div><div class="m">Går ut 30 okt. 2027 · <a href="/myndighet/skovde-kommun.html">Skövde kommun</a> · <a href="/upphandlingar/skovde.html">Skövde</a> · Värde 25 000 000 kr</div></li>
+</ul>
 <h2>Vunna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/753193-2026/html" rel="nofollow noopener" target="_blank">Väg 160 Nösnäsmotet kollektivtrafikkörfält, Utförandeentreprenad</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 8 669 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/737295-2026/html" rel="nofollow noopener" target="_blank">Integrerat brounderhåll Dalarnas län 2027-2029</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 7 okt. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 31 728 113 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/832388-2026/html" rel="nofollow noopener" target="_blank">Kollektivtrafikåtgärder på Rågsvedsvägen vid Mellanvägsbacken &amp; vid Huddingevägen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 9 483 544 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/720159-2026/html" rel="nofollow noopener" target="_blank">Vinterväghållning Tumba-Vårsta</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 30 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · <a href="/upphandlingar/tumba.html">Tumba</a> · Värde 28 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/716661-2026/html" rel="nofollow noopener" target="_blank">Manuella och motormanuella åtgärder i naturreservat och andra värdefulla naturområden: friluftsliv, naturvård, gränsmarkering mm</a></div><div class="w">Vann: Verde&#x27;s Naturvård AB, Logmann AB, Biomedia Omberg, Landskapslaboratoriet AB, Ängsskallran AB, Ekstugans Gård AB, Monika Gustafsson, Farmartjänst i Nyköping Aktiebolag, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Stellan Gustavsson, Maria Fredrixon, Hästens Storskogsentreprenad AB, SP Utemiljö AB, Sävö gård, Rågö Gård/Marie Holst, MRDS Skog, Slåttergubbens ekologiska fågelmat AB, Svensk Vassklippning AB, Svensk Naturvård AB, A.G Slåtter&amp;Tjänster AB, Kolmården skogsservice AB</div><div class="m">Beslut 24 sep. 2026 · <a href="/myndighet/lansstyrelsen-i-sodermanlands-lan.html">Länsstyrelsen i Södermanlands Län</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/701925-2026/html" rel="nofollow noopener" target="_blank">Markarydsbanan bdl 931, Knäred ny mötesstation, entreprenad UE</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 23 sep. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 74 184 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/682492-2026/html" rel="nofollow noopener" target="_blank">Anläggande av intagsledningar i Dalälven, råvattenstation samt ledningar till förbehandlingsverk i Skutskär</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning Ab</a></div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 54 375 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/675307-2026/html" rel="nofollow noopener" target="_blank">Byggnation av Frösåkervägen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 14 sep. 2026 · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 43 347 654 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/767289-2026/html" rel="nofollow noopener" target="_blank">Ramavtal reparation, om- och nybyggnation av mindre VA-anläggningar</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 9 sep. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/661000-2026/html" rel="nofollow noopener" target="_blank">E-län väg 881 Ny GC-väg längs Djurövägen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 66 323 715 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/686745-2026/html" rel="nofollow noopener" target="_blank">Ramavtal- Byggtjänster</a></div><div class="w">Vann: LIHAB, Lindbergh &amp; Hagelin Byggnads Aktiebolag, Picea Bygg AB, <a href="/leverantor/bab-bygg-ab.html">BAB bygg AB</a>, Lindwalls Bygg AB, Metrosyd AB, Metrolit Service Aktiebolag, Nyab Sverige AB, Jiben AB, NYAB Mälardalen AB, Bygg GG i Östergötland AB, Han sa Byggservice AB, Nordiska Ytskiktsbolaget AB, PC Gruppen Sweden AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Treano Bygg AB, <a href="/leverantor/rune-adielsson-byggnads-aktiebolag.html">Rune Adielsson Byggnads Aktiebolag</a>, Nybergs Entreprenad Aktiebolag</div><div class="m">Beslut 2 juli 2026 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/794404-2026/html" rel="nofollow noopener" target="_blank">Vinterväghållning</a></div><div class="w">Vann: Henrik Isbergs Entreprenad AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Stockens Grönsaker AB, Farmartjänst Kungsbacka AB, Hagryd Kvarn</div><div class="m">Beslut 19 sep. 2024 · <a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> · <a href="/upphandlingar/kungsbacka.html">Kungsbacka</a></div></li>
+<li><div class="t"><a href="/upphandling/vag-160-nosnasmotet-kollektivtrafikkorfalt-utforandeentrepre-753193-2026.html">Väg 160 Nösnäsmotet kollektivtrafikkörfält, Utförandeentreprenad</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 8 669 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/integrerat-brounderhall-dalarnas-lan-2027-2029-737295-2026.html">Integrerat brounderhåll Dalarnas län 2027-2029</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 7 okt. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 31 728 113 kr</div></li>
+<li><div class="t"><a href="/upphandling/kollektivtrafikatgarder-pa-ragsvedsvagen-vid-mellanvagsbacke-832388-2026.html">Kollektivtrafikåtgärder på Rågsvedsvägen vid Mellanvägsbacken &amp; vid Huddingevägen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 6 okt. 2026 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 9 483 544 kr</div></li>
+<li><div class="t"><a href="/upphandling/vintervaghallning-tumba-varsta-720159-2026.html">Vinterväghållning Tumba-Vårsta</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 30 sep. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · <a href="/upphandlingar/tumba.html">Tumba</a> · Värde 28 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/manuella-och-motormanuella-atgarder-i-naturreservat-och-andr-716661-2026.html">Manuella och motormanuella åtgärder i naturreservat och andra värdefulla naturområden: friluftsliv, naturvård, gränsmarkering mm</a></div><div class="w">Vann: Verde&#x27;s Naturvård AB, Logmann AB, Biomedia Omberg, Landskapslaboratoriet AB, Ängsskallran AB, Ekstugans Gård AB, Monika Gustafsson, Farmartjänst i Nyköping Aktiebolag, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Stellan Gustavsson, Maria Fredrixon, Hästens Storskogsentreprenad AB, <a href="/leverantor/sp-utemiljo-ab.html">SP Utemiljö AB</a>, Sävö gård, Rågö Gård/Marie Holst, MRDS Skog, Slåttergubbens ekologiska fågelmat AB, Svensk Vassklippning AB, Svensk Naturvård AB, A.G Slåtter&amp;Tjänster AB, Kolmården skogsservice AB</div><div class="m">Beslut 24 sep. 2026 · <a href="/myndighet/lansstyrelsen-i-sodermanlands-lan.html">Länsstyrelsen i Södermanlands Län</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a></div></li>
+<li><div class="t"><a href="/upphandling/markarydsbanan-bdl-931-knared-ny-motesstation-entreprenad-ue-701925-2026.html">Markarydsbanan bdl 931, Knäred ny mötesstation, entreprenad UE</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 23 sep. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 74 184 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/anlaggande-av-intagsledningar-i-dalalven-ravattenstation-sam-682492-2026.html">Anläggande av intagsledningar i Dalälven, råvattenstation samt ledningar till förbehandlingsverk i Skutskär</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning Ab</a></div><div class="m">Beslut 17 sep. 2026 · <a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 54 375 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/byggnation-av-frosakervagen-675307-2026.html">Byggnation av Frösåkervägen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 14 sep. 2026 · <a href="/myndighet/vasteras-stad.html">Västerås stad</a> · <a href="/upphandlingar/vasteras.html">Västerås</a> · Värde 43 347 654 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-reparation-om-och-nybyggnation-av-mindre-va-anlaggn-767289-2026.html">Ramavtal reparation, om- och nybyggnation av mindre VA-anläggningar</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 9 sep. 2026 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a></div></li>
+<li><div class="t"><a href="/upphandling/e-lan-vag-881-ny-gc-vag-langs-djurovagen-661000-2026.html">E-län väg 881 Ny GC-väg längs Djurövägen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 4 sep. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 66 323 715 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-byggtjanster-686745-2026.html">Ramavtal- Byggtjänster</a></div><div class="w">Vann: LIHAB, Lindbergh &amp; Hagelin Byggnads Aktiebolag, Picea Bygg AB, <a href="/leverantor/bab-bygg-ab.html">BAB bygg AB</a>, Lindwalls Bygg AB, <a href="/leverantor/metrosyd-ab.html">Metrosyd AB</a>, <a href="/leverantor/metrolit-service-aktiebolag.html">Metrolit Service Aktiebolag</a>, <a href="/leverantor/nyab-sverige-ab.html">Nyab Sverige AB</a>, <a href="/leverantor/jiben-ab.html">Jiben AB</a>, <a href="/leverantor/nyab-malardalen-ab.html">NYAB Mälardalen AB</a>, Bygg GG i Östergötland AB, Han sa Byggservice AB, <a href="/leverantor/nordiska-ytskiktsbolaget-ab.html">Nordiska Ytskiktsbolaget AB</a>, <a href="/leverantor/pc-gruppen-sweden-ab.html">PC Gruppen Sweden AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/treano-bygg-ab.html">Treano Bygg AB</a>, <a href="/leverantor/rune-adielsson-byggnads-aktiebolag.html">Rune Adielsson Byggnads Aktiebolag</a>, Nybergs Entreprenad Aktiebolag</div><div class="m">Beslut 2 juli 2026 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-yrkesarbetare-for-gronyteskotsel-och-planteringsarb-309014-2026.html">Ramavtal yrkesarbetare för grönyteskötsel och planteringsarbeten</a></div><div class="w">Vann: <a href="/leverantor/skapland-ab.html">Skapland AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, SKB Anläggning &amp; Skötsel AB</div><div class="m">Beslut 15 juni 2026 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/e-103-ramavtal-finentreprenader-projekt-slakthusomradet-258938-2026.html">E-103 Ramavtal finentreprenader, projekt Slakthusområdet</a></div><div class="w">Vann: <a href="/leverantor/marbit-aktiebolag.html">Marbit Aktiebolag</a>, <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 9 juni 2026 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/service-och-reparation-av-entreprenadmaskiner-och-handhallna-286092-2026.html">Service och reparation av entreprenadmaskiner och handhållna maskiner Södra enheten</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/maskinparken-sverige-ab.html">Maskinparken Sverige AB</a>, Tegaberget Maskin och Motor AB</div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/kyrkogardsforvaltningen.html">Kyrkogårdsförvaltningen</a> · <a href="/upphandlingar/stockholm-globen.html">Stockholm-Globen</a></div></li>
+<li><div class="t"><a href="/upphandling/service-och-reparation-av-entreprenadmaskiner-norra-enheten-285062-2026.html">Service och reparation av entreprenadmaskiner Norra enheten</a></div><div class="w">Vann: <a href="/leverantor/maskinparken-sverige-ab.html">Maskinparken Sverige AB</a>, Tegaberget Maskin och Motor AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 5 juni 2026 · <a href="/myndighet/kyrkogardsforvaltningen.html">Kyrkogårdsförvaltningen</a> · <a href="/upphandlingar/stockholm-globen.html">Stockholm-Globen</a></div></li>
+<li><div class="t"><a href="/upphandling/snorojning-och-stad-avs-2026-264225-2026.html">Snöröjning och städ ÅVS 2026</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 2 juni 2026 · <a href="/myndighet/uppsala-vatten-och-avfall-ab.html">Uppsala Vatten och Avfall AB</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 64 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vagracken-251614-2026.html">Vägräcken</a></div><div class="w">Vann: <a href="/leverantor/terranor-ab.html">Terranor AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 28 maj 2026 · <a href="/myndighet/laholms-kommun.html">Laholms kommun</a> · <a href="/upphandlingar/laholm.html">Laholm</a> · Värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-ny-vattenreservoar-munkegarde-417411-2026.html">Upphandling Ny vattenreservoar Munkegärde</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 22 maj 2026 · <a href="/myndighet/kungalvs-kommun.html">Kungälvs kommun</a> · <a href="/upphandlingar/kungalv.html">Kungälv</a> · Värde 130 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-avseende-ledningsfornyelse-va-109443-2026.html">Ramavtal avseende ledningsförnyelse VA</a></div><div class="w">Vann: AXEDA Entreprenad AB, <a href="/leverantor/infrakraft-sverige-ab.html">Infrakraft Sverige AB</a>, <a href="/leverantor/ncc-industry-aktiebolag.html">NCC Industry Aktiebolag</a>, <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/pollex-aktiebolag.html">Pollex Aktiebolag</a>, <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a>, Sten &amp;amp; Vägarbeten AB, T3 Anläggning 2 AB</div><div class="m">Beslut 30 apr. 2026 · <a href="/myndighet/karlstads-kommun.html">Karlstads kommun</a> · <a href="/upphandlingar/karlstad.html">Karlstad</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-markentreprenader-113183-2026.html">Ramavtal - Markentreprenader</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Göteborgs Mark o Trädgård AB, Lerab AB</div><div class="m">Beslut 23 apr. 2026 · <a href="/myndighet/orust-kommun.html">Orust kommun</a> · <a href="/upphandlingar/henan.html">Henån</a></div></li>
+<li><div class="t"><a href="/upphandling/1-bekampning-av-ogras-och-invasiva-vaxtarter-83858-2026.html">1 Bekämpning av ogräs och invasiva växtarter</a></div><div class="w">Vann: <a href="/leverantor/progreen-sverige-ab.html">ProGreen Sverige AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 17 apr. 2026 · <a href="/myndighet/angelholms-kommun.html">Ängelholms kommun</a> · <a href="/upphandlingar/angelholm.html">Ängelholm</a></div></li>
+<li><div class="t"><a href="/upphandling/schakt-och-gravtjanster-314933-2026.html">Schakt- och grävtjänster</a></div><div class="w">Vann: <a href="/leverantor/hellstens-bygg-och-entreprenad-i-eskilstuna-ab.html">Hellsténs Bygg och Entreprenad i Eskilstuna AB</a>, <a href="/leverantor/salboheds-bygg-o-anlaggningstjanst-ab.html">Salboheds Bygg o Anläggningstjänst AB</a>, <a href="/leverantor/spectra-sverige-ab.html">Spectra Sverige AB</a>, <a href="/leverantor/svevia-ab-publ.html">Svevia AB (publ)</a>, <a href="/leverantor/garol-utemiljo-ab.html">GAROL Utemiljö AB</a>, SENTERRA Sverige AB, <a href="/leverantor/lestra-entreprenad-sverige-ab.html">Lestra Entreprenad Sverige AB</a>, GSCC Entreprenad AB, Optivia AB, SMJ Ent AB, Annelund Åkeri &amp; Entreprenad AB, Garnborns Åkeri och Maskin Aktiebolag, <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a>, Annebergs Bygg &amp; Anläggning AB, <a href="/leverantor/infrakraft-kristianstad-ab.html">Infrakraft Kristianstad AB</a>, FORIA AB, JLT MarkCenter AB, Asfaltbolaget Sverige AB, <a href="/leverantor/rock-entreprenad-ab.html">Rock Entreprenad AB</a>, <a href="/leverantor/mark-energibyggarna-i-goteborg-aktiebolag.html">Mark &amp; Energibyggarna i Göteborg Aktiebolag</a>, AEB Anläggningsentreprenader AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Grävtjänst i Götene AB, <a href="/leverantor/jkn-entreprenad-ab.html">JKN Entreprenad AB</a>, Markteknik Sverige AB, <a href="/leverantor/markbygg-anlaggning-vast-ab.html">Markbygg Anläggning Väst AB</a>, Bäckström Stockholm Aktiebolag, Mathias &amp; Anders Schakt AB, Aktiebolaget Gilbert Gustafssons Entreprenadfirma, Kaj Johansson Åkeri AB, <a href="/leverantor/va-gruppen-entreprenad-ab.html">VA Gruppen Entreprenad AB</a>, <a href="/leverantor/terranor-ab.html">Terranor AB</a>, <a href="/leverantor/gdl-anlaggning-miljo-ab.html">GDL Anläggning &amp; Miljö AB</a>, LJ mark &amp; anläggningar AB, VA Gruppen Mälardalen AB, BIVAB Entreprenad AB, Birger Hellbergs Entreprenad Aktiebolag, Värmlandsschakt, <a href="/leverantor/jamstorps-entreprenad-ab.html">jämstorps entreprenad AB</a></div><div class="m">Beslut 2 apr. 2026 · <a href="/myndighet/sinfra-svensk-inkopscentral-for-infrastruktur-ekonomisk-forening.html">Sinfra, Svensk Inköpscentral för Infrastruktur Ekonomisk förening</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 230 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/basunderhall-vag-omrade-vasteras-297342-2026.html">Basunderhåll väg område Västerås</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 23 mars 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 226 470 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/basunderhall-vag-omrade-vasteras-297342-2026.html">Basunderhåll väg område Västerås</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 23 mars 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 226 470 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/parkanlaggningsarbeten-40529-2026.html">Parkanläggningsarbeten</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/spectra-stockholm-ab.html">Spectra Stockholm AB</a>, <a href="/leverantor/lestra-entreprenad-sverige-ab.html">Lestra Entreprenad Sverige AB</a>, <a href="/leverantor/nasselgrundet-anlaggning-ab.html">Nässelgrundet Anläggning AB</a></div><div class="m">Beslut 23 mars 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · <a href="/upphandlingar/tumba.html">Tumba</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-sma-entreprenader-187522-2026.html">Ramavtal små entreprenader</a></div><div class="w">Vann: LEKAB i Linköping AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a>, <a href="/leverantor/spectra-sverige-ab.html">Spectra Sverige AB</a>, Total Entreprenad i Motala AB, Tranås Anläggnings Service AB</div><div class="m">Beslut 2 mars 2026 · <a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> · <a href="/upphandlingar/linkoping.html">Linköping</a> · Värde 125 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/basunderhall-vag-arboga-203566-2026.html">Basunderhåll väg Arboga</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 2 mars 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 225 437 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/anlaggningsarbete-vaxjo-kommun-43573-2026.html">Anläggningsarbete Växjö kommun</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Älmby Entreprenad AB, <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a></div><div class="m">Beslut 25 feb. 2026 · <a href="/myndighet/vaxjo-kommun.html">Växjö kommun</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a></div></li>
+<li><div class="t"><a href="/upphandling/anlaggningsarbetare-sse-32745-2026.html">Anläggningsarbetare SSE</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 24 feb. 2026 · <a href="/myndighet/skovde-kommun.html">Skövde kommun</a> · <a href="/upphandlingar/skovde.html">Skövde</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/utforande-av-basunderhall-vag-pa-allmanna-vagar-inom-omrade-432411-2026.html">Utförande av Basunderhåll väg på allmänna vägar inom område Svenstavik, Jämtlands län</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 23 feb. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 221 520 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/anlaggningsentreprenadtjanster-204248-2026.html">Anläggningsentreprenadtjänster</a></div><div class="w">Vann: <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, SNixåsens Entreprenad AB</div><div class="m">Beslut 19 feb. 2026 · <a href="/myndighet/skara-kommun.html">Skara kommun</a> · Skara</div></li>
+<li><div class="t"><a href="/upphandling/grasklippning-4559-2026.html">Gräsklippning</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, TPT Entreprenad AB</div><div class="m">Beslut 13 feb. 2026 · <a href="/myndighet/helsingborgshem-ab.html">Helsingborgshem AB</a> · <a href="/upphandlingar/helsingborg.html">Helsingborg</a></div></li>
+<li><div class="t"><a href="/upphandling/drift-och-avhjalpande-underhall-utemiljo-7-distrikt-176226-2026.html">Drift och avhjälpande underhåll utemiljö (7 distrikt)</a></div><div class="w">Vann: D.N. Trädgård &amp; Markskötsel AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Gröna Roslagen Drift och Underhåll AB</div><div class="m">Beslut 13 feb. 2026 · <a href="/myndighet/uppsala-kommun-skol-och-omsorgsfastigheter-ab.html">Uppsala kommun skol- och omsorgsfastigheter AB</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 90 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/basunderhall-vag-pa-allmanna-vagar-inom-omrade-helsingborg-s-234438-2026.html">Basunderhåll väg på allmänna vägar inom område Helsingborg, Skåne län</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 11 feb. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 287 653 044 kr</div></li>
+<li><div class="t"><a href="/upphandling/reinvestering-vagyta-vagkropp-e6-getinge-falkenberg-855168-2025.html">Reinvestering Vägyta Vägkropp E6 Getinge-Falkenberg</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 6 feb. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 50 744 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-mindre-anlaggningsentreprenader-vag-och-jarnvag-636089-2026.html">Ramavtal mindre anläggningsentreprenader väg och järnväg</a></div><div class="w">Vann: FRS Sverige AB, Gatu och Väg Väst AB, <a href="/leverantor/mark-energibyggarna-i-goteborg-aktiebolag.html">Mark &amp; Energibyggarna i Göteborg Aktiebolag</a>, SMJ Entreprenad AB, A3 Entreprenad AB, Markentreprenader I Norrland AB, Sh bygg, sten och anläggning AB, LETF AB, <a href="/leverantor/kungsfors-gravservice-ab.html">Kungsfors Grävservice AB</a>, Wilzéns Mark Syd AB, <a href="/leverantor/infrakraft-kristianstad-ab.html">Infrakraft Kristianstad AB</a>, TEPES Anläggning AB, Grävsnabben Aktiebolag, <a href="/leverantor/anlaggning-kabel-entreprenad-i-malmo-ab.html">Anläggning &amp; Kabel Entreprenad i Malmö AB</a>, Install Infra I Norr AB, Mark och Miljö i Ljungby Aktiebolag, <a href="/leverantor/nasselgrundet-anlaggning-ab.html">Nässelgrundet Anläggning AB</a>, <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a>, Asfaltbolaget Sverige AB, <a href="/leverantor/terranor-ab.html">Terranor AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Kaj Johanssons Åkeri Aktiebolag, Schakt i Jkpg AB, <a href="/leverantor/adriansson-mark-anlaggning-ab.html">Adriansson Mark &amp; Anläggning AB</a>, EGV Entreprenad AB, Östlunds Mark och Sten AB, <a href="/leverantor/binab-entreprenad-ab.html">Binab Entreprenad AB</a>, <a href="/leverantor/lestra-entreprenad-sverige-ab.html">Lestra Entreprenad Sverige AB</a>, <a href="/leverantor/tjallmo-gravmaskiner-aktiebolag.html">Tjällmo Grävmaskiner Aktiebolag</a>, <a href="/leverantor/vba-syd-ab.html">VBA Syd AB</a>, Markentreprenader i Östersund Aktiebolag, Väg &amp; Byggnadsgrus på Gotland AB, Getinge Gräv Aktiebolag, Gösta Ahlquist Aktiebolag, <a href="/leverantor/hellstens-bygg-och-entreprenad-i-eskilstuna-ab.html">Hellsténs Bygg och Entreprenad i Eskilstuna AB</a>, <a href="/leverantor/vagsak-ab.html">VägSäk AB</a>, <a href="/leverantor/svevia-ab-publ.html">Svevia AB (publ)</a>, <a href="/leverantor/nyab-malardalen-ab.html">NYAB Mälardalen AB</a>, <a href="/leverantor/nordic-railway-construction-group-sverige-ab.html">Nordic Railway Construction Group Sverige AB</a>, Ockelbo Kabelteknik AB, Engvalls Spår &amp; Mark AB, Infrateam Sverige AB, <a href="/leverantor/rrc-rail-ab.html">RRC Rail AB</a>, Aarsleff Rail AB, Infralink i Sverige AB, SVISAB AB, Rosenqvist Entreprenad AB, Anton Åhs Entreprenad AB, Nåiden Infra AB</div><div class="m">Beslut 30 jan. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a></div></li>
+<li><div class="t"><a href="/upphandling/utforande-av-basunderhall-vag-pa-allmanna-vagar-inom-omrade-441746-2026.html">Utförande av Basunderhåll väg på allmänna vägar inom område Vilhelmina, Västerbottens län</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 29 jan. 2026 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 260 448 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/entreprenadtjanster-mark-va-558808-2026.html">Entreprenadtjänster Mark VA</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a>, <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a></div><div class="m">Beslut 23 jan. 2026 · Miljö och Vatten i Örnsköldsvik AB · <a href="/upphandlingar/ornskoldsvik.html">Örnsköldsvik</a></div></li>
+<li><div class="t"><a href="/upphandling/sandupptagning-151709-2026.html">Sandupptagning</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 7 jan. 2026 · <a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> · <a href="/upphandlingar/tumba.html">Tumba</a> · Värde 1 940 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kontrakt-avseende-renovering-kaj-etapp-3-skeppsholmen-338361-2026.html">Kontrakt avseende renovering kaj etapp 3 Skeppsholmen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 19 dec. 2025 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 64 041 826 kr</div></li>
+<li><div class="t"><a href="/upphandling/anlaggande-av-overforingsledningar-for-vatten-och-tekniskt-r-115414-2026.html">Anläggande av överföringsledningar för vatten och tekniskt råvatten mellan rv 76 i Skutskär och Älgsjövägen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 17 dec. 2025 · Gästrike Vatten · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 12 869 902 kr</div></li>
+<li><div class="t"><a href="/upphandling/goteborg-och-vastsverige-omloppsnara-uppstallningspar-pilekr-212625-2026.html">Göteborg och Västsverige Omloppsnära uppställningspår,PILEKROGEN, Produktion.</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 17 dec. 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 583 323 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/va-och-markarbeten-60763-2026.html">VA-och markarbeten</a></div><div class="w">Vann: <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 12 dec. 2025 · <a href="/myndighet/mariestads-kommun.html">Mariestads Kommun</a> · <a href="/upphandlingar/mariestad.html">Mariestad</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-avseende-mark-och-anlaggningsarbeten-124676-2026.html">Ramavtal avseende mark och anläggningsarbeten</a></div><div class="w">Vann: <a href="/leverantor/lestra-entreprenad-sverige-ab.html">Lestra Entreprenad Sverige AB</a>, <a href="/leverantor/manten-sweden-ab.html">Mantén Sweden AB</a>, <a href="/leverantor/marbit-aktiebolag.html">Marbit Aktiebolag</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, RocMore AB</div><div class="m">Beslut 5 dec. 2025 · <a href="/myndighet/bostadsstiftelsen-signalisten-i-solna.html">Bostadsstiftelsen Signalisten i Solna</a> · <a href="/upphandlingar/solna.html">Solna</a></div></li>
+<li><div class="t"><a href="/upphandling/sasongsplanteringar-12993-2026.html">Säsongsplanteringar</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 28 nov. 2025 · <a href="/myndighet/ab-stangastaden.html">AB Stångåstaden</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843222-2025/html" rel="nofollow noopener" target="_blank">Uppsala Spårväg förarbeten KM C2/500–C4/000, Regementsvägen-Lägerhyddsvägen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 26 nov. 2025 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a> · Värde 49 760 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/direktupphandling-ny-bro-over-vkb-halmstad-inledande-arbeten-247467-2026.html">Direktupphandling Ny bro över VKB, Halmstad, inledande arbeten</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 12 nov. 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 17 322 892 kr</div></li>
+<li><div class="t"><a href="/upphandling/ombyggnation-av-mariestads-avloppsreningsverk-ii-853543-2025.html">Ombyggnation av Mariestads avloppsreningsverk II</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 11 nov. 2025 · <a href="/myndighet/mariestads-kommun.html">Mariestads Kommun</a> · <a href="/upphandlingar/mariestad.html">Mariestad</a> · Värde 230 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/757541-2025/html" rel="nofollow noopener" target="_blank">E6/E20 Vattenskyddsåtgärder Halmstad</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 31 okt. 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 41 300 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814240-2025/html" rel="nofollow noopener" target="_blank">Årsentreprenörer Boden - Markarbeten</a></div><div class="w">Vann: <a href="/leverantor/nyab-infrastruktur-ab.html">NYAB Infrastruktur AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Luleå Markanläggning AB</div><div class="m">Beslut 31 okt. 2025 · <a href="/myndighet/fortifikationsverket.html">Fortifikationsverket</a> · <a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> · Värde 300 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/780244-2025/html" rel="nofollow noopener" target="_blank">Fornvårdsskötsel</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a>, Stiftelsen Västerviks Museum, Viridis &amp; Terra Naturvård och Trädgård, Naturvårdsteknik AB, APORIA HB</div><div class="m">Beslut 24 okt. 2025 · <a href="/myndighet/lansstyrelsen-kalmar-lan.html">Länsstyrelsen Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a> · Värde 1 154 894 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/839363-2025/html" rel="nofollow noopener" target="_blank">Snöröjning 2025</a></div><div class="w">Vann: Filip Jonsson Schakt AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 3 okt. 2025 · <a href="/myndighet/region-kalmar-lan.html">Region Kalmar Län</a> · <a href="/upphandlingar/kalmar.html">Kalmar</a></div></li>
+<li><div class="t"><a href="/upphandling/byggentreprenader-mark-och-anlaggning-725622-2025.html">Byggentreprenader mark och anläggning</a></div><div class="w">Vann: <a href="/leverantor/anlaggning-amp-kabel-entreprenad-i-malmo-ab.html">Anläggning &amp;amp; Kabel Entreprenad i Malmö AB</a>, Bengtssons Trädgårdsanläggningar AB, Infrakraft Malmö AB, Jonab Anläggnings AB, <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/va-gruppen-entreprenad-ab.html">VA Gruppen Entreprenad AB</a>, <a href="/leverantor/vba-syd-ab.html">VBA Syd AB</a></div><div class="m">Beslut 30 sep. 2025 · <a href="/myndighet/vellinge-kommun.html">Vellinge kommun</a> · <a href="/upphandlingar/vellinge.html">Vellinge</a></div></li>
+<li><div class="t"><a href="/upphandling/byggentreprenader-mark-och-anlaggning-725622-2025.html">Byggentreprenader mark och anläggning</a></div><div class="w">Vann: <a href="/leverantor/anlaggning-kabel-entreprenad-i-malmo-ab.html">Anläggning &amp; Kabel Entreprenad i Malmö AB</a>, Bengtssons Trädgårdsanläggningar AB, Infrakraft Malmö AB, Jonab Anläggnings AB, <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/va-gruppen-entreprenad-ab.html">VA Gruppen Entreprenad AB</a>, <a href="/leverantor/vba-syd-ab.html">VBA Syd AB</a></div><div class="m">Beslut 30 sep. 2025 · <a href="/myndighet/vellinge-kommun.html">Vellinge kommun</a> · <a href="/upphandlingar/vellinge.html">Vellinge</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/721385-2025/html" rel="nofollow noopener" target="_blank">Ramavtal VA-entreprenader</a></div><div class="w">Vann: <a href="/leverantor/sveab-anlaggning-ab.html">Sveab Anläggning AB</a>, <a href="/leverantor/jarfalla-va-byggentreprenad-aktiebolag.html">Järfälla Va- &amp; Byggentreprenad Aktiebolag</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 22 sep. 2025 · <a href="/myndighet/danderyds-kommun.html">Danderyds Kommun</a> · <a href="/upphandlingar/djursholm.html">Djursholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/686552-2025/html" rel="nofollow noopener" target="_blank">Halkbekämpningsmaterial och vägmaterial</a></div><div class="w">Vann: <a href="/leverantor/maserfrakt-ab.html">Maserfrakt AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab anläggning AB</a>, Gustavssons Grus AB</div><div class="m">Beslut 19 sep. 2025 · <a href="/myndighet/upphandlingscenter-falun-borlange-regionen.html">Upphandlingscenter Falun Borlänge-regionen</a> · <a href="/upphandlingar/ludvika.html">Ludvika</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-va-och-markarbeten-277302-2026.html">Ramavtal VA- och markarbeten</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, <a href="/leverantor/markbygg-anlaggning-vast-ab.html">Markbygg Anläggning Väst AB</a>, Hakab Mark &amp; Entreprenad AB</div><div class="m">Beslut 16 sep. 2025 · <a href="/myndighet/lilla-edets-kommun.html">Lilla Edets kommun</a> · <a href="/upphandlingar/lilla-edet.html">Lilla Edet</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/802803-2025/html" rel="nofollow noopener" target="_blank">Vinterväghållning och Grönyteskötsel 2025</a></div><div class="w">Vann: Maskinringen Mälardalen Ekonomisk förening, Enköpings Markentreprenad AB, <a href="/leverantor/svevia-ab-publ.html">Svevia AB (publ)</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Björnentreprenad Aktiebolag</div><div class="m">Beslut 12 sep. 2025 · <a href="/myndighet/enkopings-kommun.html">Enköpings kommun</a> · <a href="/upphandlingar/enkoping.html">Enköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/672541-2025/html" rel="nofollow noopener" target="_blank">Vinterväghållning</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 29 aug. 2025 · Vansbro kommun · Vansbro · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/662556-2025/html" rel="nofollow noopener" target="_blank">Strategisk partnering i Bydalen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 15 aug. 2025 · <a href="/myndighet/are-kommun.html">Åre kommun</a> · <a href="/upphandlingar/jarpen.html">Järpen</a> · Värde 68 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-storre-markarbeten-161067-2026.html">Ramavtal större markarbeten</a></div><div class="w">Vann: <a href="/leverantor/mark-energibyggarna-i-goteborg-aktiebolag.html">Mark &amp; Energibyggarna i Göteborg Aktiebolag</a>, <a href="/leverantor/markbygg-anlaggning-vast-ab.html">Markbygg Anläggning Väst AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 11 aug. 2025 · <a href="/myndighet/stenungsunds-kommun.html">Stenungsunds kommun</a> · <a href="/upphandlingar/stenungsund.html">Stenungsund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/515951-2025/html" rel="nofollow noopener" target="_blank">Vinterväghållning</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 17 juli 2025 · <a href="/myndighet/nynashamns-kommun.html">Nynäshamns kommun</a> · <a href="/upphandlingar/nynashamn.html">Nynäshamn</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/449644-2025/html" rel="nofollow noopener" target="_blank">Vinterväghållning</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 1 juli 2025 · <a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 3 796 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/420174-2025/html" rel="nofollow noopener" target="_blank">För utförande av Ostkustbanan delen Kubikenborg-Sundsvall C, entreprenad H (Mark, bro och anläggning) inom Sundsvalls kommun, Västernorrlands län</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 16 juni 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 218 622 674 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/624366-2025/html" rel="nofollow noopener" target="_blank">Produktion E22 Förbifart Söderköping</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 9 juni 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 1 400 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/snorojning-253022-2026.html">Snöröjning</a></div><div class="w">Vann: D.N. Trädgård &amp;amp; Markskötsel AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 2 juni 2025 · <a href="/myndighet/huge-bostader-ab.html">Huge Bostäder AB</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Värde 40 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/385815-2025/html" rel="nofollow noopener" target="_blank">v583 Iggesund-Hudiksvall GC-väg, Produktion</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 21 maj 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 66 350 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/401718-2025/html" rel="nofollow noopener" target="_blank">Entreprenad HÄK grovplanering</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 13 maj 2025 · <a href="/myndighet/osterakers-kommun.html">Österåkers kommun</a> · <a href="/upphandlingar/akersberga.html">Åkersberga</a> · Värde 280 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/632033-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Utemiljö FO4, FO5, FO6</a></div><div class="w">Vann: D.N. Trädgård &amp; Markskötsel AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 11 apr. 2025 · <a href="/myndighet/aktiebolaget-stockholmshem.html">Aktiebolaget Stockholmshem</a> · Skärholmen</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/260479-2025/html" rel="nofollow noopener" target="_blank">Vinterväghållning och sandupptagning</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 4 apr. 2025 · <a href="/myndighet/sigtuna-kommun.html">Sigtuna kommun</a> · <a href="/upphandlingar/marsta.html">Märsta</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/728036-2025/html" rel="nofollow noopener" target="_blank">Ramavtal - Snöröjning</a></div><div class="w">Vann: D.N. Trädgård &amp; Markskötsel AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 4 apr. 2025 · <a href="/myndighet/huddinge-samhallsfastigheter-ab.html">Huddinge Samhällsfastigheter AB</a> · <a href="/upphandlingar/huddinge.html">Huddinge</a> · Värde 44 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/265298-2025/html" rel="nofollow noopener" target="_blank">Väg 27 förbi Bor</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 1 apr. 2025 · <a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> · <a href="/upphandlingar/borlange.html">Borlänge</a> · Värde 238 331 972 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/300993-2025/html" rel="nofollow noopener" target="_blank">Upphandling drift och skötsel strandbad Bromma SDF</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 1 apr. 2025 · <a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/335484-2025/html" rel="nofollow noopener" target="_blank">Snöröjning och halkbekämpning 2025</a></div><div class="w">Vann: m4 gruppen Aktiebolag, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Rå riv &amp; entreprenad ab, Ulvsbo Maskin AB</div><div class="m">Beslut 31 mars 2025 · NORRA VÄSTMANLANDS KOMMUNALTEKNIKFÖRBUND · <a href="/upphandlingar/fagersta.html">Fagersta</a> · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/151766-2025/html" rel="nofollow noopener" target="_blank">Dykeriarbeten i 1. Avloppsmiljö, 2. Sjö-, havs- och färskvattenmiljö samt 3. Specialisttjänster inom undervattensområdet</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Mats Wåhlin AB, Uw-Tech AB</div><div class="m">Beslut 10 jan. 2025 · <a href="/myndighet/stockholm-vatten-ab.html">Stockholm Vatten AB</a> · <a href="/upphandlingar/bromma.html">Bromma</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/14708-2025/html" rel="nofollow noopener" target="_blank">Söderholmen</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 28 nov. 2024 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 77 950 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/69292-2025/html" rel="nofollow noopener" target="_blank">Vinterväghållning</a></div><div class="w">Vann: Hedås Fastighetservice AB, Stockens Grönsaker AB, Grävlingen Entreprenad AB, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 27 nov. 2024 · <a href="/myndighet/raddningstjanstforbundet-storgoteborg.html">Räddningstjänstförbundet Storgöteborg</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/56717-2025/html" rel="nofollow noopener" target="_blank">Barmarksrenhållning och vinterväghållning i stadsdelarna enskede-årsta-vantör</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 21 nov. 2024 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 210 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/741404-2024/html" rel="nofollow noopener" target="_blank">Överföringsledning Råneå Etapp 3</a></div><div class="w">Vann: <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 12 nov. 2024 · <a href="/myndighet/lulea-kommun.html">Luleå kommun</a> · <a href="/upphandlingar/lulea.html">Luleå</a> · Värde 125 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/750246-2024/html" rel="nofollow noopener" target="_blank">Ramavtal VA-anläggningsarbeten-2</a></div><div class="w">Vann: <a href="/leverantor/ncc-sverige-ab.html">NCC Sverige AB</a>, <a href="/leverantor/skanska-sverige-ab.html">Skanska Sverige AB</a>, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a></div><div class="m">Beslut 29 okt. 2024 · Lidköping Miljö och Teknik AB · <a href="/upphandlingar/lidkoping.html">Lidköping</a> · Värde 24 000 000 kr</div></li>
 </ul>
+<p>Visar de 80 senaste av 121.</p>
 <h2>Köpare</h2>
-<ul class="cols"><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (4 kontrakt)</li><li><a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> (1 kontrakt)</li><li><a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> (1 kontrakt)</li><li><a href="/myndighet/lansstyrelsen-i-sodermanlands-lan.html">Länsstyrelsen i Södermanlands Län</a> (1 kontrakt)</li><li><a href="/myndighet/gastrike-vatten-ab.html">Gästrike Vatten AB</a> (1 kontrakt)</li><li><a href="/myndighet/vasteras-stad.html">Västerås stad</a> (1 kontrakt)</li><li><a href="/myndighet/lulea-kommun.html">Luleå kommun</a> (1 kontrakt)</li><li><a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> (1 kontrakt)</li><li><a href="/myndighet/kungsbacka-kommun.html">Kungsbacka kommun</a> (1 kontrakt)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/myndighet/trafikverket-myndighet.html">Trafikverket Myndighet</a> (28 kontrakt)</li><li><a href="/myndighet/vasteras-stad.html">Västerås stad</a> (7 kontrakt)</li><li><a href="/myndighet/botkyrka-kommun.html">Botkyrka kommun</a> (4 kontrakt)</li><li><a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> (3 kontrakt)</li><li><a href="/myndighet/lulea-kommun.html">Luleå kommun</a> (2 kontrakt)</li><li><a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> (2 kontrakt)</li><li><a href="/myndighet/kyrkogardsforvaltningen.html">Kyrkogårdsförvaltningen</a> (2 kontrakt)</li><li><a href="/myndighet/kungalvs-kommun.html">Kungälvs kommun</a> (2 kontrakt)</li><li><a href="/myndighet/sinfra-svensk-inkopscentral-for-infrastruktur-ekonomisk-forening.html">Sinfra, Svensk Inköpscentral för Infrastruktur Ekonomisk förening</a> (2 kontrakt)</li><li><a href="/myndighet/skovde-kommun.html">SKÖVDE KOMMUN</a> (2 kontrakt)</li><li><a href="/myndighet/mariestads-kommun.html">Mariestads Kommun</a> (2 kontrakt)</li><li><a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> (2 kontrakt)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -334,21 +183,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

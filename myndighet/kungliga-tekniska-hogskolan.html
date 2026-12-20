@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Kungliga Tekniska högskolan: upphandlingar och vem som vunnit | vembudar.se</title>
-  <meta name="description" content="Aktuella upphandlingar från Kungliga Tekniska högskolan med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED." />
+  <meta name="description" content="Aktuella upphandlingar från Kungliga Tekniska högskolan, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED." />
   <link rel="canonical" href="https://www.vembudar.se/myndighet/kungliga-tekniska-hogskolan.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar från Kungliga Tekniska högskolan">
-  <meta property="og:description" content="Aktuella upphandlingar från Kungliga Tekniska högskolan med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.">
+  <meta property="og:description" content="Aktuella upphandlingar från Kungliga Tekniska högskolan, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.">
   <meta property="og:url" content="https://www.vembudar.se/myndighet/kungliga-tekniska-hogskolan.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Kungliga Tekniska högskolan", "description": "Aktuella upphandlingar från Kungliga Tekniska högskolan med sista svarsdag, och vilka leverantörer som vunnit deras senaste upphandlingar. Data från TED.", "url": "https://www.vembudar.se/myndighet/kungliga-tekniska-hogskolan.html", "dateModified": "2026-12-17", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar från Kungliga Tekniska högskolan" href="/rss/myndighet/kungliga-tekniska-hogskolan.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar från Kungliga Tekniska högskolan", "description": "Aktuella upphandlingar från Kungliga Tekniska högskolan, avtal som snart går ut och vilka leverantörer som vunnit. Data från TED.", "url": "https://www.vembudar.se/myndighet/kungliga-tekniska-hogskolan.html", "dateModified": "2026-12-17", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlande organisationer", "item": "https://www.vembudar.se/myndighet/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar från Kungliga Tekniska högskolan", "item": "https://www.vembudar.se/myndighet/kungliga-tekniska-hogskolan.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,26 +49,76 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/myndighet/">Upphandlande organisationer</a> › Upphandlingar från Kungliga Tekniska högskolan</p>
     <h1>Upphandlingar från Kungliga Tekniska högskolan</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-17">17 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>1</b><span>öppna för anbud</span></div><div class="stat"><b>12</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>6</b><span>tilldelningar</span></div></div>
-<p>Kungliga Tekniska högskolan i <a href="/upphandlingar/stockholm.html">Stockholm</a> har publicerat 18 annonser i TED de senaste 90 dagarna. Nedan ser du vad som går att lämna anbud på nu och vilka leverantörer som har fått kontrakt.</p>
+<div class="stats"><div class="stat"><b>1</b><span>öppna för anbud</span></div><div class="stat"><b>12</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>30</b><span>tilldelningar senaste året</span></div><div class="stat"><b>16</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Allt Kungliga Tekniska högskolan i <a href="/upphandlingar/stockholm.html">Stockholm</a> har annonserat i TED: vad som går att lämna anbud på nu, vilka avtal som snart ska upphandlas igen och vilka leverantörer som fått kontrakt.</p>
 <h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/876088-2026/html" rel="nofollow noopener" target="_blank">PIV-system</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 1 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/piv-system-876088-2026.html">PIV-system</a></div><div class="m">Sista svarsdag 25 jan. 2027 · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 1 400 000 kr</div></li>
 </ul>
-<h2>Vem har vunnit upphandlingar hos Kungliga Tekniska högskolan?</h2>
+<section class="watch" data-kind="myndighet" data-key="kungliga tekniska högskolan" data-label="Kungliga Tekniska högskolan">
+  <h2>Bevaka upphandlingar från Kungliga Tekniska högskolan</h2>
+  <p>Få ett mejl när nya upphandlingar från Kungliga Tekniska högskolan publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/myndighet/kungliga-tekniska-hogskolan.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846692-2025/html" rel="nofollow noopener" target="_blank">Humanoid robot on a mobile base</a></div><div class="w">Har avtalet: Rainbow Robotics</div><div class="m">Går ut 22 dec. 2026 · Värde 115 000 USD</div></li>
+<li><div class="t"><a href="/upphandling/mobler-och-inredning-till-kth-s-bibliotek-858513-2025.html">Möbler och inredning till KTH:s bibliotek</a></div><div class="w">Har avtalet: <a href="/leverantor/input-interior-ab.html">Input interiör AB</a></div><div class="m">Går ut 31 dec. 2026 · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/2993-2025/html" rel="nofollow noopener" target="_blank">Förvaltning, support och drift av E-arkiv</a></div><div class="w">Har avtalet: ES Solutions AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848980-2025/html" rel="nofollow noopener" target="_blank">Nanopore reagents, consumables and service</a></div><div class="w">Har avtalet: Oxford Nanopore Technologies Ltd.</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · Värde 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/small-and-wide-angle-x-ray-scattering-instrument-88462-2026.html">Small and Wide Angle X-ray scattering instrument</a></div><div class="w">Har avtalet: XENOCS SAS</div><div class="m">Går ut 18 jan. 2027 · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/80789-2025/html" rel="nofollow noopener" target="_blank">Tvätteritjänster av skyddskläder till renrum, labb, verkstad och övrig tvätt</a></div><div class="w">Har avtalet: <a href="/leverantor/elis-textil-service-ab.html">Elis Textil Service AB</a></div><div class="m">Går ut 19 jan. 2027 · kan förlängas · Värde 5 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/786594-2025/html" rel="nofollow noopener" target="_blank">Vaktmästeri och reception i vetenskaplig miljö till SciLifeLab</a></div><div class="w">Har avtalet: <a href="/leverantor/coor-service-management-aktiebolag.html">COOR Service Management Aktiebolag</a></div><div class="m">Går ut 31 jan. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="/upphandling/portable-train-simulator-129004-2026.html">Portable train simulator</a></div><div class="w">Har avtalet: TRANSURB TECHNIRAIL</div><div class="m">Går ut 3 feb. 2027 · Värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/171054-2025/html" rel="nofollow noopener" target="_blank">Hantering av fraktionerat och farligt avfall</a></div><div class="w">Har avtalet: seka miljöteknik AB, <a href="/leverantor/remondis-sweden-ab.html">REMONDIS Sweden AB</a></div><div class="m">Går ut 28 feb. 2027 · kan förlängas · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/307957-2025/html" rel="nofollow noopener" target="_blank">Reseadministration KTH</a></div><div class="w">Har avtalet: Hogia Public Systems Aktiebolag</div><div class="m">Går ut 28 feb. 2027 · kan förlängas · Värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/398761-2025/html" rel="nofollow noopener" target="_blank">Automated system for affinity proteomics analysis of body fluids</a></div><div class="w">Har avtalet: Alamar Bioscience Inc</div><div class="m">Går ut 31 mars 2027 · kan förlängas · Värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/317789-2025/html" rel="nofollow noopener" target="_blank">Blommor och krukväxter</a></div><div class="w">Har avtalet: Makalösa Blommor Int AB, Norr Mälarstrands Blommor Aktiebolag</div><div class="m">Går ut 1 maj 2027 · kan förlängas · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/427302-2025/html" rel="nofollow noopener" target="_blank">Konsulttjänster ASIC design</a></div><div class="w">Har avtalet: Exploric AB</div><div class="m">Går ut 6 maj 2027 · kan förlängas · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/293715-2025/html" rel="nofollow noopener" target="_blank">Plate based single cell kits</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 14 aug. 2027 · kan förlängas</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/608878-2025/html" rel="nofollow noopener" target="_blank">Eventstöd vid akademiska högtider, VIP-besök samt konferenser och evenemang</a></div><div class="w">Har avtalet: Svensk Information i Stockholm Aktiebolag</div><div class="m">Går ut 30 sep. 2027 · kan förlängas · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/424928-2025/html" rel="nofollow noopener" target="_blank">Tryckeritjänster</a></div><div class="w">Har avtalet: Universitetsservice Us AB</div><div class="m">Går ut 31 okt. 2027 · kan förlängas · Värde 20 000 000 kr</div></li>
+</ul>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875167-2026/html" rel="nofollow noopener" target="_blank">Ramanspektrometersystem (RAMAN)</a></div><div class="w">Vann: Horiba Europe Gmbh, Germany Filial Sverige</div><div class="m">Beslut 26 nov. 2026 · Värde 2 669 902 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/737096-2026/html" rel="nofollow noopener" target="_blank">Agnostic Slide scanner with integrated spectral unmixing</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 okt. 2026</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/761071-2026/html" rel="nofollow noopener" target="_blank">Reagents for Epigenetic analyses</a></div><div class="w">Vann: Bionordika Sweden AB, Dovetail Genomics</div><div class="m">Beslut 19 okt. 2026 · Värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/781852-2026/html" rel="nofollow noopener" target="_blank">Röntgendiffraktometer (XRD)</a></div><div class="w">Vann: KMK Instrument AB</div><div class="m">Beslut 16 okt. 2026 · Värde 3 510 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/749494-2026/html" rel="nofollow noopener" target="_blank">Vätskehanteringssystem/ Liquid handling system</a></div><div class="w">Vann: Volta Labs, Inc.</div><div class="m">Beslut 15 okt. 2026 · Värde 200 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/662843-2026/html" rel="nofollow noopener" target="_blank">200 kW gas cooler Heat Exchanger</a></div><div class="w">Vann: Alfa Laval Nordic AB</div><div class="m">Beslut 15 juni 2026 · Värde 1 784 200 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramanspektrometersystem-raman-875167-2026.html">Ramanspektrometersystem (RAMAN)</a></div><div class="w">Vann: Horiba Europe Gmbh, Germany Filial Sverige</div><div class="m">Beslut 26 nov. 2026 · Värde 2 669 902 kr</div></li>
+<li><div class="t"><a href="/upphandling/agnostic-slide-scanner-with-integrated-spectral-unmixing-737096-2026.html">Agnostic Slide scanner with integrated spectral unmixing</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 okt. 2026</div></li>
+<li><div class="t"><a href="/upphandling/reagents-for-epigenetic-analyses-761071-2026.html">Reagents for Epigenetic analyses</a></div><div class="w">Vann: <a href="/leverantor/bionordika-sweden-ab.html">Bionordika Sweden AB</a>, Dovetail Genomics</div><div class="m">Beslut 19 okt. 2026 · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/rontgendiffraktometer-xrd-781852-2026.html">Röntgendiffraktometer (XRD)</a></div><div class="w">Vann: KMK Instrument AB</div><div class="m">Beslut 16 okt. 2026 · Värde 3 510 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vatskehanteringssystem-liquid-handling-system-749494-2026.html">Vätskehanteringssystem/ Liquid handling system</a></div><div class="w">Vann: Volta Labs, Inc.</div><div class="m">Beslut 15 okt. 2026 · Värde 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/manufacturing-of-monolithic-sensors-on-undiced-wafers-359370-2026.html">Manufacturing of monolithic sensors on undiced wafers</a></div><div class="w">Vann: SPARC SEMICONDUCTOR HK LIMITED</div><div class="m">Beslut 11 aug. 2026 · Värde 4 000 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/transmission-electron-microscope-280212-2026.html">Transmission electron microscope</a></div><div class="w">Vann: JEOL (Nordic) Aktiebolag</div><div class="m">Beslut 26 juni 2026 · Värde 20 930 970 kr</div></li>
+<li><div class="t"><a href="/upphandling/200-kw-gas-cooler-heat-exchanger-662843-2026.html">200 kW gas cooler Heat Exchanger</a></div><div class="w">Vann: Alfa Laval Nordic AB</div><div class="m">Beslut 15 juni 2026 · Värde 1 784 200 kr</div></li>
+<li><div class="t"><a href="/upphandling/instrument-specific-illumina-products-404870-2026.html">Instrument specific Illumina products</a></div><div class="w">Vann: <a href="/leverantor/illumina-ab.html">Illumina AB</a></div><div class="m">Publicerad 12 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/enrichment-reagents-for-ngs-270215-2026.html">Enrichment reagents for NGS</a></div><div class="w">Vann: Twist Bioscience Corporation</div><div class="m">Beslut 12 juni 2026</div></li>
+<li><div class="t"><a href="/upphandling/avancerad-elektronikdesign-305552-2026.html">Avancerad elektronikdesign</a></div><div class="w">Vann: Irr AB</div><div class="m">Beslut 12 juni 2026 · Värde 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/reverberation-chamber-229370-2026.html">Reverberation chamber</a></div><div class="w">Vann: Antennex B.V.</div><div class="m">Beslut 18 maj 2026 · Värde 1 814 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bevakningstjanster-191734-2026.html">Bevakningstjänster</a></div><div class="w">Vann: <a href="/leverantor/community-security-group-sweden-ab.html">Community Security Group Sweden AB</a></div><div class="m">Beslut 4 maj 2026 · Värde 73 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/specialized-rna-sequencing-service-201706-2026.html">Specialized RNA sequencing service</a></div><div class="w">Vann: Xpress Genomics AB</div><div class="m">Beslut 24 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/verktyg-for-medarbetarundersokningar-genom-pulsmatning-32400-2026.html">Verktyg för medarbetarundersökningar genom pulsmätning</a></div><div class="w">Vann: CatalystOne Solutions AB</div><div class="m">Beslut 20 apr. 2026</div></li>
+<li><div class="t"><a href="/upphandling/kommunikationstjanster-kth-370226-2026.html">Kommunikationstjänster KTH</a></div><div class="w">Vann: <a href="/leverantor/ahead-group-sweden-ab.html">Ahead Group Sweden AB</a>, Blomquist Communication AB, Rodolfo AB</div><div class="m">Beslut 24 mars 2026 · Värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bevakningstjanster-187846-2026.html">Bevakningstjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/framework-agreement-for-laboratory-and-research-equipment-51778-2026.html">Framework Agreement for Laboratory and Research Equipment</a></div><div class="w">Vann: Busch Pfeiffer Vacuum AB, <a href="/leverantor/micromedic-ab.html">Micromedic AB</a>, <a href="/leverantor/kem-en-tec-a-s.html">Kem-En-Tec A/S</a>, <a href="/leverantor/lri-instrument-ab.html">LRI Instrument AB</a>, Bergman Labora AB, <a href="/leverantor/svenska-labex-ab.html">Svenska Labex AB</a>, <a href="/leverantor/ramcon-ab.html">Ramcon AB</a>, ChemoMetec A/S, <a href="/leverantor/saveen-werner-ab.html">Saveen &amp; Werner AB</a>, Aktiebolaget Ninolab, Oleinitec Nordic AB, <a href="/leverantor/hettich-labinstrument-ab.html">Hettich Labinstrument AB</a>, <a href="/leverantor/fisher-scientific-gtf-aktiebolag.html">Fisher Scientific GTF Aktiebolag</a>, <a href="/leverantor/addvise-tillquist-ab.html">ADDvise Tillquist AB</a>, <a href="/leverantor/hamilton-nordic-ab.html">Hamilton Nordic AB</a>, Lab Life Nordic AB, Techtum Lab Aktiebolag, <a href="/leverantor/bruker-nordic-ab.html">Bruker Nordic AB</a>, <a href="/leverantor/tecan-nordic-ab.html">Tecan Nordic AB</a>, Low2High Vacuum AB, <a href="/leverantor/soren-berner-sweden-ab.html">Sören Berner Sweden AB</a>, <a href="/leverantor/nordic-biolabs-aktiebolag.html">Nordic Biolabs Aktiebolag</a>, <a href="/leverantor/lbh-advanced-bioservices-ab.html">LBH Advanced BioServices AB</a>, <a href="/leverantor/merck-life-science-ab.html">Merck Life Science AB</a>, <a href="/leverantor/gammadata-instrument-ab.html">Gammadata Instrument AB</a>, <a href="/leverantor/agilent-technologies-sweden-ab.html">Agilent Technologies Sweden AB</a>, Cytiva Sweden Trading AB, Life Technologies Europe B.V. Nederlaenderna Filial Sverige, Cromocol Scandinavia Ab, <a href="/leverantor/vwr-international-ab.html">VWR International AB</a>, <a href="/leverantor/getinge-sverige-aktiebolag.html">Getinge Sverige Aktiebolag</a>, <a href="/leverantor/bio-rad-laboratories-aktiebolag.html">Bio-Rad Laboratories Aktiebolag</a>, Biotage Sweden AB, <a href="/leverantor/promega-biotech-ab.html">Promega Biotech AB</a>, LabTeam Scandinavia, <a href="/leverantor/miltenyi-biotec-norden-ab.html">Miltenyi Biotec Norden AB</a>, Science Imaging Scandinavia AB, <a href="/leverantor/triolab-ab.html">Triolab AB</a>, Labsense Oy, Anritsu, Shimadzu Filial Sverige, Revvity Sverige AB, <a href="/leverantor/wido-lab-ab.html">Wido Lab AB</a>, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, Meditea AB, Jor AB, Integra Biosciences Nordic Aps, <a href="/leverantor/teknolab-sorbent-ab.html">Teknolab Sorbent AB</a>, Vetek Weighing AB, <a href="/leverantor/beckman-coulter-ab.html">Beckman Coulter AB</a>, Opentrons Labworks UK ltd, <a href="/leverantor/a-h-diagnostics-aktiebolag.html">A H diagnostics Aktiebolag</a></div><div class="m">Beslut 13 mars 2026</div></li>
+<li><div class="t"><a href="/upphandling/portable-train-simulator-129004-2026.html">Portable train simulator</a></div><div class="w">Vann: TRANSURB TECHNIRAIL</div><div class="m">Beslut 16 feb. 2026 · Värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mobler-och-inredning-till-kth-s-bibliotek-858513-2025.html">Möbler och inredning till KTH:s bibliotek</a></div><div class="w">Vann: <a href="/leverantor/input-interior-ab.html">Input interiör AB</a></div><div class="m">Beslut 16 feb. 2026 · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teknikstod-under-evenemang-154985-2026.html">Teknikstöd under evenemang</a></div><div class="w">Vann: Activeled AB</div><div class="m">Beslut 12 feb. 2026 · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kvalificerad-redovisningskonsult-117013-2026.html">Kvalificerad redovisningskonsult</a></div><div class="w">Vann: <a href="/leverantor/calona-ekonomikonsult-aktiebolag.html">Calona Ekonomikonsult Aktiebolag</a></div><div class="m">Beslut 20 jan. 2026</div></li>
+<li><div class="t"><a href="/upphandling/small-and-wide-angle-x-ray-scattering-instrument-88462-2026.html">Small and Wide Angle X-ray scattering instrument</a></div><div class="w">Vann: XENOCS SAS</div><div class="m">Beslut 13 jan. 2026 · Värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/laboratory-and-research-reagents-and-kits-126345-2026.html">Laboratory and Research Reagents and Kits</a></div><div class="w">Vann: <a href="/leverantor/triolab-ab.html">Triolab AB</a>, <a href="/leverantor/bionordika-sweden-ab.html">Bionordika Sweden AB</a>, Lab Life Nordic AB, <a href="/leverantor/merck-life-science-ab.html">Merck Life Science AB</a>, Biointron Biological Inc., Sino Biological Europe GmbH, <a href="/leverantor/nordic-biolabs-aktiebolag.html">Nordic Biolabs Aktiebolag</a>, <a href="/leverantor/promega-biotech-ab.html">Promega Biotech AB</a>, <a href="/leverantor/beckman-coulter-ab.html">Beckman Coulter AB</a>, Science Imaging Scandinavia AB, <a href="/leverantor/saveen-werner-ab.html">Saveen &amp; Werner AB</a>, <a href="/leverantor/illumina-ab.html">Illumina AB</a>, <a href="/leverantor/becton-dickinson-sweden-aktiebolag.html">Becton Dickinson Sweden Aktiebolag</a>, Genscript Biotech B.V., <a href="/leverantor/histolab-products-aktiebolag.html">Histolab Products Aktiebolag</a>, Nordic Biosite AB, <a href="/leverantor/lbh-advanced-bioservices-ab.html">LBH Advanced BioServices AB</a>, Atlas Antibodies AB, <a href="/leverantor/roche-diagnostics-scandinavia-ab.html">Roche Diagnostics Scandinavia AB</a>, XboXLab AB, Eurofins Genomics Denmark AS, Integrated Dna Technologies, <a href="/leverantor/chemtronica-ab.html">Chemtronica AB</a>, <a href="/leverantor/qiagen-ab.html">Qiagen AB</a>, <a href="/leverantor/medchemtronica-ab.html">MedChemtronica AB</a>, Takara Bio Europe SAS, <a href="/leverantor/miltenyi-biotec-norden-ab.html">Miltenyi Biotec Norden AB</a>, <a href="/leverantor/mediq-sverige-ab.html">Mediq Sverige AB</a>, StemCell Technologies, STEMCELL TECHNOLOGIES Germany GmbH, EcoCella Sciences AB, Revvity Sverige AB, MediQip AB, <a href="/leverantor/fisher-scientific-gtf-aktiebolag.html">Fisher Scientific GTF Aktiebolag</a>, Life Technologies Europe B.V. Nederlaenderna Filial Sverige, Nordic Diagnostica, Phenomenex Aps, <a href="/leverantor/kem-en-tec-a-s.html">Kem-En-Tec A/S</a>, Watchmaker Genomics, <a href="/leverantor/vwr-international-ab.html">VWR International AB</a>, Proteintech Group Europe, Larodan AB, ABCAM Plc, LI-COR Biosciences GmbH, <a href="/leverantor/bio-rad-laboratories-aktiebolag.html">Bio-Rad Laboratories Aktiebolag</a>, Mercodia AB, <a href="/leverantor/teknolab-sorbent-ab.html">Teknolab Sorbent AB</a></div><div class="m">Beslut 12 jan. 2026</div></li>
+<li><div class="t"><a href="/upphandling/wafer-bonder-aligner-40016-2026.html">Wafer Bonder-Aligner</a></div><div class="w">Vann: EV Group</div><div class="m">Beslut 26 dec. 2025 · Värde 1 140 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/isotope-labeled-internal-protein-standards-for-quantitative-10905-2026.html">Isotope labeled internal protein standards for quantitative plasma proteomics</a></div><div class="w">Vann: ProteomEdge AB</div><div class="m">Beslut 11 dec. 2025</div></li>
+<li><div class="t"><a href="/upphandling/angle-resolved-photoemission-spectroscopy-system-21473-2026.html">Angle-resolved photoemission spectroscopy system</a></div><div class="w">Vann: SPECS GmbH</div><div class="m">Beslut 5 dec. 2025 · Värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kemikalier-och-forbrukningsmaterial-for-laboratorieverksamhe-19317-2026.html">Kemikalier och förbrukningsmaterial för laboratorieverksamhet</a></div><div class="w">Vann: <a href="/leverantor/teknolab-sorbent-ab.html">Teknolab Sorbent AB</a>, <a href="/leverantor/addvise-tillquist-ab.html">ADDvise Tillquist AB</a>, Zentra Online, <a href="/leverantor/saveen-werner-ab.html">Saveen &amp; Werner AB</a>, <a href="/leverantor/nordic-biolabs-aktiebolag.html">Nordic Biolabs Aktiebolag</a>, <a href="/leverantor/fisher-scientific-gtf-aktiebolag.html">Fisher Scientific GTF Aktiebolag</a>, INREM Aktiebolag, <a href="/leverantor/histolab-products-aktiebolag.html">Histolab Products Aktiebolag</a>, <a href="/leverantor/sarstedt-aktiebolag.html">Sarstedt Aktiebolag</a>, <a href="/leverantor/mettler-toledo-ab.html">Mettler-Toledo AB</a>, <a href="/leverantor/lbh-advanced-bioservices-ab.html">LBH Advanced BioServices AB</a>, <a href="/leverantor/tecan-nordic-ab.html">Tecan Nordic AB</a>, <a href="/leverantor/solveco-ab.html">Solveco AB</a>, <a href="/leverantor/soren-berner-sweden-ab.html">Sören Berner Sweden AB</a>, <a href="/leverantor/ramcon-ab.html">Ramcon AB</a>, <a href="/leverantor/wido-lab-ab.html">Wido Lab AB</a>, <a href="/leverantor/chemtronica-ab.html">Chemtronica AB</a>, <a href="/leverantor/medchemtronica-ab.html">MedChemtronica AB</a>, Scantec Nordic AB, Larodan AB, <a href="/leverantor/merck-life-science-ab.html">Merck Life Science AB</a>, Integra Biosciences Nordic Aps, Ginco AB, <a href="/leverantor/bio-rad-laboratories-aktiebolag.html">Bio-Rad Laboratories Aktiebolag</a>, <a href="/leverantor/vwr-international-ab.html">VWR International AB</a></div><div class="m">Beslut 25 nov. 2025</div></li>
+<li><div class="t"><a href="/upphandling/person-som-driftar-wallquistska-vaningen-30440-2026.html">Person som driftar Wallquistska våningen</a></div><div class="w">Vann: Villagatans Catering Handelsbolag</div><div class="m">Beslut 6 okt. 2025 · Värde 100 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/scilifelab-grant-management-system-17217-2026.html">SciLifeLab Grant Management System</a></div><div class="w">Vann: Minso solutions AB</div><div class="m">Beslut 13 maj 2025 · Värde 8 000 000 kr</div></li>
 </ul>
 <h2>Leverantörer med flest kontrakt</h2>
-<ul class="cols"><li>Horiba Europe Gmbh, Germany Filial Sverige (1)</li><li>Bionordika Sweden AB (1)</li><li>Dovetail Genomics (1)</li><li>KMK Instrument AB (1)</li><li>Volta Labs, Inc. (1)</li><li>Alfa Laval Nordic AB (1)</li></ul>
-<h2>Vad de köper</h2>
-<ul class="cols"><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (11 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (2 annonser)</li><li><a href="/bransch/80-utbildning.html">Utbildning</a> (1 annonser)</li><li><a href="/bransch/55-hotell-restaurang-och-catering.html">Hotell, restaurang och catering</a> (1 annonser)</li><li><a href="/bransch/73-forskning-och-utveckling.html">Forskning och utveckling</a> (1 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (1 annonser)</li><li><a href="/bransch/24-kemikalier.html">Kemikalier</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/leverantor/saveen-werner-ab.html">Saveen &amp; Werner AB</a> (3 kontrakt)</li><li><a href="/leverantor/fisher-scientific-gtf-aktiebolag.html">Fisher Scientific GTF Aktiebolag</a> (3 kontrakt)</li><li><a href="/leverantor/nordic-biolabs-aktiebolag.html">Nordic Biolabs Aktiebolag</a> (3 kontrakt)</li><li><a href="/leverantor/lbh-advanced-bioservices-ab.html">LBH Advanced BioServices AB</a> (3 kontrakt)</li><li><a href="/leverantor/merck-life-science-ab.html">Merck Life Science AB</a> (3 kontrakt)</li><li><a href="/leverantor/vwr-international-ab.html">VWR International AB</a> (3 kontrakt)</li><li><a href="/leverantor/bio-rad-laboratories-aktiebolag.html">Bio-Rad Laboratories Aktiebolag</a> (3 kontrakt)</li><li><a href="/leverantor/teknolab-sorbent-ab.html">Teknolab Sorbent AB</a> (3 kontrakt)</li><li><a href="/leverantor/bionordika-sweden-ab.html">Bionordika Sweden AB</a> (2 kontrakt)</li><li><a href="/leverantor/illumina-ab.html">Illumina AB</a> (2 kontrakt)</li><li><a href="/leverantor/kem-en-tec-a-s.html">Kem-En-Tec A/S</a> (2 kontrakt)</li><li><a href="/leverantor/ramcon-ab.html">Ramcon AB</a> (2 kontrakt)</li></ul>
+<h2>Vanligaste branscherna</h2>
+<ul class="cols"><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (17 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (6 annonser)</li><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (5 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (3 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (2 annonser)</li><li><a href="/bransch/55-hotell-restaurang-och-catering.html">Hotell, restaurang och catering</a> (2 annonser)</li><li><a href="/bransch/73-forskning-och-utveckling.html">Forskning och utveckling</a> (2 annonser)</li><li><a href="/bransch/24-kemikalier.html">Kemikalier</a> (2 annonser)</li><li><a href="/bransch/80-utbildning.html">Utbildning</a> (1 annonser)</li><li><a href="/bransch/31-elutrustning-och-belysning.html">Elutrustning och belysning</a> (1 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -334,21 +145,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

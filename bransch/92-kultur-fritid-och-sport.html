@@ -4,259 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Upphandlingar kultur, fritid och sport (CPV 92): 10 öppna | vembudar.se</title>
-  <meta name="description" content="Aktuella offentliga upphandlingar inom kultur, fritid och sport (CPV 92) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen." />
+  <meta name="description" content="Aktuella offentliga upphandlingar inom kultur, fritid och sport (CPV 92) i hela Sverige, avtal som snart går ut och vilka som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/bransch/92-kultur-fritid-och-sport.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Upphandlingar inom kultur, fritid och sport">
-  <meta property="og:description" content="Aktuella offentliga upphandlingar inom kultur, fritid och sport (CPV 92) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.">
+  <meta property="og:description" content="Aktuella offentliga upphandlingar inom kultur, fritid och sport (CPV 92) i hela Sverige, avtal som snart går ut och vilka som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/bransch/92-kultur-fritid-och-sport.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom kultur, fritid och sport", "description": "Aktuella offentliga upphandlingar inom kultur, fritid och sport (CPV 92) i hela Sverige, med sista svarsdag och vilka som vunnit nyligen.", "url": "https://www.vembudar.se/bransch/92-kultur-fritid-och-sport.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Upphandlingar inom kultur, fritid och sport" href="/rss/bransch/92-kultur-fritid-och-sport.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Upphandlingar inom kultur, fritid och sport", "description": "Aktuella offentliga upphandlingar inom kultur, fritid och sport (CPV 92) i hela Sverige, avtal som snart går ut och vilka som vunnit.", "url": "https://www.vembudar.se/bransch/92-kultur-fritid-och-sport.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Upphandlingar inom kultur, fritid och sport", "item": "https://www.vembudar.se/bransch/92-kultur-fritid-och-sport.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,57 +49,103 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Upphandlingar inom kultur, fritid och sport</p>
     <h1>Upphandlingar inom kultur, fritid och sport</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>10</b><span>öppna för anbud</span></div><div class="stat"><b>31</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>28</b><span>tilldelningar</span></div></div>
+<div class="stats"><div class="stat"><b>10</b><span>öppna för anbud</span></div><div class="stat"><b>31</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>80</b><span>tilldelningar senaste året</span></div><div class="stat"><b>24</b><span>avtal som går ut inom ett år</span></div></div>
 <p>Upphandlingar där huvudsaklig CPV-kod börjar på 92, alltså kultur, fritid och sport. En upphandling kan ha flera CPV-koder, så sök gärna även på fritext på <a href="/">startsidan</a> och läs mer om hur koderna fungerar i <a href="/cpv-koder.html">guiden om CPV-koder</a>.</p>
-<h2>Öppna upphandlingar: kultur, fritid och sport</h2>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/810578-2026/html" rel="nofollow noopener" target="_blank">Teknik i samband med evenemang och möten – tillfälligt ljud, ljus, scen, bild och studioproduktion</a></div><div class="m">Sista svarsdag 22 dec. 2026 · Göteborg &amp; Co AB · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 25 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830559-2026/html" rel="nofollow noopener" target="_blank">Entreprenör för drift av simhall samt bowlingverksamhet, Örkelljunga</a></div><div class="m">Sista svarsdag 5 jan. 2027 · ÖRKELLJUNGA KOMMUN · Örkelljunga · Uppskattat värde 5 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855046-2026/html" rel="nofollow noopener" target="_blank">Evenemangsteknik</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/varbergs-kommun.html">VARBERGS KOMMUN</a> · <a href="/upphandlingar/varberg.html">Varberg</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/838036-2026/html" rel="nofollow noopener" target="_blank">Teknikstöd - Vetenskapens Hus</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 4 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/877587-2026/html" rel="nofollow noopener" target="_blank">Resursförstärkning skribenter Kontrollwiki</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/livsmedelsverket.html">Livsmedelsverket</a> · <a href="/upphandlingar/uppssala.html">Uppssala</a> · Uppskattat värde 1 440 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/835252-2026/html" rel="nofollow noopener" target="_blank">Teknikleverantör för film- och liveproduktion</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825019-2026/html" rel="nofollow noopener" target="_blank">Ramavtal, ljud- och ljusteknik inkl. ljud-och ljustekniker.</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/stadsmiljoforvaltningen.html">Stadsmiljöförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842913-2026/html" rel="nofollow noopener" target="_blank">Upphandling av två naturvårdsbränningar i Gävleborgs län</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Uppskattat värde 1 600 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880257-2026/html" rel="nofollow noopener" target="_blank">Talboksproduktion 2027-2031</a></div><div class="m">Sista svarsdag 29 jan. 2027 · <a href="/myndighet/myndigheten-for-tillgangliga-medier.html">Myndigheten för Tillgängliga Medier</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/700182-2026/html" rel="nofollow noopener" target="_blank">DIS för tekniska och produktionsrelaterade tjänster inom kulturverksamhet</a></div><div class="m">Sista svarsdag 7 okt. 2032 · <a href="/myndighet/kulturforvaltningen.html">Kulturförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 21 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teknik-i-samband-med-evenemang-och-moten-tillfalligt-ljud-lj-810578-2026.html">Teknik i samband med evenemang och möten – tillfälligt ljud, ljus, scen, bild och studioproduktion</a></div><div class="m">Sista svarsdag 22 dec. 2026 · Göteborg &amp; Co AB · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/entreprenor-for-drift-av-simhall-samt-bowlingverksamhet-orke-830559-2026.html">Entreprenör för drift av simhall samt bowlingverksamhet, Örkelljunga</a></div><div class="m">Sista svarsdag 5 jan. 2027 · ÖRKELLJUNGA KOMMUN · Örkelljunga · Uppskattat värde 5 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/evenemangsteknik-855046-2026.html">Evenemangsteknik</a></div><div class="m">Sista svarsdag 15 jan. 2027 · <a href="/myndighet/varbergs-kommun.html">VARBERGS KOMMUN</a> · <a href="/upphandlingar/varberg.html">Varberg</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teknikstod-vetenskapens-hus-838036-2026.html">Teknikstöd - Vetenskapens Hus</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/lulea-tekniska-universitet.html">Luleå tekniska universitet</a> · <a href="/upphandlingar/lulea.html">Luleå</a> · Uppskattat värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/resursforstarkning-skribenter-kontrollwiki-877587-2026.html">Resursförstärkning skribenter Kontrollwiki</a></div><div class="m">Sista svarsdag 18 jan. 2027 · <a href="/myndighet/livsmedelsverket.html">Livsmedelsverket</a> · <a href="/upphandlingar/uppssala.html">Uppssala</a> · Uppskattat värde 1 440 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teknikleverantor-for-film-och-liveproduktion-835252-2026.html">Teknikleverantör för film- och liveproduktion</a></div><div class="m">Sista svarsdag 20 jan. 2027 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-ljud-och-ljusteknik-inkl-ljud-och-ljustekniker-825019-2026.html">Ramavtal, ljud- och ljusteknik inkl. ljud-och ljustekniker.</a></div><div class="m">Sista svarsdag 22 jan. 2027 · <a href="/myndighet/stadsmiljoforvaltningen.html">Stadsmiljöförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-tva-naturvardsbranningar-i-gavleborgs-lan-842913-2026.html">Upphandling av två naturvårdsbränningar i Gävleborgs län</a></div><div class="m">Sista svarsdag 28 jan. 2027 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Uppskattat värde 1 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/talboksproduktion-2027-2031-880257-2026.html">Talboksproduktion 2027-2031</a></div><div class="m">Sista svarsdag 29 jan. 2027 · <a href="/myndighet/myndigheten-for-tillgangliga-medier.html">Myndigheten för Tillgängliga Medier</a> · <a href="/upphandlingar/malmo.html">Malmö</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-for-tekniska-och-produktionsrelaterade-tjanster-inom-kul-700182-2026.html">DIS för tekniska och produktionsrelaterade tjänster inom kulturverksamhet</a></div><div class="m">Sista svarsdag 7 okt. 2032 · <a href="/myndighet/kulturforvaltningen.html">Kulturförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Uppskattat värde 21 000 000 kr</div></li>
 </ul>
-<h2>Senaste tilldelningarna</h2>
+<section class="watch" data-kind="bransch" data-key="92" data-label="Kultur, fritid och sport">
+  <h2>Bevaka upphandlingar inom kultur, fritid och sport</h2>
+  <p>Få ett mejl när nya upphandlingar inom kultur, fritid och sport publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/bransch/92-kultur-fritid-och-sport.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/177682-2025/html" rel="nofollow noopener" target="_blank">Ramavtal för deltagande vid naturvårdsbränningar och efterbevakning under perioden 2025-2026</a></div><div class="w">Har avtalet: Bränna Natur AB, J.Brugge AB, Näsets Entreprenad, Maskinring Norrland ek för, FAST Logging Resele AB, Leif Staf Bergsprängning &amp; Entreprenad AB, Smedsta Skogs- &amp; karttjänst AB, F.A Jens Lidström</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/lansstyrelsen-i-vasternorrlands-lan.html">Länsstyrelsen i Västernorrlands Län</a> · <a href="/upphandlingar/harnosand.html">Härnösand</a> · Värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/40088-2025/html" rel="nofollow noopener" target="_blank">Konsult för konstnärlig gestaltning</a></div><div class="w">Har avtalet: ArtPlatform AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-kronoberg.html">Region Kronoberg</a> · <a href="/upphandlingar/vaxjo.html">Växjö</a> · Värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lovskogsrestaurering-flera-naturreservat-dis-rojningstjanste-444989-2026.html">Lövskogsrestaurering flera naturreservat (DIS Röjningstjänster 9860-2021)</a></div><div class="w">Har avtalet: Viltstation Boda</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 1 146 875 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/621292-2024/html" rel="nofollow noopener" target="_blank">Öppen fritidsverksamhet i Gårdsten</a></div><div class="w">Har avtalet: FRITIDSKLUBBEN DIAMANTEN EKONOMISKA FÖRENING</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/goteborgs-stad-grundskoleforvaltningen.html">Göteborgs Stad Grundskoleförvaltningen</a> · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 4 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/614149-2025/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn avseende direktupphandling konstnärlig tjänst SHM:SK</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 6 jan. 2027 · Statens Konstråd · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 3 020 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mediebevakning-och-analys-37069-2026.html">Mediebevakning och Analys</a></div><div class="w">Har avtalet: <a href="/leverantor/retriever-sverige-ab.html">Retriever Sverige AB</a></div><div class="m">Går ut 8 jan. 2027 · <a href="/myndighet/sida.html">Sida</a> · <a href="/upphandlingar/sundbyberg.html">Sundbyberg</a> · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/786026-2024/html" rel="nofollow noopener" target="_blank">TI 2024-1023 Bibliotekssystem Södertälje, Salem, Nykvarn och Nynäshamn</a></div><div class="w">Har avtalet: <a href="/leverantor/axiell-sverige-ab.html">Axiell Sverige AB</a></div><div class="m">Går ut 20 jan. 2027 · kan förlängas · <a href="/myndighet/telge-inkop-ab.html">Telge Inköp AB</a> · <a href="/upphandlingar/sodertalje.html">Södertälje</a> · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-ramningstjanster-198118-2026.html">Ramavtal ramningstjänster</a></div><div class="w">Har avtalet: Fotograf Tony Kristensson Ramverkstad, Ateljé Sjöström i Sverige Aktiebolag</div><div class="m">Går ut 31 jan. 2027 · kan förlängas · <a href="/myndighet/region-skane-regionfastigheter.html">Region Skåne, Regionfastigheter</a> · <a href="/upphandlingar/malmo.html">Malmö</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/201551-2025/html" rel="nofollow noopener" target="_blank">Produktion av e-utbildningar</a></div><div class="w">Har avtalet: Aleido Learning Sweden AB, Learnways AB</div><div class="m">Går ut 31 mars 2027 · kan förlängas · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/782353-2025/html" rel="nofollow noopener" target="_blank">Mindre markanläggningsarbeten</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 14 apr. 2027 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/282591-2025/html" rel="nofollow noopener" target="_blank">Akvarieleasing</a></div><div class="w">Har avtalet: Akvarie-leasing</div><div class="m">Går ut 4 maj 2027 · kan förlängas · <a href="/myndighet/stockholms-lans-sjukvardsomrade.html">Stockholms läns sjukvårdsområde</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/308812-2024/html" rel="nofollow noopener" target="_blank">Tv-kanaler inklusive leverans till RDF:s IPTV-nät samt vidaresändningslicenser</a></div><div class="w">Har avtalet: Speeron AB</div><div class="m">Går ut 30 aug. 2027 · kan förlängas · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 2 116 512 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/137387-2024/html" rel="nofollow noopener" target="_blank">Tv-kanaler inklusive leverans till RDF:s IPTV-nät samt vidaresändningslicenser</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 aug. 2027 · kan förlängas · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/livestreaming-samt-ljud-och-ljustjanster-24140-2026.html">Livestreaming samt ljud- och ljustjänster</a></div><div class="w">Har avtalet: Blackbox Videoprodukton AB, Levande Video, Scenteknik AVL AB, Nostalgia Productions AB, LNKFILM AB, eBerk production AB</div><div class="m">Går ut 31 aug. 2027 · <a href="/myndighet/uppsala-universitet.html">Uppsala universitet</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/badhusdrifts-harads-2-0-623622-2026.html">Badhusdrifts Harads 2.0</a></div><div class="w">Har avtalet: Edefors Utveckling AB</div><div class="m">Går ut 31 aug. 2027 · <a href="/myndighet/bodens-kommun.html">Bodens kommun</a> · <a href="/upphandlingar/boden.html">Boden</a> · Värde 1 300 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/605481-2024/html" rel="nofollow noopener" target="_blank">Tillverkning och montering av utställningsinredning (Måleri-, snickeri- och metallarbeten)</a></div><div class="w">Har avtalet: P. Chr. Rusch &amp; son ab, Fridh &amp; Hell´s Bygg AB, Bygg &amp; Konsult i Väst AB</div><div class="m">Går ut 15 sep. 2027 · kan förlängas · STATENS MUSEER FÖR VÄRLDSKULTUR · <a href="/upphandlingar/goteborg.html">Göteborg</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tv-abonnemang-330785-2026.html">TV-abonnemang</a></div><div class="w">Har avtalet: Speeron AB</div><div class="m">Går ut 30 sep. 2027 · kan förlängas · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/633355-2025/html" rel="nofollow noopener" target="_blank">Webbsändningar, filminspelning och voteringsverktyg</a></div><div class="w">Har avtalet: Agnesfilm &amp; Television AB</div><div class="m">Går ut 30 sep. 2027 · kan förlängas · <a href="/myndighet/eslovs-kommun.html">Eslövs kommun</a> · <a href="/upphandlingar/eslov.html">Eslöv</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/645503-2025/html" rel="nofollow noopener" target="_blank">Filmproduktion 2025, SLL1916</a></div><div class="w">Har avtalet: Anna &amp; Hanna TV-produktion AB, Brand New Content AB, Crisp Film AB, Minnesota Communication AB, Phosworks AB</div><div class="m">Går ut 30 sep. 2027 · kan förlängas · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/680959-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Restaurering av våtmarker, fågelsjöar och vattendrag</a></div><div class="w">Har avtalet: Dannäs Gräv AB, Hammars Markentreprenad i Jönköping AB, <a href="/leverantor/maskinring-smaland-ekonomisk-forening.html">Maskinring Småland, Ekonomisk förening</a>, Nordax AB, VTS Maskin Aktiebolag</div><div class="m">Går ut 30 sep. 2027 · kan förlängas · <a href="/myndighet/lansstyrelsen-i-jonkopings-lan.html">LÄNSSTYRELSEN I JÖNKÖPINGS LÄN</a> · <a href="/upphandlingar/jonkoping.html">Jönköping</a></div></li>
+</ul>
+<p>Och 4 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883277-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Taylor &amp; Francis</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867631-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, SpringerNature</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848673-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, American Medical Association</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848953-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter och E-böcker, Elsevier</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849051-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Elsevier</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846550-2026/html" rel="nofollow noopener" target="_blank">Ny scen till torget</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 dec. 2026 · <a href="/myndighet/smedjebackens-kommun.html">Smedjebackens kommun</a> · Smedjebacken</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841579-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Oxford University Press</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/877745-2026/html" rel="nofollow noopener" target="_blank">Upptagning, redigering och utskrift av yttranden i kommunfullmäktige 2027</a></div><div class="w">Vann: Hämähäkki språkförädling (fd Firma Johan Olofsson)</div><div class="m">Beslut 2 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/821839-2026/html" rel="nofollow noopener" target="_blank">Teknikleverantör för film- och liveproduktion</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 26 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808860-2026/html" rel="nofollow noopener" target="_blank">Nyhetstelegram i realtid på svenska i digital form</a></div><div class="w">Vann: TT Nyhetsbyrån AB</div><div class="m">Publicerad 20 nov. 2026 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 13 680 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863218-2026/html" rel="nofollow noopener" target="_blank">Trähantverkare för underhåll av naturlekplatser och andra anläggningar i naturområden</a></div><div class="w">Vann: Pranters Hantverk AB, Österlens Byggnadshantverk AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847094-2026/html" rel="nofollow noopener" target="_blank">Infotainment Innehållsproduktion 202/2020</a></div><div class="w">Vann: Colibri Content AB</div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/region-skane-skanetrafiken.html">Region Skåne, Skånetrafiken</a> · <a href="/upphandlingar/hassleholm.html">Hässleholm</a> · Värde 14 900 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/777543-2026/html" rel="nofollow noopener" target="_blank">Eventtekniska tjänster och utrustning</a></div><div class="w">Vann: 1audio AB, Livetec i Alingsås AB, Stage Concept Sweden AB, Vikk Entertainment</div><div class="m">Publicerad 9 nov. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/729689-2026/html" rel="nofollow noopener" target="_blank">Koncessionsavtal förmånscyklar 2026</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 21 okt. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/774011-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Ledsamordnare för Stockholm Archipelago Trail (SAT)</a></div><div class="w">Vann: Madplow AB</div><div class="m">Beslut 16 okt. 2026 · Järva stadsdelsförvaltning · <a href="/upphandlingar/kista.html">Kista</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/782924-2026/html" rel="nofollow noopener" target="_blank">Konstnärlig gestaltning, Skellefteå vårdbyggnad Innergård</a></div><div class="w">Vann: Firma Fabian Bergmark</div><div class="m">Beslut 13 okt. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 1 080 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/746296-2026/html" rel="nofollow noopener" target="_blank">Webbsändningar - ramavtal</a></div><div class="w">Vann: Digitalstudion Sverige AB, Levande Video AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/tillvaxtverket.html">Tillväxtverket</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865564-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Kommunikationstjänster -26</a></div><div class="w">Vann: Henson kommunikation AB</div><div class="m">Beslut 2 okt. 2026 · Skelleftebostäder AB · <a href="/upphandlingar/skelleftea.html">Skellefteå</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/667415-2026/html" rel="nofollow noopener" target="_blank">Dynamiskt inköpssystem för naturvård och inventering</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 29 sep. 2026 · <a href="/myndighet/lansstyrelsen-i-sodermanlands-lan.html">Länsstyrelsen i Södermanlands Län</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/716661-2026/html" rel="nofollow noopener" target="_blank">Manuella och motormanuella åtgärder i naturreservat och andra värdefulla naturområden: friluftsliv, naturvård, gränsmarkering mm</a></div><div class="w">Vann: Verde&#x27;s Naturvård AB, Logmann AB, Biomedia Omberg, Landskapslaboratoriet AB, Ängsskallran AB, Ekstugans Gård AB, Monika Gustafsson, Farmartjänst i Nyköping Aktiebolag, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Stellan Gustavsson, Maria Fredrixon, Hästens Storskogsentreprenad AB, SP Utemiljö AB, Sävö gård, Rågö Gård/Marie Holst, MRDS Skog, Slåttergubbens ekologiska fågelmat AB, Svensk Vassklippning AB, Svensk Naturvård AB, A.G Slåtter&amp;Tjänster AB, Kolmården skogsservice AB</div><div class="m">Beslut 24 sep. 2026 · <a href="/myndighet/lansstyrelsen-i-sodermanlands-lan.html">Länsstyrelsen i Södermanlands Län</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/648946-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn avseende direktupphandling av konstnärlig tjänst Entréplatsen Historiska museet och Ekonomiska museet</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 21 sep. 2026 · Moderna Museet · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 3 020 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/696790-2026/html" rel="nofollow noopener" target="_blank">Upphandling av utbildningsproduktion till lärplattform</a></div><div class="w">Vann: Autotech Teknikinformation AB</div><div class="m">Beslut 21 sep. 2026 · Integritetsskyddsmyndigheten · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/670538-2026/html" rel="nofollow noopener" target="_blank">Produktion av extern och intern webbutbildning</a></div><div class="w">Vann: Houdini Group AB</div><div class="m">Beslut 7 sep. 2026 · Boverket · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/783484-2026/html" rel="nofollow noopener" target="_blank">Konstnärlig gestaltning, Skellefteå vårdbyggnad Hisshall</a></div><div class="w">Vann: Firma Sara Söderberg</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 980 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/784005-2026/html" rel="nofollow noopener" target="_blank">Konstnärlig gestaltning, Skellefteå vårdbyggnad Utegård öster</a></div><div class="w">Vann: HILD, EVA</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 1 290 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/784606-2026/html" rel="nofollow noopener" target="_blank">Konstnärlig gestaltning, Skellefteå vårdbyggnad Visningsrum</a></div><div class="w">Vann: Siri Pettersson</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 620 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/786190-2026/html" rel="nofollow noopener" target="_blank">Konstnärlig gestaltning, Skellefteå vårdbyggnad Entré norr/centralhall</a></div><div class="w">Vann: fotograf Sara Appelgren</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 1 680 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/700801-2026/html" rel="nofollow noopener" target="_blank">Serviceavtal för växthus</a></div><div class="w">Vann: BMS Växthusteknik AB</div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/stockholms-universitet.html">Stockholms universitet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-taylor-fra-883277-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Taylor &amp; Francis</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-springerna-867631-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, SpringerNature</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-american-m-848673-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, American Medical Association</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-och-e-bock-848953-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter och E-böcker, Elsevier</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-elsevier-849051-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Elsevier</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/ny-scen-till-torget-846550-2026.html">Ny scen till torget</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 dec. 2026 · <a href="/myndighet/smedjebackens-kommun.html">Smedjebackens kommun</a> · <a href="/upphandlingar/smedjebacken.html">Smedjebacken</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-oxford-uni-841579-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Oxford University Press</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/upptagning-redigering-och-utskrift-av-yttranden-i-kommunfull-877745-2026.html">Upptagning, redigering och utskrift av yttranden i kommunfullmäktige 2027</a></div><div class="w">Vann: Hämähäkki språkförädling (fd Firma Johan Olofsson)</div><div class="m">Beslut 2 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/teknikleverantor-for-film-och-liveproduktion-821839-2026.html">Teknikleverantör för film- och liveproduktion</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 26 nov. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/nyhetstelegram-i-realtid-pa-svenska-i-digital-form-808860-2026.html">Nyhetstelegram i realtid på svenska i digital form</a></div><div class="w">Vann: TT Nyhetsbyrån AB</div><div class="m">Publicerad 20 nov. 2026 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 13 680 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/trahantverkare-for-underhall-av-naturlekplatser-och-andra-an-863218-2026.html">Trähantverkare för underhåll av naturlekplatser och andra anläggningar i naturområden</a></div><div class="w">Vann: Pranters Hantverk AB, Österlens Byggnadshantverk AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/lunds-kommun.html">Lunds kommun</a> · <a href="/upphandlingar/lund.html">Lund</a> · Värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/infotainment-innehallsproduktion-202-2020-847094-2026.html">Infotainment Innehållsproduktion 202/2020</a></div><div class="w">Vann: Colibri Content AB</div><div class="m">Beslut 11 nov. 2026 · <a href="/myndighet/region-skane-skanetrafiken.html">Region Skåne, Skånetrafiken</a> · <a href="/upphandlingar/hassleholm.html">Hässleholm</a> · Värde 14 900 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/eventtekniska-tjanster-och-utrustning-777543-2026.html">Eventtekniska tjänster och utrustning</a></div><div class="w">Vann: 1audio AB, Livetec i Alingsås AB, Stage Concept Sweden AB, Vikk Entertainment</div><div class="m">Publicerad 9 nov. 2026 · <a href="/myndighet/karlskoga-kommun.html">Karlskoga Kommun</a> · <a href="/upphandlingar/karlskoga.html">Karlskoga</a></div></li>
+<li><div class="t"><a href="/upphandling/koncessionsavtal-formanscyklar-2026-729689-2026.html">Koncessionsavtal förmånscyklar 2026</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 21 okt. 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-ledsamordnare-for-stockholm-archipelago-trail-sat-774011-2026.html">Ramavtal Ledsamordnare för Stockholm Archipelago Trail (SAT)</a></div><div class="w">Vann: Madplow AB</div><div class="m">Beslut 16 okt. 2026 · Järva stadsdelsförvaltning · <a href="/upphandlingar/kista.html">Kista</a></div></li>
+<li><div class="t"><a href="/upphandling/konstnarlig-gestaltning-skelleftea-vardbyggnad-innergard-782924-2026.html">Konstnärlig gestaltning, Skellefteå vårdbyggnad Innergård</a></div><div class="w">Vann: Firma Fabian Bergmark</div><div class="m">Beslut 13 okt. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 1 080 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/webbsandningar-ramavtal-746296-2026.html">Webbsändningar - ramavtal</a></div><div class="w">Vann: Digitalstudion Sverige AB, Levande Video AB</div><div class="m">Beslut 9 okt. 2026 · <a href="/myndighet/tillvaxtverket.html">Tillväxtverket</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-kommunikationstjanster-26-865564-2026.html">Ramavtal Kommunikationstjänster -26</a></div><div class="w">Vann: Henson kommunikation AB</div><div class="m">Beslut 2 okt. 2026 · <a href="/myndighet/skelleftebostader-ab.html">Skelleftebostäder AB</a> · <a href="/upphandlingar/skelleftea.html">Skellefteå</a></div></li>
+<li><div class="t"><a href="/upphandling/dynamiskt-inkopssystem-for-naturvard-och-inventering-667415-2026.html">Dynamiskt inköpssystem för naturvård och inventering</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 29 sep. 2026 · <a href="/myndighet/lansstyrelsen-i-sodermanlands-lan.html">Länsstyrelsen i Södermanlands Län</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a></div></li>
+<li><div class="t"><a href="/upphandling/manuella-och-motormanuella-atgarder-i-naturreservat-och-andr-716661-2026.html">Manuella och motormanuella åtgärder i naturreservat och andra värdefulla naturområden: friluftsliv, naturvård, gränsmarkering mm</a></div><div class="w">Vann: Verde&#x27;s Naturvård AB, Logmann AB, Biomedia Omberg, Landskapslaboratoriet AB, Ängsskallran AB, Ekstugans Gård AB, Monika Gustafsson, Farmartjänst i Nyköping Aktiebolag, <a href="/leverantor/peab-anlaggning-ab.html">Peab Anläggning AB</a>, Stellan Gustavsson, Maria Fredrixon, Hästens Storskogsentreprenad AB, <a href="/leverantor/sp-utemiljo-ab.html">SP Utemiljö AB</a>, Sävö gård, Rågö Gård/Marie Holst, MRDS Skog, Slåttergubbens ekologiska fågelmat AB, Svensk Vassklippning AB, Svensk Naturvård AB, A.G Slåtter&amp;Tjänster AB, Kolmården skogsservice AB</div><div class="m">Beslut 24 sep. 2026 · <a href="/myndighet/lansstyrelsen-i-sodermanlands-lan.html">Länsstyrelsen i Södermanlands Län</a> · <a href="/upphandlingar/nykoping.html">Nyköping</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-avseende-direktupphandling-av-konstn-648946-2026.html">Frivillig förhandsinsyn avseende direktupphandling av konstnärlig tjänst Entréplatsen Historiska museet och Ekonomiska museet</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 21 sep. 2026 · <a href="/myndighet/moderna-museet.html">Moderna Museet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 3 020 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-utbildningsproduktion-till-larplattform-696790-2026.html">Upphandling av utbildningsproduktion till lärplattform</a></div><div class="w">Vann: Autotech Teknikinformation AB</div><div class="m">Beslut 21 sep. 2026 · <a href="/myndighet/integritetsskyddsmyndigheten.html">Integritetsskyddsmyndigheten</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/teknikleverantor-for-film-och-liveproduktion-463251-2026.html">Teknikleverantör för film- och liveproduktion</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 10 sep. 2026 · <a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> · <a href="/upphandlingar/vanersborg.html">Vänersborg</a></div></li>
+<li><div class="t"><a href="/upphandling/produktion-av-extern-och-intern-webbutbildning-670538-2026.html">Produktion av extern och intern webbutbildning</a></div><div class="w">Vann: Houdini Group AB</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/boverket.html">Boverket</a> · <a href="/upphandlingar/karlskrona.html">Karlskrona</a></div></li>
+<li><div class="t"><a href="/upphandling/konstnarlig-gestaltning-skelleftea-vardbyggnad-hisshall-783484-2026.html">Konstnärlig gestaltning, Skellefteå vårdbyggnad Hisshall</a></div><div class="w">Vann: Firma Sara Söderberg</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 980 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konstnarlig-gestaltning-skelleftea-vardbyggnad-utegard-oster-784005-2026.html">Konstnärlig gestaltning, Skellefteå vårdbyggnad Utegård öster</a></div><div class="w">Vann: HILD, EVA</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 1 290 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konstnarlig-gestaltning-skelleftea-vardbyggnad-visningsrum-784606-2026.html">Konstnärlig gestaltning, Skellefteå vårdbyggnad Visningsrum</a></div><div class="w">Vann: Siri Pettersson</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 620 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konstnarlig-gestaltning-skelleftea-vardbyggnad-entre-norr-ce-786190-2026.html">Konstnärlig gestaltning, Skellefteå vårdbyggnad Entré norr/centralhall</a></div><div class="w">Vann: fotograf Sara Appelgren</div><div class="m">Beslut 7 sep. 2026 · <a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> · <a href="/upphandlingar/umea.html">Umeå</a> · Värde 1 680 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/serviceavtal-for-vaxthus-700801-2026.html">Serviceavtal för växthus</a></div><div class="w">Vann: BMS Växthusteknik AB</div><div class="m">Beslut 1 sep. 2026 · <a href="/myndighet/stockholms-universitet.html">Stockholms universitet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a></div></li>
+<li><div class="t"><a href="/upphandling/badhusdrifts-harads-2-0-623622-2026.html">Badhusdrifts Harads 2.0</a></div><div class="w">Vann: Edefors Utveckling AB</div><div class="m">Beslut 19 aug. 2026 · <a href="/myndighet/bodens-kommun.html">Bodens kommun</a> · <a href="/upphandlingar/boden.html">Boden</a> · Värde 1 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lovskogsrestaurering-flera-naturreservat-dis-rojningstjanste-444989-2026.html">Lövskogsrestaurering flera naturreservat (DIS Röjningstjänster 9860-2021)</a></div><div class="w">Vann: Viltstation Boda</div><div class="m">Beslut 23 juni 2026 · <a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> · <a href="/upphandlingar/gavle.html">Gävle</a> · Värde 1 146 875 kr</div></li>
+<li><div class="t"><a href="/upphandling/koncessionsavtal-formanscyklar-422898-2026.html">Koncessionsavtal Förmånscyklar</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 19 juni 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-scenteknik-37618-2026.html">Ramavtal Scenteknik</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 juni 2026 · <a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> · <a href="/upphandlingar/uppsala.html">Uppsala</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-avseende-direktupphandling-av-konstn-413285-2026.html">Frivillig förhandsinsyn avseende direktupphandling av konstnärlig tjänst Paviljong Torget</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 juni 2026 · <a href="/myndighet/moderna-museet.html">Moderna Museet</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 580 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tv-abonnemang-330785-2026.html">TV-abonnemang</a></div><div class="w">Vann: Speeron AB</div><div class="m">Beslut 16 juni 2026 · <a href="/myndighet/sjofartsverket.html">Sjöfartsverket</a> · <a href="/upphandlingar/norrkoping.html">Norrköping</a></div></li>
+<li><div class="t"><a href="/upphandling/sjukhusclowner-239816-2026.html">Sjukhusclowner</a></div><div class="w">Vann: Östergötlands sjukhusclowner</div><div class="m">Beslut 2 juni 2026 · <a href="/myndighet/region-ostergotland.html">Region Östergötland</a> · <a href="/upphandlingar/linkoping.html">Linköping</a></div></li>
+<li><div class="t"><a href="/upphandling/bibliotekstjanster-acquisition-of-e-books-366929-2026.html">Bibliotekstjänster – Acquisition of e-books</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 28 maj 2026 · European Commission, Publications Office · <a href="/upphandlingar/luxembourg.html">Luxembourg</a></div></li>
+<li><div class="t"><a href="/upphandling/databastjanst-for-e-tidningar-och-tidskrifter-247239-2026.html">Databastjänst för E-tidningar och tidskrifter</a></div><div class="w">Vann: Content Online AB</div><div class="m">Beslut 28 maj 2026 · <a href="/myndighet/region-halland.html">REGION HALLAND</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 1 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/databastjanst-for-e-tidningar-och-tidskrifter-247239-2026.html">Databastjänst för E-tidningar och tidskrifter</a></div><div class="w">Vann: Content Online AB</div><div class="m">Beslut 28 maj 2026 · <a href="/myndighet/region-halland.html">REGION HALLAND</a> · <a href="/upphandlingar/halmstad.html">Halmstad</a> · Värde 1 200 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/produktion-av-konstverk-for-konstprojektet-i-neglinge-depa-303767-2026.html">Produktion av konstverk för konstprojektet i Neglinge depå</a></div><div class="w">Vann: Arclight AB</div><div class="m">Publicerad 4 maj 2026 · <a href="/myndighet/region-stockholm-trafiknamnden-2.html">Region Stockholm, Trafiknämnden</a> · <a href="/upphandlingar/stockholm.html">Stockholm</a> · Värde 1 733 000 kr</div></li>
 </ul>
-<h2>Leverantörer som vunnit flest</h2>
-<ul class="cols"><li>Hämähäkki språkförädling (fd Firma Johan Olofsson) (1)</li><li>TT Nyhetsbyrån AB (1)</li><li>Pranters Hantverk AB (1)</li><li>Österlens Byggnadshantverk AB (1)</li><li>Colibri Content AB (1)</li><li>1audio AB (1)</li><li>Livetec i Alingsås AB (1)</li><li>Stage Concept Sweden AB (1)</li><li>Vikk Entertainment (1)</li><li>Madplow AB (1)</li><li>Firma Fabian Bergmark (1)</li><li>Digitalstudion Sverige AB (1)</li></ul>
+<p>Visar de 40 senaste av 80.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li>Digitalstudion Sverige AB (2 kontrakt)</li><li>Content Online AB (2 kontrakt)</li><li>FörlagEtt AB (2 kontrakt)</li><li>LNKFILM AB (2 kontrakt)</li><li>Populate AB (2 kontrakt)</li><li>Tailor Film AB (2 kontrakt)</li><li>Skaparkraft Film &amp; Musikproduktion (2 kontrakt)</li><li><a href="/leverantor/mtab-sverige-ab.html">MTAB Sverige AB</a> (2 kontrakt)</li><li>Crisp Film AB (2 kontrakt)</li><li>Phosworks AB (2 kontrakt)</li><li>Anna &amp; Hanna TV-produktion AB (2 kontrakt)</li><li>Hämähäkki språkförädling (fd Firma Johan Olofsson) (1 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/uppsala-kommun.html">Uppsala kommun</a> (11 annonser)</li><li><a href="/myndighet/region-vasterbotten.html">Region Västerbotten</a> (7 annonser)</li><li><a href="/myndighet/inera-ab.html">Inera AB</a> (6 annonser)</li><li><a href="/myndighet/vastra-gotalandsregionen.html">Västra Götalandsregionen</a> (4 annonser)</li><li><a href="/myndighet/kulturforvaltningen.html">Kulturförvaltningen</a> (3 annonser)</li><li><a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> (3 annonser)</li><li><a href="/myndighet/moderna-museet.html">Moderna Museet</a> (3 annonser)</li><li><a href="/myndighet/linkopings-kommun.html">Linköpings kommun</a> (3 annonser)</li><li><a href="/myndighet/lunds-kommun.html">Lunds kommun</a> (2 annonser)</li><li><a href="/myndighet/lansstyrelsen-i-gavleborgs-lan.html">LÄNSSTYRELSEN I GÄVLEBORGS LÄN</a> (2 annonser)</li></ul>
 <h2>Orter med flest annonser</h2>
 <ul class="cols"><li><a href="/upphandlingar/uppsala.html">Uppsala</a> (6 annonser)</li><li><a href="/upphandlingar/stockholm.html">Stockholm</a> (3 annonser)</li><li><a href="/upphandlingar/goteborg.html">Göteborg</a> (3 annonser)</li><li><a href="/upphandlingar/vanersborg.html">Vänersborg</a> (2 annonser)</li><li><a href="/upphandlingar/eskilstuna.html">Eskilstuna</a> (2 annonser)</li><li><a href="/upphandlingar/orebro.html">Örebro</a> (2 annonser)</li><li><a href="/upphandlingar/malmo.html">Malmö</a> (2 annonser)</li><li><a href="/upphandlingar/lerum.html">Lerum</a> (1 annonser)</li><li><a href="/upphandlingar/ulricehamn.html">Ulricehamn</a> (1 annonser)</li><li><a href="/upphandlingar/solna.html">Solna</a> (1 annonser)</li><li><a href="/upphandlingar/lund.html">Lund</a> (1 annonser)</li><li><a href="/upphandlingar/falkenberg.html">Falkenberg</a> (1 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -365,21 +172,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>

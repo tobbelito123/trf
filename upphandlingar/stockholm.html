@@ -3,260 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Upphandlingar i Stockholm: 165 öppna just nu | vembudar.se</title>
-  <meta name="description" content="Offentliga upphandlingar i Stockholm från TED: 165 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen." />
+  <title>Upphandlingar i Stockholm: 174 öppna just nu | vembudar.se</title>
+  <meta name="description" content="Offentliga upphandlingar i Stockholm från TED: 174 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit." />
   <link rel="canonical" href="https://www.vembudar.se/upphandlingar/stockholm.html">
   <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="vembudar.se">
   <meta property="og:title" content="Offentliga upphandlingar i Stockholm">
-  <meta property="og:description" content="Offentliga upphandlingar i Stockholm från TED: 165 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.">
+  <meta property="og:description" content="Offentliga upphandlingar i Stockholm från TED: 174 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.">
   <meta property="og:url" content="https://www.vembudar.se/upphandlingar/stockholm.html">
   <meta property="og:image" content="https://www.vembudar.se/assets/og-default.jpg">
-  <style>
-    :root{
-      --fg:#0b1320; --bg:#fff; --muted:#657189; --card:#f6f7fb; --ring:#dfe7ff; --link:#1a73e8;
-      --chip:#e8eefc; --chip-fg:#194fb0; --accent:#111827;
-      --key-highlight:#0f49a8;
-    }
-    @media (prefers-color-scheme:dark){
-      :root{ 
-        --fg:#e8ecf7; --bg:#0b0f17; --muted:#9aa4b5; --card:#121828; --ring:#1e2b47; --link:#76a7ff; 
-        --chip:#15213a; --chip-fg:#a8c4ff; --accent:#eef2ff; 
-        --key-highlight:#a8c4ff; 
-      }
-    }
-    *{ box-sizing:border-box }
-    body{ margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Inter,Arial,sans-serif; color:var(--fg); background:var(--bg); }
-    
-    /* Header/Navigation Layout */
-    .header-content {
-      max-width:980px; margin:0 auto; padding:0 16px;
-    }
-    
-    header { 
-      padding:16px 0 0; 
-      border-bottom: 1px solid var(--ring); 
-    }
-    
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 16px;
-    }
-    
-    .logo a {
-      display: flex;
-      align-items: center;
-      gap: .55rem;
-      font-size: 1.2rem;
-      font-weight: 750;
-      color: var(--accent);
-      text-decoration: none;
-      letter-spacing: -.01em;
-    }
-    .logo-mark { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1d4fd8, #0f2f86); display: grid; place-items: center; flex: none; }
-    .logo-mark svg { width: 18px; height: 18px; }
-
-    .nav-links {
-      display: none; 
-    }
-    
-    .nav-links.is-active {
-      display: flex;
-      flex-direction: column; 
-      width: 100%;
-      position: absolute; 
-      top: 60px; 
-      left: 0;
-      padding: 16px 16px;
-      background: var(--bg); 
-      border-top: 1px solid var(--ring);
-      z-index: 10;
-    }
-    
-    .nav-links.is-active a {
-      padding: 12px 16px;
-      width: 100%;
-      border-bottom: 1px solid var(--card); 
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--fg);
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--card);
-    }
-    
-    /* Hamburgarmeny-ikon (endast CSS) */
-    .menu-icon {
-      display: block;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    .menu-icon span {
-      display: block;
-      height: 2px;
-      background: var(--fg);
-      position: absolute;
-      width: 100%;
-      left: 0;
-      transition: all 0.2s ease-in-out;
-    }
-    .menu-icon span:nth-child(1) { top: 0px; }
-    .menu-icon span:nth-child(2) { top: 9px; }
-    .menu-icon span:nth-child(3) { top: 18px; }
-
-    /* Stilar för större skärmar (Desktop) */
-    @media (min-width: 768px) {
-      .menu-icon {
-        display: none; 
-      }
-      .nav-links {
-        display: flex; 
-        gap: 1rem;
-      }
-      header {
-        padding-top: 32px; 
-        border-bottom: none;
-      }
-      .nav-bar {
-        padding-bottom: 24px;
-      }
-      .hero {
-        padding: 0 0 16px; 
-      }
-      /* Innehållsförteckning som flyter till vänster på desktop */
-      .toc {
-        float: left;
-        width: 250px;
-        margin-right: 30px;
-        position: sticky;
-        top: 20px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-      .content-body {
-        margin-left: 280px; /* Gör plats för ToC */
-      }
-    }
-    /* Stilar för mobil (ToC döljs eller blir fullbredd) */
-    @media (max-width: 767px) {
-      .toc {
-        margin-bottom: 25px;
-        padding: 15px;
-        border: 1px solid var(--ring);
-        border-radius: 8px;
-        background: var(--card);
-      }
-    }
-
-
-    /* Huvudinnehållsstruktur */
-    main,footer{ max-width:980px; margin:0 auto; padding:0 16px }
-    
-    .hero {
-      padding: 24px 0 32px;
-      text-align: center; 
-    }
-
-    h1{ font-size:clamp(30px,5vw,44px); line-height:1.1; margin:0 0 10px }
-    h2 { font-size: 1.8rem; margin: 35px 0 15px; border-bottom: 2px solid var(--ring); padding-bottom: 5px; }
-    h3 { font-size: 1.3rem; margin: 25px 0 10px; color: var(--key-highlight); }
-    
-    .toc h3 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 0;
-    }
-
-    .toc ul {
-      list-style: none;
-      padding: 0;
-      margin: 10px 0 0;
-    }
-    
-    .toc ul a {
-      color: var(--link);
-      text-decoration: none;
-      display: block;
-      padding: 5px 0;
-      font-size: 0.95rem;
-    }
-    .toc ul a:hover {
-        text-decoration: underline;
-    }
-
-    p.lead{ margin:.5rem 0 0; color:var(--muted); font-size:1.15rem; }
-    
-    .lead strong {
-      color: var(--key-highlight);
-      font-weight: 700;
-    }
-    
-    .content-article {
-        line-height: 1.7;
-    }
-
-    .content-article p, .content-article li {
-        color: var(--fg);
-    }
-    
-    .content-article ul {
-        margin: 15px 0;
-        padding-left: 20px;
-    }
-
-    footer{ color:var(--muted); font-size:.95rem; padding:22px 16px 40px; border-top:1px dotted var(--ring) }
-    a{ color:var(--link) }
-    .muted{ color:var(--muted) }
-    .footer-grid{ display:grid; grid-template-columns:1fr; gap:20px; margin:20px 0 }
-    @media (min-width:640px){ .footer-grid{ grid-template-columns:2fr 1fr 1fr } }
-    .footer-col strong{ color:var(--fg) }
-    .footer-col ul{ list-style:none; padding:0; margin:.5rem 0 0 }
-    .footer-col li{ margin:.3rem 0 }
-    .footer-bottom{ border-top:1px dotted var(--ring); padding-top:14px }
-  </style>
-  <style>
-  .data-main{ max-width:980px; margin:0 auto; padding:8px 16px 48px; }
-  .data-main h1{ font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.2; margin:.6rem 0 .3rem; }
-  .data-main h2{ font-size:1.25rem; margin:2rem 0 .6rem; }
-  .crumbs{ font-size:.85rem; color:var(--muted); margin-top:14px; }
-  .crumbs a{ color:var(--muted); }
-  .stats{ display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
-  .stat{ background:var(--card); border:1px solid var(--ring); border-radius:12px; padding:10px 14px; }
-  .stat b{ display:block; font-size:1.3rem; }
-  .stat span{ font-size:.85rem; color:var(--muted); }
-  .rows{ list-style:none; padding:0; margin:0; border-top:1px solid var(--ring); }
-  .rows li{ padding:12px 0; border-bottom:1px solid var(--ring); }
-  .rows .t{ font-weight:600; }
-  .rows .t a{ color:var(--fg); }
-  .rows .m{ font-size:.88rem; color:var(--muted); margin-top:3px; }
-  .rows .m a{ color:var(--muted); }
-  .rows .w{ font-size:.92rem; margin-top:4px; }
-  .cols{ columns:2 220px; column-gap:28px; padding-left:18px; }
-  .cols li{ margin:0 0 6px; break-inside:avoid; }
-  .note{ font-size:.88rem; color:var(--muted); background:var(--card); border-radius:10px; padding:12px 14px; margin:20px 0; }
-  .data-main a{ color:var(--link); }
-  .cta-row{ margin:18px 0; }
-  .cta-row a{ display:inline-block; background:var(--key-highlight); color:#fff; padding:.55rem .9rem; border-radius:9px; text-decoration:none; font-weight:600; }
-</style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Stockholm", "description": "Offentliga upphandlingar i Stockholm från TED: 165 öppna för anbud, sista svarsdag och värde, plus vilka företag som vunnit nyligen.", "url": "https://www.vembudar.se/upphandlingar/stockholm.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
+  <link rel="stylesheet" href="/assets/data.css">
+  <link rel="alternate" type="application/rss+xml" title="Offentliga upphandlingar i Stockholm" href="/rss/ort/stockholm.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Offentliga upphandlingar i Stockholm", "description": "Offentliga upphandlingar i Stockholm från TED: 174 öppna för anbud, avtal som snart löper ut och vilka företag som vunnit.", "url": "https://www.vembudar.se/upphandlingar/stockholm.html", "dateModified": "2026-12-18", "isPartOf": {"@type": "WebSite", "name": "vembudar.se", "url": "https://www.vembudar.se/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.vembudar.se/"}, {"@type": "ListItem", "position": 2, "name": "Upphandlingar per ort och bransch", "item": "https://www.vembudar.se/upphandlingar/"}, {"@type": "ListItem", "position": 3, "name": "Offentliga upphandlingar i Stockholm", "item": "https://www.vembudar.se/upphandlingar/stockholm.html"}]}</script>
 </head>
 <body>
@@ -275,6 +35,7 @@
 
         <div class="nav-links" id="nav-menu">
           <a href="/">Upphandlingar</a>
+          <a href="/vem-vann/">Vem vann?</a>
           <a href="/jamfor-upphandlingstjanster.html">Jämförelser</a>
           <a href="/ordlista.html">Ordlista</a>
           <a href="/faq.html">FAQ</a>
@@ -288,120 +49,154 @@
     <p class="crumbs"><a href="/">Start</a> › <a href="/upphandlingar/">Upphandlingar per ort och bransch</a> › Offentliga upphandlingar i Stockholm</p>
     <h1>Offentliga upphandlingar i Stockholm</h1>
     <p class="page-updated" style="color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem">Uppdaterad <time datetime="2026-12-18">18 december 2026</time> med data från TED</p>
-<div class="stats"><div class="stat"><b>165</b><span>öppna för anbud</span></div><div class="stat"><b>554</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>317</b><span>tilldelningar</span></div></div>
-<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Stockholm har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka företag som vunnit de senaste upphandlingarna, vilket ger en bra bild av vilka du konkurrerar med.</p>
-<h2>Öppna upphandlingar i Stockholm</h2>
+<div class="stats"><div class="stat"><b>174</b><span>öppna för anbud</span></div><div class="stat"><b>554</b><span>annonser senaste 90 dagarna</span></div><div class="stat"><b>1216</b><span>tilldelningar senaste året</span></div><div class="stat"><b>533</b><span>avtal som går ut inom ett år</span></div></div>
+<p>Här är de offentliga upphandlingar som myndigheter, kommuner och bolag med adress i Stockholm har annonserat i TED. Listan börjar med den som stänger först. Längre ner ser du vilka avtal som går ut det närmaste året och vilka företag som vunnit, vilket ger en bra bild av vem du konkurrerar med.</p>
+<h2>Öppna upphandlingar</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/746636-2026/html" rel="nofollow noopener" target="_blank">Ramavtal för Strömförsörjningskonsulter</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 88 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/799999-2026/html" rel="nofollow noopener" target="_blank">Spårsäkringssatser</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 9 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/806723-2026/html" rel="nofollow noopener" target="_blank">Konsulttjänster Styrteknik 2027</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/skolfastigheter-i-stockholm-aktiebolag-sisab.html">Skolfastigheter i Stockholm Aktiebolag (SISAB)</a> · Uppskattat värde 16 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811406-2026/html" rel="nofollow noopener" target="_blank">Ultrasound machine</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/stockholms-universitet.html">Stockholms universitet</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813092-2026/html" rel="nofollow noopener" target="_blank">Ramavtal avseende huggning och drivning vid våtmarksrestaurering i Västerbotten</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/815506-2026/html" rel="nofollow noopener" target="_blank">Ramavtal avseende huggning och drivning vid våtmarksrestaurering i Västerbotten</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Uppskattat värde 6 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/817430-2026/html" rel="nofollow noopener" target="_blank">Tross och Scenteknik till Sollidenscenen</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/stiftelsen-skansen.html">Stiftelsen Skansen</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840757-2026/html" rel="nofollow noopener" target="_blank">Tunga transporttjänster för flytt av Spårvägsmuseets museiföremål till ny magasinslokal</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/region-stockholm-trafiknamnden.html">Region Stockholm - Trafiknämnden</a> · Uppskattat värde 7 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875266-2026/html" rel="nofollow noopener" target="_blank">Tross och Scenteknik till Sollidenscenen</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/stiftelsen-skansen.html">Stiftelsen Skansen</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/691996-2026/html" rel="nofollow noopener" target="_blank">Upphandling av upphandlingsverktyg</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/folke-bernadotteakademin.html">Folke Bernadotteakademin</a> · Uppskattat värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/795479-2026/html" rel="nofollow noopener" target="_blank">Nybyggnation skjutbana i Borås</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/806176-2026/html" rel="nofollow noopener" target="_blank">Ledningsgruppsutveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · Uppskattat värde 25 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/806566-2026/html" rel="nofollow noopener" target="_blank">Team- och grupputveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · Uppskattat värde 20 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811209-2026/html" rel="nofollow noopener" target="_blank">Transkutanmätare 2027, SLL534</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 15 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811913-2026/html" rel="nofollow noopener" target="_blank">Chefsrekrytering, Executive search och Second opinion</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 10 980 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/811930-2026/html" rel="nofollow noopener" target="_blank">Konsulttjänster vid internationella insatser</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/verket-for-innovationssystem.html">Verket för innovationssystem</a> · Uppskattat värde 24 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814006-2026/html" rel="nofollow noopener" target="_blank">MT-utrustning gastillbehör 2027 SLL176</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 13 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820618-2026/html" rel="nofollow noopener" target="_blank">202612 Rekryteringstjänster IT/Teknik</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846072-2026/html" rel="nofollow noopener" target="_blank">Vägsalt och dammbindningsmedel 2026</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · Uppskattat värde 195 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868468-2026/html" rel="nofollow noopener" target="_blank">Transkutanmätare 2027, SLL534</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 15 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872320-2026/html" rel="nofollow noopener" target="_blank">Ledningsgruppsutveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · Uppskattat värde 25 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/813398-2026/html" rel="nofollow noopener" target="_blank">Pallställ till Murmästarvägen 1, Sätra</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/stockholms-lans-sjukvardsomrade.html">Stockholms läns sjukvårdsområde</a> · Uppskattat värde 2 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/817686-2026/html" rel="nofollow noopener" target="_blank">Rör Stockholm</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/sveriges-radio-ab.html">Sveriges Radio AB</a> · Uppskattat värde 80 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867200-2026/html" rel="nofollow noopener" target="_blank">DIS - Styrapparater för trafiksignaltekniska anläggningar</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · Uppskattat värde 109 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855811-2026/html" rel="nofollow noopener" target="_blank">Nätverk- och nätsäkerhetsprodukter med tillhörande programvara samt tjänster</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 600 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/825112-2026/html" rel="nofollow noopener" target="_blank">Hållbarhetssamordnare Norra Djurgårdsstaden</a></div><div class="m">Sista svarsdag 25 dec. 2026 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 3 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/831915-2026/html" rel="nofollow noopener" target="_blank">Hållbarhetssamordnare Norra Djurgårdsstaden</a></div><div class="m">Sista svarsdag 25 dec. 2026 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 3 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828401-2026/html" rel="nofollow noopener" target="_blank">Yrkesförare Lastbil 2027</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · Uppskattat värde 295 139 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/812503-2026/html" rel="nofollow noopener" target="_blank">Nybyggnation multihall Enskede IP</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/myndighet/fastighetskontoret.html">Fastighetskontoret</a> · Uppskattat värde 20 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/830788-2026/html" rel="nofollow noopener" target="_blank">Kommunikationsbyråtjänster</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/myndighet/tredje-ap-fonden.html">TREDJE AP-FONDEN</a> · Uppskattat värde 2 400 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848696-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Ledningssamordning</a></div><div class="m">Sista svarsdag 2 jan. 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 115 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846392-2026/html" rel="nofollow noopener" target="_blank">Konfokalmikroskop</a></div><div class="m">Sista svarsdag 5 jan. 2027 · <a href="/myndighet/totalforsvarets-forskningsinstitut-foi.html">Totalförsvarets Forskningsinstitut, Foi</a> · Uppskattat värde 3 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869502-2026/html" rel="nofollow noopener" target="_blank">Upphandling av kassasystem för butiksverksamhet</a></div><div class="m">Sista svarsdag 5 jan. 2027 · <a href="/myndighet/stiftelsen-skansen.html">Stiftelsen Skansen</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/840165-2026/html" rel="nofollow noopener" target="_blank">Tungt Underhåll Fordon (TUF) Itino</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/ab-transitio.html">AB Transitio</a> · Uppskattat värde 300 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/844851-2026/html" rel="nofollow noopener" target="_blank">ALM System and Services (part II)</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/riksgaldskontoret.html">RIKSGÄLDSKONTORET</a> · Uppskattat värde 2 500 000 EUR</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855339-2026/html" rel="nofollow noopener" target="_blank">202627 Företagshälsovård</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/866240-2026/html" rel="nofollow noopener" target="_blank">Personförsäkringar för PS Bolagen</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841986-2026/html" rel="nofollow noopener" target="_blank">Ramavtal för uniformssystem och kroppsskydd</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/781106-2026/html" rel="nofollow noopener" target="_blank">Tjänster mot välfärdsbrott och arbetslivskriminalitet 2026</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/828609-2026/html" rel="nofollow noopener" target="_blank">Yrkesförare Buss 2027</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · Uppskattat värde 225 116 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/817771-2026/html" rel="nofollow noopener" target="_blank">NDS T-338 Drift och underhåll av grindar</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818900-2026/html" rel="nofollow noopener" target="_blank">Upphandling avseende om- och tillbyggnation av lokaler inom Göteborg Landvetter Airport, totalentreprenad i samverkan.</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/839795-2026/html" rel="nofollow noopener" target="_blank">Postförmedlingstjänster 2025</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · Uppskattat värde 500 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842570-2026/html" rel="nofollow noopener" target="_blank">Ramavtal avseende ljusutrustning för professionell scenkonstveksamhet</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/kungliga-dramatiska-teatern-aktiebolag.html">Kungliga Dramatiska teatern Aktiebolag</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847919-2026/html" rel="nofollow noopener" target="_blank">Ramavtal - Stadslivsmätning</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848262-2026/html" rel="nofollow noopener" target="_blank">Upphandling avseende om- och tillbyggnation av lokaler inom Göteborg Landvetter Airport, totalentreprenad i samverkan.</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849902-2026/html" rel="nofollow noopener" target="_blank">Upphandling avseende om- och tillbyggnation av lokaler inom Göteborg Landvetter Airport, totalentreprenad i samverkan.</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 50 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847093-2026/html" rel="nofollow noopener" target="_blank">Revisontjänster</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/storstockholms-brandforsvar.html">Storstockholms brandförsvar</a> · Uppskattat värde 3 600 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854716-2026/html" rel="nofollow noopener" target="_blank">Kontorsmaterial, kontorspapper samt almanackor SLL-820</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 110 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/856617-2026/html" rel="nofollow noopener" target="_blank">Diskdesinfektorer och torkutrustning för flexibla endoskop 2026, SLL431</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 10 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881062-2026/html" rel="nofollow noopener" target="_blank">Tross och Scenteknik till Sollidenscenen</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/stiftelsen-skansen.html">Stiftelsen Skansen</a> · Uppskattat värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/847290-2026/html" rel="nofollow noopener" target="_blank">Operationsbord 2025, SLL328</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 120 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/863132-2026/html" rel="nofollow noopener" target="_blank">Digital Signage</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/stockholmsmassan-aktiebolag.html">Stockholmsmässan Aktiebolag</a> · Uppskattat värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/817562-2026/html" rel="nofollow noopener" target="_blank">Specialsnickerier till Spelbomskan 16</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/kulturforvaltningen.html">Kulturförvaltningen</a> · Uppskattat värde 8 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/833715-2026/html" rel="nofollow noopener" target="_blank">Möbler Smedsgärdsskolan</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/upplands-vasby-kommun.html">Upplands Väsby kommun</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843263-2026/html" rel="nofollow noopener" target="_blank">CAMO-JOINT</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 4 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843596-2026/html" rel="nofollow noopener" target="_blank">CAMO-JOINT</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 4 000 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848273-2026/html" rel="nofollow noopener" target="_blank">Leverans av laddboxar för elfordon</a></div><div class="m">Sista svarsdag 14 jan. 2027 · Stockholms Stads Parkerings Aktiebolag · Uppskattat värde 90 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849363-2026/html" rel="nofollow noopener" target="_blank">Ramavtal Akustik 2027</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/855867-2026/html" rel="nofollow noopener" target="_blank">Rekryteringssystem samt testverktyg</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 3 900 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-stromforsorjningskonsulter-746636-2026.html">Ramavtal för Strömförsörjningskonsulter</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 88 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/sparsakringssatser-799999-2026.html">Spårsäkringssatser</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 9 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsulttjanster-styrteknik-2027-806723-2026.html">Konsulttjänster Styrteknik 2027</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/skolfastigheter-i-stockholm-aktiebolag-sisab.html">Skolfastigheter i Stockholm Aktiebolag (SISAB)</a> · Uppskattat värde 16 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ultrasound-machine-811406-2026.html">Ultrasound machine</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/stockholms-universitet.html">Stockholms universitet</a></div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-avseende-huggning-och-drivning-vid-vatmarksrestaure-813092-2026.html">Ramavtal avseende huggning och drivning vid våtmarksrestaurering i Västerbotten</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-avseende-huggning-och-drivning-vid-vatmarksrestaure-815506-2026.html">Ramavtal avseende huggning och drivning vid våtmarksrestaurering i Västerbotten</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Uppskattat värde 6 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tross-och-scenteknik-till-sollidenscenen-817430-2026.html">Tross och Scenteknik till Sollidenscenen</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/stiftelsen-skansen.html">Stiftelsen Skansen</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tunga-transporttjanster-for-flytt-av-sparvagsmuseets-museifo-840757-2026.html">Tunga transporttjänster för flytt av Spårvägsmuseets museiföremål till ny magasinslokal</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/region-stockholm-trafiknamnden.html">Region Stockholm - Trafiknämnden</a> · Uppskattat värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tross-och-scenteknik-till-sollidenscenen-875266-2026.html">Tross och Scenteknik till Sollidenscenen</a></div><div class="m">Sista svarsdag 21 dec. 2026 · <a href="/myndighet/stiftelsen-skansen.html">Stiftelsen Skansen</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-upphandlingsverktyg-691996-2026.html">Upphandling av upphandlingsverktyg</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/folke-bernadotteakademin.html">Folke Bernadotteakademin</a> · Uppskattat värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/nybyggnation-skjutbana-i-boras-795479-2026.html">Nybyggnation skjutbana i Borås</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ledningsgruppsutveckling-2027-806176-2026.html">Ledningsgruppsutveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · Uppskattat värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/team-och-grupputveckling-2027-806566-2026.html">Team- och grupputveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · Uppskattat värde 20 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/transkutanmatare-2027-sll534-811209-2026.html">Transkutanmätare 2027, SLL534</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/chefsrekrytering-executive-search-och-second-opinion-811913-2026.html">Chefsrekrytering, Executive search och Second opinion</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 10 980 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konsulttjanster-vid-internationella-insatser-811930-2026.html">Konsulttjänster vid internationella insatser</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/verket-for-innovationssystem.html">Verket för innovationssystem</a> · Uppskattat värde 24 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mt-utrustning-gastillbehor-2027-sll176-814006-2026.html">MT-utrustning gastillbehör 2027 SLL176</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 13 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/202612-rekryteringstjanster-it-teknik-820618-2026.html">202612 Rekryteringstjänster IT/Teknik</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/vagsalt-och-dammbindningsmedel-2026-846072-2026.html">Vägsalt och dammbindningsmedel 2026</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · Uppskattat värde 195 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/transkutanmatare-2027-sll534-868468-2026.html">Transkutanmätare 2027, SLL534</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 15 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ledningsgruppsutveckling-2027-872320-2026.html">Ledningsgruppsutveckling 2027</a></div><div class="m">Sista svarsdag 22 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · Uppskattat värde 25 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/pallstall-till-murmastarvagen-1-satra-813398-2026.html">Pallställ till Murmästarvägen 1, Sätra</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/stockholms-lans-sjukvardsomrade.html">Stockholms läns sjukvårdsområde</a> · Uppskattat värde 2 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ror-stockholm-817686-2026.html">Rör Stockholm</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/sveriges-radio-ab.html">Sveriges Radio AB</a> · Uppskattat värde 80 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/dis-styrapparater-for-trafiksignaltekniska-anlaggningar-867200-2026.html">DIS - Styrapparater för trafiksignaltekniska anläggningar</a></div><div class="m">Sista svarsdag 23 dec. 2026 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · Uppskattat värde 109 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/natverk-och-natsakerhetsprodukter-med-tillhorande-programvar-855811-2026.html">Nätverk- och nätsäkerhetsprodukter med tillhörande programvara samt tjänster</a></div><div class="m">Sista svarsdag 24 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 600 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hallbarhetssamordnare-norra-djurgardsstaden-825112-2026.html">Hållbarhetssamordnare Norra Djurgårdsstaden</a></div><div class="m">Sista svarsdag 25 dec. 2026 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/hallbarhetssamordnare-norra-djurgardsstaden-831915-2026.html">Hållbarhetssamordnare Norra Djurgårdsstaden</a></div><div class="m">Sista svarsdag 25 dec. 2026 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/yrkesforare-lastbil-2027-828401-2026.html">Yrkesförare Lastbil 2027</a></div><div class="m">Sista svarsdag 27 dec. 2026 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · Uppskattat värde 295 139 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/nybyggnation-multihall-enskede-ip-812503-2026.html">Nybyggnation multihall Enskede IP</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/myndighet/fastighetskontoret.html">Fastighetskontoret</a> · Uppskattat värde 20 kr</div></li>
+<li><div class="t"><a href="/upphandling/kommunikationsbyratjanster-830788-2026.html">Kommunikationsbyråtjänster</a></div><div class="m">Sista svarsdag 29 dec. 2026 · <a href="/myndighet/tredje-ap-fonden.html">TREDJE AP-FONDEN</a> · Uppskattat värde 2 400 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-ledningssamordning-848696-2026.html">Ramavtal Ledningssamordning</a></div><div class="m">Sista svarsdag 2 jan. 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 115 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/konfokalmikroskop-846392-2026.html">Konfokalmikroskop</a></div><div class="m">Sista svarsdag 5 jan. 2027 · <a href="/myndighet/totalforsvarets-forskningsinstitut-foi.html">Totalförsvarets Forskningsinstitut, Foi</a> · Uppskattat värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-kassasystem-for-butiksverksamhet-869502-2026.html">Upphandling av kassasystem för butiksverksamhet</a></div><div class="m">Sista svarsdag 5 jan. 2027 · <a href="/myndighet/stiftelsen-skansen.html">Stiftelsen Skansen</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tungt-underhall-fordon-tuf-itino-840165-2026.html">Tungt Underhåll Fordon (TUF) Itino</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/ab-transitio.html">AB Transitio</a> · Uppskattat värde 300 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/alm-system-and-services-part-ii-844851-2026.html">ALM System and Services (part II)</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/riksgaldskontoret.html">RIKSGÄLDSKONTORET</a> · Uppskattat värde 2 500 000 EUR</div></li>
+<li><div class="t"><a href="/upphandling/202627-foretagshalsovard-855339-2026.html">202627 Företagshälsovård</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/personforsakringar-for-ps-bolagen-866240-2026.html">Personförsäkringar för PS Bolagen</a></div><div class="m">Sista svarsdag 6 jan. 2027 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-uniformssystem-och-kroppsskydd-841986-2026.html">Ramavtal för uniformssystem och kroppsskydd</a></div><div class="m">Sista svarsdag 8 jan. 2027 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tjanster-mot-valfardsbrott-och-arbetslivskriminalitet-2026-781106-2026.html">Tjänster mot välfärdsbrott och arbetslivskriminalitet 2026</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/yrkesforare-buss-2027-828609-2026.html">Yrkesförare Buss 2027</a></div><div class="m">Sista svarsdag 10 jan. 2027 · <a href="/myndighet/arbetsformedlingen.html">Arbetsförmedlingen</a> · Uppskattat värde 225 116 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/nds-t-338-drift-och-underhall-av-grindar-817771-2026.html">NDS T-338 Drift och underhåll av grindar</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-avseende-om-och-tillbyggnation-av-lokaler-inom-g-818900-2026.html">Upphandling avseende om- och tillbyggnation av lokaler inom Göteborg Landvetter Airport, totalentreprenad i samverkan.</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/postformedlingstjanster-2025-839795-2026.html">Postförmedlingstjänster 2025</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> · Uppskattat värde 500 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-avseende-ljusutrustning-for-professionell-scenkonst-842570-2026.html">Ramavtal avseende ljusutrustning för professionell scenkonstveksamhet</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/kungliga-dramatiska-teatern-aktiebolag.html">Kungliga Dramatiska teatern Aktiebolag</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-stadslivsmatning-847919-2026.html">Ramavtal - Stadslivsmätning</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-avseende-om-och-tillbyggnation-av-lokaler-inom-g-848262-2026.html">Upphandling avseende om- och tillbyggnation av lokaler inom Göteborg Landvetter Airport, totalentreprenad i samverkan.</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-avseende-om-och-tillbyggnation-av-lokaler-inom-g-849902-2026.html">Upphandling avseende om- och tillbyggnation av lokaler inom Göteborg Landvetter Airport, totalentreprenad i samverkan.</a></div><div class="m">Sista svarsdag 11 jan. 2027 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> · Uppskattat värde 50 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/revisontjanster-847093-2026.html">Revisontjänster</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/storstockholms-brandforsvar.html">Storstockholms brandförsvar</a> · Uppskattat värde 3 600 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kontorsmaterial-kontorspapper-samt-almanackor-sll-820-854716-2026.html">Kontorsmaterial, kontorspapper samt almanackor SLL-820</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 110 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/diskdesinfektorer-och-torkutrustning-for-flexibla-endoskop-2-856617-2026.html">Diskdesinfektorer och torkutrustning för flexibla endoskop 2026, SLL431</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 10 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/tross-och-scenteknik-till-sollidenscenen-881062-2026.html">Tross och Scenteknik till Sollidenscenen</a></div><div class="m">Sista svarsdag 12 jan. 2027 · <a href="/myndighet/stiftelsen-skansen.html">Stiftelsen Skansen</a> · Uppskattat värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/operationsbord-2025-sll328-847290-2026.html">Operationsbord 2025, SLL328</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Uppskattat värde 120 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/digital-signage-863132-2026.html">Digital Signage</a></div><div class="m">Sista svarsdag 13 jan. 2027 · <a href="/myndighet/stockholmsmassan-aktiebolag.html">Stockholmsmässan Aktiebolag</a> · Uppskattat värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/specialsnickerier-till-spelbomskan-16-817562-2026.html">Specialsnickerier till Spelbomskan 16</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/kulturforvaltningen.html">Kulturförvaltningen</a> · Uppskattat värde 8 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mobler-smedsgardsskolan-833715-2026.html">Möbler Smedsgärdsskolan</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/upplands-vasby-kommun.html">Upplands Väsby kommun</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/camo-joint-843263-2026.html">CAMO-JOINT</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 4 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/camo-joint-843596-2026.html">CAMO-JOINT</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 4 000 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/leverans-av-laddboxar-for-elfordon-848273-2026.html">Leverans av laddboxar för elfordon</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/stockholms-stads-parkerings-aktiebolag.html">Stockholms Stads Parkerings Aktiebolag</a> · Uppskattat värde 90 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-akustik-2027-849363-2026.html">Ramavtal Akustik 2027</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/exploateringskontoret.html">Exploateringskontoret</a> · Uppskattat värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/rekryteringssystem-samt-testverktyg-855867-2026.html">Rekryteringssystem samt testverktyg</a></div><div class="m">Sista svarsdag 14 jan. 2027 · <a href="/myndighet/fmv.html">FMV</a> · Uppskattat värde 3 900 000 kr</div></li>
 </ul>
-<p>Och 105 till. <a href="/">Sök och filtrera bland alla</a>.</p>
-<h2>Vem vann upphandlingar i Stockholm?</h2>
+<p>Och 114 till. <a href="/">Sök och filtrera bland alla</a>.</p>
+<section class="watch" data-kind="ort" data-key="stockholm" data-label="Stockholm">
+  <h2>Bevaka upphandlingar i Stockholm</h2>
+  <p>Få ett mejl när nya upphandlingar i Stockholm publiceras, högst ett om dagen. Du bekräftar via en länk i mejlet och kan avsluta med ett klick. Adressen används bara till bevakningen.</p>
+  <form><input type="email" name="email" required placeholder="din@epost.se" aria-label="E-postadress"><button type="submit">Bevaka</button></form>
+  <div class="msg" aria-live="polite"></div>
+</section>
+<p class="rss">Hellre RSS? <a href="/rss/ort/stockholm.xml">Prenumerera på flödet</a>.</p>
+<h2 id="avtal">Avtal som löper ut</h2>
+<p>Slutdatumet är avtalets ursprungliga period enligt tilldelningen. Många avtal kan förlängas, och en ny upphandling annonseras ofta flera månader innan det gamla avtalet tar slut. Det är där du har chansen att förbereda dig.</p><ul class="rows">
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/846692-2025/html" rel="nofollow noopener" target="_blank">Humanoid robot on a mobile base</a></div><div class="w">Har avtalet: Rainbow Robotics</div><div class="m">Går ut 22 dec. 2026 · <a href="/myndighet/kungliga-tekniska-hogskolan.html">Kungliga Tekniska högskolan</a> · Värde 115 000 USD</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/18725-2025/html" rel="nofollow noopener" target="_blank">Mediebevakningstjänster</a></div><div class="w">Har avtalet: <a href="/leverantor/retriever-sverige-ab.html">Retriever Sverige AB</a></div><div class="m">Går ut 24 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/793961-2024/html" rel="nofollow noopener" target="_blank">Lokalvård</a></div><div class="w">Har avtalet: <a href="/leverantor/samhall-aktiebolag.html">Samhall Aktiebolag</a></div><div class="m">Går ut 24 dec. 2026 · kan förlängas · <a href="/myndighet/riksrevisionen.html">RIKSREVISIONEN</a> · Värde 3 360 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/193769-2024/html" rel="nofollow noopener" target="_blank">Förlängning gällande leveransavtal maskinvara för optisk validering av biljetter</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 30 dec. 2026 · <a href="/myndighet/region-stockholm-trafiknamnden-2.html">Region Stockholm, Trafiknämnden</a> · Värde 51 600 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/382023-2024/html" rel="nofollow noopener" target="_blank">Robotinstrument för av- och påkorkning av skruvlock till urinprovsrör</a></div><div class="w">Har avtalet: <a href="/leverantor/sarstedt-aktiebolag.html">Sarstedt Aktiebolag</a></div><div class="m">Går ut 30 dec. 2026 · <a href="/myndighet/rattsmedicinalverket.html">Rättsmedicinalverket</a> · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/815500-2025/html" rel="nofollow noopener" target="_blank">Specifik upphandling Teknisk projektledare RTLS till SÖS</a></div><div class="w">Har avtalet: Ip-Solutions AB</div><div class="m">Går ut 30 dec. 2026 · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · Värde 1 800 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/111435-2025/html" rel="nofollow noopener" target="_blank">Ramavtal Andningsluftkompressorer</a></div><div class="w">Har avtalet: Granzow AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/10918-2024/html" rel="nofollow noopener" target="_blank">Ombyggnad av Brännkyrkahallen i samverkan</a></div><div class="w">Har avtalet: <a href="/leverantor/in3prenor-ab.html">IN3PRENÖR AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/fastighetskontoret.html">Fastighetskontoret</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/120386-2024/html" rel="nofollow noopener" target="_blank">Nationell varuflödesundersökning - Undersökningsår 2025</a></div><div class="w">Har avtalet: <a href="/leverantor/origo-group-sverige-ab.html">Origo Group Sverige AB</a></div><div class="m">Går ut 31 dec. 2026 · Trafikanalys · Värde 6 486 100 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-gruvexpertis-for-internationellt-utvecklingsa-121152-2026.html">Upphandling av gruvexpertis för internationellt utvecklingsarbete inom EGP 2025</a></div><div class="w">Har avtalet: Swedish Geological AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/naturvardsverket.html">NATURVÅRDSVERKET</a> · Värde 4 625 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/mobler-och-inredning-till-kth-s-bibliotek-858513-2025.html">Möbler och inredning till KTH:s bibliotek</a></div><div class="w">Har avtalet: <a href="/leverantor/input-interior-ab.html">Input interiör AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/kungliga-tekniska-hogskolan.html">Kungliga Tekniska högskolan</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/digital-upplysningsdatabastjanst-for-nationella-sokningar-169253-2026.html">Digital upplysningsdatabastjänst för nationella sökningar</a></div><div class="w">Har avtalet: <a href="/leverantor/dun-bradstreet-sweden-ab.html">Dun &amp; Bradstreet Sweden AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/ekobrottsmyndigheten.html">Ekobrottsmyndigheten</a> · Värde 5 683 937 kr</div></li>
+<li><div class="t"><a href="/upphandling/specifik-upphandling-servicenow-plattformsansvarig-188220-2026.html">Specifik upphandling (ServiceNow) Plattformsansvarig</a></div><div class="w">Har avtalet: <a href="/leverantor/sopra-steria-sweden-ab.html">SOPRA STERIA SWEDEN AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · Värde 2 438 400 kr</div></li>
+<li><div class="t"><a href="/upphandling/specifik-upphandling-servicenow-utveckling-expert-190508-2026.html">Specifik upphandling (ServiceNow) Utveckling, expert</a></div><div class="w">Har avtalet: <a href="/leverantor/pro4u-ab.html">Pro4u AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · Värde 1 989 328 kr</div></li>
+<li><div class="t"><a href="/upphandling/specifik-upphandling-senior-projektledare-e-halsa-till-ks-191392-2026.html">Specifik upphandling senior projektledare e-Hälsa till KS</a></div><div class="w">Har avtalet: <a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a></div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · Värde 4 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/specifik-upphandling-uppdragsledare-med-arkivariekompetens-f-192083-2026.html">Specifik upphandling uppdragsledare med arkivariekompetens fortsatt avveckling och gallring av HändelseVis</a></div><div class="w">Har avtalet: AGIO System och Kompetens i Skandinavien AB</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> · Värde 700 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/213040-2025/html" rel="nofollow noopener" target="_blank">IT-tekniker Appliaktionsdrift Linux</a></div><div class="w">Har avtalet: <a href="/leverantor/consid-ab.html">Consid AB</a></div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> · Värde 3 110 000 kr</div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/21374-2025/html" rel="nofollow noopener" target="_blank">Ramavtal konsulter konstruktion, hållfasthet samt produktsteknik inom luftfartsområdet</a></div><div class="w">Har avtalet: Etteplan Sweden AB</div><div class="m">Går ut 31 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/21414-2025/html" rel="nofollow noopener" target="_blank">och anläggningsarbeten – Team Leader for the EU-component of the Sida-financed project Institutional cooperation on EU-accession in the environment and waste sector in Ukarine</a></div><div class="w">Har avtalet: ingen vinnare angiven i annonsen</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/naturvardsverket.html">NATURVÅRDSVERKET</a></div></li>
+<li><div class="t"><a href="https://ted.europa.eu/sv/notice/221407-2025/html" rel="nofollow noopener" target="_blank">Course Provider for EU Environment Academy</a></div><div class="w">Har avtalet: EIPA</div><div class="m">Går ut 31 dec. 2026 · kan förlängas · <a href="/myndighet/naturvardsverket.html">NATURVÅRDSVERKET</a></div></li>
+</ul>
+<p>Och 513 till. Fler finns under <a href="/avtal-som-loper-ut/">Avtal som löper ut</a>.</p>
+<h2>Vem har vunnit?</h2>
 <ul class="rows">
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883277-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Taylor &amp; Francis</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/879898-2026/html" rel="nofollow noopener" target="_blank">VMH Underhållsavtal StrisimPC/VBS</a></div><div class="w">Vann: BAE Systems OneArc Czechia k.s.</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Värde 57 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/872682-2026/html" rel="nofollow noopener" target="_blank">Upphandling Datacenter - Server/Lagring</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/post-och-telestyrelsen.html">Post- och Telestyrelsen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/868300-2026/html" rel="nofollow noopener" target="_blank">Frame agreement - cables 1-36 kV</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867631-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, SpringerNature</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854623-2026/html" rel="nofollow noopener" target="_blank">Dataskyddsombudstjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 dec. 2026 · <a href="/myndighet/lof-regionernas-omsesidiga-forsakringsbolag.html">Löf regionernas ömsesidiga försäkringsbolag</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/854713-2026/html" rel="nofollow noopener" target="_blank">Perstorp (Stockholm) 40 MVA transformer</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 dec. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/859663-2026/html" rel="nofollow noopener" target="_blank">Förhandlat förfarande utan: Kravledare/processledare prehospitalt verksamhetsstöd</a></div><div class="w">Vann: Samariten Ambulans Skåne AB</div><div class="m">Beslut 8 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Värde 3 500 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848673-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, American Medical Association</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/848953-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter och E-böcker, Elsevier</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849051-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Elsevier</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/843914-2026/html" rel="nofollow noopener" target="_blank">Kläder till frihetsberövade i arrest och arbetskläder till personal i laboratorier och verkstäder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865768-2026/html" rel="nofollow noopener" target="_blank">Konkurrensutsättning av Dynamiskt inköpssystem: Projektstöd 7764, Delområde 1: Projektledare. Samverkansprojekt TK</a></div><div class="w">Vann: <a href="/leverantor/iterio-ab.html">Iterio AB</a></div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/881049-2026/html" rel="nofollow noopener" target="_blank">Kontrakt avseende Projektering (VVS) - Renovering av Sjöhistoriska museet i Stockholm</a></div><div class="w">Vann: Rindek AB</div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/882947-2026/html" rel="nofollow noopener" target="_blank">Kontrakt avseende Projektering (El, tele, data) - Renovering av Sjöhistoriska museet i Stockholm</a></div><div class="w">Vann: INTEC El Stockholm AB</div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/884176-2026/html" rel="nofollow noopener" target="_blank">Ramavtal för Datacenter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/finansinspektionen.html">FINANSINSPEKTIONEN</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841402-2026/html" rel="nofollow noopener" target="_blank">ALM System and Services</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/riksgaldskontoret.html">RIKSGÄLDSKONTORET</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/841579-2026/html" rel="nofollow noopener" target="_blank">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Oxford University Press</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/842502-2026/html" rel="nofollow noopener" target="_blank">Bildtelefoni.net</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/post-och-telestyrelsen.html">Post- och Telestyrelsen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/877745-2026/html" rel="nofollow noopener" target="_blank">Upptagning, redigering och utskrift av yttranden i kommunfullmäktige 2027</a></div><div class="w">Vann: Hämähäkki språkförädling (fd Firma Johan Olofsson)</div><div class="m">Beslut 2 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/880302-2026/html" rel="nofollow noopener" target="_blank">Kontrakt avseende Projektering (Arkitekt) - Renovering av Sjöhistoriska museet</a></div><div class="w">Vann: <a href="/leverantor/tengbomgruppen-ab.html">Tengbomgruppen AB</a></div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 5 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/826755-2026/html" rel="nofollow noopener" target="_blank">Anskaffning av medicintekniska övervakningsmonitorer i tryckkammare</a></div><div class="w">Vann: Safeguard Medical Nordic AB</div><div class="m">Publicerad 27 nov. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Värde 7 300 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/869149-2026/html" rel="nofollow noopener" target="_blank">RNM VL33 Kvarnberg - Ölme ledning</a></div><div class="w">Vann: Linjemontage i Grästorp AB</div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a> · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/867784-2026/html" rel="nofollow noopener" target="_blank">Stationsprojekt Broby Kvarnberg</a></div><div class="w">Vann: Selectric Sverige AB</div><div class="m">Beslut 26 nov. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a> · Värde 1 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/873697-2026/html" rel="nofollow noopener" target="_blank">Husarkitekt för Artillerigården AB522</a></div><div class="w">Vann: A&amp;P Arkitektkontor AB</div><div class="m">Beslut 26 nov. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 7 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/875167-2026/html" rel="nofollow noopener" target="_blank">Ramanspektrometersystem (RAMAN)</a></div><div class="w">Vann: Horiba Europe Gmbh, Germany Filial Sverige</div><div class="m">Beslut 26 nov. 2026 · <a href="/myndighet/kungliga-tekniska-hogskolan.html">Kungliga Tekniska högskolan</a> · Värde 2 669 902 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/818560-2026/html" rel="nofollow noopener" target="_blank">Blodgruppstypning (special) med PCR</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 25 nov. 2026 · <a href="/myndighet/karolinska-universitetssjukhuset.html">Karolinska Universitetssjukhuset</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/820117-2026/html" rel="nofollow noopener" target="_blank">Prototype M230LF Dual Feed</a></div><div class="w">Vann: Northrop Grumman International Trading Inc.</div><div class="m">Publicerad 25 nov. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Värde 2 936 243 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/850567-2026/html" rel="nofollow noopener" target="_blank">Extraktionsinstrument</a></div><div class="w">Vann: Promega Biotech AB, Qiagen AB</div><div class="m">Beslut 25 nov. 2026 · <a href="/myndighet/karolinska-universitetssjukhuset.html">Karolinska Universitetssjukhuset</a> · Värde 7 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883827-2026/html" rel="nofollow noopener" target="_blank">Ramavtal, konsulttjänst, tillståndsbedömningar kajer</a></div><div class="w">Vann: ELU Konsult Aktiebolag</div><div class="m">Beslut 25 nov. 2026 · <a href="/myndighet/stockholms-hamn-ab.html">Stockholms Hamn AB</a> · Värde 12 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/814946-2026/html" rel="nofollow noopener" target="_blank">Bentäthetsmätare DXA samt utrustningsspecifika varor och tjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 24 nov. 2026 · <a href="/myndighet/akutsjukhusnamnden-sodersjukhuset.html">Akutsjukhusnämnden, Södersjukhuset</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/816949-2026/html" rel="nofollow noopener" target="_blank">Transportera bort och behandla förorenat processvatten, Halmstad</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 24 nov. 2026 · <a href="/myndighet/kronofogdemyndigheten.html">KRONOFOGDEMYNDIGHETEN</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/853543-2026/html" rel="nofollow noopener" target="_blank">Upphandling av brandslang</a></div><div class="w">Vann: Svenska Brandslangsfabriken AB</div><div class="m">Beslut 24 nov. 2026 · <a href="/myndighet/storstockholms-brandforsvar.html">Storstockholms brandförsvar</a> · Värde 3 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/810974-2026/html" rel="nofollow noopener" target="_blank">Låssystem och tillhörande tjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 nov. 2026 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/817664-2026/html" rel="nofollow noopener" target="_blank">Uppgradering av instrument för massiv parallellsekvensering av DNA</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 23 nov. 2026 · Rättsmedicinalverket</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/808860-2026/html" rel="nofollow noopener" target="_blank">Nyhetstelegram i realtid på svenska i digital form</a></div><div class="w">Vann: TT Nyhetsbyrån AB</div><div class="m">Publicerad 20 nov. 2026 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · Värde 13 680 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/849479-2026/html" rel="nofollow noopener" target="_blank">Generella utredningstjänster</a></div><div class="w">Vann: Governo AB, Professional Management Arne &amp; Barbro Svensson, Sirona AB, Start Point Advisory AB, <a href="/leverantor/ramboll-management-consulting-ab.html">Ramboll Management Consulting AB</a></div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · Värde 9 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/862142-2026/html" rel="nofollow noopener" target="_blank">Röntgenutrustning för intervention och genomlysning med utrustningsspecifika varor och tjänster</a></div><div class="w">Vann: Siemens Healthineers</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/akutsjukhusnamnden-sodersjukhuset.html">Akutsjukhusnämnden, Södersjukhuset</a> · Värde 30 000 000 kr</div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/865245-2026/html" rel="nofollow noopener" target="_blank">Upphandling av klientdatorer och tillbehör</a></div><div class="w">Vann: Technix IT AB</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/post-och-telestyrelsen.html">Post- och Telestyrelsen</a></div></li>
-<li><div class="t"><a href="https://ted.europa.eu/sv/notice/883777-2026/html" rel="nofollow noopener" target="_blank">Kontrakt avseende Projektering (Konstruktion) - Renovering av Sjöhistoriska museet i Stockholm</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-taylor-fra-883277-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Taylor &amp; Francis</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 18 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
+<li><div class="t"><a href="/upphandling/vmh-underhallsavtal-strisimpc-vbs-879898-2026.html">VMH Underhållsavtal StrisimPC/VBS</a></div><div class="w">Vann: BAE Systems OneArc Czechia k.s.</div><div class="m">Publicerad 17 dec. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Värde 57 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-datacenter-server-lagring-872682-2026.html">Upphandling Datacenter - Server/Lagring</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 16 dec. 2026 · <a href="/myndighet/post-och-telestyrelsen.html">Post- och Telestyrelsen</a></div></li>
+<li><div class="t"><a href="/upphandling/frame-agreement-cables-1-36-kv-868300-2026.html">Frame agreement - cables 1-36 kV</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 15 dec. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-springerna-867631-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, SpringerNature</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 14 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
+<li><div class="t"><a href="/upphandling/dataskyddsombudstjanster-854623-2026.html">Dataskyddsombudstjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 dec. 2026 · <a href="/myndighet/lof-regionernas-omsesidiga-forsakringsbolag.html">Löf regionernas ömsesidiga försäkringsbolag</a></div></li>
+<li><div class="t"><a href="/upphandling/perstorp-stockholm-40-mva-transformer-854713-2026.html">Perstorp (Stockholm) 40 MVA transformer</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 9 dec. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a></div></li>
+<li><div class="t"><a href="/upphandling/forhandlat-forfarande-utan-kravledare-processledare-prehospi-859663-2026.html">Förhandlat förfarande utan: Kravledare/processledare prehospitalt verksamhetsstöd</a></div><div class="w">Vann: Samariten Ambulans Skåne AB</div><div class="m">Beslut 8 dec. 2026 · <a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> · Värde 3 500 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-american-m-848673-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, American Medical Association</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-och-e-bock-848953-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter och E-böcker, Elsevier</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-elsevier-849051-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Elsevier</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 7 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
+<li><div class="t"><a href="/upphandling/klader-till-frihetsberovade-i-arrest-och-arbetsklader-till-p-843914-2026.html">Kläder till frihetsberövade i arrest och arbetskläder till personal i laboratorier och verkstäder</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 4 dec. 2026 · <a href="/myndighet/polismyndigheten.html">Polismyndigheten</a></div></li>
+<li><div class="t"><a href="/upphandling/konkurrensutsattning-av-dynamiskt-inkopssystem-projektstod-7-865768-2026.html">Konkurrensutsättning av Dynamiskt inköpssystem: Projektstöd 7764, Delområde 1: Projektledare. Samverkansprojekt TK</a></div><div class="w">Vann: <a href="/leverantor/iterio-ab.html">Iterio AB</a></div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kontrakt-avseende-projektering-vvs-renovering-av-sjohistoris-881049-2026.html">Kontrakt avseende Projektering (VVS) - Renovering av Sjöhistoriska museet i Stockholm</a></div><div class="w">Vann: Rindek AB</div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kontrakt-avseende-projektering-el-tele-data-renovering-av-sj-882947-2026.html">Kontrakt avseende Projektering (El, tele, data) - Renovering av Sjöhistoriska museet i Stockholm</a></div><div class="w">Vann: INTEC El Stockholm AB</div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-for-datacenter-884176-2026.html">Ramavtal för Datacenter</a></div><div class="w">Vann: <a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a></div><div class="m">Beslut 4 dec. 2026 · <a href="/myndighet/finansinspektionen.html">FINANSINSPEKTIONEN</a></div></li>
+<li><div class="t"><a href="/upphandling/alm-system-and-services-841402-2026.html">ALM System and Services</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/riksgaldskontoret.html">RIKSGÄLDSKONTORET</a></div></li>
+<li><div class="t"><a href="/upphandling/frivillig-forhandsinsyn-vetenskapliga-tidskrifter-oxford-uni-841579-2026.html">Frivillig förhandsinsyn - vetenskapliga tidskrifter, Oxford University Press</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/inera-ab.html">Inera AB</a></div></li>
+<li><div class="t"><a href="/upphandling/bildtelefoni-net-842502-2026.html">Bildtelefoni.net</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 3 dec. 2026 · <a href="/myndighet/post-och-telestyrelsen.html">Post- och Telestyrelsen</a></div></li>
+<li><div class="t"><a href="/upphandling/upptagning-redigering-och-utskrift-av-yttranden-i-kommunfull-877745-2026.html">Upptagning, redigering och utskrift av yttranden i kommunfullmäktige 2027</a></div><div class="w">Vann: Hämähäkki språkförädling (fd Firma Johan Olofsson)</div><div class="m">Beslut 2 dec. 2026 · <a href="/myndighet/stadsledningskontoret.html">Stadsledningskontoret</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/kontrakt-avseende-projektering-arkitekt-renovering-av-sjohis-880302-2026.html">Kontrakt avseende Projektering (Arkitekt) - Renovering av Sjöhistoriska museet</a></div><div class="w">Vann: <a href="/leverantor/tengbomgruppen-ab.html">Tengbomgruppen AB</a></div><div class="m">Beslut 30 nov. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 5 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/anskaffning-av-medicintekniska-overvakningsmonitorer-i-tryck-826755-2026.html">Anskaffning av medicintekniska övervakningsmonitorer i tryckkammare</a></div><div class="w">Vann: Safeguard Medical Nordic AB</div><div class="m">Publicerad 27 nov. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Värde 7 300 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/rnm-vl33-kvarnberg-olme-ledning-869149-2026.html">RNM VL33 Kvarnberg - Ölme ledning</a></div><div class="w">Vann: <a href="/leverantor/linjemontage-i-grastorp-ab.html">Linjemontage i Grästorp AB</a></div><div class="m">Beslut 27 nov. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a> · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/stationsprojekt-broby-kvarnberg-867784-2026.html">Stationsprojekt Broby Kvarnberg</a></div><div class="w">Vann: Selectric Sverige AB</div><div class="m">Beslut 26 nov. 2026 · <a href="/myndighet/ellevio-ab.html">Ellevio AB</a> · Värde 1 kr</div></li>
+<li><div class="t"><a href="/upphandling/husarkitekt-for-artillerigarden-ab522-873697-2026.html">Husarkitekt för Artillerigården AB522</a></div><div class="w">Vann: A&amp;P Arkitektkontor AB</div><div class="m">Beslut 26 nov. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramanspektrometersystem-raman-875167-2026.html">Ramanspektrometersystem (RAMAN)</a></div><div class="w">Vann: Horiba Europe Gmbh, Germany Filial Sverige</div><div class="m">Beslut 26 nov. 2026 · <a href="/myndighet/kungliga-tekniska-hogskolan.html">Kungliga Tekniska högskolan</a> · Värde 2 669 902 kr</div></li>
+<li><div class="t"><a href="/upphandling/blodgruppstypning-special-med-pcr-818560-2026.html">Blodgruppstypning (special) med PCR</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 25 nov. 2026 · <a href="/myndighet/karolinska-universitetssjukhuset.html">Karolinska Universitetssjukhuset</a></div></li>
+<li><div class="t"><a href="/upphandling/prototype-m230lf-dual-feed-820117-2026.html">Prototype M230LF Dual Feed</a></div><div class="w">Vann: Northrop Grumman International Trading Inc.</div><div class="m">Publicerad 25 nov. 2026 · <a href="/myndighet/fmv.html">FMV</a> · Värde 2 936 243 kr</div></li>
+<li><div class="t"><a href="/upphandling/extraktionsinstrument-850567-2026.html">Extraktionsinstrument</a></div><div class="w">Vann: <a href="/leverantor/promega-biotech-ab.html">Promega Biotech AB</a>, <a href="/leverantor/qiagen-ab.html">Qiagen AB</a></div><div class="m">Beslut 25 nov. 2026 · <a href="/myndighet/karolinska-universitetssjukhuset.html">Karolinska Universitetssjukhuset</a> · Värde 7 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/ramavtal-konsulttjanst-tillstandsbedomningar-kajer-883827-2026.html">Ramavtal, konsulttjänst, tillståndsbedömningar kajer</a></div><div class="w">Vann: <a href="/leverantor/elu-konsult-aktiebolag.html">ELU Konsult Aktiebolag</a></div><div class="m">Beslut 25 nov. 2026 · <a href="/myndighet/stockholms-hamn-ab.html">Stockholms Hamn AB</a> · Värde 12 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/bentathetsmatare-dxa-samt-utrustningsspecifika-varor-och-tja-814946-2026.html">Bentäthetsmätare DXA samt utrustningsspecifika varor och tjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 24 nov. 2026 · <a href="/myndighet/akutsjukhusnamnden-sodersjukhuset.html">Akutsjukhusnämnden, Södersjukhuset</a></div></li>
+<li><div class="t"><a href="/upphandling/transportera-bort-och-behandla-fororenat-processvatten-halms-816949-2026.html">Transportera bort och behandla förorenat processvatten, Halmstad</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 24 nov. 2026 · <a href="/myndighet/kronofogdemyndigheten.html">KRONOFOGDEMYNDIGHETEN</a></div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-brandslang-853543-2026.html">Upphandling av brandslang</a></div><div class="w">Vann: Svenska Brandslangsfabriken AB</div><div class="m">Beslut 24 nov. 2026 · <a href="/myndighet/storstockholms-brandforsvar.html">Storstockholms brandförsvar</a> · Värde 3 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/lassystem-och-tillhorande-tjanster-810974-2026.html">Låssystem och tillhörande tjänster</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Publicerad 23 nov. 2026 · <a href="/myndighet/sveriges-television-aktiebolag.html">Sveriges Television Aktiebolag</a></div></li>
+<li><div class="t"><a href="/upphandling/uppgradering-av-instrument-for-massiv-parallellsekvensering-817664-2026.html">Uppgradering av instrument för massiv parallellsekvensering av DNA</a></div><div class="w">Vann: ingen vinnare angiven i annonsen</div><div class="m">Beslut 23 nov. 2026 · <a href="/myndighet/rattsmedicinalverket.html">Rättsmedicinalverket</a></div></li>
+<li><div class="t"><a href="/upphandling/nyhetstelegram-i-realtid-pa-svenska-i-digital-form-808860-2026.html">Nyhetstelegram i realtid på svenska i digital form</a></div><div class="w">Vann: TT Nyhetsbyrån AB</div><div class="m">Publicerad 20 nov. 2026 · <a href="/myndighet/riksdagsforvaltningen.html">Riksdagsförvaltningen</a> · Värde 13 680 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/generella-utredningstjanster-849479-2026.html">Generella utredningstjänster</a></div><div class="w">Vann: <a href="/leverantor/governo-ab.html">Governo AB</a>, Professional Management Arne &amp; Barbro Svensson, <a href="/leverantor/sirona-ab.html">Sirona AB</a>, Start Point Advisory AB, <a href="/leverantor/ramboll-management-consulting-ab.html">Ramboll Management Consulting AB</a></div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/regeringskansliet.html">Regeringskansliet</a> · Värde 9 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/rontgenutrustning-for-intervention-och-genomlysning-med-utru-862142-2026.html">Röntgenutrustning för intervention och genomlysning med utrustningsspecifika varor och tjänster</a></div><div class="w">Vann: Siemens Healthineers</div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/akutsjukhusnamnden-sodersjukhuset.html">Akutsjukhusnämnden, Södersjukhuset</a> · Värde 30 000 000 kr</div></li>
+<li><div class="t"><a href="/upphandling/upphandling-av-klientdatorer-och-tillbehor-865245-2026.html">Upphandling av klientdatorer och tillbehör</a></div><div class="w">Vann: <a href="/leverantor/technix-it-ab.html">Technix IT AB</a></div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/post-och-telestyrelsen.html">Post- och Telestyrelsen</a></div></li>
+<li><div class="t"><a href="/upphandling/kontrakt-avseende-projektering-konstruktion-renovering-av-sj-883777-2026.html">Kontrakt avseende Projektering (Konstruktion) - Renovering av Sjöhistoriska museet i Stockholm</a></div><div class="w">Vann: <a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a></div><div class="m">Beslut 20 nov. 2026 · <a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> · Värde 5 000 000 kr</div></li>
 </ul>
-<h2>Flest annonser i Stockholm</h2>
-<ul class="cols"><li><a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> (49 annonser)</li><li><a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> (42 annonser)</li><li><a href="/myndighet/fmv.html">FMV</a> (41 annonser)</li><li><a href="/myndighet/karolinska-universitetssjukhuset.html">Karolinska Universitetssjukhuset</a> (28 annonser)</li><li><a href="/myndighet/polismyndigheten.html">Polismyndigheten</a> (26 annonser)</li><li><a href="/myndighet/karolinska-institutet.html">Karolinska Institutet</a> (25 annonser)</li><li><a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> (25 annonser)</li><li><a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> (24 annonser)</li><li><a href="/myndighet/locum-ab.html">Locum AB</a> (24 annonser)</li><li><a href="/myndighet/statens-inkopscentral-vid-kammarkollegiet.html">Statens inköpscentral vid Kammarkollegiet</a> (20 annonser)</li></ul>
+<p>Visar de 40 senaste av 1216.</p>
+<h2>Leverantörer med flest kontrakt</h2>
+<ul class="cols"><li><a href="/leverantor/b3-consulting-group-ab.html">B3 Consulting Group AB</a> (14 kontrakt)</li><li><a href="/leverantor/sweco-sverige-ab.html">SWECO Sverige AB</a> (13 kontrakt)</li><li><a href="/leverantor/mediplast-ab.html">Mediplast AB</a> (13 kontrakt)</li><li><a href="/leverantor/atea-sverige-ab.html">Atea Sverige AB</a> (12 kontrakt)</li><li><a href="/leverantor/wsp-sverige-ab.html">WSP Sverige AB</a> (11 kontrakt)</li><li><a href="/leverantor/onemed-sverige-ab.html">OneMed Sverige AB</a> (9 kontrakt)</li><li><a href="/leverantor/pro4u-ab.html">Pro4u AB</a> (9 kontrakt)</li><li><a href="/leverantor/consid-ab.html">Consid AB</a> (8 kontrakt)</li><li><a href="/leverantor/b-braun-medical-aktiebolag.html">B. Braun Medical Aktiebolag</a> (8 kontrakt)</li><li><a href="/leverantor/ahlsell-sverige-ab.html">Ahlsell Sverige AB</a> (7 kontrakt)</li><li><a href="/leverantor/advania-sverige-ab.html">Advania Sverige AB</a> (7 kontrakt)</li><li><a href="/leverantor/vingmed-ab.html">Vingmed AB</a> (7 kontrakt)</li></ul>
+<h2>Köpare med flest annonser</h2>
+<ul class="cols"><li><a href="/myndighet/region-stockholm-serviceforvaltningen.html">Region Stockholm - Serviceförvaltningen</a> (114 annonser)</li><li><a href="/myndighet/statens-fastighetsverk.html">Statens fastighetsverk</a> (84 annonser)</li><li><a href="/myndighet/fmv.html">FMV</a> (79 annonser)</li><li><a href="/myndighet/region-stockholm-fastighets-och-servicenamnden-inkopscentralen.html">Region Stockholm - Fastighets- och servicenämnden/Inköpscentralen</a> (58 annonser)</li><li><a href="/myndighet/forsakringskassan.html">Försäkringskassan</a> (54 annonser)</li><li><a href="/myndighet/karolinska-universitetssjukhuset.html">Karolinska Universitetssjukhuset</a> (51 annonser)</li><li><a href="/myndighet/trafikkontoret.html">Trafikkontoret</a> (49 annonser)</li><li><a href="/myndighet/adda-inkopscentral-ab.html">Adda Inköpscentral AB</a> (47 annonser)</li><li><a href="/myndighet/serviceforvaltningen.html">Serviceförvaltningen</a> (44 annonser)</li><li><a href="/myndighet/ellevio-ab.html">Ellevio AB</a> (43 annonser)</li></ul>
 <h2>Vanligaste branscherna</h2>
-<ul class="cols"><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (61 annonser)</li><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (55 annonser)</li><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (52 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (52 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (51 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (25 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (23 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (19 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (16 annonser)</li><li><a href="/bransch/66-bank-och-forsakring.html">Bank och försäkring</a> (14 annonser)</li></ul>
-    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser, och täcker annonser publicerade de senaste 90 dagarna. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
+<ul class="cols"><li><a href="/bransch/72-it-tjanster.html">IT-tjänster</a> (286 annonser)</li><li><a href="/bransch/79-konsult-juridik-och-foretagstjanster.html">Konsult-, juridik- och företagstjänster</a> (191 annonser)</li><li><a href="/bransch/33-medicinsk-utrustning-och-lakemedel.html">Medicinsk utrustning och läkemedel</a> (161 annonser)</li><li><a href="/bransch/45-bygg-och-anlaggning.html">Bygg och anläggning</a> (151 annonser)</li><li><a href="/bransch/71-arkitekt-och-ingenjorstjanster.html">Arkitekt- och ingenjörstjänster</a> (150 annonser)</li><li><a href="/bransch/38-laboratorie-och-matutrustning.html">Laboratorie- och mätutrustning</a> (70 annonser)</li><li><a href="/bransch/90-avfall-stadning-och-miljo.html">Avfall, städning och miljö</a> (58 annonser)</li><li><a href="/bransch/48-programvara-och-system.html">Programvara och system</a> (54 annonser)</li><li><a href="/bransch/80-utbildning.html">Utbildning</a> (43 annonser)</li><li><a href="/bransch/34-fordon-och-transportutrustning.html">Fordon och transportutrustning</a> (42 annonser)</li></ul>
+    <p class="note">Uppgifterna kommer från TED, EU:s databas för upphandlingsannonser. Upphandlingar som bara annonseras i svenska databaser eller direktupphandlas finns inte med. Kontrollera alltid detaljerna i själva annonsen innan du lämnar anbud.</p>
   </main>
   <footer>
     <div class="footer-grid">
@@ -428,21 +223,7 @@
     </div>
     <p class="muted footer-bottom">Källa: <a href="https://ted.europa.eu/en/expert-search" target="_blank" rel="noopener">TED expert search</a>, Upphandlingsmyndigheten. vembudar.se är en oberoende tjänst och är inte anslutet till EU, TED eller Upphandlingsmyndigheten.</p>
   </footer>
-<script>
-  function setupMobileMenu() {
-    const menuButton = document.querySelector('.menu-icon');
-    const navLinks = document.getElementById('nav-menu');
-
-    if (menuButton && navLinks) {
-      menuButton.addEventListener('click', () => {
-        navLinks.classList.toggle('is-active');
-        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
-        menuButton.setAttribute('aria-expanded', !isExpanded);
-      });
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', setupMobileMenu);
-</script>
+<script src="/assets/menu.js" defer></script>
+<script src="/assets/watch.js" defer></script>
 </body>
 </html>
