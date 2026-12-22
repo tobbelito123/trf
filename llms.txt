@@ -44,6 +44,7 @@ För heltäckande bevakning i hela Sverige, inklusive direktupphandlingar, rekom
 - `/tidsplanering-anbudsskrivande.html` - praktisk tidsplanering bakåt från sista svarsdag, och varför sista-minuten-anbud oftare innehåller fel som diskvalificerar
 - `/skillnad-skall-krav-borkrav.html` - skillnaden mellan ska-krav (allt-eller-inget) och bör-krav (mervärdeskriterier), och var i anbudet poängen faktiskt vinns
 - `/hitta-ratt-upphandlingar-att-svara-pa.html` - hur du filtrerar på ort, CPV-kod och fritext för att fokusera resurser på upphandlingar du faktiskt har goda odds i
+- `/anbud-forsta-gangen-nyborjarguide.html` - praktisk startguide för den som aldrig lämnat anbud förut, vad processen faktiskt kräver i tid och förberedelse
 
 ## Oberoende
 

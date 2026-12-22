@@ -84,7 +84,7 @@ upphandling är, det täcks redan av `/kunskap.html` och `/ordlista.html`.
     Vinkel: ties till appens egna filter (ort, CPV-kod, fritext) — varför det lönar sig att
     vara selektiv och fokusera resurser på upphandlingar man faktiskt har goda odds i.
 
-14. slug: `anbud-forsta-gangen-nyborjarguide` — status: pending
+14. slug: `anbud-forsta-gangen-nyborjarguide` — status: published: 2026-12-22
     Arbetstitel: "Ditt Första Anbud: En Nybörjarguide"
     Vinkel: praktisk startguide för ett företag som aldrig lämnat anbud förut, vad man
     realistiskt bör förvänta sig av processen och tidsåtgången.
