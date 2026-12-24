@@ -2338,6 +2338,14 @@
 "name": "IDATA AB",
 "slug": "idata-ab"
 },
+"idola professionals ab": {
+"name": "Idola Professionals AB",
+"slug": "idola-professionals-ab"
+},
+"ikea svenska försäljnings ab": {
+"name": "IKEA Svenska Försäljnings AB",
+"slug": "ikea-svenska-forsaljnings-ab"
+},
 "ikea svenska försäljnings aktiebolag": {
 "name": "IKEA Svenska Försäljnings Aktiebolag",
 "slug": "ikea-svenska-forsaljnings-aktiebolag"
@@ -5394,6 +5402,10 @@
 "name": "Zimmer Biomet Sweden AB",
 "slug": "zimmer-biomet-sweden-ab"
 },
+"zurich insurance plc (irland), filial sverige": {
+"name": "Zurich Insurance Plc (IRLAND), Filial Sverige",
+"slug": "zurich-insurance-plc-irland-filial-sverige"
+},
 "älta golvservice ab": {
 "name": "Älta Golvservice AB",
 "slug": "alta-golvservice-ab"
@@ -5905,7 +5917,7 @@
 "slug": "falkenbergs-kommun"
 },
 "falköpings kommun": {
-"name": "FALKÖPINGS KOMMUN",
+"name": "Falköpings kommun",
 "slug": "falkopings-kommun"
 },
 "falu energi och vatten ab inkl. dotterbolag": {
@@ -7825,7 +7837,7 @@
 "slug": "taby-kommun"
 },
 "töreboda kommun": {
-"name": "TÖREBODA KOMMUN",
+"name": "Töreboda kommun",
 "slug": "toreboda-kommun"
 },
 "uddevalla kommun": {
@@ -8925,6 +8937,10 @@
 "täby": {
 "name": "Täby",
 "slug": "taby"
+},
+"töreboda": {
+"name": "Töreboda",
+"slug": "toreboda"
 },
 "uddevalla": {
 "name": "Uddevalla",
@@ -13596,6 +13612,10 @@
 "name": "Uppdragsavtal E27-ERTMS baserat signalsystem",
 "slug": "uppdragsavtal-e27-ertms-baserat-signalsystem-860009-2026"
 },
+"128ddf6f-c8a5-400c-9b1e-690e32349429": {
+"name": "Bemanningstjänster sjuksköterskor – V6",
+"slug": "bemanningstjanster-sjukskoterskor-v6-900111-2026"
+},
 "128e0577-d731-467f-b87b-4e87c9fbe1f4": {
 "name": "Sanering och lokalvård SHIS Bostäder",
 "slug": "sanering-och-lokalvard-shis-bostader-661578-2026"
@@ -14047,6 +14067,10 @@
 "14925385-143f-4e9d-8f09-4b2f005cc6fd": {
 "name": "Långbrodalsskolan, Underhåll kök samt stambyte, Hus A",
 "slug": "langbrodalsskolan-underhall-kok-samt-stambyte-hus-a-686092-2026"
+},
+"14943959-a991-4c75-be4e-e960eb91d14f": {
+"name": "Ion beam deposition system",
+"slug": "ion-beam-deposition-system-899810-2026"
 },
 "14989152-3902-411b-b65e-ecc625a60054": {
 "name": "Serviceresor Objekt 28005 Primårområde Lycksele",
@@ -15348,6 +15372,10 @@
 "name": "Hjullastare",
 "slug": "hjullastare-313764-2026"
 },
+"1a023e13-1633-4739-921b-555763da5d8a": {
+"name": "Resebyråtjänster",
+"slug": "resebyratjanster-902596-2026"
+},
 "1a0fe48d-dbcf-491d-89a7-316a0087cd19": {
 "name": "Mobila och stationära personlyftar",
 "slug": "mobila-och-stationara-personlyftar-138029-2026"
@@ -15719,6 +15747,10 @@
 "1b696722-9e0f-40dc-a55b-fadf0e80bacc": {
 "name": "Containertjänster",
 "slug": "containertjanster-29862-2026"
+},
+"1b7237f4-4891-4060-900d-13f029d89766": {
+"name": "Rättsdatabastjänster 2027",
+"slug": "rattsdatabastjanster-2027-900593-2026"
 },
 "1b79b1de-7096-43c5-983e-03cc241ef327": {
 "name": "Säkerhetsteknik",
@@ -16347,6 +16379,10 @@
 "1d945309-a6c9-484e-a726-0465a4b87c37": {
 "name": "Besiktning av taksäkerhetsanordningar",
 "slug": "besiktning-av-taksakerhetsanordningar-582410-2026"
+},
+"1d9a3026-9277-4d5e-a8f3-f20941b10382": {
+"name": "Växjö, ny vägbro över järnväg Bäckaslöv",
+"slug": "vaxjo-ny-vagbro-over-jarnvag-backaslov-900769-2026"
 },
 "1da08d09-5e21-46e8-973e-f239ae7d261c": {
 "name": "Träslöjdsmaterial",
@@ -22064,6 +22100,10 @@
 "name": "Suturer, m.m., 2026, SLL582",
 "slug": "suturer-m-m-2026-sll582-238812-2026"
 },
+"33a3f388-c3fc-460d-a933-7556cd0f2e30": {
+"name": "Kulturmiljöutredningar",
+"slug": "kulturmiljoutredningar-899473-2026"
+},
 "33a84643-692e-46c6-9ab6-88a4e15d4820": {
 "name": "El för rakelsiter",
 "slug": "el-for-rakelsiter-615026-2026"
@@ -24131,6 +24171,10 @@
 "3b7c1f3a-85a3-4503-a710-44162e88b5a2": {
 "name": "Utstädning särskilt boende",
 "slug": "utstadning-sarskilt-boende-633403-2026"
+},
+"3b83116b-6ded-4726-8bb8-1dd834c1fe6b": {
+"name": "Förhandlare av fastighetsfrågor för projekt Mälarbanan, Stockholms län",
+"slug": "forhandlare-av-fastighetsfragor-for-projekt-malarbanan-stock-902976-2026"
 },
 "3b86f049-e11c-42bb-9412-4a23aa64b854": {
 "name": "Informationssamordnare",
@@ -26267,6 +26311,10 @@
 "44637031-eacb-4b6e-8022-3364f76dce53": {
 "name": "Skoladministration Gymnasium & arbetsmarknad",
 "slug": "skoladministration-gymnasium-arbetsmarknad-753306-2026"
+},
+"4463e0f5-a9bf-421d-948f-76bd28843d89": {
+"name": "Byggvaror",
+"slug": "byggvaror-899892-2026"
 },
 "44686c53-99e9-467e-980b-a3d1236555dd": {
 "name": "Gasklockan Ackumulatortank",
@@ -29200,6 +29248,10 @@
 "name": "Elhandel och portföljförvaltning",
 "slug": "elhandel-och-portfoljforvaltning-850168-2025"
 },
+"50c56237-9dac-478e-ab37-691dcdf7e030": {
+"name": "Hållbar ROT i strategisk partnering Järfällahus",
+"slug": "hallbar-rot-i-strategisk-partnering-jarfallahus-903226-2026"
+},
 "50c8978f-d40e-42b3-907c-a27d36968b1b": {
 "name": "Simhall",
 "slug": "simhall-78285-2026"
@@ -29400,6 +29452,10 @@
 "name": "Målningsmaterial, ramavtal",
 "slug": "malningsmaterial-ramavtal-698412-2026"
 },
+"51ba86ca-2976-478e-bfaf-b7d25970507d": {
+"name": "Preparatfärgningsutrustning",
+"slug": "preparatfargningsutrustning-902071-2026"
+},
 "51c0260d-db93-48b8-8642-a6ae06720bca": {
 "name": "Projekteringskonsulter hus och markanläggning",
 "slug": "projekteringskonsulter-hus-och-markanlaggning-593015-2026"
@@ -29571,6 +29627,10 @@
 "5256d355-c48f-43af-b4ae-6c22d6743d54": {
 "name": "Förpackningsmaterial för matdistribution",
 "slug": "forpackningsmaterial-for-matdistribution-370644-2026"
+},
+"525e69bd-4e74-492d-85a7-266febfaaca8": {
+"name": "Anbudsinbjudan för utförande av bullerdämpande åtgärder Östra infarten, Nyköping",
+"slug": "anbudsinbjudan-for-utforande-av-bullerdampande-atgarder-ostr-899464-2026"
 },
 "52641ada-5f56-4fbe-9f82-be5288049ee8": {
 "name": "Årsentreprenörer Boden - Elarbeten",
@@ -29887,6 +29947,10 @@
 "53a8d906-bb97-4b1b-afb6-8f8f7ad5729d": {
 "name": "Facultative Property Reinsurance for Framtiden Group on behalf of Försäkrings AB Göta Lejon retro 2027 - Share",
 "slug": "facultative-property-reinsurance-for-framtiden-group-on-beha-590078-2026"
+},
+"53aaaace-9162-41c8-9db6-a6cc1516ed09": {
+"name": "Lokalvård - Eriksdalsbadet",
+"slug": "lokalvard-eriksdalsbadet-902409-2026"
 },
 "53aabae2-e71b-4d86-ae6d-ddd674571f62": {
 "name": "Skyltar med tillhörande tjänster",
@@ -30940,6 +31004,10 @@
 "name": "Bevaknings och säkerhetstjänster",
 "slug": "bevaknings-och-sakerhetstjanster-162891-2026"
 },
+"578cab9c-6892-4a42-82ba-17191e2b8383": {
+"name": "Profilprodukter och presentartiklar",
+"slug": "profilprodukter-och-presentartiklar-902636-2026"
+},
 "578ec607-3091-433f-8eda-4ecf1e29bc43": {
 "name": "Ramavtal Scenteknik",
 "slug": "ramavtal-scenteknik-37618-2026"
@@ -31359,6 +31427,10 @@
 "5909ba4f-8756-433c-addf-0fb8b3d82b31": {
 "name": "Nyckelservice",
 "slug": "nyckelservice-627477-2026"
+},
+"590cf057-7a20-4043-a7d8-af9d23044f3a": {
+"name": "Slamtjänster",
+"slug": "slamtjanster-901058-2026"
 },
 "591174f0-d06a-4d32-aa72-9d02ba11df8c": {
 "name": "4581, L8 Ygne-Hemse (rev 2)",
@@ -40872,6 +40944,10 @@
 "name": "Arbetsförmågeutredningar",
 "slug": "arbetsformageutredningar-603840-2026"
 },
+"7e3539c6-9509-4574-8f89-221b60e1fcc4": {
+"name": "Underhållsarbete och reparationer av bevattningssystem",
+"slug": "underhallsarbete-och-reparationer-av-bevattningssystem-900499-2026"
+},
 "7e3853d0-0543-44e8-82d2-a268601dbb21": {
 "name": "Patientnära Panel-PC samt bildskärmar",
 "slug": "patientnara-panel-pc-samt-bildskarmar-485882-2026"
@@ -44856,6 +44932,10 @@
 "name": "DIS Gripskopor",
 "slug": "dis-gripskopor-291702-2026"
 },
+"8de721f5-d104-4a4e-9786-ad61ecf68096": {
+"name": "Spatial biology platform",
+"slug": "spatial-biology-platform-900939-2026"
+},
 "8dee22eb-5470-457e-a3d0-034ea293bbaa": {
 "name": "Ramavtal Sakkunnig funktionskontrollant OVK",
 "slug": "ramavtal-sakkunnig-funktionskontrollant-ovk-305362-2026"
@@ -46111,6 +46191,10 @@
 "92d84efa-5344-4b14-8323-46c026a79591": {
 "name": "Specialfrakttjänster, frakttjänster och packningstjänster",
 "slug": "specialfrakttjanster-frakttjanster-och-packningstjanster-896785-2026"
+},
+"92db3025-fde2-4da8-b784-ee7ec27e3c08": {
+"name": "Digitisering av fotosamling samt verksamhetsarkiv",
+"slug": "digitisering-av-fotosamling-samt-verksamhetsarkiv-901000-2026"
 },
 "92e16b25-6765-41d5-a158-b2af9f9de38d": {
 "name": "Transformator T4 till M1",
@@ -48156,6 +48240,10 @@
 "name": "Mattransporter Centrala Kramfors",
 "slug": "mattransporter-centrala-kramfors-309937-2026"
 },
+"9b4f11f8-cf82-4c5d-85af-3171fe75840a": {
+"name": "Besiktningsorganisation av stadens entré",
+"slug": "besiktningsorganisation-av-stadens-entre-901640-2026"
+},
 "9b4ff43d-b3d6-4940-a1ec-8fba71951aca": {
 "name": "Erfaren biträdande projektledare (Bygg &amp; Installation) till T5 PBI, Arlanda",
 "slug": "erfaren-bitradande-projektledare-bygg-amp-installation-till-173802-2026"
@@ -50076,6 +50164,10 @@
 "name": "86383 MIFO fas 2-utredning för deponi och ansvarsutredningar",
 "slug": "86383-mifo-fas-2-utredning-for-deponi-och-ansvarsutredningar-565393-2026"
 },
+"a1d6e03e-a2ff-45a5-b0d2-82e960e57dcd": {
+"name": "Ramavtal för mättekniska konsulttjänster",
+"slug": "ramavtal-for-mattekniska-konsulttjanster-899812-2026"
+},
 "a1db5ade-509a-45ec-aa56-cb7d9bcd7f6b": {
 "name": "Byggservice och mindre entreprenader",
 "slug": "byggservice-och-mindre-entreprenader-49023-2026"
@@ -51584,6 +51676,10 @@
 "name": "DIS Tekniska konsulter",
 "slug": "dis-tekniska-konsulter-623714-2026"
 },
+"a6ef9568-962b-4bf1-b6d8-8c396f2466f6": {
+"name": "4.43 OPTO 2.0 - Utförandeentreprenad avs. förläggning ny optokabelanläggning för järnvägssträckan Kolbäck - Avesta Krylbo",
+"slug": "4-43-opto-2-0-utforandeentreprenad-avs-forlaggning-ny-optoka-902599-2026"
+},
 "a6f34aee-4122-4bdc-89fc-c6abff372724": {
 "name": "Mattransporter",
 "slug": "mattransporter-126942-2026"
@@ -51767,6 +51863,10 @@
 "a78a9ad2-92a1-4c81-b4c0-e3327f56210d": {
 "name": "Byggledning vägmarkering inom Västra Götalands län (O) område Fyrbodal",
 "slug": "byggledning-vagmarkering-inom-vastra-gotalands-lan-o-omrade-425917-2026"
+},
+"a78d95c0-07b4-42d2-93b9-00a4c19b3b7c": {
+"name": "Nybyggnation Ankaret",
+"slug": "nybyggnation-ankaret-901780-2026"
 },
 "a790c604-d5f6-4f5d-a4b6-1231f500697f": {
 "name": "Dynamiskt inköpssystem, DIS, avseende inköp av Specialfordon",
@@ -55104,6 +55204,10 @@
 "name": "Tele, bredband och passersystem",
 "slug": "tele-bredband-och-passersystem-265359-2026"
 },
+"b4cd772c-fb4f-4978-9ead-6e074f843ba3": {
+"name": "Konsulttjänster till samverkansprojekt vid Skebäcks reningsverk",
+"slug": "konsulttjanster-till-samverkansprojekt-vid-skebacks-reningsv-900580-2026"
+},
 "b4d4e328-8923-49b2-88f5-837370897d3b": {
 "name": "Kommungemensamt IT-Stöd för schema och bemanning",
 "slug": "kommungemensamt-it-stod-for-schema-och-bemanning-41270-2026"
@@ -57912,6 +58016,10 @@
 "name": "Sopbilar 2026",
 "slug": "sopbilar-2026-593253-2026"
 },
+"bfd37895-11be-47a0-b728-a894f44ce0b9": {
+"name": "UX och tjänstedesign",
+"slug": "ux-och-tjanstedesign-899919-2026"
+},
 "bfd3a06f-9ec9-4011-b87e-b8663f61cafa": {
 "name": "Ombyggnad av Gröngarns förskola",
 "slug": "ombyggnad-av-grongarns-forskola-317621-2026"
@@ -58823,6 +58931,10 @@
 "c352ee3b-14fb-45eb-937b-474d50d4c32d": {
 "name": "Broinspektioner Västerås stad",
 "slug": "broinspektioner-vasteras-stad-182670-2026"
+},
+"c35b9e94-d7d4-4460-8749-a57d41b1b27f": {
+"name": "Avfall 2027: Hämtning, transport och behandling av källsorterat avfall",
+"slug": "avfall-2027-hamtning-transport-och-behandling-av-kallsortera-900808-2026"
 },
 "c35c9705-788a-4072-bde3-56d70272001b": {
 "name": "DNA sequencer (low-to-mid throughput)",
@@ -59895,6 +60007,10 @@
 "c7f87dd8-a837-4aec-9c7b-a05e878b4faf": {
 "name": "Trafik 2027 Lerum",
 "slug": "trafik-2027-lerum-786022-2026"
+},
+"c7fa110e-aa21-49e3-bb48-5cae7920e19c": {
+"name": "Maskintjänster",
+"slug": "maskintjanster-899623-2026"
 },
 "c7fb9055-b37e-4c54-b48a-0bbbfad83d2a": {
 "name": "Arboristtjänster",
@@ -64108,6 +64224,10 @@
 "name": "Vilo- och arbets-EKG",
 "slug": "vilo-och-arbets-ekg-43183-2026"
 },
+"d8d184fd-478e-4839-81a0-283daf4cd018": {
+"name": "Systemstöd för Technology Business Management",
+"slug": "systemstod-for-technology-business-management-899501-2026"
+},
 "d8d7124f-3316-49f3-b3cf-bd94c9dd90d5": {
 "name": "Generellt kabelnät till Helsingborgs tingsrätt",
 "slug": "generellt-kabelnat-till-helsingborgs-tingsratt-536288-2026"
@@ -65355,6 +65475,10 @@
 "dd67699d-43a8-4088-88b1-06385fe8d025": {
 "name": "Handelsvaror och tjänster från apotek",
 "slug": "handelsvaror-och-tjanster-fran-apotek-139274-2026"
+},
+"dd68a9d4-4e3f-4c52-b39e-f03ff6e532ba": {
+"name": "Underhållsmuddring inom Göteborgs hamn, säsongen 2027-2028",
+"slug": "underhallsmuddring-inom-goteborgs-hamn-sasongen-2027-2028-900618-2026"
 },
 "dd69eaf0-84f2-4828-9687-206e2fcccd73": {
 "name": "Skåpbil, el",
@@ -68624,6 +68748,10 @@
 "name": "Mottagning och behandling av matavfall",
 "slug": "mottagning-och-behandling-av-matavfall-56705-2026"
 },
+"ea7827d2-3bf5-4b8c-bbbb-459bc695a895": {
+"name": "Ramavtal oberoende rådgivning inom systemimplementation",
+"slug": "ramavtal-oberoende-radgivning-inom-systemimplementation-903305-2026"
+},
 "ea7b0dd4-4199-49f8-9e75-9a4bedb9d68e": {
 "name": "Licensförsörjning",
 "slug": "licensforsorjning-16364-2026"
@@ -68947,6 +69075,10 @@
 "ebd83be8-03fd-47a6-a602-22387b3bf68a": {
 "name": "Beläggnings- och anläggningsarbeten",
 "slug": "belaggnings-och-anlaggningsarbeten-323624-2026"
+},
+"ebdcd97c-1f41-44c2-bbd2-1b192560c86c": {
+"name": "Specialiststöd inom geoteknik - geokonstruktion och fackgranskning av konstruktionsredovisningar",
+"slug": "specialiststod-inom-geoteknik-geokonstruktion-och-fackgransk-899486-2026"
 },
 "ebdcf59b-05b5-40f0-a5cc-54da85add023": {
 "name": "Konsulttjänster för att etablera en Auktoriserad Drönarskola (ADS)",
@@ -70420,6 +70552,10 @@
 "name": "Upphandling Ny spårvagn -M35",
 "slug": "upphandling-ny-sparvagn-m35-227673-2026"
 },
+"f1b274cf-7faa-41b6-b427-1e349232315a": {
+"name": "Projektering E10 Morjärv - Västannäs etapp 3",
+"slug": "projektering-e10-morjarv-vastannas-etapp-3-901770-2026"
+},
 "f1bc87bb-98d7-4d81-bd75-83e7f33ef3ae": {
 "name": "Lösning för molekylär detektion av luftvägspatogener",
 "slug": "losning-for-molekylar-detektion-av-luftvagspatogener-736131-2026"
@@ -70751,6 +70887,10 @@
 "f2f9f47b-0836-4133-a721-1796e78b7125": {
 "name": "Konsulttjänster Byggnadssimulering 2026",
 "slug": "konsulttjanster-byggnadssimulering-2026-463823-2026"
+},
+"f2fd3247-ffc1-4402-8d26-2e3eaee53eac": {
+"name": "Tekniska Konsulttjänster - DIS",
+"slug": "tekniska-konsulttjanster-dis-903171-2026"
 },
 "f2fec261-3254-462c-a90c-911ac14b0ba6": {
 "name": "Fiberutbyggnad",
@@ -72635,6 +72775,10 @@
 "fa3c9b8e-b6d1-4209-8e6c-5940577fd7da": {
 "name": "Medicinska undersöknings- och behandlingsstolar",
 "slug": "medicinska-undersoknings-och-behandlingsstolar-794414-2026"
+},
+"fa3cde65-d7e0-4af4-b4b6-ea60923a61f8": {
+"name": "Femtosecond laser for microtomy",
+"slug": "femtosecond-laser-for-microtomy-899716-2026"
 },
 "fa3d07df-14ed-4311-b551-a1052c23e455": {
 "name": "Service och underhåll Portar, Dörrautomatiker etc MMX",
