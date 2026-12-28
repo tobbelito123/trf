@@ -200,7 +200,7 @@ async function confirm(req, env, url) {
     await putSub(env, sub);
     log(env, 'confirm', sub.id);
   }
-  return page('Bevakningen är igång', `<p>Du får ett mejl när nya upphandlingar <strong>${esc(sub.label)}</strong> publiceras, högst ett om dagen.</p><p>Varje mejl har en länk för att avsluta. <a href="https://www.vembudar.se/">Tillbaka till vembudar.se</a></p>`);
+  return page('Bevakningen är igång', `<p>Du får ett mejl när nya upphandlingar <strong>${esc(sub.label)}</strong> publiceras, högst ett om dagen.</p><p>Varje mejl har en länk för att avsluta.</p><p>Känner du fler som lägger anbud på offentliga upphandlingar? Tipsa dem om <a href="https://www.vembudar.se/">vembudar.se</a>, där kan de sätta upp en egen bevakning.</p><p><a href="https://www.vembudar.se/">Tillbaka till vembudar.se</a></p>`);
 }
 
 async function unsubscribe(req, env, url) {
@@ -245,10 +245,11 @@ async function digest(env, only) {
     try {
       await sendMail(env, {
         to: s.email, subject, unsub,
-        text: `Nya upphandlingar ${s.label}:\n\n` + shown.map((n) => `${n.t}\n${meta(n)}\n${link(n)}\n`).join('\n') + more + `\n\nAvsluta bevakningen: ${unsub}\n`,
+        text: `Nya upphandlingar ${s.label}:\n\n` + shown.map((n) => `${n.t}\n${meta(n)}\n${link(n)}\n`).join('\n') + more + `\n\nKänner du fler som lägger anbud? Skicka gärna det här mejlet vidare, eller tipsa om ${env.SITE}/\n\nAvsluta bevakningen: ${unsub}\n`,
         html: mailHtml(`<p>Nya upphandlingar <strong>${esc(s.label)}</strong>:</p>` + shown.map((n) =>
           `<div style="padding:12px 0;border-top:1px solid #e3e8f2"><a href="${esc(link(n))}" style="color:#0b1320;font-weight:600;text-decoration:none">${esc(n.t)}</a><div style="font-size:13px;color:#657189;margin-top:3px">${esc(meta(n))}</div></div>`).join('') +
-          (items.length > shown.length ? `<p style="margin-top:12px">Och ${items.length - shown.length} till. <a href="${env.SITE}/">Se alla på vembudar.se</a>.</p>` : ''), unsub),
+          (items.length > shown.length ? `<p style="margin-top:12px">Och ${items.length - shown.length} till. <a href="${env.SITE}/">Se alla på vembudar.se</a>.</p>` : '') +
+          `<p style="margin-top:16px;padding-top:12px;border-top:1px solid #e3e8f2">Känner du fler som lägger anbud? Skicka gärna det här mejlet vidare, eller tipsa om <a href="${env.SITE}/">vembudar.se</a>.</p>`, unsub),
       });
       Object.assign(s, { last_seen: maxSeen, sends: (s.sends || 0) + 1, last_sent_at: now(), last_error: null });
       await putSub(env, s);
@@ -276,6 +277,20 @@ export default {
       if (!sub || sub.status !== 'active') return json(req, { ok: false }, 404);
       sub.last_seen = url.searchParams.get('since') || sub.last_seen;
       return json(req, { ok: true, sent: await digest(env, sub) });
+    }
+    // Skicka om bekräftelsen till en väntande bevakning direkt, utan att vänta på morgonkörningen: POST /resend-confirm?t=<token>
+    if (url.pathname === '/resend-confirm' && req.method === 'POST') {
+      const sub = await byToken(env, url.searchParams.get('t'));
+      if (!sub || sub.status !== 'pending') return json(req, { ok: false }, 404);
+      try {
+        await sendConfirm(env, sub);
+        sub.last_error = null;
+        log(env, 'confirm_retry', sub.id, 'manual');
+      } catch (e) {
+        sub.last_error = `${now()} ${e.message}`.slice(0, 300);
+      }
+      await putSub(env, sub);
+      return json(req, { ok: !sub.last_error, error: sub.last_error });
     }
     if (url.pathname === '/') return Response.redirect(env.SITE + '/', 302);
     return new Response('Not found', { status: 404 });
