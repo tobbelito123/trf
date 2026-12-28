@@ -195,10 +195,20 @@ async function confirm(req, env, url) {
     return page('Bekräfta bevakningen', `<p>Du får mejl om nya upphandlingar <strong>${esc(sub.label)}</strong> till ${esc(sub.email)}.</p><form method="post"><button type="submit">Starta bevakningen</button></form>`);
   }
   if (sub.status === 'pending' || (req.method === 'POST' && sub.status === 'unsubscribed')) {
+    const first = sub.status === 'pending';
     const yesterday = new Date(Date.now() - 86400e3).toISOString().slice(0, 10);
     Object.assign(sub, { status: 'active', confirmed_at: sub.confirmed_at || now(), unsubscribed_at: null, last_seen: sub.last_seen || yesterday });
     await putSub(env, sub);
     log(env, 'confirm', sub.id);
+    // Notis till ägaren när någon bekräftar för första gången (inte vid Ångra efter avslut).
+    if (first && env.NOTIFY_TO && sub.email !== env.NOTIFY_TO) {
+      try {
+        const active = (await allSubs(env)).filter((x) => x.status === 'active').length;
+        const text = `${sub.email} har bekräftat sin bevakning: upphandlingar ${sub.label}.\nAktiva bevakningar totalt: ${active}\n`;
+        await sendMail(env, { to: env.NOTIFY_TO, subject: `Bekräftad bevakning på vembudar.se: ${sub.email}`, text,
+          html: `<pre style="font:14px/1.5 system-ui,sans-serif;white-space:pre-wrap">${esc(text)}</pre>`, viaRouting: true });
+      } catch (e) { log(env, 'notify_error', sub.id, e.message); }
+    }
   }
   return page('Bevakningen är igång', `<p>Du får ett mejl när nya upphandlingar <strong>${esc(sub.label)}</strong> publiceras, högst ett om dagen.</p><p>Varje mejl har en länk för att avsluta.</p><p>Känner du fler som lägger anbud på offentliga upphandlingar? Tipsa dem om <a href="https://www.vembudar.se/">vembudar.se</a>, där kan de sätta upp en egen bevakning.</p><p><a href="https://www.vembudar.se/">Tillbaka till vembudar.se</a></p>`);
 }
