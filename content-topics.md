@@ -89,7 +89,7 @@ upphandling är, det täcks redan av `/kunskap.html` och `/ordlista.html`.
     Vinkel: praktisk startguide för ett företag som aldrig lämnat anbud förut, vad man
     realistiskt bör förvänta sig av processen och tidsåtgången.
 
-15. slug: `prissattningsstrategier-lagsta-pris-vs-bfpk` — status: pending
+15. slug: `prissattningsstrategier-lagsta-pris-vs-bfpk` — status: published: 2026-12-29
     Arbetstitel: "Prissättningsstrategi: Lägsta Pris vs Bästa Förhållande Pris/Kvalitet"
     Vinkel: hur prisstrategin bör skilja sig radikalt beroende på vilken utvärderingsmodell
     upphandlingen använder.

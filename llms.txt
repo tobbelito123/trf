@@ -45,6 +45,7 @@ För heltäckande bevakning i hela Sverige, inklusive direktupphandlingar, rekom
 - `/skillnad-skall-krav-borkrav.html` - skillnaden mellan ska-krav (allt-eller-inget) och bör-krav (mervärdeskriterier), och var i anbudet poängen faktiskt vinns
 - `/hitta-ratt-upphandlingar-att-svara-pa.html` - hur du filtrerar på ort, CPV-kod och fritext för att fokusera resurser på upphandlingar du faktiskt har goda odds i
 - `/anbud-forsta-gangen-nyborjarguide.html` - praktisk startguide för den som aldrig lämnat anbud förut, vad processen faktiskt kräver i tid och förberedelse
+- `/prissattningsstrategier-lagsta-pris-vs-bfpk.html` - varför prisstrategin bör se radikalt olika ut beroende på om upphandlingen utvärderas på lägsta pris eller bästa förhållande pris/kvalitet
 
 ## Oberoende
 
