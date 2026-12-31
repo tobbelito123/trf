@@ -306,6 +306,10 @@
 "name": "Adcare AB",
 "slug": "adcare-ab"
 },
+"adder care ab": {
+"name": "Adder Care AB",
+"slug": "adder-care-ab"
+},
 "addici security ab": {
 "name": "Addici Security AB",
 "slug": "addici-security-ab"
@@ -1034,6 +1038,10 @@
 "name": "Bröderna Hanssons i Göteborg Export AB",
 "slug": "broderna-hanssons-i-goteborg-export-ab"
 },
+"bsg gruppen ab": {
+"name": "BSG Gruppen AB",
+"slug": "bsg-gruppen-ab"
+},
 "bussbokning i sverige ab": {
 "name": "Bussbokning i Sverige AB",
 "slug": "bussbokning-i-sverige-ab"
@@ -1365,6 +1373,10 @@
 "cowi ab": {
 "name": "COWI AB",
 "slug": "cowi-ab"
+},
+"crabat ab": {
+"name": "Crabat AB",
+"slug": "crabat-ab"
 },
 "craemer nordic ab": {
 "name": "Craemer Nordic AB",
@@ -2733,6 +2745,10 @@
 "klara d ab": {
 "name": "Klara D AB",
 "slug": "klara-d-ab"
+},
+"klässbols linneväveri aktiebolag": {
+"name": "Klässbols Linneväveri Aktiebolag",
+"slug": "klassbols-linnevaveri-aktiebolag"
 },
 "knowit aktiebolag (publ)": {
 "name": "Knowit Aktiebolag (publ)",
@@ -6423,6 +6439,10 @@
 "karlstads universitet": {
 "name": "Karlstads universitet",
 "slug": "karlstads-universitet"
+},
+"karlstads universitets samhällsnytta ab": {
+"name": "Karlstads universitets Samhällsnytta AB",
+"slug": "karlstads-universitets-samhallsnytta-ab"
 },
 "karolinska institutet": {
 "name": "Karolinska Institutet",
@@ -12344,6 +12364,10 @@
 "name": "Leasing of two identical aerial camera systems",
 "slug": "leasing-of-two-identical-aerial-camera-systems-233830-2026"
 },
+"0d758873-0ced-4013-a878-242c6953c90d": {
+"name": "Kretskort till X10p tåg till Roslagsbanan",
+"slug": "kretskort-till-x10p-tag-till-roslagsbanan-911691-2026"
+},
 "0d77e613-23f1-40a4-a436-3708954cf753": {
 "name": "Ledarutveckling, grupputveckling och organisationskultur",
 "slug": "ledarutveckling-grupputveckling-och-organisationskultur-693867-2026"
@@ -15688,6 +15712,10 @@
 "name": "Pelletstransporter",
 "slug": "pelletstransporter-219760-2026"
 },
+"1b0476d6-ed18-41ac-93c8-4bcb713515a9": {
+"name": "Besiktningsman avseende brand, sprinkler och utrymnings-larm/system",
+"slug": "besiktningsman-avseende-brand-sprinkler-och-utrymnings-larm-912621-2026"
+},
 "1b081754-0fb7-4317-8342-690d2d2e3b1b": {
 "name": "Distribution av kylda matlådor för ordinärt boende Sektor Välfärd, Ljusdals Kommun",
 "slug": "distribution-av-kylda-matlador-for-ordinart-boende-sektor-va-720887-2026"
@@ -16659,6 +16687,10 @@
 "1e6a8c43-6a9e-47a3-a334-4b29286fb036": {
 "name": "Kostdatasystem, System för egenkontroll samt System för upphandling och uppföljning av livsmedel",
 "slug": "kostdatasystem-system-for-egenkontroll-samt-system-for-uppha-312196-2026"
+},
+"1e740088-e2c8-45db-9f5e-9d643a46c479": {
+"name": "Dynamiskt inköpssystem avseende byggadministrativa konsulter",
+"slug": "dynamiskt-inkopssystem-avseende-byggadministrativa-konsulter-913171-2026"
 },
 "1e7b22ed-212a-48a8-8146-b13edb02cd46": {
 "name": "Lövsopning/lövupptagning",
@@ -30396,6 +30428,10 @@
 "name": "Ramavtal Byggservice",
 "slug": "ramavtal-byggservice-232545-2026"
 },
+"54d8ae1e-3753-4273-9950-413cf06d0e61": {
+"name": "Verksamhetssystem arbetsmarknad",
+"slug": "verksamhetssystem-arbetsmarknad-910856-2026"
+},
 "54de5014-91d4-4cd1-81f3-4bdf806e798e": {
 "name": "Lastmaskin Hagby Återvinningsanläggning",
 "slug": "lastmaskin-hagby-atervinningsanlaggning-197198-2026"
@@ -36027,6 +36063,10 @@
 "6a2f9489-c815-4c31-a191-17f802986a6d": {
 "name": "Två släckbilar till Nerikes Brandkår 2026",
 "slug": "tva-slackbilar-till-nerikes-brandkar-2026-121465-2026"
+},
+"6a401a53-6c72-420f-b803-1e1e6ecfb929": {
+"name": "Borås – DIS Projektledare allmän järnväg BEST Projekt Upprustning Almedal-Borås",
+"slug": "boras-dis-projektledare-allman-jarnvag-best-projekt-upprustn-911873-2026"
 },
 "6a42ea33-7229-44bb-925d-bcc18cc1b6cd": {
 "name": "Service Desk",
@@ -51288,6 +51328,10 @@
 "name": "Tjänster om civil beredskap",
 "slug": "tjanster-om-civil-beredskap-614214-2026"
 },
+"a4f737cd-7e8e-4046-9959-628be7112780": {
+"name": "Datorer, mobiltelefoner och datortillbehör med tillhörande tjänster",
+"slug": "datorer-mobiltelefoner-och-datortillbehor-med-tillhorande-tj-912113-2026"
+},
 "a4fa27d6-28ad-49ff-9740-c3f597ddf7e4": {
 "name": "Bakgrundskontroller",
 "slug": "bakgrundskontroller-377904-2026"
@@ -51711,6 +51755,10 @@
 "a67a9fee-0e0a-44ba-906e-9cf86005e71d": {
 "name": "Service och underhåll av sprinklersystem",
 "slug": "service-och-underhall-av-sprinklersystem-592292-2026"
+},
+"a67c141a-51ce-4ce8-82dd-831eb0dc2db7": {
+"name": "Drift och skötsel, utemiljö Söderort",
+"slug": "drift-och-skotsel-utemiljo-soderort-913389-2026"
 },
 "a67ce8b6-bef3-41a8-bcad-b1a0a8af51e1": {
 "name": "Yttre skötsel",
@@ -61744,6 +61792,10 @@
 "name": "Ramavtal för konsulttjänster - Informationssamordnare",
 "slug": "ramavtal-for-konsulttjanster-informationssamordnare-420386-2026"
 },
+"ce30c926-06c2-4652-8948-37d61ad7fe27": {
+"name": "Mikrobiologiska Substrat",
+"slug": "mikrobiologiska-substrat-911741-2026"
+},
 "ce334cbb-85f2-4e0a-9d1f-3cf00fe35cf5": {
 "name": "Säkerhetsspecialist",
 "slug": "sakerhetsspecialist-648910-2026"
@@ -64180,6 +64232,10 @@
 "name": "Ramavtal Byggledare byggnadsverk",
 "slug": "ramavtal-byggledare-byggnadsverk-880041-2026"
 },
+"d805f0cc-ef6e-45fd-89a6-1b6358420d10": {
+"name": "Catering",
+"slug": "catering-911964-2026"
+},
 "d80924ad-ae55-4ddf-9cc9-f30aac227200": {
 "name": "Anläggningsmaskintjänster",
 "slug": "anlaggningsmaskintjanster-758618-2026"
@@ -64375,6 +64431,10 @@
 "d8bb032d-083a-4e0d-8f22-1eb7c6fadeca": {
 "name": "Upgrade of E500 CW X-band EPR spectrometer",
 "slug": "upgrade-of-e500-cw-x-band-epr-spectrometer-740672-2026"
+},
+"d8bcc65a-262e-4f08-b27e-1e33e3e7ca67": {
+"name": "Ramavtal Markentreprenader - Uppsala 2026",
+"slug": "ramavtal-markentreprenader-uppsala-2026-911732-2026"
 },
 "d8c1bd8d-f3f6-4d2e-b719-10449664e5ff": {
 "name": "Meddelande om frivillig förhandsinsyn enligt artikel 3a direktiv 92/13/EEG",
@@ -73251,6 +73311,10 @@
 "fb6d6932-106b-4f4b-ade4-acd0acaa4e38": {
 "name": "Konsult vid utredning av kränkande särbehandling, trakasserier och sexuella trakasserier",
 "slug": "konsult-vid-utredning-av-krankande-sarbehandling-trakasserie-685185-2026"
+},
+"fb7372cf-4425-4a6a-b96d-730ca9cae4a9": {
+"name": "Konsultstöd Samhällsnytta 2 2026",
+"slug": "konsultstod-samhallsnytta-2-2026-912134-2026"
 },
 "fb73db3f-0909-4691-a1dc-7e0c65cdd3cf": {
 "name": "Drift av utemiljö, gata, park och fastighet",
