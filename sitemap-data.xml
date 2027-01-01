@@ -253,7 +253,7 @@
   <url><loc>https://www.vembudar.se/bransch/72-it-tjanster.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/bransch/73-forskning-och-utveckling.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/bransch/75-offentlig-forvaltning.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://www.vembudar.se/bransch/76-olje-och-gastjanster.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.vembudar.se/bransch/76-olje-och-gastjanster.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.vembudar.se/bransch/77-skog-tradgard-och-gronytor.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/bransch/79-konsult-juridik-och-foretagstjanster.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/bransch/80-utbildning.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -501,6 +501,7 @@
   <url><loc>https://www.vembudar.se/myndighet/karlstads-energi-ab.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.vembudar.se/myndighet/karlstads-kommun.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.vembudar.se/myndighet/karlstads-universitet.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.vembudar.se/myndighet/karlstads-universitets-samhallsnytta-ab.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/myndighet/karolinska-institutet.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/myndighet/karolinska-universitetssjukhuset.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://www.vembudar.se/myndighet/kils-kommun.html</loc><lastmod>2026-10-30</lastmod></url>
@@ -952,7 +953,6 @@
   <url><loc>https://www.vembudar.se/myndighet/osthammars-kommun.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.vembudar.se/myndighet/ostra-goinge-kommun.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://www.vembudar.se/myndighet/ovik-energi-ab.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://www.vembudar.se/myndighet/karlstads-universitets-samhallsnytta-ab.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/2mnordic-it-consulting-ab.html</loc><lastmod>2026-10-19</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/a-h-diagnostics-aktiebolag.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/a-revision-radgivning-ab.html</loc><lastmod>2026-12-18</lastmod></url>
@@ -984,6 +984,7 @@
   <url><loc>https://www.vembudar.se/leverantor/adapteo-ab.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/adatocare-ab.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/adcare-ab.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.vembudar.se/leverantor/adder-care-ab.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/addici-security-ab.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/addsecure-smart-rescue-nordic-ab.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/addvise-tillquist-ab.html</loc><lastmod>2026-04-28</lastmod></url>
@@ -1166,6 +1167,7 @@
   <url><loc>https://www.vembudar.se/leverantor/braviken-bil-ab.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/broderna-berner-ab.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/broderna-hanssons-i-goteborg-export-ab.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.vembudar.se/leverantor/bsg-gruppen-ab.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/bussbokning-i-sverige-ab.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/bygg-dialog-ab.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/bygg-och-industrigross-norden-ab.html</loc><lastmod>2026-06-29</lastmod></url>
@@ -1249,6 +1251,7 @@
   <url><loc>https://www.vembudar.se/leverantor/corus-dental-labs-ab.html</loc><lastmod>2026-08-11</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/corus-dental-technology-ab.html</loc><lastmod>2026-08-11</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/cowi-ab.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://www.vembudar.se/leverantor/crabat-ab.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/craemer-nordic-ab.html</loc><lastmod>2026-06-17</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/craftor-ab.html</loc><lastmod>2026-07-06</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/cramo-ab.html</loc><lastmod>2026-11-02</lastmod></url>
@@ -1591,6 +1594,7 @@
   <url><loc>https://www.vembudar.se/leverantor/kinnarps-ab.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/kiwa-sweden-ab.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/klara-d-ab.html</loc><lastmod>2026-10-01</lastmod></url>
+  <url><loc>https://www.vembudar.se/leverantor/klassbols-linnevaveri-aktiebolag.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/knowit-aktiebolag-publ.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/knowit-connectivity-ab.html</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/kodeda-konsulter-ab.html</loc><lastmod>2026-10-08</lastmod></url>
@@ -2273,10 +2277,6 @@
   <url><loc>https://www.vembudar.se/leverantor/ornfrakt-ekonomisk-forening.html</loc><lastmod>2026-09-10</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/ostersunds-jarnvagskompetens-ab.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.vembudar.se/leverantor/ostgota-elitstad-ab.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://www.vembudar.se/leverantor/crabat-ab.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/leverantor/klassbols-linnevaveri-aktiebolag.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/leverantor/bsg-gruppen-ab.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/leverantor/adder-care-ab.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/teknikertjanster-inom-fastighetsnatverk-m-m-75135-2026.html</loc><lastmod>2026-02-02</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/avrop-sagade-travaror-2026-282226-2026.html</loc><lastmod>2026-04-24</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/frivillig-forhandsinsyn-avseende-direktupphandling-av-konstn-255358-2026.html</loc><lastmod>2026-04-15</lastmod></url>
@@ -3089,6 +3089,7 @@
   <url><loc>https://www.vembudar.se/upphandling/medarbetarstod-343082-2026.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/projektledare-bergtunnel-598359-2026.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/leasing-of-two-identical-aerial-camera-systems-233830-2026.html</loc><lastmod>2026-04-03</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/kretskort-till-x10p-tag-till-roslagsbanan-911691-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ledarutveckling-grupputveckling-och-organisationskultur-693867-2026.html</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/generalkonsultuppdrag-ny-arkivbyggnad-gavle-801039-2026.html</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/mattjanster-saters-kommun-480905-2026.html</loc><lastmod>2026-09-21</lastmod></url>
@@ -3925,6 +3926,7 @@
   <url><loc>https://www.vembudar.se/upphandling/upphandling-av-ramavtal-for-konsulttjanster-595216-2026.html</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/skafferivaror-till-enheter-och-brukare-22452-2026.html</loc><lastmod>2026-03-17</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/pelletstransporter-219760-2026.html</loc><lastmod>2026-05-27</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/besiktningsman-avseende-brand-sprinkler-och-utrymnings-larm-912621-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/distribution-av-kylda-matlador-for-ordinart-boende-sektor-va-720887-2026.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/rekvisitionslakemedel-atc-kod-s01la04-och-s01la05-sydostra-o-717142-2026.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/konsulttjanster-for-industriell-utveckling-av-sme-617078-2026.html</loc><lastmod>2026-09-08</lastmod></url>
@@ -4168,6 +4170,7 @@
   <url><loc>https://www.vembudar.se/upphandling/drivmedel-i-bulk-420016-2026.html</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/mobila-trygghetslarm-i-ordinart-boende-569894-2026.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/kostdatasystem-system-for-egenkontroll-samt-system-for-uppha-312196-2026.html</loc><lastmod>2026-05-07</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/dynamiskt-inkopssystem-avseende-byggadministrativa-konsulter-913171-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/lovsopning-lovupptagning-286089-2026.html</loc><lastmod>2026-07-02</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ramavtal-byggkonstruktor-304856-2026.html</loc><lastmod>2026-09-03</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/konkurrensutsattning-av-dis-bemanningstjanster-sjukskotersko-532463-2026.html</loc><lastmod>2026-07-31</lastmod></url>
@@ -7602,6 +7605,7 @@
   <url><loc>https://www.vembudar.se/upphandling/presentkort-161678-2026.html</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/fotograftjanster-596937-2026.html</loc><lastmod>2026-09-15</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ramavtal-byggservice-232545-2026.html</loc><lastmod>2026-04-03</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/verksamhetssystem-arbetsmarknad-910856-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/lastmaskin-hagby-atervinningsanlaggning-197198-2026.html</loc><lastmod>2026-03-23</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/server-och-lagring-261941-2026.html</loc><lastmod>2026-06-24</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/skafferiavtal-2025-78150-2026.html</loc><lastmod>2026-02-05</lastmod></url>
@@ -9010,6 +9014,7 @@
   <url><loc>https://www.vembudar.se/upphandling/entreprenad-ramavtal-el-arbeten-stockholm-251705-2026.html</loc><lastmod>2026-09-02</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ramavtal-entreprenadbesiktningskonsulter-854782-2026.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/tva-slackbilar-till-nerikes-brandkar-2026-121465-2026.html</loc><lastmod>2026-05-11</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/boras-dis-projektledare-allman-jarnvag-best-projekt-upprustn-911873-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/service-desk-66064-2026.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/lador-ammuslaatikoiden-hankinta-862502-2025.html</loc><lastmod>2025-12-24</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/atmosfarisk-vattengenerering-859213-2025.html</loc><lastmod>2025-12-23</lastmod></url>
@@ -12825,6 +12830,7 @@
   <url><loc>https://www.vembudar.se/upphandling/positioneringsutrustning-for-picc-lineinlaggning-659050-2026.html</loc><lastmod>2026-09-24</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/trygghetsskapande-teknik-i-ordinart-boende-2026-116731-2026.html</loc><lastmod>2026-03-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/tjanster-om-civil-beredskap-614214-2026.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/datorer-mobiltelefoner-och-datortillbehor-med-tillhorande-tj-912113-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/bakgrundskontroller-377904-2026.html</loc><lastmod>2026-06-02</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/arendehanteringssystem-858748-2025.html</loc><lastmod>2026-09-09</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/operations-och-undersokningshandskar-661166-2026.html</loc><lastmod>2026-09-25</lastmod></url>
@@ -12931,6 +12937,7 @@
   <url><loc>https://www.vembudar.se/upphandling/service-och-reparationer-av-storkoksutrustning-768108-2026.html</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/suf-tek-va-transport-av-slam-250311-transport-av-slam-128326-2026.html</loc><lastmod>2026-02-24</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/service-och-underhall-av-sprinklersystem-592292-2026.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/drift-och-skotsel-utemiljo-soderort-913389-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/yttre-skotsel-693850-2026.html</loc><lastmod>2026-10-19</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ramavtal-atgardsplanering-utifran-klimatrisk-sarbarhetsanaly-231732-2026.html</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ramavtal-for-elkraftsmateriell-och-kabel-738918-2026.html</loc><lastmod>2026-10-26</lastmod></url>
@@ -15439,6 +15446,7 @@
   <url><loc>https://www.vembudar.se/upphandling/dynamiskt-inkopssystem-avseende-radgivningstjanster-inom-mil-806831-2026.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/vintervaghallning-2026-432108-2026.html</loc><lastmod>2026-06-25</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ramavtal-for-konsulttjanster-informationssamordnare-420386-2026.html</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/mikrobiologiska-substrat-911741-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/sakerhetsspecialist-648910-2026.html</loc><lastmod>2026-09-21</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/projektorganisation-for-renovering-av-hogreservoarer-707604-2026.html</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/oppenvard-for-barn-unga-och-familjer-895906-2026.html</loc><lastmod>2026-12-23</lastmod></url>
@@ -16048,6 +16056,7 @@
   <url><loc>https://www.vembudar.se/upphandling/vattenreningsutrustning-till-badhus-136659-2026.html</loc><lastmod>2026-05-08</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/hyrutrustning-156254-2026.html</loc><lastmod>2026-07-02</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ramavtal-byggledare-byggnadsverk-880041-2026.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/catering-911964-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/anlaggningsmaskintjanster-758618-2026.html</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/analysverktyg-bi-802799-2026.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/fordjupad-granskning-inom-revision-626068-2026.html</loc><lastmod>2026-12-01</lastmod></url>
@@ -16097,6 +16106,7 @@
   <url><loc>https://www.vembudar.se/upphandling/jourlakartjanster-kriminalvarden-region-vast-270121-2026.html</loc><lastmod>2026-04-21</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/inpasseringssystem-med-avgiftshantering-for-atervinningscent-363347-2026.html</loc><lastmod>2026-05-27</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/upgrade-of-e500-cw-x-band-epr-spectrometer-740672-2026.html</loc><lastmod>2026-10-26</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/ramavtal-markentreprenader-uppsala-2026-911732-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/meddelande-om-frivillig-forhandsinsyn-enligt-artikel-3a-dire-182528-2026.html</loc><lastmod>2026-03-17</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/stadmaskiner-med-vattenfilter-112389-2026.html</loc><lastmod>2026-08-13</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/ny-mottagningsstation-och-reservkraftsanlaggning-uso-807148-2026.html</loc><lastmod>2026-11-19</lastmod></url>
@@ -18316,6 +18326,7 @@
   <url><loc>https://www.vembudar.se/upphandling/behandling-av-avfall-867195-2025.html</loc><lastmod>2025-12-30</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/drift-och-underhall-av-elkraft-inom-ostra-regionen-193519-2026.html</loc><lastmod>2026-03-20</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/konsult-vid-utredning-av-krankande-sarbehandling-trakasserie-685185-2026.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandling/konsultstod-samhallsnytta-2-2026-912134-2026.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/drift-av-utemiljo-gata-park-och-fastighet-62091-2026.html</loc><lastmod>2026-03-24</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/bestallarkontrollerad-entreprenadforsakring-avseende-program-769342-2026.html</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/it-konsulttjanster-ledning-av-it-projekt-samt-arkitektur-och-805053-2026.html</loc><lastmod>2026-11-19</lastmod></url>
@@ -19131,19 +19142,8 @@
   <url><loc>https://www.vembudar.se/upphandling/rfi-panoramarontgen-sensorer-och-kopplingsboxar-97046-2026.html</loc><lastmod>2026-02-11</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/endoskopidiskdesinfektor-och-torkskap-97870-2026.html</loc><lastmod>2026-02-11</lastmod></url>
   <url><loc>https://www.vembudar.se/upphandling/extern-remiss-operationslampor-98105-2026.html</loc><lastmod>2026-02-11</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/verksamhetssystem-arbetsmarknad-910856-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/mikrobiologiska-substrat-911741-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/catering-911964-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/datorer-mobiltelefoner-och-datortillbehor-med-tillhorande-tj-912113-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/konsultstod-samhallsnytta-2-2026-912134-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/dynamiskt-inkopssystem-avseende-byggadministrativa-konsulter-913171-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/drift-och-skotsel-utemiljo-soderort-913389-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/kretskort-till-x10p-tag-till-roslagsbanan-911691-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/ramavtal-markentreprenader-uppsala-2026-911732-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/boras-dis-projektledare-allman-jarnvag-best-projekt-upprustn-911873-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandling/besiktningsman-avseende-brand-sprinkler-och-utrymnings-larm-912621-2026.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/upphandlingar/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/myndighet/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.vembudar.se/upphandlingar/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://www.vembudar.se/myndighet/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.vembudar.se/vem-vann/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://www.vembudar.se/avtal-som-loper-ut/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.vembudar.se/avtal-som-loper-ut/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
